@@ -93,9 +93,9 @@ const PORDER=Object.keys(PNAME);
 
 /* 학습 모드 이름 — 탭·개수 줄·빈 화면·통합 검색이 같은 말을 쓴다 */
 const QSEL={study:"#qStudy",pat:"#qPat",gram:"#qGram",conj:"#qConj",
-  pos:"#qPos",spoken:"#qSpoken",expr:"#qExpr",talk:"#qTalk"};
+  pos:"#qPos",spoken:"#qSpoken",expr:"#qExpr",talk:"#qTalk",read:"#qRead"};
 const MODE={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠"};
+            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠",read:"읽기 쇼츠"};
 
 /* ══════════ 대화 ↔ 전체 사전·한자 역색인 (Single Source of Truth) ══════════
    모든 카드(학습 카드·문형·문법·활용표·품사·구어체·표현)의 예문이
@@ -1038,6 +1038,43 @@ function renderCourse(){
   bindTalk();
   applyKo();
 }
+/* ══════════ 읽기 쇼츠 ══════════
+   한자 읽기·N1 읽기·문법 확장은 대화가 아니라 낭독 글이다.
+   대화 탭과 같은 카드 모양으로 따로 세운다. */
+let readTrack="all";
+function renderRead(){
+  const q=($("#qRead")?$("#qRead").value:"").trim().toLowerCase();
+  const keep=(typeof LESSONS!=="undefined"?LESSONS:[]).filter(function(l){
+    const tr=l.track||"scene";
+    if(tr!=="kanji"&&tr!=="n1")return false;
+    if(readTrack!=="all"&&tr!==readTrack)return false;
+    if(!q)return true;
+    return hay(l.goal,l.scene,l.level,l.id,(l.lines||[]).map(function(x){return x.s;})).includes(q);
+  });
+  lessonNav=keep.map(function(l){return l.id;});
+  const order=[];keep.forEach(function(l){if(order.indexOf(l.scene)<0)order.push(l.scene);});
+  const blk=[];
+  order.forEach(function(sc,i){
+    const ls=keep.filter(function(l){return l.scene===sc;});
+    blk.push({t:"h",lv:0,html:secHd(String(i+1).padStart(2,"0"),sc,ls.length+"편")});
+    ls.forEach(function(l){blk.push({t:"c",k:l.id,html:lessonRowHTML(l)});});
+  });
+  PGFN.read=function(){renderRead();};
+  PGPER.read=24;
+  pgFlush("read",pgSig("read",readTrack,q),blk,"#view-read","read");
+  const cb=$("#cntRead");if(cb)cb.textContent=num(keep.length);
+  setCount("읽기 "+num(keep.length)+"편","장면 "+order.length+"개");
+  applyKo();
+}
+if($("#readTrack"))$("#readTrack").addEventListener("click",function(e){
+  const c=e.target.closest(".chip");if(!c)return;
+  readTrack=c.dataset.rt;setChips("#readTrack",c);renderRead();scrollTop();
+});
+if($("#qRead"))$("#qRead").addEventListener("input",function(){renderRead();});
+document.addEventListener("click",function(e){
+  const b=e.target.closest("#view-read [data-open-lesson]");
+  if(b)openLesson(b.dataset.openLesson);
+});
 function openLesson(id){
   const l=LESSONS.filter(x=>x.id===id)[0]; if(!l)return;
   lessonCur=l;
@@ -1603,7 +1640,7 @@ $("#exprCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(
 $("#qExpr").addEventListener("input",()=>renderExpr());
 
 /* ══════════ 통합 검색 — 일곱 모드를 한 번에 훑는다 ══════════ */
-const GS_ORDER=["talk","study","pat","gram","conj","pos","spoken","expr"];
+const GS_ORDER=["talk","read","study","pat","gram","conj","pos","spoken","expr"];
 let GS_INDEX=null,GS_FLAT=[],gsCursor=-1;
 function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)setChips(sel,c);}
 /* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,647자의 예문까지 실으므로
@@ -1786,10 +1823,10 @@ function gsMove(d){
 })();
 /* ══════════ 탭/툴바 ══════════ */
 const VIEWS=GS_ORDER;
-const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",expr:"tbExpr"};
+const TBID={talk:"tbTalk",read:"tbRead",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",expr:"tbExpr"};
 const NOTEID={talk:"noteTalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",expr:"noteExpr"};
 const RENDER={study:renderStudy,pat:renderPat,gram:renderGrammar,conj:renderConj,
-              pos:renderPos,spoken:renderSpoken,expr:renderExpr,talk:renderTalk};
+              pos:renderPos,spoken:renderSpoken,expr:renderExpr,talk:renderTalk,read:renderRead};
 /* 스크롤 컨테이너 — 셸이 .scroll 을 엔진으로 쓰므로 창이 아니라 그쪽을 되감는다 */
 const SCROLL=function(){return document.getElementById("main")||document.scrollingElement;};
 function scrollTop(){const s=SCROLL();if(s&&s.scrollTo)s.scrollTo({top:0});else window.scrollTo({top:0});}
@@ -1822,9 +1859,10 @@ function showCover(){
     conj:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18M3 15h18M12 3v18\"/></svg>",
     pos:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/></svg>",
     spoken:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z\"/><path d=\"M19 10v1a7 7 0 0 1-14 0v-1\"/><path d=\"M12 18v4\"/></svg>",
-    expr:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/><path d=\"M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/></svg>"
+    expr:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/><path d=\"M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/></svg>",
+    read:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z\"/></svg>"
   };
-  var LABEL={talk:"쇼츠",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
+  var LABEL={talk:"쇼츠",read:"읽기 쇼츠",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구"};
   var items=[{v:"cover",t:"표지",ic:ICON.cover}].concat(
     (typeof VIEWS!=="undefined"?VIEWS:[]).map(function(v){
@@ -1870,7 +1908,7 @@ function switchView(v){
 function setCrumb(v){
   const el=$("#crumb");if(!el)return;
   const FULL={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠",cover:""};
+              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠",read:"읽기 쇼츠",cover:""};
   const label=FULL[v]||"";
   el.innerHTML="<b>빈도순 일본어</b>"+(label?" · "+label:"");
   document.title=(label?label+" · ":"")+"빈도순 일본어";
