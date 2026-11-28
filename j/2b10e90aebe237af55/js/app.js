@@ -122,7 +122,7 @@ const DLG_INDEX=(function(){
         const plain=normS(l.s||""), kOnly=stripK(l.s||"");
         const rec={
           dlgId:d.id, title:d.title||"", scene:d.scene||"", place:d.place||"",
-          lineIdx:li, who:l.who, whoName:(CHARBY[l.who]||{}).name||l.who,
+          lineIdx:li, who:l.who, whoName:(d.cast&&d.cast[l.who])||(CHARBY[l.who]||{}).name||l.who,
           s:l.s||"", ko:l.ko||"", plain
         };
         allLines.push(rec);
@@ -931,7 +931,8 @@ function talkMatch(d){
 }
 /* 한 줄 — 화자 · 일본어 · 한국어 */
 function lineHTML(d,l,i){
-  const c=CHARBY[l.who]||{name:l.who,color:"#667085"};
+  const base=CHARBY[l.who]||{color:"#667085"};
+  const c={name:(d.cast&&d.cast[l.who])||base.name||l.who,color:base.color||"#667085"};
   const itemBadge=l.item?'<span class="lineItemTag">'+fmt(l.item)+'</span>':'';
   return '<div class="line" id="dlg-'+esc(d.id)+'-'+i+'" data-l="'+i+'" data-who="'+esc(l.who)+'">'
     +'<span class="av" style="background:'+c.color+'">'+esc(initial(c.name))+'</span>'
