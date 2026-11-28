@@ -161,6 +161,28 @@
     return out;
   }
 
+  /* ── 직접 읽고 정한 표 (자동 판정보다 우선) ───────────────── */
+  const OVERRIDE = {
+    d04: { jihu: "신입생", hana: "선배", ken: "선배" },
+    d09: { jihu: "아르바이트생", aki: "선배" },
+    d15: { jihu: "손님", sato: "점원" },
+    d18: { jihu: "후배", sato: "선배" },
+    d20: { jihu: "후배", ken: "선배" },
+    d33: { jihu: "남자", aki: "여자" },
+    d41: { jihu: "후배", sato: "선배" },
+    d46: { jihu: "학생", hana: "학생", ken: "선배" },
+    d49: { jihu: "여행객", hana: "여행객" },
+    d53: { aki: "여자", jihu: "남자" },
+    d74: { jihu: "남자", hana: "여자" },
+    d83: { jihu: "남자", hana: "여자" },
+    d110: { jihu: "후배", hana: "동기", ken: "선배" },
+    d120: { jihu: "남자", hana: "여자" },
+    d129: { jihu: "남자", hana: "여자", aki: "여자" },
+    d142: { jihu: "남자", hana: "여자", aki: "여자" },
+    d163: { jihu: "남자", hana: "여자" },
+    d211: { jihu: "손님", hana: "손님" }
+  };
+
   function disambiguate(d) {
     const cast = d.cast || {};
     const who = (d.chars || []).filter(w => cast[w]);
@@ -190,6 +212,7 @@
   DIALOGS.forEach(function (d) {
     if (d.__castDone) return;
     d.__castDone = 1;
+    if (OVERRIDE[d.id]) { d.cast = Object.assign({}, OVERRIDE[d.id]); disambiguate(d); return; }
     if (!d.cast || !Object.keys(d.cast).length) d.cast = dialogRoles(d);
     disambiguate(d);
   });
