@@ -324,7 +324,7 @@ document.addEventListener("click",e=>{
 let fLv="all";
 /* 常用漢字 2,136자 경계. 데이터의 등급값이 곧 그 경계다 —
    등급 1~6(교육한자 1,026) + 등급 8(중학 이후 1,110) = 2,136.
-   등급 0(인명용) · 9(표외) · 10(추가) · 20(식재료) 511자가 범위 밖. */
+   등급 9(표외·지명·일상) · 20(식재료) 318자가 범위 밖. */
 let fJoyo="all";
 const isJoyo=g=>(g>=1&&g<=6)||g===8;
 function cardHTML(e,rank,rankLabel){
@@ -412,7 +412,7 @@ function renderStudy(){
   paintStudy(false);
   const bits=[];
   if(fJoyo==="joyo")bits.push("상용한자 2,136 안");
-  if(fJoyo==="out")bits.push("상용한자 밖 511");
+  if(fJoyo==="out")bits.push("상용한자 밖 318");
   if(filtered)bits.push("예문 "+num(exShown)+"개");
   setCount(MODE.study+" "+num(studyItems.length)+"자", bits.join(" · "));
 }
