@@ -60,10 +60,15 @@
     d.cast = cast;
   }
 
-  DIALOGS.forEach(function (d) {
-    if (d.__castDone) return;
-    d.__castDone = 1;
-    if (!d.cast || !Object.keys(d.cast).length) d.cast = roles(d);
-    disambiguate(d);
-  });
+  function apply(list) {
+    list.forEach(function (d) {
+      if (d.__castDone) return;
+      d.__castDone = 1;
+      if (!d.cast || !Object.keys(d.cast).length) d.cast = roles(d);
+      disambiguate(d);
+    });
+  }
+
+  apply(DIALOGS);
+  if (typeof LESSONS !== "undefined" && Array.isArray(LESSONS)) apply(LESSONS);
 })();
