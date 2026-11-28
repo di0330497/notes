@@ -15,7 +15,7 @@ function load(files, tail) {
 }
 const dctx = load(
   fs.readdirSync(DATA).filter(f => /^dialogue-[0-9]+\.js$/.test(f)).sort((a, b) => (+a.match(/\d+/)[0]) - (+b.match(/\d+/)[0]))
-    .concat(['dialogue-daily.js', 'daily-overrides.js', 'scene-reskin.js', 'context-rewrite.js', 'rewrite-20.js', 'rewrite-40.js', 'rewrite-60.js', 'rewrite-80.js', 'rewrite-final.js', 'rewrite-n1.js', 'targets-auto.js', 'coverage-patch.js']),
+    .concat(['dialogue-daily.js', 'daily-overrides.js', 'scene-reskin.js', 'context-rewrite.js', 'rewrite-20.js', 'rewrite-40.js', 'rewrite-60.js', 'rewrite-80.js', 'rewrite-final.js', 'rewrite-n1.js', 'targets-auto.js', 'coverage-patch.js', 'tag-patch.js']),
   'globalThis.D=DIALOGS;'
 );
 const D = dctx.D;
@@ -37,11 +37,12 @@ const corpus = D.map(d => strip((d.lines || []).map(l => l.s).join('\n'))).join(
   D.flatMap(d => (d.lines || []).map(l => l.item || '')).join('\n') + '\n' +
   D.flatMap(d => (d.tags || []).map(t => t.join(' '))).join('\n');
 const N = s => String(s || '')
-  .replace(/[〜～]/g, '～').replace(/[\s（）()「」、。,.!?！？]/g, '').toLowerCase();
+  .replace(/[〜～~]/g, '').replace(/[\s（）()「」、。,.!?！？]/g, '').toLowerCase();
 const C = N(corpus);
 
 function hasText(key) {
-  const base = String(key).split(' — ')[0].split('／')[0].split('/')[0].split('·')[0].trim();
+  const base = strip(String(key).replace(/（[^）]*）/g, '').replace(/\([^)]*\)/g, ''))
+    .split(' — ')[0].split('／')[0].split('/')[0].split('·')[0].trim();
   const v = N(base).replace(/～/g, '');
   if (v.length < 1) return false;
   return C.includes(v);
@@ -65,6 +66,12 @@ const kanjiHit = allKanji.filter(k => C.includes(k)).length;
 const kanjiMiss = allKanji.filter(k => !C.includes(k));
 report['한자'] = { total: allKanji.length, hit: kanjiHit, rate: +(kanjiHit * 100 / allKanji.length).toFixed(1), miss: kanjiMiss.slice(0, 100), missCount: kanjiMiss.length };
 
+/* 상용한자(1~8급) + 식재료 — 인명용·표외 한자를 뺀 실제 목표치 */
+const joyoList = [...ALL.filter(a => a[4] >= 1 && a[4] <= 8).map(a => a[0]), ...FOOD.map(a => a[0])];
+const joyoHit = joyoList.filter(k => C.includes(k)).length;
+const joyoMiss = joyoList.filter(k => !C.includes(k));
+report['상용한자'] = { total: joyoList.length, hit: joyoHit, rate: +(joyoHit * 100 / joyoList.length).toFixed(1), miss: joyoMiss, missCount: joyoMiss.length };
+
 audit('문형', PATS, p => [p.pat], p => p.pat);
 audit('문법', GRAMMAR, g => [g.t], g => g.t);
 audit('표현', EXPR, e => [e.expr], e => e.expr);
@@ -74,7 +81,10 @@ audit('구어체', SPOKEN, s => [s.t, ...(s.forms || []).map(f => f[0]), ...(s.f
 /* 활용표: 표 단위 + 행 단위 */
 audit('활용표', CONJ, c => [c.t, ...(c.rows || []).map(r => r[0])], c => c.t);
 const conjCells = [];
-for (const c of CONJ) for (const r of c.rows || []) for (const cell of r) conjCells.push({ c: c.t, v: cell });
+for (const c of CONJ) {
+  if (!Array.isArray(c.forms)) continue;   /* 동사·형용사·조동사·경어 표만 (낱말표 제외) */
+  for (const f of c.forms) conjCells.push({ c: c.t, v: f });
+}
 let ch = 0; const cmiss = [];
 for (const x of conjCells) { if (hasText(x.v)) ch++; else cmiss.push(x.v); }
 report['활용표 활용형'] = { total: conjCells.length, hit: ch, rate: +(ch * 100 / conjCells.length).toFixed(1), miss: cmiss.slice(0, 100), missCount: cmiss.length };
