@@ -41,9 +41,9 @@
   const HOME = /자취방|집|거실|부엌|현관|원룸|아파트|기숙사 방|마당/;
 
   /* 종사자임을 알리는 대사 */
-  const WORKER_CUE = /いらっしゃいませ|かしこまりました|ご注文|お会計|レジ|少々お待ち|ありがとうございました|またお越し|お持ち帰り|ご案内|お[預|あず]かり|ご[用意|ようい]|お[待|ま]たせ/;
+  const WORKER_CUE = /いらっしゃいませ|いらっしゃい|かしこまりました|ご注文|お会計|レジ|少々お待ち|お待たせ|またお越し|お持ち帰り|ご案内|お[預|あず]かり|ご[用意|ようい]|おまけ|ございます|いたします|いたしましょう/;
   /* 손님임을 알리는 대사 */
-  const GUEST_CUE = /ください|お[願|ねが]いします|いただけますか|もらえますか|[予約|よやく]したい|[注文|ちゅうもん]したい/;
+  const GUEST_CUE = /いくら|ください|ちょうだい|まけて|お[願|ねが]いします|いただけますか|もらえますか|[予約|よやく]したい|[注文|ちゅうもん]したい|どうやって|ありますか|おすすめ/;
 
   const lines = d => (d.lines || []).filter(l => l.who && l.s);
 
@@ -58,6 +58,24 @@
     return st;
   }
 
+  /* 대사로 종사자를 가려낸다.
+     1) 종사자 표현을 말한 사람  2) 손님 표현이 한쪽만 있으면 나머지
+     3) 그래도 모르면 질문을 적게 하는 쪽 (손님이 묻는다) */
+  function inferWorker(d, who) {
+    const st = speakerStats(d);
+    const q = {};
+    lines(d).forEach(l => { if (/[？?]/.test(l.s)) q[l.who] = (q[l.who] || 0) + 1; });
+
+    const byCue = who.filter(x => st[x] && st[x].worker > 0)
+      .sort((a, b) => (st[b].worker - st[a].worker) || ((q[a] || 0) - (q[b] || 0)))[0];
+    if (byCue) return byCue;
+
+    const guests = who.filter(x => st[x] && st[x].guest > 0);
+    if (guests.length === 1) return who.filter(x => x !== guests[0])[0];
+
+    return who.slice().sort((a, b) => (q[a] || 0) - (q[b] || 0))[0];
+  }
+
   /* who → 역할 */
   function dialogRoles(d) {
     const who = d.chars || [];
@@ -69,14 +87,8 @@
     /* 1) 가게·식당·관공서 — 장소 이름으로 먼저 판단하고, 대사로 점원을 가려낸다 */
     const shop = PLACES.find(([re]) => re.test(place));
     if (shop) {
-      const [workerRole, guestRole] = [shop[1], shop[2]];
-      /* 종사자 cue 가 있는 사람 (없으면 손님 cue 가 없는 사람) */
-      let worker = who.filter(w => st[w] && st[w].worker > 0)
-        .sort((a, b) => st[b].worker - st[a].worker)[0];
-      if (!worker) {
-        worker = who.filter(w => st[w] && st[w].guest === 0)
-          .sort((a, b) => (st[b] ? st[b].n : 0) - (st[a] ? st[a].n : 0))[0];
-      }
+      const workerRole = shop[1], guestRole = shop[2];
+      const worker = inferWorker(d, who);
       who.forEach(w => { out[w] = (w === worker) ? workerRole : guestRole; });
       return out;
     }
@@ -141,9 +153,8 @@
     const out = {};
     const hit = LESSON.find(([re]) => re.test(scene));
     if (hit) {
-      const [worker, guest] = [hit[1], hit[2]];
-      /* 캐릭터 순서대로 앞사람이 종사자 — 대화가 보통 종사자로 시작한다 */
-      who.forEach((w, i) => { out[w] = (i === 0) ? worker : guest; });
+      const worker = inferWorker(d, who);
+      who.forEach(w => { out[w] = (w === worker) ? hit[1] : hit[2]; });
     } else {
       who.forEach(w => { out[w] = FEMALE[w] ? "여자" : "남자"; });
     }
