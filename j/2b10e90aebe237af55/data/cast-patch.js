@@ -1,5 +1,7 @@
 /* cast-patch.js — 대화 화자를 이름 대신 장면에 맞는 역할로 표시한다.
-   각 대화의 scene 과 등장인물만 보고 정한다. 대화에 이미 cast 가 있으면 그대로 둔다. */
+   1) 각 대화의 scene 과 등장인물만 보고 역할을 정한다.
+   2) 같은 역할이 한 대화에 둘 이상이면 A/B/C 를 붙여 구분한다. (동료 A · 동료 B)
+   대화에 이미 cast 가 있으면 그 역할을 그대로 쓰고 2)만 적용한다. */
 (function () {
   if (typeof DIALOGS === "undefined") return;
 
@@ -41,8 +43,27 @@
     return out;
   }
 
+  /* 같은 이름이 겹치면 A/B/C — 등장인물 순서대로 */
+  function disambiguate(d) {
+    const cast = d.cast || {};
+    const who = (d.chars || []).filter(w => cast[w]);
+    const count = {};
+    who.forEach(w => { count[cast[w]] = (count[cast[w]] || 0) + 1; });
+    const seq = {};
+    who.forEach(w => {
+      const base = cast[w];
+      if (count[base] > 1) {
+        seq[base] = (seq[base] || 0) + 1;
+        cast[w] = base + " " + String.fromCharCode(64 + seq[base]);
+      }
+    });
+    d.cast = cast;
+  }
+
   DIALOGS.forEach(function (d) {
-    if (d.cast && Object.keys(d.cast).length) return;
-    d.cast = roles(d);
+    if (d.__castDone) return;
+    d.__castDone = 1;
+    if (!d.cast || !Object.keys(d.cast).length) d.cast = roles(d);
+    disambiguate(d);
   });
 })();
