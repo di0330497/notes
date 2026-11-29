@@ -382,7 +382,7 @@ function basicCardHTML(r,rank,rankLabel){
 }
 let studyItems=[],studyPage=0;const PAGE=6;
 /* 카드 HTML 은 지금 보이는 페이지 분량만 만든다.
-   예전에는 2,647장을 통째로 문자열로 만들어 둔 뒤 100장만 붙였다 —
+   예전에는 2,454장을 통째로 문자열로 만들어 둔 뒤 100장만 붙였다 —
    탭을 누를 때마다 1초 넘게 걸리던 주된 원인.
    이제 목록에는 가벼운 참조({e} 또는 {r})만 담고 그릴 때 만든다. */
 function studyItemHTML(x){
@@ -1606,7 +1606,7 @@ $("#qExpr").addEventListener("input",()=>renderExpr());
 const GS_ORDER=["talk","study","pat","gram","conj","pos","spoken","expr"];
 let GS_INDEX=null,GS_FLAT=[],gsCursor=-1;
 function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)setChips(sel,c);}
-/* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,647자의 예문까지 실으므로
+/* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,454자의 예문까지 실으므로
    페이지 로드 시점에 만들면 첫 화면이 늦어진다.
    색인 문자열은 탭 검색과 똑같은 hay() 규칙을 쓴다 */
 function buildGsIndex(){
