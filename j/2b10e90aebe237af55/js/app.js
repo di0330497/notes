@@ -1285,6 +1285,10 @@ function bindTalk(){
 function gotoDlgLine(dlgId,lineIdx){
   tkScene="all";tkWho="all";tkLv="all";tkSrc="all";
   tkKind="all";
+  /* 대화 아카이브로 전환해야 그 편이 화면에 있다 */
+  tkCourse=false;
+  tkView="card";
+  const md=$('#talkMode .chip[data-md="dialog"]');if(md)setChips("#talkMode",md);
   if($("#qTalk"))$("#qTalk").value="";
   if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";
   if($("#talkWho")&&$("#talkWho").tagName==="SELECT")$("#talkWho").value="all";
