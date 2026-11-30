@@ -1002,13 +1002,14 @@ function setTalkModeUI(course){
   ["#talkKind","#talkSrc","#talkView","#talkWho","#talkLegend"].forEach(function(sel){const el=$(sel);if(el)el.style.display=course?"none":"";});
   const tr=$("#talkTrack");if(tr)tr.style.display=course?"":"none";
 }
-function setTalkCount(n){
+function setTalkCount(){
+  /* 사이드바 「코스·대화」는 두 목록을 합쳐 센다. 상단 「쇼츠」 탭은 쇼츠만 센다. */
+  const n=((typeof LESSONS!=="undefined")?LESSONS.length:0)+((typeof DIALOGS!=="undefined")?DIALOGS.length:0);
   const a=$("#cntTalk");if(a)a.textContent=num(n);
-  const b=$('#modebar .mc[data-for="talk"]');if(b)b.textContent=num(n);
 }
 function renderCourse(){
   setTalkModeUI(true);
-  setTalkCount(typeof LESSONS!=="undefined"?LESSONS.length:0);
+  setTalkCount();talkDeft();
   const q=($("#qTalk")?$("#qTalk").value:"").trim().toLowerCase();
   const keep=LESSONS.filter(l=>{
     if((l.track||"scene")!==tkTrack)return false;
@@ -1092,7 +1093,7 @@ function renderTalk(){
   if(!hasTALK){view.innerHTML=emptyNote("talk");setCount("대화 — 데이터 없음");return;}
   if(tkCourse&&typeof LESSONS!=="undefined"&&LESSONS.length){renderCourse();return;}
   setTalkModeUI(false);
-  setTalkCount(typeof DIALOGS!=="undefined"?DIALOGS.length:0);
+  setTalkCount();talkDeftDlg();
   const q=($("#qTalk")?$("#qTalk").value:"").trim().toLowerCase();
   const keep=DIALOGS.filter(d=>{
     if(!talkMatch(d))return false;
@@ -1358,6 +1359,13 @@ function talkDeft(){
   LESSONS.forEach(l=>{c[l.track]=(c[l.track]||0)+1;});
   el.innerHTML='장면 <b>'+num(c.scene)+'</b> · 문법 <b>'+num(c.grammar)+'</b> · 한자 <b>'+num(c.kanji)+'</b> · N1 <b>'+num(c.n1)+'</b>'
     +' — 총 <b>'+num(LESSONS.length)+'편</b>. 목표는 모두 그 쇼츠 본문에 실제로 나오는 항목만 셉니다.';
+}
+/* 대화 모드 머리말 — 옛 대화 아카이브 집계 */
+function talkDeftDlg(){
+  const el=$("#talkDeft");if(!el)return;
+  if(typeof DIALOGS==="undefined"||!DIALOGS.length){el.textContent="";return;}
+  const lines=DIALOGS.reduce((a,d)=>a+(d.lines||[]).length,0);
+  el.innerHTML='대화 <b>'+num(DIALOGS.length)+'</b>편 · <b>'+num(lines)+'</b>줄 — 장면별 실전 대화. 난이도·장면·화자로 걸러 봅니다.';
 }
 /* 대화 보기 칩 — 연습 뱅크가 비면 서사 칩 하나만 남긴다 */
 function talkKindChips(){
@@ -1974,7 +1982,9 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
         expr=(typeof EXPR!=="undefined")?EXPR.length:0,
         conj=hasCONJ?CONJ.length:0, spoken=hasSPOKEN?SPOKEN.length:0,
         pos=hasPOS?POS.length:0;
-  const talk=(typeof LESSONS!=="undefined"&&LESSONS.length)?LESSONS.length:((typeof DIALOGS!=="undefined")?DIALOGS.length:0);
+  const talkShort=(typeof LESSONS!=="undefined"&&LESSONS.length)?LESSONS.length:0;
+  const talkDialog=(typeof DIALOGS!=="undefined")?DIALOGS.length:0;
+  const talk=talkShort+talkDialog;
   const talkLines=(typeof LESSONS!=="undefined"&&LESSONS.length)
     ?LESSONS.reduce((a,d)=>a+(d.lines||[]).length,0)
     :((typeof DIALOGS!=="undefined")?DIALOGS.reduce((a,d)=>a+(d.lines||[]).length,0):0);
@@ -1982,7 +1992,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   set("cntStudy",kanji);set("cntPat",pats);set("cntGram",gram);
   set("cntConj",conj);set("cntPos",pos+WORDS.length);set("cntSpoken",spoken);set("cntExpr",expr);
   /* 상단 탭 스트립에도 같은 개수를 둔다 */
-  const COPY={talk:talk,study:kanji,pat:pats,gram:gram,conj:conj,
+  const COPY={talk:(talkShort||talk),study:kanji,pat:pats,gram:gram,conj:conj,
               pos:pos+WORDS.length,spoken:spoken,expr:expr};
   $$("#modebar .mc").forEach(function(el){
     const v=el.dataset.for;
@@ -1997,7 +2007,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   const gramCh=(typeof GRAMMAR!=="undefined")?new Set(GRAMMAR.map(g=>g.ch)).size:0;
   const exprCat=(typeof EXPR!=="undefined")?new Set(EXPR.map(x=>x.cat)).size:0;
   const props=[
-    ["쇼츠",num(talk)+"편","장면 "+num(new Set(LESSONS.map(d=>d.scene)).size)+" · "+num(talkLines)+"줄"],
+    ["쇼츠",num(talkShort||talk)+"편","장면 "+num(new Set(LESSONS.map(d=>d.scene)).size)+" · "+num(talkLines)+"줄"],
     ["한자 사전",num(kanji)+"자","상용 2,136 · 상용 외 464 · 식재료 47"],
     ["문형 사전",num(pats)+"개","N5~N1 · 의미 분류 "+new Set(PATS.map(p=>p.cat)).size+"갈래"],
     ["문법",num(gram)+"항목",gramCh+"장"],
