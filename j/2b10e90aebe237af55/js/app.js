@@ -828,7 +828,7 @@ if($("#qConj"))$("#qConj").addEventListener("input",()=>renderConj());
 /* 이름 → 첫 글자(두 글자까지). 아바타용 */
 function initial(n){return n?String(n).slice(0,1):"?";}
 
-let tkScene="all", tkWho="all", tkLv="all", tkSrc="all", tkKo=true, tkKind="daily", tkCloze=false, tkView="list", tkCourse=true, tkTrack="scene";
+let tkScene="all", tkWho="all", tkLv="all", tkSrc="all", tkKo=true, tkKind="all", tkCloze=false, tkView="list", tkCourse=true, tkTrack="scene";
 /* 각 대화에 요일 루틴(Day 1~7) 배정 — 서사 대화(d01~d80)와 예문 뱅크(p001~) 각각 7일 균등 분배 */
 const DLG_DAY={};
 if(hasTALK){
@@ -889,7 +889,7 @@ function whoList(){
 function sceneList(){
   const sel=$("#talkScene");
   if(!sel)return;
-  if(tkCourse&&tkKind==="daily"&&typeof LESSONS!=="undefined"){
+  if(tkCourse&&typeof LESSONS!=="undefined"){
     const pool=LESSONS.filter(l=>(l.track||"scene")===tkTrack);
     const seen=[];
     pool.forEach(l=>{if(l.scene&&seen.indexOf(l.scene)<0)seen.push(l.scene);});
@@ -1374,10 +1374,11 @@ function talkKindChips(){
   const daily=DIALOGS.filter(d=>{const t=tr(d.id);return t!=="work"&&t!=="coverage"&&t!=="n1";}).length;
   const n1=DIALOGS.filter(d=>tr(d.id)==="n1").length;
   const extra=DIALOGS.filter(d=>{const t=tr(d.id);return t==="work"||t==="coverage";}).length;
-  el.innerHTML='<button class="chip on" data-k="daily">옛 일상 '+num(daily)+'</button>'
-    +'<button class="chip" data-k="n1">옛 N1 '+num(n1)+'</button>'
-    +'<button class="chip" data-k="extra">옛 직장·문법 '+num(extra)+'</button>'
-    +'<button class="chip" data-k="all">옛 전체 '+num(DIALOGS.length)+'</button>';
+  const chip=(k,label)=>'<button class="chip'+(tkKind===k?' on':'')+'" data-k="'+k+'">'+label+'</button>';
+  el.innerHTML=chip("all","전체 "+num(DIALOGS.length))
+    +chip("daily","일상 "+num(daily))
+    +chip("n1","N1 "+num(n1))
+    +chip("extra","직장·문법 "+num(extra));
   el.classList.remove("single");
 }
 if(hasTALK){sceneList();whoList();srcChips();talkLegend();talkDeft();talkKindChips();applyKo();applyCloze();}
@@ -1406,8 +1407,7 @@ if($("#talkView"))$("#talkView").addEventListener("click",e=>{const c=e.target.c
   tkView=c.dataset.vw;setChips("#talkView",c);renderTalk();});
 if($("#talkMode"))$("#talkMode").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   tkCourse=c.dataset.md==="course";setChips("#talkMode",c);
-  /* 코스로 돌아오면 트랙도 일상으로 맞춘다 (N1은 대화 목록 전용) */
-  if(tkCourse){tkKind="daily";const kc=$('#talkKind .chip[data-k="daily"]');if(kc)setChips("#talkKind",kc);}
+  /* 모드를 오가도 종류 필터는 그대로 둔다 — 코스는 종류와 무관하다 */
   tkScene="all";if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";
   sceneList();renderTalk();});
 if($("#qTalk"))$("#qTalk").addEventListener("input",()=>renderTalk());
