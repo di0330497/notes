@@ -82,7 +82,8 @@ const POS=[].concat(
   typeof POS_ADV!=="undefined"?POS_ADV:[],
   typeof POS_OTHER!=="undefined"?POS_OTHER:[],
   typeof POS_VERB!=="undefined"?POS_VERB:[],
-  typeof POS_NOUN!=="undefined"?POS_NOUN:[]);
+  typeof POS_NOUN!=="undefined"?POS_NOUN:[],
+  typeof POS_WASEI!=="undefined"?POS_WASEI:[]);
 const hasPOS=POS.length>0;
 /* 품사 사전은 두 층이다 — 묶음 표(POS)와 낱말(POS_WORDS). 품사 칩은 두 층에 함께 걸린다 */
 const WORDS=typeof POS_WORDS!=="undefined"?POS_WORDS:[];
@@ -526,7 +527,7 @@ function pgFlush(key,sig,blocks,mount,emptyMode){
   blocks.forEach(b=>{
     if(b.t==="h"){
       while(stack.length&&stack[stack.length-1].lv>=b.lv)stack.pop();
-      const o={n:0};stack.push(o);info.set(b,o);return;
+      const o={n:0,lv:b.lv};stack.push(o);info.set(b,o);return;
     }
     keys.push(b.k||"");
     if(ci>=from&&ci<to){stack.forEach(o=>o.n++);info.set(b,ci);}
