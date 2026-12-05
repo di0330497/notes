@@ -1,0 +1,362 @@
+[
+ {
+  "w": "お化け",
+  "r": "おばけ",
+  "g": "ghost; apparition"
+ },
+ {
+  "w": "お好み焼き",
+  "r": "おこのみやき",
+  "g": "okonomiyaki; savoury pancake fried on an iron griddle with vegetables, meat and/or seafood and topped with various sauces and condiments"
+ },
+ {
+  "w": "お絞り",
+  "r": "おしぼり",
+  "g": "wet towel (supplied at table); hot, moistened hand towel"
+ },
+ {
+  "w": "お参り",
+  "r": "おまいり",
+  "g": "visit (to a shrine, grave, etc.); worship"
+ },
+ {
+  "w": "お守り",
+  "r": "おまもり",
+  "g": "charm; amulet"
+ },
+ {
+  "w": "お手上げ",
+  "r": "おてあげ",
+  "g": "being done for; giving up"
+ },
+ {
+  "w": "お喋り",
+  "r": "おしゃべり",
+  "g": "chattering; talk"
+ },
+ {
+  "w": "お返し",
+  "r": "おかえし",
+  "g": "return gift; return favour"
+ },
+ {
+  "w": "お墨付き",
+  "r": "おすみつき",
+  "g": "certificate; certified document"
+ },
+ {
+  "w": "限り限り",
+  "r": "ぎりぎり",
+  "g": "just barely; only just"
+ },
+ {
+  "w": "比べ",
+  "r": "くらべ",
+  "g": "contest; comparison"
+ },
+ {
+  "w": "惚け",
+  "r": "ぼけ",
+  "g": "fool; idiot"
+ },
+ {
+  "w": "やり繰り",
+  "r": "やりくり",
+  "g": "making do; getting by (somehow)"
+ },
+ {
+  "w": "やり取り",
+  "r": "やりとり",
+  "g": "giving and taking; exchange (of letters)"
+ },
+ {
+  "w": "ガラス張り",
+  "r": "ガラスばり",
+  "g": "glazing; fitting with glass"
+ },
+ {
+  "w": "握り",
+  "r": "にぎり",
+  "g": "grasping; gripping"
+ },
+ {
+  "w": "安らぎ",
+  "r": "やすらぎ",
+  "g": "peace (of mind); tranquility"
+ },
+ {
+  "w": "安売り",
+  "r": "やすうり",
+  "g": "bargain sale; selling cheaply"
+ },
+ {
+  "w": "位置付け",
+  "r": "いちづけ",
+  "g": "placement; fixed position"
+ },
+ {
+  "w": "移り変わり",
+  "r": "うつりかわり",
+  "g": "change (e.g. season)"
+ },
+ {
+  "w": "育ち",
+  "r": "そだち",
+  "g": "growth; breeding"
+ },
+ {
+  "w": "一握り",
+  "r": "ひとにぎり",
+  "g": "a handful (of)"
+ },
+ {
+  "w": "一回り",
+  "r": "ひとまわり",
+  "g": "one round; one turn"
+ },
+ {
+  "w": "一休み",
+  "r": "ひとやすみ",
+  "g": "(short) rest; breather"
+ },
+ {
+  "w": "一戸建て",
+  "r": "いっこだて",
+  "g": "detached house; stand-alone house"
+ },
+ {
+  "w": "一人歩き",
+  "r": "ひとりあるき",
+  "g": "taking on a life of its own (of a rumour, etc.)"
+ },
+ {
+  "w": "一通り",
+  "r": "ひととおり",
+  "g": "generally; in the main"
+ },
+ {
+  "w": "一番乗り",
+  "r": "いちばんのり",
+  "g": "first rider in a charge"
+ },
+ {
+  "w": "稲刈り",
+  "r": "いねかり",
+  "g": "rice reaping; rice harvesting"
+ },
+ {
+  "w": "引き下げ",
+  "r": "ひきさげ",
+  "g": "reduction; cut"
+ },
+ {
+  "w": "引き分け",
+  "r": "ひきわけ",
+  "g": "draw (in competition); tie game"
+ },
+ {
+  "w": "隠し引き出し",
+  "r": "かくしひきだし",
+  "g": "secret drawer; hidden drawer"
+ },
+ {
+  "w": "雨宿り",
+  "r": "あまやどり",
+  "g": "taking shelter from rain"
+ },
+ {
+  "w": "雨漏り",
+  "r": "あまもり",
+  "g": "roof leak"
+ },
+ {
+  "w": "渦巻き",
+  "r": "うずまき",
+  "g": "whirlpool; maelstrom"
+ },
+ {
+  "w": "嘘つき",
+  "r": "うそつき",
+  "g": "liar; fibber"
+ },
+ {
+  "w": "雲行き",
+  "r": "くもゆき",
+  "g": "weather; look of the sky"
+ },
+ {
+  "w": "営み",
+  "r": "いとなみ",
+  "g": "activity; action"
+ },
+ {
+  "w": "円建て",
+  "r": "えんだて",
+  "g": "yen basis (for trade, exchange, etc.)"
+ },
+ {
+  "w": "延べ",
+  "r": "のべ",
+  "g": "futures"
+ },
+ {
+  "w": "奥行き",
+  "r": "おくゆき",
+  "g": "depth; length"
+ },
+ {
+  "w": "押し",
+  "r": "おし",
+  "g": "push; pushing"
+ },
+ {
+  "w": "横取り",
+  "r": "よこどり",
+  "g": "snatching; stealing"
+ },
+ {
+  "w": "横書き",
+  "r": "よこがき",
+  "g": "writing horizontally; horizontal writing"
+ },
+ {
+  "w": "殴り込み",
+  "r": "なぐりこみ",
+  "g": "raid; attack"
+ },
+ {
+  "w": "恩返し",
+  "r": "おんがえし",
+  "g": "paying back a favour; repayment (of an obligation, kindness, etc.)"
+ },
+ {
+  "w": "温もり",
+  "r": "ぬくもり",
+  "g": "warmth"
+ },
+ {
+  "w": "音読み",
+  "r": "おんよみ",
+  "g": "on reading; on'yomi"
+ },
+ {
+  "w": "下り",
+  "r": "くだり",
+  "g": "down-train; train heading toward the ending point of its route"
+ },
+ {
+  "w": "下手投げ",
+  "r": "したてなげ",
+  "g": "underhand throw"
+ },
+ {
+  "w": "下書き",
+  "r": "したがき",
+  "g": "draft; rough copy"
+ },
+ {
+  "w": "下調べ",
+  "r": "したしらべ",
+  "g": "preliminary investigation; preliminary inquiry"
+ },
+ {
+  "w": "下敷き",
+  "r": "したじき",
+  "g": "desk pad; sheet of plastic (or cardboard, felt, etc.) placed under writing paper"
+ },
+ {
+  "w": "何より",
+  "r": "なにより",
+  "g": "above anything else; above all"
+ },
+ {
+  "w": "夏休み",
+  "r": "なつやすみ",
+  "g": "summer vacation; summer holiday"
+ },
+ {
+  "w": "嫁入り",
+  "r": "よめいり",
+  "g": "marriage (of a woman); marrying into a husband's family"
+ },
+ {
+  "w": "暇つぶし",
+  "r": "ひまつぶし",
+  "g": "killing time; keeping oneself occupied"
+ },
+ {
+  "w": "果て",
+  "r": "はて",
+  "g": "end; extremity"
+ },
+ {
+  "w": "稼ぎ",
+  "r": "かせぎ",
+  "g": "earnings"
+ },
+ {
+  "w": "花盛り",
+  "r": "はなざかり",
+  "g": "flowers in full bloom; time of year in which flowers are in full bloom"
+ },
+ {
+  "w": "荷造り",
+  "r": "にづくり",
+  "g": "packing; baling"
+ },
+ {
+  "w": "荷揚げ",
+  "r": "にあげ",
+  "g": "unloading; landing"
+ },
+ {
+  "w": "過ぎ",
+  "r": "すぎ",
+  "g": "past; after"
+ },
+ {
+  "w": "過ち",
+  "r": "あやまち",
+  "g": "fault; error"
+ },
+ {
+  "w": "芽生え",
+  "r": "めばえ",
+  "g": "bud; sprout"
+ },
+ {
+  "w": "回し",
+  "r": "まわし",
+  "g": "mawashi; belt"
+ },
+ {
+  "w": "悔し泣き",
+  "r": "くやしなき",
+  "g": "crying from vexation; tears of regret"
+ },
+ {
+  "w": "外付け",
+  "r": "そとづけ",
+  "g": "external (hard drive, disk drive, etc.)"
+ },
+ {
+  "w": "格上げ",
+  "r": "かくあげ",
+  "g": "status elevation; upgrading"
+ },
+ {
+  "w": "格付け",
+  "r": "かくづけ",
+  "g": "rating; ranking"
+ },
+ {
+  "w": "覚え",
+  "r": "おぼえ",
+  "g": "memory; sense"
+ },
+ {
+  "w": "隔たり",
+  "r": "へだたり",
+  "g": "distance; difference"
+ }
+]

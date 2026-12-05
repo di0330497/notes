@@ -1,0 +1,362 @@
+[
+ {
+  "w": "隔て",
+  "r": "へだて",
+  "g": "partition; division"
+ },
+ {
+  "w": "楽しみ",
+  "r": "たのしみ",
+  "g": "enjoyment; pleasure"
+ },
+ {
+  "w": "掛け",
+  "r": "かけ",
+  "g": "credit"
+ },
+ {
+  "w": "渇き",
+  "r": "かわき",
+  "g": "thirst"
+ },
+ {
+  "w": "勧め",
+  "r": "すすめ",
+  "g": "recommendation; advice"
+ },
+ {
+  "w": "甘え",
+  "r": "あまえ",
+  "g": "overdependence (on others; usu. one's fosterers or seniors); lack of self-reliance"
+ },
+ {
+  "w": "間借り",
+  "r": "まがり",
+  "g": "renting a room"
+ },
+ {
+  "w": "間取り",
+  "r": "まどり",
+  "g": "layout (of a house or apartment); arrangement of rooms"
+ },
+ {
+  "w": "間抜け",
+  "r": "まぬけ",
+  "g": "stupid; foolish"
+ },
+ {
+  "w": "丸み",
+  "r": "まるみ",
+  "g": "roundness; rotundity"
+ },
+ {
+  "w": "丸刈り",
+  "r": "まるがり",
+  "g": "buzz cut; close crop"
+ },
+ {
+  "w": "含み",
+  "r": "ふくみ",
+  "g": "implication; hidden meaning"
+ },
+ {
+  "w": "眼差し",
+  "r": "まなざし",
+  "g": "(a) look; gaze"
+ },
+ {
+  "w": "顔つき",
+  "r": "かおつき",
+  "g": "(outward) looks; features"
+ },
+ {
+  "w": "顔立ち",
+  "r": "かおだち",
+  "g": "looks; features"
+ },
+ {
+  "w": "企み",
+  "r": "たくらみ",
+  "g": "plot; scheme"
+ },
+ {
+  "w": "寄せ",
+  "r": "よせ",
+  "g": "yose; end game"
+ },
+ {
+  "w": "寄せ集め",
+  "r": "よせあつめ",
+  "g": "mishmash; miscellany"
+ },
+ {
+  "w": "旗揚げ",
+  "r": "はたあげ",
+  "g": "raising an army; raising a banner"
+ },
+ {
+  "w": "帰り",
+  "r": "かえり",
+  "g": "return; coming back"
+ },
+ {
+  "w": "気がかり",
+  "r": "きがかり",
+  "g": "worry; anxiety"
+ },
+ {
+  "w": "気晴らし",
+  "r": "きばらし",
+  "g": "recreation; diversion"
+ },
+ {
+  "w": "祈り",
+  "r": "いのり",
+  "g": "prayer; supplication"
+ },
+ {
+  "w": "輝き",
+  "r": "かがやき",
+  "g": "brightness; brilliance"
+ },
+ {
+  "w": "飢え",
+  "r": "うえ",
+  "g": "hunger; starvation"
+ },
+ {
+  "w": "逆戻り",
+  "r": "ぎゃくもどり",
+  "g": "retrogression; reversal"
+ },
+ {
+  "w": "逆立ち",
+  "r": "さかだち",
+  "g": "handstand; headstand"
+ },
+ {
+  "w": "休み",
+  "r": "やすみ",
+  "g": "rest; recess"
+ },
+ {
+  "w": "急ぎ",
+  "r": "いそぎ",
+  "g": "haste; hurry"
+ },
+ {
+  "w": "泣き",
+  "r": "なき",
+  "g": "weeping; lamenting"
+ },
+ {
+  "w": "居眠り",
+  "r": "いねむり",
+  "g": "nodding off (while sitting); dozing"
+ },
+ {
+  "w": "許し",
+  "r": "ゆるし",
+  "g": "pardon; forgiveness"
+ },
+ {
+  "w": "共稼ぎ",
+  "r": "ともかせぎ",
+  "g": "(husband and wife) earning a living together"
+ },
+ {
+  "w": "共働き",
+  "r": "ともばたらき",
+  "g": "(husband and wife) both working; dual income"
+ },
+ {
+  "w": "叫び",
+  "r": "さけび",
+  "g": "shout; cry"
+ },
+ {
+  "w": "強み",
+  "r": "つよみ",
+  "g": "forte; strong point"
+ },
+ {
+  "w": "挟み撃ち",
+  "r": "はさみうち",
+  "g": "attack on both sides; pincer movement"
+ },
+ {
+  "w": "教え",
+  "r": "おしえ",
+  "g": "teaching; instruction"
+ },
+ {
+  "w": "橋渡し",
+  "r": "はしわたし",
+  "g": "mediation; good offices"
+ },
+ {
+  "w": "驚き",
+  "r": "おどろき",
+  "g": "surprise; astonishment"
+ },
+ {
+  "w": "仰向け",
+  "r": "あおむけ",
+  "g": "facing upward"
+ },
+ {
+  "w": "局留め",
+  "r": "きょくどめ",
+  "g": "general delivery; counter collection"
+ },
+ {
+  "w": "極み",
+  "r": "きわみ",
+  "g": "height; acme"
+ },
+ {
+  "w": "玉ねぎ",
+  "r": "たまねぎ",
+  "g": "onion (Allium cepa)"
+ },
+ {
+  "w": "勤め",
+  "r": "つとめ",
+  "g": "service; duty"
+ },
+ {
+  "w": "筋書き",
+  "r": "すじがき",
+  "g": "synopsis; plot"
+ },
+ {
+  "w": "襟巻き",
+  "r": "えりまき",
+  "g": "scarf (esp. one worn for warmth); muffler"
+ },
+ {
+  "w": "金持ち",
+  "r": "かねもち",
+  "g": "rich person; wealthy person"
+ },
+ {
+  "w": "金縛り",
+  "r": "かなしばり",
+  "g": "binding hand and foot"
+ },
+ {
+  "w": "金儲け",
+  "r": "かねもうけ",
+  "g": "moneymaking; earning money"
+ },
+ {
+  "w": "区切り",
+  "r": "くぎり",
+  "g": "pause (in speech, writing, etc.); punctuation"
+ },
+ {
+  "w": "苦しみ",
+  "r": "くるしみ",
+  "g": "pain; anguish"
+ },
+ {
+  "w": "駆け込み",
+  "r": "かけこみ",
+  "g": "running in; rushing into"
+ },
+ {
+  "w": "凹み",
+  "r": "くぼみ",
+  "g": "hollow; cavity"
+ },
+ {
+  "w": "繰り延べ",
+  "r": "くりのべ",
+  "g": "postponement"
+ },
+ {
+  "w": "繰り返し",
+  "r": "くりかえし",
+  "g": "repetition; repeat"
+ },
+ {
+  "w": "訓読み",
+  "r": "くんよみ",
+  "g": "kun reading; kun'yomi"
+ },
+ {
+  "w": "恵み",
+  "r": "めぐみ",
+  "g": "blessing; grace"
+ },
+ {
+  "w": "継ぎ接ぎ",
+  "r": "つぎはぎ",
+  "g": "patching (clothing); darning"
+ },
+ {
+  "w": "繋がり",
+  "r": "つながり",
+  "g": "connection; link"
+ },
+ {
+  "w": "迎え",
+  "r": "むかえ",
+  "g": "meeting; greeting"
+ },
+ {
+  "w": "穴埋め",
+  "r": "あなうめ",
+  "g": "filling (up) a hole"
+ },
+ {
+  "w": "結び",
+  "r": "むすび",
+  "g": "ending; conclusion"
+ },
+ {
+  "w": "結びつき",
+  "r": "むすびつき",
+  "g": "connection; relation"
+ },
+ {
+  "w": "月初め",
+  "r": "つきはじめ",
+  "g": "beginning of the month"
+ },
+ {
+  "w": "月並み",
+  "r": "つきなみ",
+  "g": "every month"
+ },
+ {
+  "w": "嫌がらせ",
+  "r": "いやがらせ",
+  "g": "harassment; pestering"
+ },
+ {
+  "w": "肩こり",
+  "r": "かたこり",
+  "g": "stiff neck; stiff shoulders"
+ },
+ {
+  "w": "見せ掛け",
+  "r": "みせかけ",
+  "g": "seeming; pose"
+ },
+ {
+  "w": "見出し",
+  "r": "みだし",
+  "g": "heading; headline"
+ },
+ {
+  "w": "見晴らし",
+  "r": "みはらし",
+  "g": "(scenic) view; prospect"
+ },
+ {
+  "w": "見切り",
+  "r": "みきり",
+  "g": "abandonment; giving up"
+ }
+]

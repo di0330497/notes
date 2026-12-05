@@ -1,0 +1,362 @@
+[
+ {
+  "w": "歯止め",
+  "r": "はどめ",
+  "g": "brake; drag"
+ },
+ {
+  "w": "耳障り",
+  "r": "みみざわり",
+  "g": "hard (on the ears); offensive (to the ear)"
+ },
+ {
+  "w": "漆塗り",
+  "r": "うるしぬり",
+  "g": "lacquering; lacquer ware"
+ },
+ {
+  "w": "実り",
+  "r": "みのり",
+  "g": "ripening (of a crop)"
+ },
+ {
+  "w": "写し",
+  "r": "うつし",
+  "g": "copy; duplicate"
+ },
+ {
+  "w": "斜め",
+  "r": "ななめ",
+  "g": "slanting; tilted"
+ },
+ {
+  "w": "借り",
+  "r": "かり",
+  "g": "borrowing; debt"
+ },
+ {
+  "w": "守り",
+  "r": "もり",
+  "g": "babysitting; babysitter"
+ },
+ {
+  "w": "守り",
+  "r": "まもり",
+  "g": "protection; defense"
+ },
+ {
+  "w": "手応え",
+  "r": "てごたえ",
+  "g": "feeling in the hands (when striking, poking, etc.); (feeling of) resistance"
+ },
+ {
+  "w": "手控え",
+  "r": "てびかえ",
+  "g": "note; memorandum"
+ },
+ {
+  "w": "手始め",
+  "r": "てはじめ",
+  "g": "outset; start"
+ },
+ {
+  "w": "手持ち",
+  "r": "てもち",
+  "g": "in hand; on hand"
+ },
+ {
+  "w": "手書き",
+  "r": "てがき",
+  "g": "handwriting"
+ },
+ {
+  "w": "手助け",
+  "r": "てだすけ",
+  "g": "a help; assistance"
+ },
+ {
+  "w": "手招き",
+  "r": "てまねき",
+  "g": "beckoning"
+ },
+ {
+  "w": "手振り",
+  "r": "てぶり",
+  "g": "(hand) gesture; movement of the hand"
+ },
+ {
+  "w": "手探り",
+  "r": "てさぐり",
+  "g": "fumbling; groping"
+ },
+ {
+  "w": "手直し",
+  "r": "てなおし",
+  "g": "adjustment; tweaking"
+ },
+ {
+  "w": "手提げ",
+  "r": "てさげ",
+  "g": "handbag; purse"
+ },
+ {
+  "w": "手抜き",
+  "r": "てぬき",
+  "g": "omitting crucial steps; cutting corners"
+ },
+ {
+  "w": "手分け",
+  "r": "てわけ",
+  "g": "division of work; sharing out the work"
+ },
+ {
+  "w": "手立て",
+  "r": "てだて",
+  "g": "means; method"
+ },
+ {
+  "w": "狩り",
+  "r": "かり",
+  "g": "hunting; hunt"
+ },
+ {
+  "w": "首飾り",
+  "r": "くびかざり",
+  "g": "necklace; choker"
+ },
+ {
+  "w": "受け取り",
+  "r": "うけとり",
+  "g": "receiving; receipt"
+ },
+ {
+  "w": "縦書き",
+  "r": "たてがき",
+  "g": "writing vertically; vertical writing"
+ },
+ {
+  "w": "重ね合わせ",
+  "r": "かさねあわせ",
+  "g": "superposition"
+ },
+ {
+  "w": "お出かけ",
+  "r": "おでかけ",
+  "g": "about to start out; just about to leave or go out"
+ },
+ {
+  "w": "出迎え",
+  "r": "でむかえ",
+  "g": "(going out and) receiving (someone); (heading out and) meeting"
+ },
+ {
+  "w": "出し",
+  "r": "だし",
+  "g": "dashi; Japanese soup stock made from fish and kelp"
+ },
+ {
+  "w": "出直し",
+  "r": "でなおし",
+  "g": "starting from scratch; making a fresh start"
+ },
+ {
+  "w": "出入り",
+  "r": "でいり",
+  "g": "going in and out; entering and exiting"
+ },
+ {
+  "w": "出来上がり",
+  "r": "できあがり",
+  "g": "completion; finish"
+ },
+ {
+  "w": "春休み",
+  "r": "はるやすみ",
+  "g": "spring break; spring vacation"
+ },
+ {
+  "w": "始め",
+  "r": "はじめ",
+  "g": "beginning; start"
+ },
+ {
+  "w": "初めて",
+  "r": "はじめて",
+  "g": "for the first time"
+ },
+ {
+  "w": "助け",
+  "r": "たすけ",
+  "g": "assistance; help"
+ },
+ {
+  "w": "序で",
+  "r": "ついで",
+  "g": "opportunity; occasion"
+ },
+ {
+  "w": "勝ち越し",
+  "r": "かちこし",
+  "g": "having more wins than losses"
+ },
+ {
+  "w": "将棋倒し",
+  "r": "しょうぎだおし",
+  "g": "falling down one after another (like dominoes)"
+ },
+ {
+  "w": "招き",
+  "r": "まねき",
+  "g": "invitation"
+ },
+ {
+  "w": "焦り",
+  "r": "あせり",
+  "g": "impatience"
+ },
+ {
+  "w": "笑み",
+  "r": "えみ",
+  "g": "smile"
+ },
+ {
+  "w": "上がったり",
+  "r": "あがったり",
+  "g": "doomed (business, trade, etc.); in a bad state"
+ },
+ {
+  "w": "上がり",
+  "r": "あがり",
+  "g": "rise; increase"
+ },
+ {
+  "w": "上げ",
+  "r": "あげ",
+  "g": "tuck (e.g. in a dress)"
+ },
+ {
+  "w": "上り",
+  "r": "のぼり",
+  "g": "ascent; climbing"
+ },
+ {
+  "w": "上り下り",
+  "r": "のぼりくだり",
+  "g": "going up and down; ascent and descent"
+ },
+ {
+  "w": "上手投げ",
+  "r": "うわてなげ",
+  "g": "overhand throw"
+ },
+ {
+  "w": "上積み",
+  "r": "うわづみ",
+  "g": "loading on top; piling on top"
+ },
+ {
+  "w": "乗っ取り",
+  "r": "のっとり",
+  "g": "takeover (of a company, etc.)"
+ },
+ {
+  "w": "乗り",
+  "r": "のり",
+  "g": "riding; ride"
+ },
+ {
+  "w": "乗り降り",
+  "r": "のりおり",
+  "g": "getting on and off (a vehicle); boarding and alighting"
+ },
+ {
+  "w": "情け",
+  "r": "なさけ",
+  "g": "pity; sympathy"
+ },
+ {
+  "w": "条件付き",
+  "r": "じょうけんつき",
+  "g": "conditional; qualified"
+ },
+ {
+  "w": "飾り",
+  "r": "かざり",
+  "g": "decoration; ornament"
+ },
+ {
+  "w": "伸し",
+  "r": "のし",
+  "g": "stretching"
+ },
+ {
+  "w": "寝巻き",
+  "r": "ねまき",
+  "g": "nightclothes; nightwear"
+ },
+ {
+  "w": "心がけ",
+  "r": "こころがけ",
+  "g": "(mental) attitude; way of thinking"
+ },
+ {
+  "w": "心構え",
+  "r": "こころがまえ",
+  "g": "preparedness; readiness"
+ },
+ {
+  "w": "心待ち",
+  "r": "こころまち",
+  "g": "anticipation; expectation"
+ },
+ {
+  "w": "心当たり",
+  "r": "こころあたり",
+  "g": "having in mind; happening to know (of)"
+ },
+ {
+  "w": "振り",
+  "r": "ふり",
+  "g": "swing; shake"
+ },
+ {
+  "w": "深み",
+  "r": "ふかみ",
+  "g": "deep place; depths"
+ },
+ {
+  "w": "親譲り",
+  "r": "おやゆずり",
+  "g": "inheritance from a parent (property, trait, physique, etc.)"
+ },
+ {
+  "w": "身なり",
+  "r": "みなり",
+  "g": "dress; attire"
+ },
+ {
+  "w": "身の回り",
+  "r": "みのまわり",
+  "g": "one's personal belongings; one's vicinity"
+ },
+ {
+  "w": "身寄り",
+  "r": "みより",
+  "g": "relative; relation"
+ },
+ {
+  "w": "身振り",
+  "r": "みぶり",
+  "g": "gesture; gesticulation"
+ },
+ {
+  "w": "身代わり",
+  "r": "みがわり",
+  "g": "substitution (for someone else); substitute"
+ },
+ {
+  "w": "身投げ",
+  "r": "みなげ",
+  "g": "throwing oneself (e.g. into the water to commit suicide)"
+ }
+]

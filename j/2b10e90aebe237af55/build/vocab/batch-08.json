@@ -1,0 +1,362 @@
+[
+ {
+  "w": "良し悪し",
+  "r": "よしあし",
+  "g": "right or wrong; good or bad"
+ },
+ {
+  "w": "頭打ち",
+  "r": "あたまうち",
+  "g": "reaching a peak; reaching the limit"
+ },
+ {
+  "w": "付き",
+  "r": "つき",
+  "g": "furnished with; including"
+ },
+ {
+  "w": "墓参り",
+  "r": "はかまいり",
+  "g": "visit to a grave"
+ },
+ {
+  "w": "余り",
+  "r": "あまり",
+  "g": "remainder; remnant"
+ },
+ {
+  "w": "よそ行き",
+  "r": "よそゆき",
+  "g": "going out"
+ },
+ {
+  "w": "相乗り",
+  "r": "あいのり",
+  "g": "riding together; sharing a car (taxi, etc.)"
+ },
+ {
+  "w": "明かり",
+  "r": "あかり",
+  "g": "light; glow"
+ },
+ {
+  "w": "足掛かり",
+  "r": "あしがかり",
+  "g": "foothold; footing"
+ },
+ {
+  "w": "雨降り",
+  "r": "あめふり",
+  "g": "rainfall; rainy weather"
+ },
+ {
+  "w": "痛み",
+  "r": "いたみ",
+  "g": "pain; ache"
+ },
+ {
+  "w": "一騎打ち",
+  "r": "いっきうち",
+  "g": "single combat; duel"
+ },
+ {
+  "w": "浮き彫り",
+  "r": "うきぼり",
+  "g": "relief; embossed carving"
+ },
+ {
+  "w": "受け持ち",
+  "r": "うけもち",
+  "g": "charge (of something); matter in one's charge"
+ },
+ {
+  "w": "受け渡し",
+  "r": "うけわたし",
+  "g": "delivery; transfer"
+ },
+ {
+  "w": "打ち合わせ",
+  "r": "うちあわせ",
+  "g": "(preparatory) meeting; briefing session"
+ },
+ {
+  "w": "打ち消し",
+  "r": "うちけし",
+  "g": "negation; denial"
+ },
+ {
+  "w": "裏付け",
+  "r": "うらづけ",
+  "g": "support (e.g. for an argument); backing"
+ },
+ {
+  "w": "売り上げ",
+  "r": "うりあげ",
+  "g": "amount sold; sales"
+ },
+ {
+  "w": "売り出し",
+  "r": "うりだし",
+  "g": "(bargain) sale"
+ },
+ {
+  "w": "売れ行き",
+  "r": "うれゆき",
+  "g": "sales; demand"
+ },
+ {
+  "w": "押し売り",
+  "r": "おしうり",
+  "g": "high-pressure selling; aggressive peddling"
+ },
+ {
+  "w": "押し出し",
+  "r": "おしだし",
+  "g": "pushing something out; extrusion"
+ },
+ {
+  "w": "重み",
+  "r": "おもみ",
+  "g": "weight"
+ },
+ {
+  "w": "終わり",
+  "r": "おわり",
+  "g": "end; ending"
+ },
+ {
+  "w": "買い占め",
+  "r": "かいしめ",
+  "g": "buying up of goods; cornering (market)"
+ },
+ {
+  "w": "返り咲き",
+  "r": "かえりざき",
+  "g": "comeback (e.g. in business); reinstatement"
+ },
+ {
+  "w": "顔合わせ",
+  "r": "かおあわせ",
+  "g": "(preliminary) meeting; face-to-face introduction"
+ },
+ {
+  "w": "顔なじみ",
+  "r": "かおなじみ",
+  "g": "acquaintance; friend"
+ },
+ {
+  "w": "香り",
+  "r": "かおり",
+  "g": "aroma; fragrance"
+ },
+ {
+  "w": "書き込み",
+  "r": "かきこみ",
+  "g": "writing"
+ },
+ {
+  "w": "書き初め",
+  "r": "かきぞめ",
+  "g": "first calligraphy of the year"
+ },
+ {
+  "w": "書き取り",
+  "r": "かきとり",
+  "g": "writing down from other written material; writing kanji text from hiragana"
+ },
+ {
+  "w": "賭け",
+  "r": "かけ",
+  "g": "bet; wager"
+ },
+ {
+  "w": "駆け引き",
+  "r": "かけひき",
+  "g": "bargaining; haggling"
+ },
+ {
+  "w": "飾り付け",
+  "r": "かざりつけ",
+  "g": "decoration; arrangement"
+ },
+ {
+  "w": "貸し切り",
+  "r": "かしきり",
+  "g": "reserving (for exclusive use); (full) booking"
+ },
+ {
+  "w": "風当たり",
+  "r": "かぜあたり",
+  "g": "exposure to wind"
+ },
+ {
+  "w": "肩書き",
+  "r": "かたがき",
+  "g": "title (e.g. Doctor, Professor, Lord); job title"
+ },
+ {
+  "w": "肩代わり",
+  "r": "かたがわり",
+  "g": "taking over (another's debt, work); shouldering someone else's burden"
+ },
+ {
+  "w": "悲しみ",
+  "r": "かなしみ",
+  "g": "sadness; sorrow"
+ },
+ {
+  "w": "代わり",
+  "r": "かわり",
+  "g": "substitute; replacement"
+ },
+ {
+  "w": "兆し",
+  "r": "きざし",
+  "g": "sign; indication"
+ },
+ {
+  "w": "気持ち",
+  "r": "きもち",
+  "g": "feeling; sensation"
+ },
+ {
+  "w": "切り上げ",
+  "r": "きりあげ",
+  "g": "end; conclusion"
+ },
+ {
+  "w": "切り替え",
+  "r": "きりかえ",
+  "g": "exchange; conversion"
+ },
+ {
+  "w": "切り抜き",
+  "r": "きりぬき",
+  "g": "clipping (of newspaper article, etc.); cutting"
+ },
+ {
+  "w": "組み合わせ",
+  "r": "くみあわせ",
+  "g": "combination; assortment"
+ },
+ {
+  "w": "組み立て",
+  "r": "くみたて",
+  "g": "construction; framework"
+ },
+ {
+  "w": "曇り",
+  "r": "くもり",
+  "g": "cloudiness; cloudy weather"
+ },
+ {
+  "w": "木枯らし",
+  "r": "こがらし",
+  "g": "cold wintry wind"
+ },
+ {
+  "w": "衣替え",
+  "r": "ころもがえ",
+  "g": "seasonal change of clothing; changing one's dress for the season"
+ },
+ {
+  "w": "先駆け",
+  "r": "さきがけ",
+  "g": "pioneer; leader"
+ },
+ {
+  "w": "作付け",
+  "r": "さくづけ",
+  "g": "planting"
+ },
+ {
+  "w": "差し支え",
+  "r": "さしつかえ",
+  "g": "hindrance; impediment"
+ },
+ {
+  "w": "仕上げ",
+  "r": "しあげ",
+  "g": "finish; finishing"
+ },
+ {
+  "w": "幸せ",
+  "r": "しあわせ",
+  "g": "happiness; good fortune"
+ },
+ {
+  "w": "仕掛け",
+  "r": "しかけ",
+  "g": "device; contrivance"
+ },
+ {
+  "w": "仕組み",
+  "r": "しくみ",
+  "g": "structure; construction"
+ },
+ {
+  "w": "下請け",
+  "r": "したうけ",
+  "g": "subcontract"
+ },
+ {
+  "w": "締め切り",
+  "r": "しめきり",
+  "g": "deadline; closing"
+ },
+ {
+  "w": "締め付け",
+  "r": "しめつけ",
+  "g": "pressure; clamping"
+ },
+ {
+  "w": "好き好き",
+  "r": "すきずき",
+  "g": "matter of taste"
+ },
+ {
+  "w": "全て",
+  "r": "すべて",
+  "g": "everything; all"
+ },
+ {
+  "w": "税込み",
+  "r": "ぜいこみ",
+  "g": "including tax (of a price); pretax (income or profits)"
+ },
+ {
+  "w": "炊き出し",
+  "r": "たきだし",
+  "g": "food distribution (esp. cooked rice)"
+ },
+ {
+  "w": "たこ焼き",
+  "r": "たこやき",
+  "g": "takoyaki; octopus dumplings"
+ },
+ {
+  "w": "例え",
+  "r": "たとえ",
+  "g": "example"
+ },
+ {
+  "w": "近づき",
+  "r": "ちかづき",
+  "g": "acquaintance; making someone's acquaintance"
+ },
+ {
+  "w": "使い捨て",
+  "r": "つかいすて",
+  "g": "throwaway; disposable"
+ },
+ {
+  "w": "突っ張り",
+  "r": "つっぱり",
+  "g": "prop; strut"
+ },
+ {
+  "w": "綴り",
+  "r": "つづり",
+  "g": "spelling; orthography"
+ }
+]

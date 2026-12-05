@@ -1,0 +1,362 @@
+[
+ {
+  "w": "着替え",
+  "r": "きがえ",
+  "g": "changing clothes; change of clothes"
+ },
+ {
+  "w": "中継ぎ",
+  "r": "なかつぎ",
+  "g": "joining; joint"
+ },
+ {
+  "w": "仲間入り",
+  "r": "なかまいり",
+  "g": "joining (a group); becoming a member (of)"
+ },
+ {
+  "w": "仲直り",
+  "r": "なかなおり",
+  "g": "reconciliation; making up (with)"
+ },
+ {
+  "w": "仲良し",
+  "r": "なかよし",
+  "g": "close friendship; close friend"
+ },
+ {
+  "w": "宙返り",
+  "r": "ちゅうがえり",
+  "g": "somersault; looping-the-loop"
+ },
+ {
+  "w": "昼下がり",
+  "r": "ひるさがり",
+  "g": "early afternoon"
+ },
+ {
+  "w": "昼過ぎ",
+  "r": "ひるすぎ",
+  "g": "just past noon; afternoon"
+ },
+ {
+  "w": "昼休み",
+  "r": "ひるやすみ",
+  "g": "lunch break; noon recess"
+ },
+ {
+  "w": "帳消し",
+  "r": "ちょうけし",
+  "g": "writing off (a debt); cancellation"
+ },
+ {
+  "w": "調べ",
+  "r": "しらべ",
+  "g": "investigation; inspection"
+ },
+ {
+  "w": "長持ち",
+  "r": "ながもち",
+  "g": "long-lasting; long-wearing"
+ },
+ {
+  "w": "長続き",
+  "r": "ながつづき",
+  "g": "lasting long; continuation"
+ },
+ {
+  "w": "直し",
+  "r": "なおし",
+  "g": "correction; rectification"
+ },
+ {
+  "w": "値下がり",
+  "r": "ねさがり",
+  "g": "price decline; fall in price"
+ },
+ {
+  "w": "賃上げ",
+  "r": "ちんあげ",
+  "g": "wage increase; pay rise"
+ },
+ {
+  "w": "追い込み",
+  "r": "おいこみ",
+  "g": "final stage; final stretch"
+ },
+ {
+  "w": "追い討ち",
+  "r": "おいうち",
+  "g": "attacking a fleeing enemy"
+ },
+ {
+  "w": "通り",
+  "r": "とおり",
+  "g": "street; road"
+ },
+ {
+  "w": "通行止め",
+  "r": "つうこうどめ",
+  "g": "closure (of a road); suspension of traffic"
+ },
+ {
+  "w": "釣り",
+  "r": "つり",
+  "g": "fishing; angling"
+ },
+ {
+  "w": "弟子入り",
+  "r": "でしいり",
+  "g": "becoming a pupil (of); becoming an apprentice"
+ },
+ {
+  "w": "摘み",
+  "r": "つまみ",
+  "g": "knob; handle"
+ },
+ {
+  "w": "天下り",
+  "r": "あまくだり",
+  "g": "retiring high-ranking government officials taking a lucrative job in a private or semi-private corporation"
+ },
+ {
+  "w": "田植え",
+  "r": "たうえ",
+  "g": "rice planting"
+ },
+ {
+  "w": "渡り",
+  "r": "わたり",
+  "g": "crossing; passage"
+ },
+ {
+  "w": "土砂降り",
+  "r": "どしゃぶり",
+  "g": "downpour; pouring rain"
+ },
+ {
+  "w": "怒り",
+  "r": "いかり",
+  "g": "anger; rage"
+ },
+ {
+  "w": "冬休み",
+  "r": "ふゆやすみ",
+  "g": "winter vacation; winter holidays"
+ },
+ {
+  "w": "盗み",
+  "r": "ぬすみ",
+  "g": "stealing; theft"
+ },
+ {
+  "w": "当たり",
+  "r": "あたり",
+  "g": "hit"
+ },
+ {
+  "w": "当て",
+  "r": "あて",
+  "g": "aim; object"
+ },
+ {
+  "w": "答え",
+  "r": "こたえ",
+  "g": "answer; reply"
+ },
+ {
+  "w": "働き",
+  "r": "はたらき",
+  "g": "work; labor"
+ },
+ {
+  "w": "働き盛り",
+  "r": "はたらきざかり",
+  "g": "prime of one's working life"
+ },
+ {
+  "w": "動き",
+  "r": "うごき",
+  "g": "movement; move"
+ },
+ {
+  "w": "胴上げ",
+  "r": "どうあげ",
+  "g": "tossing (someone) into the air (in celebration)"
+ },
+ {
+  "w": "道のり",
+  "r": "みちのり",
+  "g": "distance; journey"
+ },
+ {
+  "w": "読み",
+  "r": "よみ",
+  "g": "reading"
+ },
+ {
+  "w": "読み書き",
+  "r": "よみかき",
+  "g": "reading and writing"
+ },
+ {
+  "w": "突き",
+  "r": "つき",
+  "g": "thrust; stab"
+ },
+ {
+  "w": "突き当たり",
+  "r": "つきあたり",
+  "g": "end (of a street, hallway, etc.)"
+ },
+ {
+  "w": "縄跳び",
+  "r": "なわとび",
+  "g": "skipping rope; jump rope"
+ },
+ {
+  "w": "二本立て",
+  "r": "にほんだて",
+  "g": "double feature (movie)"
+ },
+ {
+  "w": "日の入り",
+  "r": "ひのいり",
+  "g": "sunset"
+ },
+ {
+  "w": "日帰り",
+  "r": "ひがえり",
+  "g": "day trip"
+ },
+ {
+  "w": "日取り",
+  "r": "ひどり",
+  "g": "fixed date; appointed day"
+ },
+ {
+  "w": "入り",
+  "r": "いり",
+  "g": "entering; entrance"
+ },
+ {
+  "w": "入り込み",
+  "r": "いりごみ",
+  "g": "coming in together; unreserved seats for the public"
+ },
+ {
+  "w": "梅雨入り",
+  "r": "つゆいり",
+  "g": "entering the rainy season; beginning of the rainy season"
+ },
+ {
+  "w": "年明け",
+  "r": "としあけ",
+  "g": "beginning of the year; early in the New Year"
+ },
+ {
+  "w": "念入り",
+  "r": "ねんいり",
+  "g": "careful; scrupulous"
+ },
+ {
+  "w": "粘り",
+  "r": "ねばり",
+  "g": "stickiness; viscosity"
+ },
+ {
+  "w": "悩み",
+  "r": "なやみ",
+  "g": "trouble; troubles"
+ },
+ {
+  "w": "背泳ぎ",
+  "r": "せおよぎ",
+  "g": "backstroke (swimming)"
+ },
+ {
+  "w": "梅干し",
+  "r": "うめぼし",
+  "g": "umeboshi; pickled dried ume"
+ },
+ {
+  "w": "買い出し",
+  "r": "かいだし",
+  "g": "going out to shop; going shopping"
+ },
+ {
+  "w": "売り込み",
+  "r": "うりこみ",
+  "g": "sales promotion; hard selling"
+ },
+ {
+  "w": "すき焼き",
+  "r": "すきやき",
+  "g": "sukiyaki; thin slices of beef, cooked with various vegetables in a table-top cast-iron pan"
+ },
+ {
+  "w": "八つ当たり",
+  "r": "やつあたり",
+  "g": "venting one's anger (on someone or something); taking out one's anger on"
+ },
+ {
+  "w": "鉢植え",
+  "r": "はちうえ",
+  "g": "potted plant"
+ },
+ {
+  "w": "皮切り",
+  "r": "かわきり",
+  "g": "beginning; start"
+ },
+ {
+  "w": "肥やし",
+  "r": "こやし",
+  "g": "manure; night soil"
+ },
+ {
+  "w": "備え",
+  "r": "そなえ",
+  "g": "preparation; provision"
+ },
+ {
+  "w": "みじん切り",
+  "r": "みじんぎり",
+  "g": "finely chopped (cooking)"
+ },
+ {
+  "w": "表向き",
+  "r": "おもてむき",
+  "g": "outward appearance; ostensible"
+ },
+ {
+  "w": "表通り",
+  "r": "おもてどおり",
+  "g": "main street (as opposed to a side street); high street"
+ },
+ {
+  "w": "秒読み",
+  "r": "びょうよみ",
+  "g": "countdown"
+ },
+ {
+  "w": "瓶詰め",
+  "r": "びんづめ",
+  "g": "bottling"
+ },
+ {
+  "w": "不渡り",
+  "r": "ふわたり",
+  "g": "dishonouring (a bill); dishonoring"
+ },
+ {
+  "w": "付け",
+  "r": "つけ",
+  "g": "bill; bill of sale"
+ },
+ {
+  "w": "浮き",
+  "r": "うき",
+  "g": "floating; buoyancy"
+ }
+]

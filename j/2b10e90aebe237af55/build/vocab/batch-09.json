@@ -1,0 +1,362 @@
+[
+ {
+  "w": "手落ち",
+  "r": "ておち",
+  "g": "oversight; omission"
+ },
+ {
+  "w": "手がかり",
+  "r": "てがかり",
+  "g": "clue; lead"
+ },
+ {
+  "w": "手すり",
+  "r": "てすり",
+  "g": "handrail; railing"
+ },
+ {
+  "w": "手続き",
+  "r": "てつづき",
+  "g": "procedure; process"
+ },
+ {
+  "w": "手作り",
+  "r": "てづくり",
+  "g": "handmade; handcrafted"
+ },
+ {
+  "w": "手引き",
+  "r": "てびき",
+  "g": "guidance; lead"
+ },
+ {
+  "w": "出稼ぎ",
+  "r": "でかせぎ",
+  "g": "working away from home (esp. abroad)"
+ },
+ {
+  "w": "問い合わせ",
+  "r": "といあわせ",
+  "g": "inquiry; query"
+ },
+ {
+  "w": "年寄り",
+  "r": "としより",
+  "g": "old person; elderly person"
+ },
+ {
+  "w": "飛び切り",
+  "r": "とびきり",
+  "g": "best; extra-fine"
+ },
+ {
+  "w": "飛び込み",
+  "r": "とびこみ",
+  "g": "jump; plunge"
+ },
+ {
+  "w": "取り決め",
+  "r": "とりきめ",
+  "g": "decision; agreement"
+ },
+ {
+  "w": "取り組み",
+  "r": "とりくみ",
+  "g": "effort; initiative"
+ },
+ {
+  "w": "取り消し",
+  "r": "とりけし",
+  "g": "cancellation; withdrawal"
+ },
+ {
+  "w": "取り込み",
+  "r": "とりこみ",
+  "g": "taking in; bringing in"
+ },
+ {
+  "w": "取り締まり",
+  "r": "とりしまり",
+  "g": "control; management"
+ },
+ {
+  "w": "取り調べ",
+  "r": "とりしらべ",
+  "g": "investigation (e.g. by police or prosecutors); examination"
+ },
+ {
+  "w": "取次ぎ",
+  "r": "とりつぎ",
+  "g": "agency; agent"
+ },
+ {
+  "w": "取り分け",
+  "r": "とりわけ",
+  "g": "especially; particularly"
+ },
+ {
+  "w": "成り行き",
+  "r": "なりゆき",
+  "g": "course (of events); development"
+ },
+ {
+  "w": "縄張り",
+  "r": "なわばり",
+  "g": "stretching a rope around; roping off"
+ },
+ {
+  "w": "二階建て",
+  "r": "にかいだて",
+  "g": "two-storied building"
+ },
+ {
+  "w": "値上がり",
+  "r": "ねあがり",
+  "g": "price increase; rise in price"
+ },
+ {
+  "w": "値上げ",
+  "r": "ねあげ",
+  "g": "price increase; rise in price"
+ },
+ {
+  "w": "値下げ",
+  "r": "ねさげ",
+  "g": "price reduction; price cut"
+ },
+ {
+  "w": "値引き",
+  "r": "ねびき",
+  "g": "price reduction; discount"
+ },
+ {
+  "w": "伸び",
+  "r": "のび",
+  "g": "growth; development"
+ },
+ {
+  "w": "乗り越し",
+  "r": "のりこし",
+  "g": "riding past (one's station)"
+ },
+ {
+  "w": "栄え",
+  "r": "はえ",
+  "g": "glory; splendour"
+ },
+ {
+  "w": "肌触り",
+  "r": "はだざわり",
+  "g": "feel; touch"
+ },
+ {
+  "w": "歯磨き",
+  "r": "はみがき",
+  "g": "dental brushing; brushing one's teeth"
+ },
+ {
+  "w": "日当たり",
+  "r": "ひあたり",
+  "g": "exposure to the sun; sunny place"
+ },
+ {
+  "w": "僻み",
+  "r": "ひがみ",
+  "g": "prejudice; bias"
+ },
+ {
+  "w": "引き換え",
+  "r": "ひきかえ",
+  "g": "exchange; conversion"
+ },
+ {
+  "w": "引き出し",
+  "r": "ひきだし",
+  "g": "drawer"
+ },
+ {
+  "w": "引き継ぎ",
+  "r": "ひきつぎ",
+  "g": "taking over; handing over"
+ },
+ {
+  "w": "引き続き",
+  "r": "ひきつづき",
+  "g": "continuously; continually"
+ },
+ {
+  "w": "左利き",
+  "r": "ひだりきき",
+  "g": "left-handedness; left-handed person"
+ },
+ {
+  "w": "人並み",
+  "r": "ひとなみ",
+  "g": "ordinary; average"
+ },
+ {
+  "w": "独り占め",
+  "r": "ひとりじめ",
+  "g": "hogging; having all to oneself"
+ },
+ {
+  "w": "響き",
+  "r": "ひびき",
+  "g": "echo; reverberation"
+ },
+ {
+  "w": "日焼け",
+  "r": "ひやけ",
+  "g": "sunburn; suntan"
+ },
+ {
+  "w": "不幸せ",
+  "r": "ふしあわせ",
+  "g": "unhappiness; misfortune"
+ },
+ {
+  "w": "振り出し",
+  "r": "ふりだし",
+  "g": "shaking (something) out"
+ },
+ {
+  "w": "前売り",
+  "r": "まえうり",
+  "g": "advance sale; booking"
+ },
+ {
+  "w": "町並み",
+  "r": "まちなみ",
+  "g": "townscape; street (of stores and houses)"
+ },
+ {
+  "w": "祭り",
+  "r": "まつり",
+  "g": "festival; feast"
+ },
+ {
+  "w": "周り",
+  "r": "まわり",
+  "g": "circumference; girth"
+ },
+ {
+  "w": "見覚え",
+  "r": "みおぼえ",
+  "g": "memory (of having seen something or someone before); remembrance"
+ },
+ {
+  "w": "見かけ",
+  "r": "みかけ",
+  "g": "outward appearance"
+ },
+ {
+  "w": "見込み",
+  "r": "みこみ",
+  "g": "hope; promise"
+ },
+ {
+  "w": "見積もり",
+  "r": "みつもり",
+  "g": "estimate; estimation"
+ },
+ {
+  "w": "見通し",
+  "r": "みとおし",
+  "g": "unobstructed view; perspective"
+ },
+ {
+  "w": "目白押し",
+  "r": "めじろおし",
+  "g": "jostling; milling about"
+ },
+ {
+  "w": "目盛り",
+  "r": "めもり",
+  "g": "graduations (on a ruler, thermometer, etc.); gradations"
+ },
+ {
+  "w": "儲け",
+  "r": "もうけ",
+  "g": "profit; earnings"
+ },
+ {
+  "w": "申し合わせ",
+  "r": "もうしあわせ",
+  "g": "mutual agreement; understanding"
+ },
+ {
+  "w": "申し込み",
+  "r": "もうしこみ",
+  "g": "application; entry"
+ },
+ {
+  "w": "申し立て",
+  "r": "もうしたて",
+  "g": "statement; account (of something)"
+ },
+ {
+  "w": "持ち込み",
+  "r": "もちこみ",
+  "g": "bring-your-own (e.g. food and drink); carry-on (e.g. luggage)"
+ },
+ {
+  "w": "物干し",
+  "r": "ものほし",
+  "g": "frame for drying clothes; clotheshorse"
+ },
+ {
+  "w": "焼きもち",
+  "r": "やきもち",
+  "g": "jealousy"
+ },
+ {
+  "w": "やり直し",
+  "r": "やりなおし",
+  "g": "redoing; doing over again"
+ },
+ {
+  "w": "呼び出し",
+  "r": "よびだし",
+  "g": "call; summons"
+ },
+ {
+  "w": "夜更かし",
+  "r": "よふかし",
+  "g": "staying up late; sitting up late at night"
+ },
+ {
+  "w": "夜更け",
+  "r": "よふけ",
+  "g": "late at night; small hours of the morning"
+ },
+ {
+  "w": "読み取り",
+  "r": "よみとり",
+  "g": "reading (e.g. by a scanner)"
+ },
+ {
+  "w": "喜び",
+  "r": "よろこび",
+  "g": "joy; delight"
+ },
+ {
+  "w": "弱み",
+  "r": "よわみ",
+  "g": "(a) weakness; shortcoming"
+ },
+ {
+  "w": "分かち",
+  "r": "わかち",
+  "g": "distinction; differentiation"
+ },
+ {
+  "w": "枠組み",
+  "r": "わくぐみ",
+  "g": "frame (physical structure); framework"
+ },
+ {
+  "w": "割り",
+  "r": "わり",
+  "g": "rate; ratio"
+ }
+]

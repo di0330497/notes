@@ -1,0 +1,307 @@
+[
+ {
+  "w": "前倒し",
+  "r": "まえだおし",
+  "g": "moving forward (e.g. plans); acceleration (e.g. of payment schedule)"
+ },
+ {
+  "w": "立ち上がり",
+  "r": "たちあがり",
+  "g": "start; beginning"
+ },
+ {
+  "w": "立ち退き",
+  "r": "たちのき",
+  "g": "eviction"
+ },
+ {
+  "w": "立ち消え",
+  "r": "たちぎえ",
+  "g": "going out (before burning completely); dying out"
+ },
+ {
+  "w": "食べ歩き",
+  "r": "たべあるき",
+  "g": "trying the food at various restaurants; eating tour"
+ },
+ {
+  "w": "収まり",
+  "r": "おさまり",
+  "g": "conclusion; end"
+ },
+ {
+  "w": "衰え",
+  "r": "おとろえ",
+  "g": "weakening; emaciation"
+ },
+ {
+  "w": "締め",
+  "r": "しめ",
+  "g": "tying up; binding"
+ },
+ {
+  "w": "示し",
+  "r": "しめし",
+  "g": "lesson; discipline"
+ },
+ {
+  "w": "染め",
+  "r": "そめ",
+  "g": "dyeing; printing"
+ },
+ {
+  "w": "生み",
+  "r": "うみ",
+  "g": "birth; giving birth"
+ },
+ {
+  "w": "売り",
+  "r": "うり",
+  "g": "sale; selling"
+ },
+ {
+  "w": "渡し",
+  "r": "わたし",
+  "g": "ferry (crossing); ferry(boat)"
+ },
+ {
+  "w": "揺さぶり",
+  "r": "ゆさぶり",
+  "g": "shaking; jolting"
+ },
+ {
+  "w": "憤り",
+  "r": "いきどおり",
+  "g": "resentment; indignation"
+ },
+ {
+  "w": "買い戻し",
+  "r": "かいもどし",
+  "g": "repurchase; redemption"
+ },
+ {
+  "w": "担ぎ",
+  "r": "かつぎ",
+  "g": "carrier"
+ },
+ {
+  "w": "立ち入り",
+  "r": "たちいり",
+  "g": "entering; going into"
+ },
+ {
+  "w": "続き",
+  "r": "つづき",
+  "g": "continuation; rest (of the story, work, etc.)"
+ },
+ {
+  "w": "通し",
+  "r": "とおし",
+  "g": "continuing from beginning to end; continuous run"
+ },
+ {
+  "w": "泊まり",
+  "r": "とまり",
+  "g": "(overnight) stay; lodging"
+ },
+ {
+  "w": "鳴り",
+  "r": "なり",
+  "g": "ringing; sound"
+ },
+ {
+  "w": "励まし",
+  "r": "はげまし",
+  "g": "encouragement; cheering on"
+ },
+ {
+  "w": "払い戻し",
+  "r": "はらいもどし",
+  "g": "repayment; refund"
+ },
+ {
+  "w": "広まり",
+  "r": "ひろまり",
+  "g": "spread"
+ },
+ {
+  "w": "蒸し",
+  "r": "むし",
+  "g": "steaming"
+ },
+ {
+  "w": "織り",
+  "r": "おり",
+  "g": "weave; weaving"
+ },
+ {
+  "w": "引き延ばし",
+  "r": "ひきのばし",
+  "g": "extension; prolongation"
+ },
+ {
+  "w": "重し",
+  "r": "おもし",
+  "g": "stone weight (as used on pickle-tub covers)"
+ },
+ {
+  "w": "送り出し",
+  "r": "おくりだし",
+  "g": "pushing (propelling) (one's opponent) out of the ring from behind"
+ },
+ {
+  "w": "多め",
+  "r": "おおめ",
+  "g": "somewhat larger (amount); quite a lot"
+ },
+ {
+  "w": "短め",
+  "r": "みじかめ",
+  "g": "shortish; rather short"
+ },
+ {
+  "w": "良き",
+  "r": "よき",
+  "g": "goodness"
+ },
+ {
+  "w": "開き",
+  "r": "ひらき",
+  "g": "opening; gap"
+ },
+ {
+  "w": "底打ち",
+  "r": "そこうち",
+  "g": "bottoming out"
+ },
+ {
+  "w": "飛び出し",
+  "r": "とびだし",
+  "g": "jumping out; running out (e.g. into the street)"
+ },
+ {
+  "w": "お馴染み",
+  "r": "おなじみ",
+  "g": "familiar; well-known"
+ },
+ {
+  "w": "抜き",
+  "r": "ぬき",
+  "g": "leaving out; omitting"
+ },
+ {
+  "w": "追っかけ",
+  "r": "おっかけ",
+  "g": "chase; pursuit"
+ },
+ {
+  "w": "引き",
+  "r": "ひき",
+  "g": "pull; patronage"
+ },
+ {
+  "w": "お詫び",
+  "r": "おわび",
+  "g": "apology"
+ },
+ {
+  "w": "揺らぎ",
+  "r": "ゆらぎ",
+  "g": "quiver; quaver"
+ },
+ {
+  "w": "初売り",
+  "r": "はつうり",
+  "g": "first business conducted by retailers in the New Year"
+ },
+ {
+  "w": "仕事始め",
+  "r": "しごとはじめ",
+  "g": "resuming work after the New Year's vacation; first time that one works in the year"
+ },
+ {
+  "w": "盛り付け",
+  "r": "もりつけ",
+  "g": "arrangement of food (on a dish); serving of (arranged) food"
+ },
+ {
+  "w": "サイン入り",
+  "r": "サインいり",
+  "g": "autographed; signed"
+ },
+ {
+  "w": "お金持ち",
+  "r": "おかねもち",
+  "g": "rich person; wealthy person"
+ },
+ {
+  "w": "飢え死に",
+  "r": "うえじに",
+  "g": "(death from) starvation; starving to death"
+ },
+ {
+  "w": "回り",
+  "r": "まわり",
+  "g": "rotation"
+ },
+ {
+  "w": "街づくり",
+  "r": "まちづくり",
+  "g": "town planning; urban development"
+ },
+ {
+  "w": "思い切り",
+  "r": "おもいきり",
+  "g": "to one's heart's content; as much as one wants"
+ },
+ {
+  "w": "選りすぐり",
+  "r": "よりすぐり",
+  "g": "special selection; finest pick"
+ },
+ {
+  "w": "先立って",
+  "r": "さきだって",
+  "g": "prior to; before"
+ },
+ {
+  "w": "見栄え",
+  "r": "みばえ",
+  "g": "good outward appearance; looking nice"
+ },
+ {
+  "w": "仲間たち",
+  "r": "なかまたち",
+  "g": "companions; friends"
+ },
+ {
+  "w": "お見積もり",
+  "r": "おみつもり",
+  "g": "(price) quotation; quote"
+ },
+ {
+  "w": "家づくり",
+  "r": "いえづくり",
+  "g": "house building; building a house"
+ },
+ {
+  "w": "男たち",
+  "r": "おとこたち",
+  "g": "men; males"
+ },
+ {
+  "w": "初心者向け",
+  "r": "しょしんしゃむけ",
+  "g": "beginner-friendly; (intended) for beginners"
+ },
+ {
+  "w": "お年寄り",
+  "r": "おとしより",
+  "g": "old person; elderly person"
+ },
+ {
+  "w": "手描き",
+  "r": "てがき",
+  "g": "hand-drawn; drawn by hand"
+ }
+]

@@ -1,0 +1,362 @@
+[
+ {
+  "w": "割り当て",
+  "r": "わりあて",
+  "g": "allotment; assignment"
+ },
+ {
+  "w": "割り込み",
+  "r": "わりこみ",
+  "g": "queue jumping; breaking into a line"
+ },
+ {
+  "w": "空き",
+  "r": "あき",
+  "g": "space; room"
+ },
+ {
+  "w": "飽き",
+  "r": "あき",
+  "g": "weariness; boredom"
+ },
+ {
+  "w": "集まり",
+  "r": "あつまり",
+  "g": "gathering; meeting"
+ },
+ {
+  "w": "呼びかけ",
+  "r": "よびかけ",
+  "g": "call; appeal"
+ },
+ {
+  "w": "行き過ぎ",
+  "r": "いきすぎ",
+  "g": "going too far; going to extremes"
+ },
+ {
+  "w": "虐め",
+  "r": "いじめ",
+  "g": "bullying; teasing"
+ },
+ {
+  "w": "戒め",
+  "r": "いましめ",
+  "g": "caution; admonition"
+ },
+ {
+  "w": "勝ち",
+  "r": "かち",
+  "g": "win; victory"
+ },
+ {
+  "w": "軽はずみ",
+  "r": "かるはずみ",
+  "g": "thoughtless; rash"
+ },
+ {
+  "w": "決まり",
+  "r": "きまり",
+  "g": "rule; regulation"
+ },
+ {
+  "w": "下がり",
+  "r": "さがり",
+  "g": "fall; decline"
+ },
+ {
+  "w": "親しみ",
+  "r": "したしみ",
+  "g": "intimacy; affection"
+ },
+ {
+  "w": "立て続け",
+  "r": "たてつづけ",
+  "g": "succession; continuation"
+ },
+ {
+  "w": "頼み",
+  "r": "たのみ",
+  "g": "request; favor"
+ },
+ {
+  "w": "縮み",
+  "r": "ちぢみ",
+  "g": "shrinkage"
+ },
+ {
+  "w": "詰まり",
+  "r": "つまり",
+  "g": "that is to say; that is"
+ },
+ {
+  "w": "梅雨明け",
+  "r": "つゆあけ",
+  "g": "end of the rainy season"
+ },
+ {
+  "w": "あり合わせ",
+  "r": "ありあわせ",
+  "g": "on hand; readily available"
+ },
+ {
+  "w": "言いなり",
+  "r": "いいなり",
+  "g": "doing as one is told; yes-man"
+ },
+ {
+  "w": "埋め立て",
+  "r": "うめたて",
+  "g": "land reclamation; land fill"
+ },
+ {
+  "w": "お気に入り",
+  "r": "おきにいり",
+  "g": "favorite; favourite"
+ },
+ {
+  "w": "据え置き",
+  "r": "すえおき",
+  "g": "deferment (e.g. of savings); leaving (something) as it stands"
+ },
+ {
+  "w": "爪切り",
+  "r": "つめきり",
+  "g": "nail clippers"
+ },
+ {
+  "w": "長生き",
+  "r": "ながいき",
+  "g": "longevity; long life"
+ },
+ {
+  "w": "眺め",
+  "r": "ながめ",
+  "g": "scene; view"
+ },
+ {
+  "w": "寝返り",
+  "r": "ねがえり",
+  "g": "turning over in bed; rolling over"
+ },
+ {
+  "w": "寝冷え",
+  "r": "ねびえ",
+  "g": "indisposition (e.g. a cold) caused by getting chilled while sleeping"
+ },
+ {
+  "w": "恥さらし",
+  "r": "はじさらし",
+  "g": "disgrace; shame"
+ },
+ {
+  "w": "始まり",
+  "r": "はじまり",
+  "g": "origin; beginning"
+ },
+ {
+  "w": "叩き",
+  "r": "はたき",
+  "g": "(feather) duster"
+ },
+ {
+  "w": "日替わり",
+  "r": "ひがわり",
+  "g": "changing every day"
+ },
+ {
+  "w": "日にち",
+  "r": "ひにち",
+  "g": "date (of a planned event, act, etc.); day"
+ },
+ {
+  "w": "吹き溜まり",
+  "r": "ふきだまり",
+  "g": "drift (of snow, leaves, etc.)"
+ },
+ {
+  "w": "増し",
+  "r": "まし",
+  "g": "better; preferable"
+ },
+ {
+  "w": "店開き",
+  "r": "みせびらき",
+  "g": "starting a business"
+ },
+ {
+  "w": "認め",
+  "r": "みとめ",
+  "g": "approval; acceptance"
+ },
+ {
+  "w": "耳より",
+  "r": "みみより",
+  "g": "welcome (news); inviting"
+ },
+ {
+  "w": "見分け",
+  "r": "みわけ",
+  "g": "distinction"
+ },
+ {
+  "w": "持ち",
+  "r": "もち",
+  "g": "having; holding"
+ },
+ {
+  "w": "物覚え",
+  "r": "ものおぼえ",
+  "g": "memory; ability to learn"
+ },
+ {
+  "w": "湯のみ",
+  "r": "ゆのみ",
+  "g": "teacup"
+ },
+ {
+  "w": "隣り合わせ",
+  "r": "となりあわせ",
+  "g": "adjoining each other; next to each other"
+ },
+ {
+  "w": "引き締め",
+  "r": "ひきしめ",
+  "g": "tightening"
+ },
+ {
+  "w": "間に合わせ",
+  "r": "まにあわせ",
+  "g": "makeshift"
+ },
+ {
+  "w": "お休み",
+  "r": "おやすみ",
+  "g": "holiday; day off"
+ },
+ {
+  "w": "お帰り",
+  "r": "おかえり",
+  "g": "return"
+ },
+ {
+  "w": "お代わり",
+  "r": "おかわり",
+  "g": "another helping; second helping"
+ },
+ {
+  "w": "指切り",
+  "r": "ゆびきり",
+  "g": "pinky swear (i.e. linking little fingers to confirm a promise); pinky promise"
+ },
+ {
+  "w": "意気込み",
+  "r": "いきごみ",
+  "g": "ardor; enthusiasm"
+ },
+ {
+  "w": "一人暮らし",
+  "r": "ひとりぐらし",
+  "g": "living by oneself; living alone"
+ },
+ {
+  "w": "引き取り",
+  "r": "ひきとり",
+  "g": "taking; accepting"
+ },
+ {
+  "w": "引き受け",
+  "r": "ひきうけ",
+  "g": "undertaking; underwriting"
+ },
+ {
+  "w": "引き渡し",
+  "r": "ひきわたし",
+  "g": "delivery; handing over"
+ },
+ {
+  "w": "泳ぎ",
+  "r": "およぎ",
+  "g": "swimming"
+ },
+ {
+  "w": "抑え",
+  "r": "おさえ",
+  "g": "weight (e.g. paperweight); pressing down"
+ },
+ {
+  "w": "巻き添え",
+  "r": "まきぞえ",
+  "g": "getting mixed up in; getting embroiled in"
+ },
+ {
+  "w": "巻き返し",
+  "r": "まきかえし",
+  "g": "rally; recovery"
+ },
+ {
+  "w": "頑張り",
+  "r": "がんばり",
+  "g": "tenacity; endurance"
+ },
+ {
+  "w": "顔見知り",
+  "r": "かおみしり",
+  "g": "acquaintance"
+ },
+ {
+  "w": "顔負け",
+  "r": "かおまけ",
+  "g": "being put to shame; being outshone"
+ },
+ {
+  "w": "気に入り",
+  "r": "きにいり",
+  "g": "favorite; favourite"
+ },
+ {
+  "w": "気配り",
+  "r": "きくばり",
+  "g": "care; attentiveness"
+ },
+ {
+  "w": "義務付け",
+  "r": "ぎむづけ",
+  "g": "obligation"
+ },
+ {
+  "w": "逆転勝ち",
+  "r": "ぎゃくてんがち",
+  "g": "comeback victory; comeback"
+ },
+ {
+  "w": "引き上げ",
+  "r": "ひきあげ",
+  "g": "pulling up; drawing up"
+ },
+ {
+  "w": "陰り",
+  "r": "かげり",
+  "g": "shadow (e.g. on someone's happiness); cloud"
+ },
+ {
+  "w": "生え抜き",
+  "r": "はえぬき",
+  "g": "native-born; trueborn"
+ },
+ {
+  "w": "運び",
+  "r": "はこび",
+  "g": "progress; pace"
+ },
+ {
+  "w": "刃渡り",
+  "r": "はわたり",
+  "g": "length of a blade"
+ },
+ {
+  "w": "投げ",
+  "r": "なげ",
+  "g": "throw; throwing"
+ }
+]

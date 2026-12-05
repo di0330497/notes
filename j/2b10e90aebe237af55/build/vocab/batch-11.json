@@ -1,0 +1,362 @@
+[
+ {
+  "w": "脅し",
+  "r": "おどし",
+  "g": "threat"
+ },
+ {
+  "w": "曲がり",
+  "r": "まがり",
+  "g": "curvature; warp"
+ },
+ {
+  "w": "空振り",
+  "r": "からぶり",
+  "g": "swing and a miss"
+ },
+ {
+  "w": "繰り上げ",
+  "r": "くりあげ",
+  "g": "upward move; advance"
+ },
+ {
+  "w": "決め",
+  "r": "きめ",
+  "g": "agreement; rule"
+ },
+ {
+  "w": "見張り",
+  "r": "みはり",
+  "g": "watch; guard"
+ },
+ {
+  "w": "言い渡し",
+  "r": "いいわたし",
+  "g": "sentence; judgment"
+ },
+ {
+  "w": "交じり",
+  "r": "まじり",
+  "g": "mixed with; mingled with"
+ },
+ {
+  "w": "高まり",
+  "r": "たかまり",
+  "g": "rise; swell"
+ },
+ {
+  "w": "打ち切り",
+  "r": "うちきり",
+  "g": "end; close"
+ },
+ {
+  "w": "逃げ",
+  "r": "にげ",
+  "g": "escape; getaway"
+ },
+ {
+  "w": "目抜き",
+  "r": "めぬき",
+  "g": "principal; main"
+ },
+ {
+  "w": "断り",
+  "r": "ことわり",
+  "g": "notice; notification"
+ },
+ {
+  "w": "囲み",
+  "r": "かこみ",
+  "g": "enclosure; box"
+ },
+ {
+  "w": "絡み",
+  "r": "からみ",
+  "g": "linkage; entanglement"
+ },
+ {
+  "w": "飛ばし",
+  "r": "とばし",
+  "g": "selling or divesting in unwanted stocks; hiding bad loans"
+ },
+ {
+  "w": "滑り",
+  "r": "ぬめり",
+  "g": "slime; sliminess"
+ },
+ {
+  "w": "草分け",
+  "r": "くさわけ",
+  "g": "pathfinder; trailblazer"
+ },
+ {
+  "w": "待ち",
+  "r": "まち",
+  "g": "waiting; waiting time"
+ },
+ {
+  "w": "目減り",
+  "r": "めべり",
+  "g": "loss (of weight or volume, e.g. in transit); ullage"
+ },
+ {
+  "w": "磨き",
+  "r": "みがき",
+  "g": "polish; burnishing"
+ },
+ {
+  "w": "戻し",
+  "r": "もどし",
+  "g": "returning; giving back"
+ },
+ {
+  "w": "名指し",
+  "r": "なざし",
+  "g": "calling by name; designation"
+ },
+ {
+  "w": "練り",
+  "r": "ねり",
+  "g": "kneading; gloss"
+ },
+ {
+  "w": "躍り",
+  "r": "おどり",
+  "g": "leaping; jumping"
+ },
+ {
+  "w": "面持ち",
+  "r": "おももち",
+  "g": "expression; look"
+ },
+ {
+  "w": "引きこもり",
+  "r": "ひきこもり",
+  "g": "shut-in; stay-at-home"
+ },
+ {
+  "w": "座り",
+  "r": "すわり",
+  "g": "sitting"
+ },
+ {
+  "w": "持ち回り",
+  "r": "もちまわり",
+  "g": "rotation (of a post, role, etc.); taking turns"
+ },
+ {
+  "w": "持ち出し",
+  "r": "もちだし",
+  "g": "taking something out; carrying out"
+ },
+ {
+  "w": "若返り",
+  "r": "わかがえり",
+  "g": "rejuvenation; restoration of youth"
+ },
+ {
+  "w": "取り下げ",
+  "r": "とりさげ",
+  "g": "withdrawal; discontinuance"
+ },
+ {
+  "w": "取り壊し",
+  "r": "とりこわし",
+  "g": "demolition; pulling down"
+ },
+ {
+  "w": "手放し",
+  "r": "てばなし",
+  "g": "not holding on; not using the hands"
+ },
+ {
+  "w": "受け",
+  "r": "うけ",
+  "g": "popularity; favour"
+ },
+ {
+  "w": "週明け",
+  "r": "しゅうあけ",
+  "g": "beginning of next week (usu. Monday); early next week"
+ },
+ {
+  "w": "重き",
+  "r": "おもき",
+  "g": "importance; emphasis"
+ },
+ {
+  "w": "歩み寄り",
+  "r": "あゆみより",
+  "g": "compromise; concession"
+ },
+ {
+  "w": "手取り",
+  "r": "てとり",
+  "g": "talented wrestler"
+ },
+ {
+  "w": "身動き",
+  "r": "みうごき",
+  "g": "movement (of one's body); moving about"
+ },
+ {
+  "w": "勝ち負け",
+  "r": "かちまけ",
+  "g": "victory or defeat; victory and defeat"
+ },
+ {
+  "w": "取り立て",
+  "r": "とりたて",
+  "g": "collection (of a debt, rent, taxes, etc.); dunning"
+ },
+ {
+  "w": "総当たり",
+  "r": "そうあたり",
+  "g": "round robin"
+ },
+ {
+  "w": "切り下げ",
+  "r": "きりさげ",
+  "g": "devaluation (e.g. of currency); markdown"
+ },
+ {
+  "w": "切り捨て",
+  "r": "きりすて",
+  "g": "cutting a person down (without a second thought); sacrificing"
+ },
+ {
+  "w": "日焼け止め",
+  "r": "ひやけどめ",
+  "g": "sunscreen; sunblock"
+ },
+ {
+  "w": "役回り",
+  "r": "やくまわり",
+  "g": "role; part"
+ },
+ {
+  "w": "小刻み",
+  "r": "こきざみ",
+  "g": "mincing; chopping finely"
+ },
+ {
+  "w": "買い上げ",
+  "r": "かいあげ",
+  "g": "buying; purchasing"
+ },
+ {
+  "w": "買い付け",
+  "r": "かいつけ",
+  "g": "buying (in large quantities); (wholesale) purchase"
+ },
+ {
+  "w": "買い控え",
+  "r": "かいびかえ",
+  "g": "restrained buying"
+ },
+ {
+  "w": "利上げ",
+  "r": "りあげ",
+  "g": "increase in interest rates"
+ },
+ {
+  "w": "利下げ",
+  "r": "りさげ",
+  "g": "decrease in interest rates"
+ },
+ {
+  "w": "先送り",
+  "r": "さきおくり",
+  "g": "putting off (doing); postponement"
+ },
+ {
+  "w": "持ち帰り",
+  "r": "もちかえり",
+  "g": "takeout (food); take-out"
+ },
+ {
+  "w": "虫除け",
+  "r": "むしよけ",
+  "g": "insecticide; insect repellent"
+ },
+ {
+  "w": "字詰め",
+  "r": "じづめ",
+  "g": "number of characters per line, page, etc."
+ },
+ {
+  "w": "上乗せ",
+  "r": "うわのせ",
+  "g": "adding (an extra amount); increasing"
+ },
+ {
+  "w": "絵とき",
+  "r": "えとき",
+  "g": "explanation of a picture"
+ },
+ {
+  "w": "大当たり",
+  "r": "おおあたり",
+  "g": "great success; big hit"
+ },
+ {
+  "w": "大詰め",
+  "r": "おおづめ",
+  "g": "final scene; the end"
+ },
+ {
+  "w": "置き去り",
+  "r": "おきざり",
+  "g": "leaving behind; desertion"
+ },
+ {
+  "w": "押し入り",
+  "r": "おしいり",
+  "g": "breaking into; burglar"
+ },
+ {
+  "w": "入れ替え",
+  "r": "いれかえ",
+  "g": "replacement; substitution"
+ },
+ {
+  "w": "寝泊まり",
+  "r": "ねとまり",
+  "g": "staying the night; lodging (at)"
+ },
+ {
+  "w": "様変わり",
+  "r": "さまがわり",
+  "g": "changing completely; transformation"
+ },
+ {
+  "w": "起き上がりこぼし",
+  "r": "おきあがりこぼし",
+  "g": "tumbler; self-righting doll"
+ },
+ {
+  "w": "草刈り",
+  "r": "くさかり",
+  "g": "mowing; mower"
+ },
+ {
+  "w": "聞き書き",
+  "r": "ききがき",
+  "g": "writing down what one hears; account of what one hears"
+ },
+ {
+  "w": "生き残り",
+  "r": "いきのこり",
+  "g": "survival"
+ },
+ {
+  "w": "生き埋め",
+  "r": "いきうめ",
+  "g": "burying alive"
+ },
+ {
+  "w": "振り付け",
+  "r": "ふりつけ",
+  "g": "choreography; dance composition"
+ }
+]

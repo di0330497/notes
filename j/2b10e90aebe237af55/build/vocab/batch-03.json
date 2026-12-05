@@ -1,0 +1,362 @@
+[
+ {
+  "w": "見送り",
+  "r": "みおくり",
+  "g": "seeing (someone) off; send-off"
+ },
+ {
+  "w": "見直し",
+  "r": "みなおし",
+  "g": "review; reconsideration"
+ },
+ {
+  "w": "見返り",
+  "r": "みかえり",
+  "g": "reward; compensation"
+ },
+ {
+  "w": "軒並み",
+  "r": "のきなみ",
+  "g": "row of houses"
+ },
+ {
+  "w": "言い回し",
+  "r": "いいまわし",
+  "g": "expression; phraseology"
+ },
+ {
+  "w": "限り",
+  "r": "かぎり",
+  "g": "limit; limits"
+ },
+ {
+  "w": "呼び捨て",
+  "r": "よびすて",
+  "g": "addressing (someone) without using a suffix such as \"-san\" or \"-chan\" (considered impolite)"
+ },
+ {
+  "w": "固め",
+  "r": "かため",
+  "g": "hardening; fortifying"
+ },
+ {
+  "w": "戸締まり",
+  "r": "とじまり",
+  "g": "locking up (doors and windows); fastening the doors"
+ },
+ {
+  "w": "誇り",
+  "r": "ほこり",
+  "g": "pride; boast"
+ },
+ {
+  "w": "後押し",
+  "r": "あとおし",
+  "g": "pushing; support"
+ },
+ {
+  "w": "後回し",
+  "r": "あとまわし",
+  "g": "putting off; postponing"
+ },
+ {
+  "w": "後ろ向き",
+  "r": "うしろむき",
+  "g": "back-facing; backwards"
+ },
+ {
+  "w": "後書き",
+  "r": "あとがき",
+  "g": "afterword; postscript"
+ },
+ {
+  "w": "後片付け",
+  "r": "あとかたづけ",
+  "g": "tidying up; clearing up"
+ },
+ {
+  "w": "後戻り",
+  "r": "あともどり",
+  "g": "going backward; turning back"
+ },
+ {
+  "w": "お釣り",
+  "r": "おつり",
+  "g": "change (for a purchase)"
+ },
+ {
+  "w": "悟り",
+  "r": "さとり",
+  "g": "comprehension; understanding"
+ },
+ {
+  "w": "語り",
+  "r": "かたり",
+  "g": "talk; recital"
+ },
+ {
+  "w": "誤り",
+  "r": "あやまり",
+  "g": "error; mistake"
+ },
+ {
+  "w": "厚み",
+  "r": "あつみ",
+  "g": "thickness"
+ },
+ {
+  "w": "口止め",
+  "r": "くちどめ",
+  "g": "forbidding mentioning (something to others); imposing silence (on)"
+ },
+ {
+  "w": "口出し",
+  "r": "くちだし",
+  "g": "meddling (in); butting in"
+ },
+ {
+  "w": "口ぶり",
+  "r": "くちぶり",
+  "g": "way of speaking"
+ },
+ {
+  "w": "口答え",
+  "r": "くちごたえ",
+  "g": "retort; back talk"
+ },
+ {
+  "w": "口利き",
+  "r": "くちきき",
+  "g": "mediation; good offices"
+ },
+ {
+  "w": "向き",
+  "r": "むき",
+  "g": "direction; orientation"
+ },
+ {
+  "w": "好み",
+  "r": "このみ",
+  "g": "liking; taste"
+ },
+ {
+  "w": "巧み",
+  "r": "たくみ",
+  "g": "skillful; adroit"
+ },
+ {
+  "w": "広がり",
+  "r": "ひろがり",
+  "g": "spread; span"
+ },
+ {
+  "w": "控え",
+  "r": "ひかえ",
+  "g": "reserve; spare"
+ },
+ {
+  "w": "控えめ",
+  "r": "ひかえめ",
+  "g": "moderate; reserved"
+ },
+ {
+  "w": "攻め",
+  "r": "せめ",
+  "g": "attack; offence"
+ },
+ {
+  "w": "絞り",
+  "r": "しぼり",
+  "g": "shibori; tie-dye"
+ },
+ {
+  "w": "綱引き",
+  "r": "つなひき",
+  "g": "tug of war"
+ },
+ {
+  "w": "綱渡り",
+  "r": "つなわたり",
+  "g": "tightrope walking; high-wire act"
+ },
+ {
+  "w": "考え",
+  "r": "かんがえ",
+  "g": "thinking; thought"
+ },
+ {
+  "w": "刻み",
+  "r": "きざみ",
+  "g": "mincing; cutting"
+ },
+ {
+  "w": "腰掛け",
+  "r": "こしかけ",
+  "g": "seat; bench"
+ },
+ {
+  "w": "骨抜き",
+  "r": "ほねぬき",
+  "g": "boning (fish or meat); deboning"
+ },
+ {
+  "w": "恨み",
+  "r": "うらみ",
+  "g": "resentment; grudge"
+ },
+ {
+  "w": "根回し",
+  "r": "ねまわし",
+  "g": "laying the groundwork; behind-the-scenes maneuvering"
+ },
+ {
+  "w": "差し引き",
+  "r": "さしひき",
+  "g": "deduction; subtraction"
+ },
+ {
+  "w": "差し止め",
+  "r": "さしとめ",
+  "g": "prohibition; ban"
+ },
+ {
+  "w": "差し当たり",
+  "r": "さしあたり",
+  "g": "for the time being; at present"
+ },
+ {
+  "w": "座り込み",
+  "r": "すわりこみ",
+  "g": "sit-in (protest); sit-down (strike)"
+ },
+ {
+  "w": "催し",
+  "r": "もよおし",
+  "g": "event; festivities"
+ },
+ {
+  "w": "最寄り",
+  "r": "もより",
+  "g": "nearest; closest"
+ },
+ {
+  "w": "彩り",
+  "r": "いろどり",
+  "g": "coloring; colouring"
+ },
+ {
+  "w": "作り",
+  "r": "つくり",
+  "g": "making; producing"
+ },
+ {
+  "w": "殺し",
+  "r": "ころし",
+  "g": "murder; killing"
+ },
+ {
+  "w": "山登り",
+  "r": "やまのぼり",
+  "g": "mountain climbing; mountaineering"
+ },
+ {
+  "w": "散らし",
+  "r": "ちらし",
+  "g": "leaflet; flyer"
+ },
+ {
+  "w": "残り",
+  "r": "のこり",
+  "g": "remainder; remnant"
+ },
+ {
+  "w": "仕込み",
+  "r": "しこみ",
+  "g": "training; education"
+ },
+ {
+  "w": "仕出し",
+  "r": "しだし",
+  "g": "food delivery service; catering"
+ },
+ {
+  "w": "仕上がり",
+  "r": "しあがり",
+  "g": "finish; end"
+ },
+ {
+  "w": "仕切り",
+  "r": "しきり",
+  "g": "partition; division"
+ },
+ {
+  "w": "仕送り",
+  "r": "しおくり",
+  "g": "allowance; remittance"
+ },
+ {
+  "w": "仕立て",
+  "r": "したて",
+  "g": "tailoring; sewing"
+ },
+ {
+  "w": "使い分け",
+  "r": "つかいわけ",
+  "g": "proper use; using (different things) for different purposes"
+ },
+ {
+  "w": "使用済み",
+  "r": "しようずみ",
+  "g": "used (ticket, stamp, etc.); spent (fuel, battery, etc.)"
+ },
+ {
+  "w": "刺し",
+  "r": "さし",
+  "g": "grain thief; sharpened tube for testing rice in bags"
+ },
+ {
+  "w": "子育て",
+  "r": "こそだて",
+  "g": "child rearing; child raising"
+ },
+ {
+  "w": "子供たち",
+  "r": "こどもたち",
+  "g": "children; kids"
+ },
+ {
+  "w": "思いやり",
+  "r": "おもいやり",
+  "g": "consideration; thoughtfulness"
+ },
+ {
+  "w": "思いっきり",
+  "r": "おもいっきり",
+  "g": "to one's heart's content; as much as one wants"
+ },
+ {
+  "w": "思いつき",
+  "r": "おもいつき",
+  "g": "idea; plan"
+ },
+ {
+  "w": "試し",
+  "r": "ためし",
+  "g": "trial; test"
+ },
+ {
+  "w": "試み",
+  "r": "こころみ",
+  "g": "attempt; trial"
+ },
+ {
+  "w": "資金繰り",
+  "r": "しきんぐり",
+  "g": "fundraising; financing"
+ },
+ {
+  "w": "歯ごたえ",
+  "r": "はごたえ",
+  "g": "chewiness; firmness"
+ }
+]

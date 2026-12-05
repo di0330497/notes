@@ -1,0 +1,362 @@
+[
+ {
+  "w": "進み",
+  "r": "すすみ",
+  "g": "progress"
+ },
+ {
+  "w": "人見知り",
+  "r": "ひとみしり",
+  "g": "shyness; fear of strangers"
+ },
+ {
+  "w": "人ごみ",
+  "r": "ひとごみ",
+  "g": "crowd of people"
+ },
+ {
+  "w": "人殺し",
+  "r": "ひとごろし",
+  "g": "murder; murderer"
+ },
+ {
+  "w": "人だかり",
+  "r": "ひとだかり",
+  "g": "crowd; throng"
+ },
+ {
+  "w": "人たち",
+  "r": "ひとたち",
+  "g": "people"
+ },
+ {
+  "w": "人通り",
+  "r": "ひとどおり",
+  "g": "pedestrian traffic"
+ },
+ {
+  "w": "ちり取り",
+  "r": "ちりとり",
+  "g": "dustpan"
+ },
+ {
+  "w": "水割り",
+  "r": "みずわり",
+  "g": "cutting an alcoholic beverage (usu. whisky or shōchū); diluting an alcoholic beverage"
+ },
+ {
+  "w": "水浸し",
+  "r": "みずびたし",
+  "g": "submersion; inundation"
+ },
+ {
+  "w": "水増し",
+  "r": "みずまし",
+  "g": "dilution; watering down"
+ },
+ {
+  "w": "水揚げ",
+  "r": "みずあげ",
+  "g": "landing; unloading (e.g. a ship)"
+ },
+ {
+  "w": "ひな祭り",
+  "r": "ひなまつり",
+  "g": "Hinamatsuri (March 3); Hina Matsuri"
+ },
+ {
+  "w": "生い立ち",
+  "r": "おいたち",
+  "g": "growth; development"
+ },
+ {
+  "w": "生き",
+  "r": "いき",
+  "g": "living; being alive"
+ },
+ {
+  "w": "生まれつき",
+  "r": "うまれつき",
+  "g": "by nature; by birth"
+ },
+ {
+  "w": "盛り",
+  "r": "さかり",
+  "g": "height (e.g. of summer); peak (e.g. of cherry blossom season)"
+ },
+ {
+  "w": "盛り上がり",
+  "r": "もりあがり",
+  "g": "climax; uprush"
+ },
+ {
+  "w": "税引き",
+  "r": "ぜいびき",
+  "g": "after (deduction of) tax; after-tax (income or profits)"
+ },
+ {
+  "w": "跡継ぎ",
+  "r": "あとつぎ",
+  "g": "heir; inheritor"
+ },
+ {
+  "w": "切り",
+  "r": "きり",
+  "g": "end; finish"
+ },
+ {
+  "w": "折り返し",
+  "r": "おりかえし",
+  "g": "by return; (call or write back) without delay"
+ },
+ {
+  "w": "雪解け",
+  "r": "ゆきどけ",
+  "g": "thawing of snow; thaw"
+ },
+ {
+  "w": "舌打ち",
+  "r": "したうち",
+  "g": "clicking one's tongue; tut-tut"
+ },
+ {
+  "w": "先取り",
+  "r": "さきどり",
+  "g": "receiving in advance (e.g. wages, interest); taking before others"
+ },
+ {
+  "w": "先だって",
+  "r": "せんだって",
+  "g": "the other day; some time ago"
+ },
+ {
+  "w": "栓抜き",
+  "r": "せんぬき",
+  "g": "bottle opener; corkscrew"
+ },
+ {
+  "w": "染み",
+  "r": "しみ",
+  "g": "stain; spot"
+ },
+ {
+  "w": "前向き",
+  "r": "まえむき",
+  "g": "front-facing"
+ },
+ {
+  "w": "前借り",
+  "r": "まえがり",
+  "g": "getting an advance (on one's salary)"
+ },
+ {
+  "w": "前書き",
+  "r": "まえがき",
+  "g": "preface; foreword"
+ },
+ {
+  "w": "前置き",
+  "r": "まえおき",
+  "g": "preface; introduction"
+ },
+ {
+  "w": "組み替え",
+  "r": "くみかえ",
+  "g": "rearrangement (of classes); recomposition"
+ },
+ {
+  "w": "訴え",
+  "r": "うったえ",
+  "g": "lawsuit; complaint"
+ },
+ {
+  "w": "早引け",
+  "r": "はやびけ",
+  "g": "leaving work (office, school) early"
+ },
+ {
+  "w": "早起き",
+  "r": "はやおき",
+  "g": "getting up early; early rising"
+ },
+ {
+  "w": "巣立ち",
+  "r": "すだち",
+  "g": "leaving the nest"
+ },
+ {
+  "w": "相撲取り",
+  "r": "すもうとり",
+  "g": "sumo wrestler; rikishi"
+ },
+ {
+  "w": "走り",
+  "r": "はしり",
+  "g": "running"
+ },
+ {
+  "w": "走り高跳び",
+  "r": "はしりたかとび",
+  "g": "(running) high jump"
+ },
+ {
+  "w": "走り書き",
+  "r": "はしりがき",
+  "g": "scribbling; scrawl"
+ },
+ {
+  "w": "走り幅跳び",
+  "r": "はしりはばとび",
+  "g": "long jump"
+ },
+ {
+  "w": "送り",
+  "r": "おくり",
+  "g": "seeing off; sending off"
+ },
+ {
+  "w": "霜降り",
+  "r": "しもふり",
+  "g": "speckled with white; salt-and-pepper (pattern, fabric, etc.)"
+ },
+ {
+  "w": "騒ぎ",
+  "r": "さわぎ",
+  "g": "uproar; disturbance"
+ },
+ {
+  "w": "憎しみ",
+  "r": "にくしみ",
+  "g": "hatred"
+ },
+ {
+  "w": "足止め",
+  "r": "あしどめ",
+  "g": "preventing (someone) from leaving; confinement"
+ },
+ {
+  "w": "足取り",
+  "r": "あしどり",
+  "g": "gait; walk"
+ },
+ {
+  "w": "足踏み",
+  "r": "あしぶみ",
+  "g": "stepping (in place); stamping (up and down)"
+ },
+ {
+  "w": "足並み",
+  "r": "あしなみ",
+  "g": "pace; step"
+ },
+ {
+  "w": "打ち込み",
+  "r": "うちこみ",
+  "g": "driving; pounding in"
+ },
+ {
+  "w": "打ち上げ",
+  "r": "うちあげ",
+  "g": "launch (of a rocket, satellite, etc.); lift-off"
+ },
+ {
+  "w": "体つき",
+  "r": "からだつき",
+  "g": "body build; figure"
+ },
+ {
+  "w": "待ち合わせ",
+  "r": "まちあわせ",
+  "g": "appointment"
+ },
+ {
+  "w": "待ち伏せ",
+  "r": "まちぶせ",
+  "g": "ambush; lying in wait for an ambush"
+ },
+ {
+  "w": "替え",
+  "r": "かえ",
+  "g": "change; alteration"
+ },
+ {
+  "w": "貸し",
+  "r": "かし",
+  "g": "loan; lending"
+ },
+ {
+  "w": "台無し",
+  "r": "だいなし",
+  "g": "spoiled; spoilt"
+ },
+ {
+  "w": "大掛かり",
+  "r": "おおがかり",
+  "g": "large-scale"
+ },
+ {
+  "w": "大喜び",
+  "r": "おおよろこび",
+  "g": "great joy; delight"
+ },
+ {
+  "w": "大急ぎ",
+  "r": "おおいそぎ",
+  "g": "great hurry; great haste"
+ },
+ {
+  "w": "大盛り",
+  "r": "おおもり",
+  "g": "large serving; large portion"
+ },
+ {
+  "w": "大騒ぎ",
+  "r": "おおさわぎ",
+  "g": "clamour; clamor"
+ },
+ {
+  "w": "大通り",
+  "r": "おおどおり",
+  "g": "main street; avenue"
+ },
+ {
+  "w": "叩き",
+  "r": "たたき",
+  "g": "finely chopped fish or meat (sometimes seared first); mince"
+ },
+ {
+  "w": "棚上げ",
+  "r": "たなあげ",
+  "g": "shelving (a matter, plan, etc.); pigeonholing"
+ },
+ {
+  "w": "嘆き",
+  "r": "なげき",
+  "g": "grief; lamentation"
+ },
+ {
+  "w": "弾み",
+  "r": "はずみ",
+  "g": "bounce; spring"
+ },
+ {
+  "w": "段取り",
+  "r": "だんどり",
+  "g": "programme; program"
+ },
+ {
+  "w": "値打ち",
+  "r": "ねうち",
+  "g": "value; worth"
+ },
+ {
+  "w": "知らせ",
+  "r": "しらせ",
+  "g": "news; word"
+ },
+ {
+  "w": "遅咲き",
+  "r": "おそざき",
+  "g": "blooming late; flowering late"
+ }
+]

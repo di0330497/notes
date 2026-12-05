@@ -1,0 +1,362 @@
+[
+ {
+  "w": "負け",
+  "r": "まけ",
+  "g": "defeat; loss"
+ },
+ {
+  "w": "負け越し",
+  "r": "まけこし",
+  "g": "having more losses than wins"
+ },
+ {
+  "w": "風向き",
+  "r": "かざむき",
+  "g": "wind direction"
+ },
+ {
+  "w": "風通し",
+  "r": "かぜとおし",
+  "g": "ventilation"
+ },
+ {
+  "w": "物好き",
+  "r": "ものずき",
+  "g": "(idle) curiosity; fancifulness"
+ },
+ {
+  "w": "物差し",
+  "r": "ものさし",
+  "g": "ruler; measure"
+ },
+ {
+  "w": "分かり",
+  "r": "わかり",
+  "g": "understanding; comprehension"
+ },
+ {
+  "w": "分け",
+  "r": "わけ",
+  "g": "division; splitting"
+ },
+ {
+  "w": "聞き取り",
+  "r": "ききとり",
+  "g": "listening comprehension; aural comprehension"
+ },
+ {
+  "w": "平泳ぎ",
+  "r": "ひらおよぎ",
+  "g": "breaststroke (swimming)"
+ },
+ {
+  "w": "並び",
+  "r": "ならび",
+  "g": "line; row"
+ },
+ {
+  "w": "偏り",
+  "r": "かたより",
+  "g": "deviation; inclination"
+ },
+ {
+  "w": "変わり",
+  "r": "かわり",
+  "g": "change; alteration"
+ },
+ {
+  "w": "辺り",
+  "r": "あたり",
+  "g": "(in the) neighbourhood; neighborhood"
+ },
+ {
+  "w": "便り",
+  "r": "たより",
+  "g": "news; tidings"
+ },
+ {
+  "w": "歩み",
+  "r": "あゆみ",
+  "g": "walking"
+ },
+ {
+  "w": "暮らし",
+  "r": "くらし",
+  "g": "(way of) life; lifestyle"
+ },
+ {
+  "w": "包み",
+  "r": "つつみ",
+  "g": "bundle; package"
+ },
+ {
+  "w": "抱え",
+  "r": "かかえ",
+  "g": "armful"
+ },
+ {
+  "w": "妨げ",
+  "r": "さまたげ",
+  "g": "obstruction; hindrance"
+ },
+ {
+  "w": "望み",
+  "r": "のぞみ",
+  "g": "wish; desire"
+ },
+ {
+  "w": "棒立ち",
+  "r": "ぼうだち",
+  "g": "standing upright; standing bolt upright"
+ },
+ {
+  "w": "盆踊り",
+  "r": "ぼんおどり",
+  "g": "Bon Festival dance; Lantern Festival dance"
+ },
+ {
+  "w": "幕開け",
+  "r": "まくあけ",
+  "g": "rise of the curtain; opening of a play"
+ },
+ {
+  "w": "万引き",
+  "r": "まんびき",
+  "g": "shoplifting; shoplifter"
+ },
+ {
+  "w": "味付け",
+  "r": "あじつけ",
+  "g": "seasoning; flavour"
+ },
+ {
+  "w": "眠り",
+  "r": "ねむり",
+  "g": "sleep; sleeping"
+ },
+ {
+  "w": "無し",
+  "r": "なし",
+  "g": "without"
+ },
+ {
+  "w": "無届け",
+  "r": "むとどけ",
+  "g": "without notice; without leave (e.g. absence)"
+ },
+ {
+  "w": "名乗り",
+  "r": "なのり",
+  "g": "giving one's name; self-introduction"
+ },
+ {
+  "w": "木彫り",
+  "r": "きぼり",
+  "g": "wood carving; woodcraft"
+ },
+ {
+  "w": "目覚まし",
+  "r": "めざまし",
+  "g": "alarm clock"
+ },
+ {
+  "w": "目当て",
+  "r": "めあて",
+  "g": "mark; guide"
+ },
+ {
+  "w": "目つき",
+  "r": "めつき",
+  "g": "look (in someone's eyes); expression (of the eyes)"
+ },
+ {
+  "w": "戻り",
+  "r": "もどり",
+  "g": "return; reaction"
+ },
+ {
+  "w": "夜明け",
+  "r": "よあけ",
+  "g": "dawn; daybreak"
+ },
+ {
+  "w": "野放し",
+  "r": "のばなし",
+  "g": "pasturing (e.g. cattle); letting (an animal) run loose"
+ },
+ {
+  "w": "遊び",
+  "r": "あそび",
+  "g": "play; playing"
+ },
+ {
+  "w": "夕焼け",
+  "r": "ゆうやけ",
+  "g": "evening glow; red sunset"
+ },
+ {
+  "w": "預かり",
+  "r": "あずかり",
+  "g": "safekeeping; temporary custody"
+ },
+ {
+  "w": "幼なじみ",
+  "r": "おさななじみ",
+  "g": "childhood friend; friend from infancy"
+ },
+ {
+  "w": "揚げ",
+  "r": "あげ",
+  "g": "deep-frying; deep-fried food"
+ },
+ {
+  "w": "踊り",
+  "r": "おどり",
+  "g": "dancing; dance"
+ },
+ {
+  "w": "欲張り",
+  "r": "よくばり",
+  "g": "greed; avarice"
+ },
+ {
+  "w": "頼り",
+  "r": "たより",
+  "g": "reliance; dependence"
+ },
+ {
+  "w": "落ち",
+  "r": "おち",
+  "g": "slip; omission"
+ },
+ {
+  "w": "落ち着き",
+  "r": "おちつき",
+  "g": "calmness; composure"
+ },
+ {
+  "w": "落書き",
+  "r": "らくがき",
+  "g": "scrawl; scribble"
+ },
+ {
+  "w": "利回り",
+  "r": "りまわり",
+  "g": "interest; (investment) yield"
+ },
+ {
+  "w": "履き古し",
+  "r": "はきふるし",
+  "g": "worn-out shoes; worn-out socks"
+ },
+ {
+  "w": "裏切り",
+  "r": "うらぎり",
+  "g": "treachery; betrayal"
+ },
+ {
+  "w": "裏通り",
+  "r": "うらどおり",
+  "g": "side street (often parallel to a main street); back street"
+ },
+ {
+  "w": "裏返し",
+  "r": "うらがえし",
+  "g": "inside out; upside down"
+ },
+ {
+  "w": "里帰り",
+  "r": "さとがえり",
+  "g": "returning home to one's parents (orig. of a married person); visiting one's parents (for a prolonged period of stay)"
+ },
+ {
+  "w": "立ち",
+  "r": "たち",
+  "g": "departure; setting off"
+ },
+ {
+  "w": "立ち直り",
+  "r": "たちなおり",
+  "g": "recovery; restoration"
+ },
+ {
+  "w": "立ち読み",
+  "r": "たちよみ",
+  "g": "reading while standing (in a bookstore, etc.); browsing (i.e. reading an item but not buying it)"
+ },
+ {
+  "w": "流し",
+  "r": "ながし",
+  "g": "sink (e.g. in a kitchen)"
+ },
+ {
+  "w": "力試し",
+  "r": "ちからだめし",
+  "g": "test of one's strength; test of one's ability"
+ },
+ {
+  "w": "力持ち",
+  "r": "ちからもち",
+  "g": "muscleman; strong man"
+ },
+ {
+  "w": "力添え",
+  "r": "ちからぞえ",
+  "g": "help; assistance"
+ },
+ {
+  "w": "輪切り",
+  "r": "わぎり",
+  "g": "cutting in round slices; round slice"
+ },
+ {
+  "w": "冷え",
+  "r": "ひえ",
+  "g": "chilliness; coldness"
+ },
+ {
+  "w": "励み",
+  "r": "はげみ",
+  "g": "encouragement; incentive"
+ },
+ {
+  "w": "詫び",
+  "r": "わび",
+  "g": "apology"
+ },
+ {
+  "w": "くじ引き",
+  "r": "くじびき",
+  "g": "lottery; drawn lot"
+ },
+ {
+  "w": "訛り",
+  "r": "なまり",
+  "g": "accent (of one's speech)"
+ },
+ {
+  "w": "行き",
+  "r": "いき",
+  "g": "the way there; outbound leg"
+ },
+ {
+  "w": "行き詰まり",
+  "r": "いきづまり",
+  "g": "deadlock; stalemate"
+ },
+ {
+  "w": "行き止まり",
+  "r": "いきどまり",
+  "g": "dead end; blind alley"
+ },
+ {
+  "w": "上向き",
+  "r": "うわむき",
+  "g": "pointing up; pointing upward"
+ },
+ {
+  "w": "先行き",
+  "r": "さきゆき",
+  "g": "the future; future prospects"
+ }
+]
