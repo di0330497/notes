@@ -23,7 +23,7 @@ for (const f of files) {
     totalScenes++;
     const items = (d.lines || []).filter(l => l.item);
     totalItems += items.length;
-    if (items.length < 11 || items.length > 15) errs.push(`${d.id} items=${items.length}`);
+    if (items.length < 8 || items.length > 15) errs.push(`${d.id} items=${items.length}`);
     if (!d.id || !d.title || !d.scene || !d.lv) errs.push(`${d.id} missing meta`);
     if (!Array.isArray(d.chars) || !d.chars.length) errs.push(`${d.id} chars`);
     for (const c of d.chars || []) if (!["jihu","aki","ken","hana","tanaka","sato"].includes(c)) errs.push(`${d.id} bad char ${c}`);

@@ -132,7 +132,7 @@ const DLG_INDEX=(function(){
         if(l.item){
           const mm=String(l.item).match(/^([^ ·]+)\s*·\s*(.+)$/);
           if(mm){
-            const ik=mm[1]+"\u0000"+normKey(mm[2]);
+            const ik=mm[1]+"\u0000"+normKey(stripM(mm[2]));
             if(!byItem.has(ik))byItem.set(ik,rec);
           }
         }
