@@ -828,7 +828,7 @@ if($("#qConj"))$("#qConj").addEventListener("input",()=>renderConj());
 /* 이름 → 첫 글자(두 글자까지). 아바타용 */
 function initial(n){return n?String(n).slice(0,1):"?";}
 
-let tkScene="all", tkWho="all", tkLv="all", tkSrc="all", tkKo=true, tkKind="all", tkCloze=false, tkView="list", tkCourse=true, tkTrack="scene";
+let tkScene="all", tkWho="all", tkLv="all", tkSrc="all", tkKo=true, tkKind="all", tkCloze=false, tkView="list", tkCourse=false, tkTrack="scene";
 /* 각 대화에 요일 루틴(Day 1~7) 배정 — 서사 대화(d01~d80)와 예문 뱅크(p001~) 각각 7일 균등 분배 */
 const DLG_DAY={};
 if(hasTALK){
@@ -1003,8 +1003,8 @@ function setTalkModeUI(course){
   const tr=$("#talkTrack");if(tr)tr.style.display=course?"":"none";
 }
 function setTalkCount(){
-  /* 사이드바 「코스·대화」는 두 목록을 합쳐 센다. 상단 「쇼츠」 탭은 쇼츠만 센다. */
-  const n=((typeof LESSONS!=="undefined")?LESSONS.length:0)+((typeof DIALOGS!=="undefined")?DIALOGS.length:0);
+  /* 쇼츠는 대화 목록으로 합쳤다 — 세는 것도 대화 하나만 */
+  const n=((typeof DIALOGS!=="undefined")?DIALOGS.length:0);
   const a=$("#cntTalk");if(a)a.textContent=num(n);
 }
 function renderCourse(){
@@ -1713,7 +1713,7 @@ function gsRender(){
   panel.innerHTML=h;panel.hidden=false;
 }
 /* 탭별 검색창·렌더러 대응. "외 N개" 와 검색어 넘기기에 쓴다 */
-const GS_TAB={talk:["#qTalk",()=>{tkCourse=true;tkScene="all";tkWho="all";tkLv="all";tkKind="daily";tkSrc="all";
+const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv="all";tkKind="all";tkSrc="all";
     if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";else chipAll("#talkScene","sc");
     chipAll("#talkLv","l");renderTalk();}],
   study:["#qStudy",()=>{fLv="all";chipAll("#lvChips","l");fJoyo="all";chipAll("#joyoChips","j");renderStudy();}],
@@ -1837,7 +1837,7 @@ function showCover(){
     spoken:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z\"/><path d=\"M19 10v1a7 7 0 0 1-14 0v-1\"/><path d=\"M12 18v4\"/></svg>",
     expr:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/><path d=\"M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/></svg>"
   };
-  var LABEL={talk:"쇼츠",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
+  var LABEL={talk:"대화",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구"};
   var items=[{v:"cover",t:"표지",ic:ICON.cover}].concat(
     (typeof VIEWS!=="undefined"?VIEWS:[]).map(function(v){
@@ -1883,7 +1883,7 @@ function switchView(v){
 function setCrumb(v){
   const el=$("#crumb");if(!el)return;
   const FULL={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠",cover:""};
+              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"대화",cover:""};
   const label=FULL[v]||"";
   el.innerHTML="<b>빈도순 일본어</b>"+(label?" · "+label:"");
   document.title=(label?label+" · ":"")+"빈도순 일본어";
