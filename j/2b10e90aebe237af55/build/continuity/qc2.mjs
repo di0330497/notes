@@ -18,7 +18,7 @@ for (const nn of nns) {
   try { vm.runInNewContext(fs.readFileSync(p, "utf8"), sb); }
   catch (e) { console.log(`SYNTAX ${f}: ${e.message}`); problems++; continue; }
   const errs = [];
-  if (sb.DIALOGS.length !== 12) errs.push(`scenes=${sb.DIALOGS.length}`);
+  if (sb.DIALOGS.length !== brief.episodes.length) errs.push(`scenes=${sb.DIALOGS.length}/${brief.episodes.length}`);
   for (const d of sb.DIALOGS) {
     total++;
     const items = d.lines.filter(l => l.item);
@@ -38,6 +38,10 @@ for (const nn of nns) {
     }
   }
   if (!fs.existsSync(base + `build/continuity/delta2-${nn}.json`)) errs.push("no delta2");
+  else {
+    const dl = JSON.parse(fs.readFileSync(base + `build/continuity/delta2-${nn}.json`, "utf8"));
+    if (!Array.isArray(dl.events) || dl.events.length === 0) errs.push("delta2 events empty");
+  }
   if (errs.length) { problems += errs.length; console.log(`FAIL ${f}`, errs.slice(0, 8)); }
   else console.log(`OK   ${f}`);
 }
