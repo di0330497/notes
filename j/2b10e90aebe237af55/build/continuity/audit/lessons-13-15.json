@@ -1,0 +1,326 @@
+[
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e145",
+    "title": "채소가게 — 종류",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "하나=사진가, 유우키=아키를 돕는 사람으로 장면 내내 고정(role). 마지막 큰 호박을 하나가 아침에 사 둔 것을 유우키가 모르는 정보 비대칭(info gap)이 있고, 손만 찍히겠다는 결정(outcome)이 남는다. 둘 다 반말(register), 아이템 3(item count). 6개 통과.",
+    "evidence": "手だけなら、写ってもいい。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e146",
+    "title": "채소가게 — 제철",
+    "lv": "2",
+    "verdict": "KEEP",
+    "reason": "하나=가게 사람(주인 부인), 유우키=손님으로 고정(role). 마지막 토마토 상자를 사려는 목표에 예약이라는 방해가 있고(goal/obstacle), 예약자가 취소했다는 것을 하나만 안다(info gap). 상자를 자기 몫으로 사는 결정(outcome). 둘 다 경어(register), 아이템 3.",
+    "evidence": "箱を、僕の分として買います。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e147",
+    "title": "채소가게 — 조리",
+    "lv": "1",
+    "verdict": "KEEP",
+    "reason": "하나=가게 주인, 유우키=조리 도우미로 고정(role). 주사 날에 맞춰 밥을 지어 배달하려는 목표에 냄비 하나·달걀 없음·예산이 방해이고(goal/obstacle), 그릇 가격과 가게의 말을 서로 다르게 안다(info gap). 하나가 지금 짓기로 결정(outcome). 하나 반말/유우키 경어(register), 아이템 3.",
+    "evidence": "今から炊こう。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e148",
+    "title": "N1 읽기 — 사회",
+    "lv": "2",
+    "verdict": "KEEP",
+    "reason": "둘 다 읽기 수업 학생으로 고정(role). 독해 답을 정하려는 목표에 유우키의 성급한 단정이 방해이고(goal/obstacle), '의욕' 이야기가 하나의 함정 질문으로 이어진다(info gap). 유우키가 다음 주 6시 도움을 수락(outcome). 둘 다 경어(register), 아이템 3.",
+    "evidence": "……分かりました。朝の六時からですね。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e149",
+    "title": "N1 읽기 — 언어",
+    "lv": "1",
+    "verdict": "KEEP",
+    "reason": "둘 다 학생으로 고정(role). 내일까지 원고를 끝내려는 목표에 시간 부족이 방해이고(goal/obstacle), '유키'로 잘못 불린 일을 하나가 모른다(info gap). 이름을 발표 처음에 쓰기로 결정(outcome). 하나 반말/유우키 경어(register), 아이템 3.",
+    "evidence": "では、発表の一番最初に、自分の名前を書きます。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e150",
+    "title": "N1 읽기 — 문화",
+    "lv": "1",
+    "verdict": "KEEP",
+    "reason": "하나=가게 가족, 유우키=발표 준비 학생으로 고정(role). 결론을 쓰려는 목표에 기사의 빈약한 논리가 방해이고(goal/obstacle), 간판 가격과 할머니 이야기를 하나만 안다(info gap). 내일 아침 간판을 찍기로 결정(outcome). 하나 반말/유우키 경어(register), 아이템 3.",
+    "evidence": "明日の朝、店が開く前に撮ろう。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e151",
+    "title": "카페 — 첫 주문 문법",
+    "lv": "5",
+    "verdict": "REPAIR",
+    "reason": "아이템이 4개(～ね／～よ·수동형·～は～です·～じゃありません／ではありません)로 2~3개를 넘는다(item count). '常連ではありません。客です'의 경어 전환은 아키가 '今の言い方、嫌'이라고 받아 장면 장치로 정당화되므로 register는 통과. 나머지 5개 통과.",
+    "evidence": "僕は、常連ではありません。客です。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e152",
+    "title": "카페 — 친구와 수다 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "아키=가게 주인, 유우키=손님/친구로 고정(role). 3월 방 보증인을 부탁하는 목표에 가게가 닫는 것이 방해이고(goal/obstacle), 4월 서류를 아키가 모른다(info gap). 아키가 서명을 수락(outcome). 둘 다 반말(register), 아이템 3.",
+    "evidence": "……書く。三月まで待って。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e153",
+    "title": "카페 — 주문 실수 문법",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "반말 장면인데 유우키가 아키에게 '何を頼むんですか'라고 경어 완문을 한 줄 쓴다(register). 아키가 그 말투를 받아 주지 않아 이유가 장면에 없다. 나머지 5개 통과, 아이템 3.",
+    "evidence": "何を頼むんですか。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e154",
+    "title": "편의점 — 계산 문법",
+    "lv": "5",
+    "verdict": "KEEP",
+    "reason": "사토=전 상사/새 가게 사장, 유우키=알바로 고정(role). 새 가게로 권하는 목표에 유우키의 거절이 방해이고(goal/obstacle), 4월 지시를 사토만 기억한다(info gap). 유우키가 거절(outcome). 사토 반말/유우키 경어(register), 아이템 3.",
+    "evidence": "気は向きません。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e155",
+    "title": "편의점 — 알바 인수인계 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "사토=선배, 유우키=후배로 고정(role). 근무 교대를 부탁하는 목표에 사토의 조건이 방해이고(goal/obstacle), 거짓말 두 개를 사토가 간파한다(info gap). 오늘 서류를 내기로 결정(outcome). 유우키 경어/사토 반말(register), 아이템 3.",
+    "evidence": "今、書いて。僕が持ってく。"
+  },
+  {
+    "file": "dialogue-lessons-13.js",
+    "id": "e156",
+    "title": "편의점 — 상품 문의 문법",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "사토=새 가게 사장, 유우키=알바로 고정(role). 하루 설명을 부탁하는 목표에 유우키의 12월 약속이 방해이고(goal/obstacle), 간판/등기 이름을 사토만 안다(info gap). 유우키가 거절하고 사토가 이름을 하나로 정한다(outcome). 아이템 3.",
+    "evidence": "無理です。十二月まで、アキさんの店。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e157",
+    "title": "레스토랑 — 주문 문법",
+    "lv": "5",
+    "verdict": "REPAIR",
+    "reason": "유우키가 하나에게 'あったっけ·関係ある？'처럼 반말로 묻다가 '見えないです·いくらですか'로 경어 완문을 섞는다(register). 목표(주문)·정보(코스 값)·결과(물만)는 통과, 아이템 3.",
+    "evidence": "僕、何も頼んでないです。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e158",
+    "title": "레스토랑 — 맛 평가 문법",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "경어 장면에서 유우키가 '三つ食べたから'·'舌、火傷した'처럼 반말 완문을 섞고, 한 턴 안에서 '火傷した'와 'わからないです'를 붙인다(register). 나머지 5개 통과, 아이템 3.",
+    "evidence": "スープ。舌、火傷した。味、わからないです。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e159",
+    "title": "레스토랑 — 계산 문법",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "둘 다 손님으로 고정(role). 자기 몫을 내려는 목표에 이미 카드로 계산된 것이 방해이고(goal/obstacle), 하나가 유우키 지갑 사정을 안다(info gap). 2,400엔을 받기로 결정(outcome). 아이템 2, 나머지 통과.",
+    "evidence": "……貰います。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e160",
+    "title": "이자카야 — 권유 문법",
+    "lv": "5",
+    "verdict": "KEEP",
+    "reason": "사토=새 가게 사장, 아키=가게 주인, 유우키=알바로 고정(role). 켄 자리를 권하는 목표에 유우키의 미동의가 방해이고(goal/obstacle), 켄에게 이미 말해 둔 것을 유우키가 모른다(info gap). 손님으로 가기로 결정(outcome). 아이템 2.",
+    "evidence": "客で行きます。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e161",
+    "title": "이자카야 — 고민 상담 문법",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "우산을 돌려주고 싶으면서 못 돌려주는 이유를 털어놓지만, 마지막이 '今の、嘘です'라는 지적뿐이라 결정·거절·수락·책임 중 남는 것이 없다(outcome). 나머지 5개 통과, 아이템 3.",
+    "evidence": "今の、嘘です。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e162",
+    "title": "이자카야 — 완곡한 거절 문법",
+    "lv": "2",
+    "verdict": "KEEP",
+    "reason": "사토=새 가게 사장, 아키=가게 주인, 유우키=알바로 고정(role). 5일까지 답을 요구하는 목표에 유우키의 '검토' 회피가 방해이고(goal/obstacle), 그 말이 다나카 말투라는 걸 사토/아키만 안다(info gap). 5일까지 이름을 쓰기로 결정(outcome). 아이템 3.",
+    "evidence": "……五日までに、名前を書いて来ます。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e163",
+    "title": "패스트푸드 — 세트 주문 문법",
+    "lv": "5",
+    "verdict": "KEEP",
+    "reason": "아키=가게 주인, 유우키=동행으로 고정(role). 장난감을 얻으려는 목표에 어제 품절이 방해이고(goal/obstacle), 아키가 여름부터 모은 것을 유우키가 모른다(info gap). 두 개를 사서 하나씩 갖기로 결정(outcome). 아키 반말/유우키 경어(register), 아이템 3.",
+    "evidence": "一つは、僕の分です。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e164",
+    "title": "패스트푸드 — 사이즈 변경 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "둘 다 손님으로 고정(role). M 사이즈를 먹으려는 목표에 아키가 L로 바꾼 것이 방해이고(goal/obstacle), 처음부터 반씩 먹을 계획을 유우키가 모른다(info gap). 반을 먹기로 결정(outcome). 아키 반말/유우키 경어(register), 아이템 3.",
+    "evidence": "知ってる。半分、私が食べる。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e165",
+    "title": "패스트푸드 — 포장 문법",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "둘 다 손님으로 고정(role). 하나 몫을 포장하려는 목표에 아키가 이미 사 둔 것이 방해이고(goal/obstacle), 그 사실을 유우키가 모른다(info gap). 봉투 두 개를 받고 장난감은 안 돌려주는 결과(outcome). 아이템 3.",
+    "evidence": "返しません。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e166",
+    "title": "베이커리 — 빵 고르기 문법",
+    "lv": "5",
+    "verdict": "KEEP",
+    "reason": "하나=사진가, 유우키=도우미로 고정(role). 전시 탁자에 놓을 빵을 구하려는 목표에 어제 품절·한 입 먹은 것이 방해이고(goal/obstacle), 유우키가 하나 먹은 것을 하나가 모른다(info gap). 한 번 더 왕복하기로 결정(outcome). 아이템 3.",
+    "evidence": "……走りましょう。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e167",
+    "title": "베이커리 — 추천 문법",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "아이템이 4개(何·～たほうがいい·～なくてもいい·～について／～に関して)로 2~3개를 넘는다(item count). 하나=사진가, 유우키=도우미로 고정(role)이고, 좁은 탁자에 놓을 것을 정하는 목표·정보(보는 사람의 시선)·결과(빵 하나를 사진 앞에 둠)는 통과. 하나 반말/유우키 경어(register).",
+    "evidence": "薄く切ったほうがいいです。"
+  },
+  {
+    "file": "dialogue-lessons-14.js",
+    "id": "e168",
+    "title": "베이커리 — 계산 문법",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "하나=사진가, 유우키=도우미로 고정(role). 계산을 하려는 목표에 이미 아침에 계산한 것이 방해이고(goal/obstacle), 유우키가 6시부터 줄 섰다는 것을 하나가 전해 듣는다(info gap). 11시에 함께 서기로 결정(outcome). 아이템 3.",
+    "evidence": "引き算。十一時に並べましょう。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e169",
+    "title": "슈퍼마켓 — 장보기 문법",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "둘 다 아키 가게 장보기 담당으로 고정(role). 3,000엔으로 장을 보려는 목표에 반값 시간·무거운 쌀이 방해이고(goal/obstacle), 종이 뒷면 글씨를 둘 다 못 읽는다(info gap). 내일 아키에게 묻기로 결정(outcome). 둘 다 반말, 아이템 3.",
+    "evidence": "……読めない。明日、アキさんに聞こう。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e170",
+    "title": "슈퍼마켓 — 계산 문법",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "둘 다 장보기 중으로 고정(role). 3,200엔을 내려는 목표에 200엔 부족이 방해이고(goal/obstacle), 인화 가격을 하나가 모른다(info gap). 두부 이중 할인으로 200엔이 남아 사진 두 장을 고르는 결과(outcome). 둘 다 반말, 아이템 3.",
+    "evidence": "出さない。写真、二つ選ぶ。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e171",
+    "title": "슈퍼마켓 — 할인 문법",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "둘 다 손님으로 고정(role). 반값 반찬을 기다리는 목표에 표가 안 붙은 것이 방해이고(goal/obstacle), 유우키가 직원에게 물어 8시 시작을 알아낸다(info gap). 하나 몫을 남겨 두기로 결정(outcome). 아이템 2.",
+    "evidence": "食べる。残しておく。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e172",
+    "title": "쇼핑몰 — 길 찾기 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "아키=가게 주인, 유우키=도우미로 고정(role). 4층에서 잔을 찾으려는 목표에 가게가 3층으로 옮긴 것이 방해이고(goal/obstacle), 아키가 그 사실을 모른다(info gap). 아키가 유우키에게 묻게 하는 결정과 3층 확인으로 목표가 풀린다(outcome). 아키 반말/유우키 경어(register), 아이템 3.",
+    "evidence": "三階へ移ったって。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e173",
+    "title": "쇼핑몰 — 교환 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "아키=가게 주인, 유우키=도우미로 고정(role). 잔을 교환하려는 목표에 이미 이름이 새겨진 것이 방해이고(goal/obstacle), 주문서에 유우키 이름을 쓴 것을 유우키가 모른다(info gap). 그 잔을 두고 쓰기로 결정(outcome). 아이템 3.",
+    "evidence": "使ってください。……返さないで、置いときます。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e174",
+    "title": "쇼핑몰 — 선물 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "아키=가게 주인, 유우키=도우미로 고정(role). 어머니 병원 선물을 고르는 목표에 3,000엔 예산이 방해이고(goal/obstacle), 아키가 유우키 지갑을 본 것을 유우키가 모른다(info gap). 아키가 내고 유우키가 전달하기로 결정(outcome). 아이템 2.",
+    "evidence": "持って、渡して。『選んだのは君』って言うから。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e175",
+    "title": "옷가게 — 사이즈 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "하나=사진가, 유우키=전시 도우미로 고정(role). 흰 셔츠를 사려는 목표에 첫날 가격 인상이 방해이고(goal/obstacle), 하나가 얼굴을 가리려는 속내를 유우키가 모른다(info gap). 비싼 셔츠를 사기로 결정(outcome). 아이템 3.",
+    "evidence": "買って。明日、九時。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e176",
+    "title": "옷가게 — 시착 문법",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "경어 장면에서 유우키가 '出てない'·'古い方が柔らかい'처럼 반말 완문을 섞고, '襟も違います'와 한 턴에 붙인다(register). 하나가 사진 옆에 세우려는 목표와 유우키의 거절(goal/obstacle), 깃 비교(info gap), 깃만 찍기로 한 결과(outcome)는 통과. 아이템 3.",
+    "evidence": "襟も違います。古い方が柔らかい。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e177",
+    "title": "옷가게 — 환불 문법",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "아이템이 4개(～ようとしている·～と言う·～によって·～すぎる)로 넘고(item count), 경어 장면에서 유우키가 '朝、首が入らなかった'·'切ってない。着て洗ったけど'·'首が通らなかったから、切る前に脱いだ'로 반말 완문을 세 번 쓴다(register). 두 기준 위반.",
+    "evidence": "切ってない。着て洗ったけど。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e178",
+    "title": "신발가게 — 발 사이즈 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "사토=사장/멘토, 유우키=알바로 고정(role). 400엔으로 신발을 사려는 목표에 예산이 방해이고(goal/obstacle), 사토가 이미 주문한 것을 유우키가 모른다(info gap). 발주서 이름이 유우키로 남는 결과(outcome). 사토 반말/유우키 경어(register), 아이템 3.",
+    "evidence": "君の。発注書の名前は君。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e179",
+    "title": "신발가게 — 교환 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "사토=사장, 유우키=알바로 고정(role). 신발을 교환하려는 목표에 한 번 신은 것·이름이 방해이고(goal/obstacle), 사토가 가게 돈으로 산 것을 유우키가 모른다(info gap). 3월까지 토요일 근무로 갚기로 결정(outcome). 아이템 3.",
+    "evidence": "金で返すな。三月まで、土曜に手伝って返せ。"
+  },
+  {
+    "file": "dialogue-lessons-15.js",
+    "id": "e180",
+    "title": "신발가게 — 소재 문법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "사토=사장, 유우키=알바로 고정(role). 3월까지 버티는 신발을 확인하는 목표에 합성피혁·미끄러운 바닥이 방해이고(goal/obstacle), 종이 뒷면의 '유우키 몫'을 사토가 발견한다(info gap). 3월까지 얻어먹기로 결정(outcome). 아이템 3.",
+    "evidence": "消すな。三月まで、食べさせてもらえ。"
+  }
+]

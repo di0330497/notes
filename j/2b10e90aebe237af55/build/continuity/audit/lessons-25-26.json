@@ -1,0 +1,155 @@
+[
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e289",
+    "title": "시장 — 생선 문법",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Yuuki is polite to Aki in every other line but line 7 switches to casual \"...さしつかえない？\" with no change in relationship. Role (Aki=shop owner, Yuuki=worker), goal/obstacle (sea bream errand vs. the 8 o'clock opening), info gap (the Yokohama address), outcome (Yuuki takes the box and will decide his name), and item count 3 pass.",
+    "evidence": "氷ごと持っててもさしつかえない？"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e290",
+    "title": "시장 — 채소 문법",
+    "lv": "2",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Yuuki is polite throughout but line 19 ends in plain form \"...限らない。\" Role (Aki=vendor, Yuuki=worker), goal/obstacle (the shop's opinion vs. erasure and closure excuses), info gap (why the shop name bears responsibility), outcome (next year's entry under the shop name), and item count 2 pass.",
+    "evidence": "下でも、消されないとも限らない。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e291",
+    "title": "시장 — 값 문법",
+    "lv": "1",
+    "verdict": "KEEP",
+    "reason": "All six pass: Aki=seller and Yuuki=buyer/helper stay fixed; Yuuki wants to pay but only has two 1,000-yen bills and Aki's envelope rule blocks him; Yuuki does not know the rule; Yuuki covers 3,000 yen, Aki will repay on the 3rd, and Yuuki asks for a written record; registers are consistent (Aki casual Kansai, Yuuki polite); item count 2.",
+    "evidence": "封筒は触りません。三千円は僕が立てます。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e292",
+    "title": "생선가게 — 종류 문법",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Info gap fails: Sato says the order slip's addressee is his own name, then Yuuki says \"you need someone to receive it\" and volunteers, so the receiver/addressee logic is inverted (the scene card has Yuuki as the addressee). Goal/obstacle also fails: the return is finished in the first two lines and the rest is sign exposition with no resistance. Register fails when Sato drops to plain \"...借りてない。\" in an otherwise polite scene. Role, outcome (acceptance), and item count 3 pass.",
+    "evidence": "言ったのに、まだ借りてない。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e293",
+    "title": "생선가게 — 손질 문법",
+    "lv": "2",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Yuuki suddenly asks \"...さしつかえない？\" in casual form, Sato answers \"来なよ...だからな\" in casual form, then both return to polite. Role (Sato=senior fishmonger, Yuuki=helper), goal/obstacle (short-handed tasting vs. no filleting experience and a dull knife), info gap (why the knife is dull), outcome (Yuuki commits to 7 a.m. tomorrow), and item count 3 pass.",
+    "evidence": "七時から来てもさしつかえない？"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e294",
+    "title": "생선가게 — 조리 문법",
+    "lv": "1",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Sato's conversational lines are polite except the final \"そうだ。誤魔化す方が悪い。\" Role (Sato=senior cook, Yuuki=helper), goal/obstacle (miso amount vs. thin/thick taste and no dashi), info gap (Sato knows the kitchen rules), outcome (Yuuki will measure miso before serving), and item count 3 pass.",
+    "evidence": "そうだ。誤魔化す方が悪い。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e295",
+    "title": "채소가게 — 종류 문법",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Hana mixes polite and plain in one turn—\"入ってます。顔はろくに見てない。\"—and again at \"顔の日じゃない。\" Role (Hana=photographer, Yuuki=market worker), goal/obstacle (hands-only photo assignment vs. Yuuki's self-consciousness), info gap (whether his hand is in the frame), outcome (tomorrow is face day), and item count 2 pass.",
+    "evidence": "入ってます。顔はろくに見てない。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e296",
+    "title": "채소가게 — 제철 문법",
+    "lv": "2",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Hana uses the casual imperative \"だから、選んで。\" and plain \"冬だけ残った。\" while otherwise speaking polite. Role (Hana=photographer, Yuuki=subject), goal/obstacle (choose one of two photos vs. Yuuki's indecision), info gap (the unreturned umbrella and December promise), outcome (Yuuki chooses the umbrella photo), and item count 3 pass.",
+    "evidence": "言いましたよね。だから、選んで。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e297",
+    "title": "채소가게 — 조리 문법",
+    "lv": "1",
+    "verdict": "KEEP",
+    "reason": "All six pass: Hana=runs the stall and Yuuki=helper stay fixed; Yuuki wants to feed the 23 workers but served only two bowls yesterday because people hesitate; Hana knows that voice alone no longer stops people and prescribes tables, cabbage, and aroma; Yuuki decides to serve pots again next year; both speak polite; item count 2.",
+    "evidence": "じゃあ、来年も鍋を出します。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e298",
+    "title": "N1 읽기 — 사회 문법",
+    "lv": "2",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Yuuki drops to plain \"...らしい。\" and Hana to plain \"...客は来ない。\" in an otherwise polite discussion. Role (both residents/readers), goal/obstacle (Hana wants Yuuki to engage with the redevelopment against his article-detached view), info gap (Hana's local knowledge vs. his clippings), outcome (they agree to go to the market together), and item count 2 pass.",
+    "evidence": "意見はろくに聞かれていないらしい。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e299",
+    "title": "N1 읽기 — 언어 문법",
+    "lv": "1",
+    "verdict": "KEEP",
+    "reason": "All six pass: Hana=editor and Yuuki=writer stay fixed; Yuuki wants to submit a column but Hana blocks his \"facts alone\" draft and his urge to add \"still\"; Hana knows the editorial standard; Yuuki finally cuts \"still\" and submits three words; both speak polite; item count 3.",
+    "evidence": "では、stillは入れません。"
+  },
+  {
+    "file": "dialogue-lessons-25.js",
+    "id": "e300",
+    "title": "N1 읽기 — 문화 문법",
+    "lv": "1",
+    "verdict": "REPAIR",
+    "reason": "Outcome fails: the scene ends on Hana's consolation \"大きい字は来年も残りますよ。\" and Yuuki never decides to write bigger or take any action; no decision, refusal, acceptance, or responsibility remains. Role, goal/obstacle (recording the helpers against the decline), info gap (the town record and article), register (both polite), and item count 3 pass.",
+    "evidence": "大きい字は来年も残りますよ。"
+  },
+  {
+    "file": "dialogue-lessons-26.js",
+    "id": "e301",
+    "title": "간판 색 — 조건 문법",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: Aki=cafe owner and Yuuki=former helper stay fixed; Aki must choose the sign color before the December opening but the contract went blank and her hand remembers the old shop's navy; Yuuki does not know that history; Aki decides to start painting from summer tomorrow; Aki casual Kansai / Yuuki polite; item count 2.",
+    "evidence": "明日、夏から塗るわ。"
+  },
+  {
+    "file": "dialogue-lessons-26.js",
+    "id": "e302",
+    "title": "전단 백 장 — 한계 문법",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Yuuki is polite throughout but line 18 ends \"...聞けばきりがない。\" in plain form. Role (Sato=owner, Yuuki=former employee now customer), goal/obstacle (100 flyers vs. Yuuki's refusal as a customer), info gap (Yuuki counted four times; the 20-year claim comes from the old sign), outcome (Yuuki distributes in exchange for dropping the claim; Sato asks for a contract date), and item count 3 pass.",
+    "evidence": "明日から言い続けると、嘘が増えるだけです。嘘の説明は聞けばきりがない。"
+  },
+  {
+    "file": "dialogue-lessons-26.js",
+    "id": "e303",
+    "title": "인용 — 예외·시간 문법",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Yuuki speaks polite to Ken throughout except \"落ちたら落ちたで。\" Role (Ken=senior, Yuuki=junior), goal/obstacle (Yuuki wants to submit without reading; Ken refuses to accept it), info gap (Ken knows the book is nonexistent and why he stopped summarizing), outcome (Ken orders Yuuki to read the text, leaving him responsible), and item count 3 pass.",
+    "evidence": "落ちたら落ちたで。"
+  },
+  {
+    "file": "dialogue-lessons-26.js",
+    "id": "e304",
+    "title": "우산 — 정도 문법",
+    "lv": "2",
+    "verdict": "KEEP",
+    "reason": "All six pass: Hana=photographer and Yuuki=friend returning the umbrella stay fixed; Yuuki wants to return it but Hana refuses because it is the title/subject of her photo series; Yuuki does not know that; Hana leaves the next title to him; Hana casual / Yuuki polite; item count 3.",
+    "evidence": "返した後の題名は、何ですか。"
+  },
+  {
+    "file": "dialogue-lessons-26.js",
+    "id": "e305",
+    "title": "폐점 인사 — 격식 문법",
+    "lv": "2",
+    "verdict": "REPAIR",
+    "reason": "Register fails: Sato's conversational lines are plain, but line 5 switches to polite \"客として長く通いましたから。\" Role (both longtime customers; Sato self-appoints himself speaker), goal/obstacle (Sato wants to give the closing speech; Yuuki challenges his standing and length), info gap (Sato's history and Yuuki's customer view), outcome (Yuuki agrees to deliver the last word), and item count 3 pass.",
+    "evidence": "客として長く通いましたから。"
+  }
+]

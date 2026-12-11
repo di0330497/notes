@@ -1,0 +1,650 @@
+[
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t145",
+    "title": "결과 발표 — 게시판 앞",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Ken and Yuuki are classmates (roles fixed); Yuuki wants to avoid the exam board and keep a reason to stay, blocked by Ken pushing him; Ken knows the result and tests him with a lie; the outcome is the reveal that he passed and his admission of relief; both speak plain; 3 items.",
+    "evidence": "嘘。七番、あった。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t146",
+    "title": "발표 준비 — 세미나실",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are seminar partners; Hana wants a rehearsal, blocked by Yuuki refusing to be recorded; Hana knows the Sapporo slide was cut and that her battery died, while Yuuki fears the recording; he reveals he may return to Sapporo and she refuses to forget it; register consistent; 3 items.",
+    "evidence": "撮れてないよ。電池、切れてた。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t147",
+    "title": "새 원두 — 카페 창고",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the owner, Yuuki the part-timer; Aki wants a decision on the new shop shift, blocked by Yuuki evading the summer question; the gap is that the new shop is Aki's own, not a chain; the outcome is the reply-by-this-month deadline; register consistent; 3 items.",
+    "evidence": "ちゃう。私の店や。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t148",
+    "title": "발주 마감 — 가게 사무실",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Sato is the manager, Yuuki the part-timer; Sato wants the order out by six and his cigarettes back, blocked by Yuuki asking about Tanaka; Yuuki knows the address and name are wrong, Sato knows about the July move; Yuuki takes responsibility by submitting under his own name; register consistent; 3 items.",
+    "evidence": "僕の名前で出します。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t149",
+    "title": "모형 수업 — 강의실",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Yuuki plays teacher, Ken the student/friend; Yuuki wants a mock lesson, blocked by Ken's personal questions; Ken knows the interview question, while Yuuki's real reason stays hidden; Ken tells him to continue and Yuuki does; register consistent; 3 items.",
+    "evidence": "単位を落しただけに、重い。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t150",
+    "title": "면접 연습 — 학교 로비",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the experienced senpai, Ken the job hunter; Ken wants interview practice, blocked by Aki's bank appointment and blunt criticism; Aki knows about the bank and the loan, Ken does not; Aki refuses today but offers a conditional loan, and Ken accepts; register consistent; 3 items.",
+    "evidence": "来んで。弱い所、見せたら貸す。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t151",
+    "title": "깨진 잔 — 카페 마감",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the owner, Yuuki the part-timer; Yuuki wants to pay for the broken cup, blocked by Aki refusing to treat it as a normal cup; Aki knows the cup was meant for Yuuki, Yuuki does not; the outcome is the gift reveal; register consistent; 3 items.",
+    "evidence": "…あげたつもりやった。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t152",
+    "title": "이력서 — 취업 준비",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) fails: 4 tagged items — 仕組み, ～だけに, ネットカフェ難民, ～に基づいて — in 21 lines, over the 2–3 limit. The resume thread and the address gap are sound, but the fourth target turns the scene into a vocabulary list; rebuild with 2–3 items and move the rest.",
+    "evidence": "来月からネットカフェ難民かも。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t153",
+    "title": "귀성 계획 — 유우키의 방",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are friends; Hana wants to go to Sapporo with him and meet his mother, blocked by his evasions; Hana reads the one-way moving quote on his screen, Yuuki hides the September move; the outcome is his deferred \"I will think about it\"; register consistent; 3 items.",
+    "evidence": "画面、単身引越しって書いてある。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t154",
+    "title": "저기압 — 카페의 단골",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the owner, Hana the photographer/friend; Hana wants to shoot, blocked by Aki refusing faces and hands; Aki knows about Miura's hospitalized husband, Hana does not; the outcome is Aki telling her to shoot and Hana deciding not to post; register consistent; 3 items.",
+    "evidence": "旦那さん、入院してる。今日、外出できるんやって。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t155",
+    "title": "정전 — 카페 홀",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Sato is the manager handling the move, Aki the owner whose name is on the papers; the goal is keeping the shop open for its last night, blocked by the outage and lack of candles; Aki did not know the July move or that her name was used; the outcome is her resigned acceptance; register consistent (the one ですね is a deliberate jab); 3 items.",
+    "evidence": "七月、移る。"
+  },
+  {
+    "file": "dialogue-shorts-13.js",
+    "id": "t156",
+    "title": "영화관 앞 — 밤",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are friends; Yuuki bought tickets for the wrong date and wants to fix it, blocked by his 1,200-yen balance; Hana knows her own Fukuoka plan, Yuuki remembers her earlier solo trip; the outcome is Hana saying tomorrow is free, so they go together; register consistent; 3 items.",
+    "evidence": "映画、明日の分、一緒に行けるかな。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t157",
+    "title": "진로 상담 — 창가 자리",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 5 (register) fails: Yuuki speaks polite to Aki throughout but drops to plain in \"倍働いて、倍使っちゃうんで。\" and \"なんで。\" Roles, goal (more July shifts), gap (the person who asked Aki to watch him), outcome (Aki covers the third), and 3 items pass; fix the two lines.",
+    "evidence": "倍働いて、倍使っちゃうんで。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t158",
+    "title": "아침 신문 — 대타 모집",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Ken and Yuuki are friends; Ken is moving and wants the newspaper, while Yuuki still needs the job page; Ken knows who asked him to work, Yuuki does not; the outcome is Ken refusing to decide and Yuuki unable to move without a decision; register consistent; 3 items.",
+    "evidence": "言わんでも分かるやろ。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t159",
+    "title": "봉사 동아리 — 스태프 패스",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Mina runs the volunteer reception, Hana is the friend who came only to show her face; Mina wants her to work, blocked by Hana's plans on the third; Mina knows about \"that person\" and has two press passes, Hana does not know how; the outcome is Hana refusing the pass and choosing the audience; register consistent; 2 items.",
+    "evidence": "写真、撮らせてって言ったら断られた。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t160",
+    "title": "첫 자취방 — 벽장의 티켓",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Ken and Yuuki are friends moving Ken's belongings; the goal is the move, blocked by the narrow entrance and the shelf; the gap is the found ticket and whose it is; the outcome is Yuuki deciding to run to make the 17:00 show; register consistent; 2 items.",
+    "evidence": "一枚は、僕の物だと思います。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t161",
+    "title": "여름 점심 — 두 장 중 한 장",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 5 (register) fails: Yuuki speaks polite to Hana throughout but drops to plain in \"麺、食べたかった。\" with no reason. Roles, goal (Friday concert), gap (Hana already bought two tickets), outcome (he agrees to go), and 3 items pass; fix the line.",
+    "evidence": "麺、食べたかった。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t162",
+    "title": "정원 가꾸기 — 돌려받은 담배",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Sato is the former manager, Yuuki the part-timer; Sato wants him for the third at the new shop, blocked by Yuuki's promise that day; Sato does not know who the promise is with, and Yuuki learns Sato told the president; the outcome is Yuuki declining and Sato accepting it; register consistent; 3 items.",
+    "evidence": "…行きたいです。でも、三日は約束が。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t163",
+    "title": "디저트 준비 — 허락 없이 바뀐 시프트",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the owner, Yuuki the part-timer; Yuuki wants the Friday shift and the third off, blocked by Aki having changed the schedule; Aki probes his \"別に\", Yuuki hides the concert; the outcome is Yuuki accepting the sixth at double pay; register consistent; 3 items.",
+    "evidence": "合うわ。走れば。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t164",
+    "title": "영화관 앞 — 앙코르",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are at the cinema; Hana wants him to come back for the encore and wait, blocked by his embarrassment and the last train; Hana knows he arrived at 19:20 and watched the entrance, he did not know; the outcome is waiting ten minutes; register consistent; 3 items.",
+    "evidence": "知ってる。十九時二十分。入り口、見てたから。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t165",
+    "title": "부적 — 아키 자취방",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the owner, Yuuki the part-timer; Aki wants to give the passing charm herself, blocked by Yuuki offering to deliver it; Yuuki sees the charm and guesses Ken, Aki reveals it is last year's; the outcome is Yuuki backing off and telling her to do her best; register consistent; 2 items.",
+    "evidence": "渡せへんかったから、財布に入ってた。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t166",
+    "title": "월급날 — 골목 식당",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are friends; Yuuki wants to pay his share, blocked by having only 3,000 yen against 4,800; Hana knows he is short, Yuuki admits it; the outcome is Hana covering 1,800 as the third's share and Yuuki promising to repay; register consistent; 3 items.",
+    "evidence": "4,800円…三千円しか持ってないです。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t167",
+    "title": "공원 산책 — 토요일",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are friends; Hana gives him a shirt, and Yuuki wants to repay, blocked by her refusal; Hana bought his size on the third, Yuuki did not know; the outcome is him asking what to wear for the two-day Osaka trip, which accepts it; register consistent; 3 items.",
+    "evidence": "二日、何を着て行けばいいですか。"
+  },
+  {
+    "file": "dialogue-shorts-14.js",
+    "id": "t168",
+    "title": "고양이 이야기 — 아키 자취방",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana is the photographer, Aki the owner; Hana wants to show the photos and ask about the charm, blocked by Aki's evasions; Aki admits only she asked not to be photographed, and the cat visits; the outcome is Aki promising the charm tomorrow and sending her home; register consistent; 3 items.",
+    "evidence": "私だけ、嫌やって言うた。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t169",
+    "title": "돼지고기 된장국 — 마감 뒤 주방",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the owner, Yuuki the part-timer; Aki wants him to eat the pork soup, blocked by his heat complaints; the gap is that the meat is the batch he left out, which he remembers; the outcome is Yuuki eating and taking the container; register consistent; 3 items.",
+    "evidence": "責任取って食べ。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t170",
+    "title": "고향 가는 길 — 지도 위에서",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are friends; Yuuki wants a cheap trip home, blocked by money and the 19-hour ferry; Hana invites herself and Yuuki knows about her two card debts; the outcome is Yuuki refusing to return the map until Obon; register consistent; 3 items.",
+    "evidence": "…地図、返さない。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t171",
+    "title": "역 창구에서 — 주말 여행",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are at the ticket window; the goal is choosing a day trip or an overnight to Numazu, blocked by Yuuki's cheapness and Hana's wish for the sea; Hana read the discount sign, Yuuki did not; the outcome is Yuuki deciding to stay overnight and pay; register consistent; 3 items.",
+    "evidence": "泊まる。金は出す。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t172",
+    "title": "운하의 옛 배 — 사진 속 오타루",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are friends; Hana wants to photograph the postcard and his hand, blocked by his refusal to read his mother's message; Hana infers winter, Yuuki knows it is February; the outcome is Yuuki inviting her to go in winter and saying he will sleep on the ferry; register consistent; 3 items.",
+    "evidence": "…冬、一緒に行くか。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t173",
+    "title": "축제 준비실 — 내일이 마감",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana, Ken, and Yuuki are on the festival committee; Hana needs the form and a responsible person by noon, blocked by Ken's refusal; Ken's name was erased by Mina last year, which Yuuki did not know; the outcome is Yuuki offering his name and Ken saying erase him first; register consistent; 3 items.",
+    "evidence": "消すなら、俺からにしろ。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t174",
+    "title": "영화제 부스 — 신선한 재료",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana runs the screening, Aki owns the cafe, Yuuki is staff; Hana wants the AC at 25, blocked by Aki's 28-degree HQ rule; Aki knows last year's complaints and costs, Hana knows the ticket revenue; the outcome is Aki compromising at 26 on film days; register consistent; 3 items.",
+    "evidence": "26。映画の日だけ。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t175",
+    "title": "유학 서류 — 원화와 생활비",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Ken and Yuuki are friends; Ken wants his study-abroad application checked, blocked by the 600,000-yen tuition and his half-empty savings; Ken secretly paid the exam fee, which Yuuki discovers; the outcome is Yuuki refusing to promise silence; register consistent; 3 items.",
+    "evidence": "言わない約束は、しない。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t176",
+    "title": "실행위원회 — 사흘 전",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are on the committee; Hana needs to correct the lie that eight people came before her mother visits, blocked by her inability to correct it; Yuuki learns she told her mother she planned everything; the outcome is Yuuki saying he will tell her and becoming a member \"from today\"; register consistent; 3 items.",
+    "evidence": "今日から。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t177",
+    "title": "결혼식장 — 반지 찾기",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are at the wedding; the goal is finding the ring before the ceremony in 30 minutes, blocked by Yuuki's denial; Yuuki knows it is in his pocket, Hana suspects; the outcome is Yuuki handing it over; register consistent; 3 items.",
+    "evidence": "…渡す。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t178",
+    "title": "가게 마감 전 — 새 직원",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) fails: 4 tagged items — ～っぱなし, ～てく, 〜軒, 音を上げる — in 22 lines, over the 2–3 limit. The AC line and the two-job line exist to carry targets (the ～てく tag is even attached to \"行く。一緒に来？\"), so the handover reads as a drill; rebuild.",
+    "evidence": "冷房、点けっぱなしです。"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t179",
+    "title": "여름밤 산책 — 강변",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are walking home; Yuuki wants to return the fan, blocked by the opened box and his 3,000 yen; Hana bought and opened it, which he did not know; the outcome is the bathhouse plan, with her \"別に\" as the closing tease; register consistent; 3 items.",
+    "evidence": "…一緒に入る？"
+  },
+  {
+    "file": "dialogue-shorts-15.js",
+    "id": "t180",
+    "title": "마감 뒤 점포 — 마지막 손님",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Tanaka is the last customer, Yuuki the clerk; Tanaka wants to talk about his son, blocked by the closing store and Yuuki's poor listening; Tanaka's son is going to Sapporo, and Yuuki reveals his own reason to stay; the outcome is Tanaka refusing to answer the phone and Yuuki insisting he will; register consistent; 3 items.",
+    "evidence": "どうやら、逃げる方が先に決まる人もいるようですね。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t181",
+    "title": "에노시마행 잡지 — 시부야 카페",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Criterion 4 (outcome) fails: Hana buys two tickets and declares she will photograph him at the sea, but Yuuki never accepts or refuses; the scene ends on her unilateral plan. Roles, goal (Enoshima trip), gap (tickets bought before asking), register, and 3 items pass.",
+    "evidence": "撮るよ。海で。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t182",
+    "title": "개점 준비 — 편의점 백룸",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) fails: 4 tagged items — ふだん, しまった, ぎゅうぎゅう, それで — in 22 lines, over the 2–3 limit. Two are interjections/adverbs inserted into the shift talk, so the negotiation reads as a vocabulary list; rebuild with 2–3.",
+    "evidence": "ぎゅうぎゅうに詰めとく。交代、無し。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t183",
+    "title": "거리의 뉴스 — 스크램블 교차로",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Criterion 5 (register) fails: Yuuki is polite to Hana but drops to plain in \"駅まで、あと五分。\" and \"何が。\" Roles, goal (one post photo by today), gap (the livestreamer recognizes the clip), outcome (post postponed), and 3 items pass.",
+    "evidence": "駅まで、あと五分。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t184",
+    "title": "이틀 뒤 — 서점 취업 코너",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Ken is the senior, Yuuki the junior; Ken needs a job book for Saturday's interview, blocked by the 1,800-yen price and the closed library; Ken admits he spent the 800,000 and did not read the book; the outcome is Yuuki lending 3,000 and Ken treating him after; register consistent; 3 items.",
+    "evidence": "明後日、終わったら飯。俺が払う。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t185",
+    "title": "냉방 고장 — 마감 전화",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the boss, Yuuki the part-timer; Aki calls about the dead AC and the erased shifts, and Yuuki wants to come help; Aki knows the store will close and the shifts are gone, Yuuki learns it; the outcome is Aki apologizing and telling him not to sleep Sunday; register consistent; 3 items.",
+    "evidence": "…こっちも、ごめん。シフト、消して。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t186",
+    "title": "팝업 철거 — 가게 뒷방",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) fails: 4 SNS terms — 入り込み, 近づき, リア垢, 垢バレ — in 22 lines, over the 2–3 limit, with two near-synonyms explained back to back; the teardown turns into a glossary. Rebuild with 2–3 items.",
+    "evidence": "リア垢、見せた事、ない。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t187",
+    "title": "세 명의 저녁 — 창가 자리",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) fails: 4 reaction items — まいっか, たしかに, しゃーない, すごい — in 22 lines, over the 2–3 limit; the dinner has no thread beyond cueing these responses, so it reads as a phrase list. Rebuild.",
+    "evidence": "払う。しゃーない。三千円以上の店は選ばない。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t188",
+    "title": "비 오는 가마쿠라 — 자료관",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) and criterion 3 (info gap) fail: 4 idioms — 土砂降り, 泣きっ面に蜂, 山紫水明, 汽車 — in 21 lines, and each is answered by a literal gloss (\"蜂は出ません\", \"山も水も見えてます\"), so the rain date is a dictionary drill with no real information gap. Rebuild.",
+    "evidence": "泣きっ面に蜂。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t189",
+    "title": "에노시마 — 배터리 20퍼센트",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are on the Enoshima bridge; Hana wants one sunset photo on 20% battery, blocked by the low battery; Yuuki has an April photo of her, which she did not know; the outcome is she tells him not to delete it and he agrees; register consistent; 3 items.",
+    "evidence": "…これ、私。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t190",
+    "title": "바다 — 3,000엔의 끝",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are at the sea; Yuuki bought a 1,010-yen souvenir and is 190 yen short for the train, blocked by his budget; Hana knows he is short, Yuuki realizes it; the outcome is Hana lending him the fare and Yuuki admitting 3,000 was enough; register consistent; 3 items.",
+    "evidence": "…足りました。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t191",
+    "title": "돌아온 책 — 옛집 카페",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are at the cafe; Yuuki returns a poetry book, blocked by Hana not remembering the loan; Hana reveals she folded the Enoshima page so he would have a reason to go; the outcome is his \"tell me first\" and her refusal; register consistent; 3 items.",
+    "evidence": "二百円で、行く理由を買った。"
+  },
+  {
+    "file": "dialogue-shorts-16.js",
+    "id": "t192",
+    "title": "시부야역 — 안 올리는 사진",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Criterion 5 (register) fails: Yuuki's polite baseline breaks in \"僕の残り、四百三十円。\" and \"僕の分は。\" Roles, goal (tapioca and paying), gap (why Hana will not post the nine photos), outcome (she will not post, he will not delete), and 3 items pass.",
+    "evidence": "僕の残り、四百三十円。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t193",
+    "title": "마감 십 분 — 충전기와 우산",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the boss, Yuuki the part-timer; Yuuki came to ask about going home, blocked by Aki's sign and his own avoidance; Aki knows he was looking at night buses, Yuuki hides it; the outcome is Aki telling him to charge at the store and book it himself; register consistent; 3 items.",
+    "evidence": "盆に帰るために、安いの探してたんやろ。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t194",
+    "title": "동아리방 밤샘 — 대회 전날",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Ken and Yuuki are club members; Ken needs a partner for tomorrow's tournament, blocked by Yuuki's plan to take the last train; Ken reveals he paid 3,000 and must win to go home, and Yuuki knows Sato; the outcome is Yuuki joining and missing the last train; register consistent; 3 items.",
+    "evidence": "…僕も出る。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t195",
+    "title": "교대 근무 — 우라야스에서 온 사람",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Sato is the manager, Yuuki the part-timer; Yuuki wants three days off before Obon, blocked by the new store opening on August 1; Sato reveals he is leaving, which Yuuki did not know; the outcome is Yuuki deferring and Sato accepting; register consistent; 3 items.",
+    "evidence": "本部には、まだ言ってない。そのつもりです、って答えるつもり。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t196",
+    "title": "백화점 선물 코너 — 세 명의 예산",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Yuuki, Hana, and Aki are shopping for gifts; the goal is choosing presents on three budgets, blocked by Yuuki refusing to buy anything; Hana knows about the letter he was writing, Aki knows his ticket date; the outcome is Hana deciding to write this year and keeping the fan; register consistent; 3 items.",
+    "evidence": "…じゃあ、今年は書く。この扇子は、返さない。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t197",
+    "title": "건강진단 가는 길 — 버스 안 통화",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) fails: 4 targets — ときに, へ, ～ために, 身に染みる — in 22 lines, over the 2–3 limit; the grammar points are dropped into a bus call, so the scene reads as a drill. Rebuild.",
+    "evidence": "待つ側の気持ちは、身に染みてる。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t198",
+    "title": "촬영 십 분 — 명함을 가진 사람",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana is shooting, Yuuki is the subject; Hana needs one Obon post photo, blocked by a stranger who recognizes the 15-second clip and wants the shooter; Hana knows the stranger, Yuuki does not; the outcome is Yuuki refusing to show face or name while Hana tells him to decide; register consistent; 3 items.",
+    "evidence": "…僕の返事をよそに、話、進んでる。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t199",
+    "title": "배관이 새는 밤 — 사진은 보냈다",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the visiting friend, Yuuki the tenant; Aki wants him to answer the landlord and show the photos, blocked by his avoidance; Aki thinks he sent the photos to the landlord, but he sent them to his mother; the outcome is Aki taking the phone; register consistent; 2 items.",
+    "evidence": "…送った相手、大家さんじゃない。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t200",
+    "title": "공원 자전거 — 빌린 것의 값",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Ken and Yuuki are friends; Yuuki wants compensation for the borrowed bike, blocked by Ken having reported it stolen; the bike is Hana's and unpaid, which Ken did not know; the outcome is Ken offering to pay and Yuuki insisting he will; register consistent; 3 items.",
+    "evidence": "あの自転車、僕のじゃない。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t201",
+    "title": "면허 학과 시험 — 읽음 표시",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are at the cafe; Hana wants him to study for the written test, blocked by his distraction and the read-only message; Hana reveals she planned to drive him to his parents' 1,000 km away, which he did not know; the outcome is her decision to get the license this year; register consistent; 3 items.",
+    "evidence": "免許を取ってはじめて、言えるね。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t202",
+    "title": "신사 오마모리 — 말하지 않는 것",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki and Yuuki are at the shrine; Aki buys an exam charm for her brother, blocked by Yuuki's questions about wishes; Aki bought a traffic-safety charm for his 26th trip, which he did not know; the outcome is Yuuki buying a passing charm for her brother; register consistent; 2 items.",
+    "evidence": "…じゃあ、僕も買った。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t203",
+    "title": "폭우의 도쿄역 — 표를 못 사는 이유",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana and Yuuki are at Tokyo Station; Yuuki wants a ticket home but his mother's card is stopped and he refuses to borrow, blocked by pride and 3,000 yen; Hana learns he was told not to come last year, Yuuki learns her plan; the outcome is Hana buying his ticket and his promise to repay on the 26th; register consistent; 2 items.",
+    "evidence": "じゃあ、二十六日。"
+  },
+  {
+    "file": "dialogue-shorts-17.js",
+    "id": "t204",
+    "title": "여름 감기 — 이번엔 같이",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Hana is caring for a sick Yuuki; she wants him to go home, blocked by his lie and missing ticket; Hana knows he did not buy it, Yuuki finds his mother's fan and letter; the outcome is his promise to go together next year and her waiting; register consistent; 2 items.",
+    "evidence": "…来年は、一緒に帰る。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t205",
+    "title": "신오사카 도착 — 봉투와 검색",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the Osaka contact, Yuuki the delivery worker; Yuuki must deliver the envelope by five, blocked by the shop being closed; Aki recognizes the shop as her mother's, which Yuuki did not know; the outcome is Aki telling him to help tomorrow and Yuuki agreeing; register consistent; 2 items.",
+    "evidence": "それ、うちや。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t206",
+    "title": "진보초 사무실 — 아들 사진과 봉투",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) fails: 4 business items — そのつもりです, さる, 腰が低い, 釘を刺す — in 22 lines, over the 2–3 limit; the last three pile into one beat, so the call reads as a phrase lesson around the reveal. Rebuild with 2–3 items.",
+    "evidence": "腰が低い人ほど、家には帰らん。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t207",
+    "title": "오코노미야키 가게 — 위로회 날짜",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the daughter/successor, Yuuki the delivery worker; Yuuki must hand over the envelope and get a receipt, blocked by Aki's delay and her mother's speech; Aki knows the succession will be announced, Yuuki does not; the outcome is the delivery, though the receipt is lost in the fee box; register consistent; 3 items.",
+    "evidence": "白羽の矢、立ってもうた。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t208",
+    "title": "아키의 방 — 기상 기록과 센류",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the host, Yuuki the guest; Yuuki wants to read the wall paper, blocked by Aki's refusal; the senryu reveals her mother's intention, which Aki had never read; the outcome is Yuuki saying she is like her mother and Aki asking where; register consistent; 2 items.",
+    "evidence": "「看板は そのままにする つもりです」。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t209",
+    "title": "나카노시마 산책 — 교통망과 더위",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki and Yuuki are walking; Yuuki tells her about the closure notice he opened, blocked by her not knowing; the notice says the shop closes in December, which Aki did not know; the outcome is Aki insisting she will decide whose handwriting signs the receipt; register consistent; 3 items.",
+    "evidence": "十二月で、閉めることになったって。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t210",
+    "title": "자연사 박물관 — 공룡과 번화가",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the Osaka local, Yuuki the visitor; the goal is the museum visit, with Aki wanting to treat him, blocked by his wish to pay; Aki's registry is still Osaka and the signboard is her grandmother's writing; the outcome is Aki saying the sign cannot be erased; register consistent; 3 items.",
+    "evidence": "せやから、消されへんの。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t211",
+    "title": "새벽 시장 — 영하의 창고",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the shop owner's daughter, Yuuki her helper; the goal is buying cabbage before the market closes, blocked by the cold room; Aki has known about the closure, and Yuuki points out she said it herself for the first time; the outcome is Aki admitting she will come back as a daughter; register consistent; 2 items.",
+    "evidence": "閉まっても、私は来る。客やのうて、娘やさかい。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t212",
+    "title": "이타미 공항 호텔 — 창밖 활주로",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (item count) fails: 4 targets — および, ぶっちゃけ, いわば, お任せします — in 22 lines, over the 2–3 limit; contract terms and a casual idiom are packed into one hotel exposition, so the reveal is buried in a phrase list. Rebuild.",
+    "evidence": "ぶっちゃけ、八月十日までだ。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t213",
+    "title": "여름 감기 — 병원 다녀온 날",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the caretaker, Yuuki the patient; Yuuki wants to pay the hospital bill and get a receipt, blocked by Aki having already paid; Aki's mother is also a patient, which Yuuki did not know; the outcome is Yuuki promising to come next month and asking for the injection dates; register consistent; 2 items.",
+    "evidence": "…膝。先月から、注射。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t214",
+    "title": "방 청소 — 버릴 것과 남길 것",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the daughter cleaning her old room, Yuuki the helper; the goal is deciding what to throw away, blocked by Aki's inability to discard the award; the receipt shows the sign was repainted last month, which Aki did not know; the outcome is Aki saying she will answer her mother; register consistent; 2 items.",
+    "evidence": "…私が、返事、する。母に聞く。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t215",
+    "title": "덴노지 공원 — 개근과 근육",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is the local, Yuuki the visitor; Aki wants to play catch, blocked by her memories and her silence with her mother; the 12-year perfect attendance was her mother's, which Aki only now realizes; the outcome is her closing line that Yuuki is different because he does not cry; register consistent; 3 items.",
+    "evidence": "送り迎え、全部、来てた。"
+  },
+  {
+    "file": "dialogue-shorts-18.js",
+    "id": "t216",
+    "title": "신오사카 — 황제의 영화와 표",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "No criterion failed: Aki is seeing Yuuki off, Yuuki the departing guest; the goal is the receipt and goodbye, blocked by the missing receipt paper; the receipt is on the back of the movie stub, which Yuuki did not know; the outcome is Aki keeping the sign and Yuuki saying he will write his name too; register consistent; 3 items.",
+    "evidence": "…看板、そのままにしとくわ。"
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t073",
+    "title": "전람회 다음 날 — 캡션엔 한 명만",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=전시 사진가, 유우키=관람객으로 고정. goal/obstacle: 전시를 보러 왔는데 어제 끝났고, 하나가 날짜를 착각한 것이 방해. info gap: 캡션의 ‘미나 외 1명’이 하나라는 걸 유우키가 모른다. outcome: 유우키가 ‘그 1명이 되어 주겠다’고 말하고 하나가 받아넘긴다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "その1名、私。逆に、なんで名前が後なのか聞かないの?"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t074",
+    "title": "오월제 준비 — 벗겨진 포스터",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 켄=선배, 유우키=후배로 고정. goal/obstacle: 축제 포스터가 계속 떨어지고 명부 순서가 바뀌는 것이 방해. info gap: 작년에 켄의 이름을 지운 것도, 올해 미나가 되돌린 것도 유우키는 모른다. outcome: 켄이 ‘강하지 않다, 입 다물고 있었을 뿐’이라며 책임을 인정한다. register: 켄 반말, 유우키 경어. item count: 3.",
+    "evidence": "強くない。黙ってただけだ。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t075",
+    "title": "이자카야 예약 — 여덟 명인데 다섯 명",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=예약 담당, 유우키=동석자로 고정. goal/obstacle: 8인 예약에 5명만 왔고 미나가 자기 몫만 내고 가버린 것이 방해. info gap: 하나가 미나를 일부러 부르지 않았다는 걸 유우키가 모른다. outcome: 유우키가 남은 자리를 메우겠다고 하고 하나가 ‘8인 얼굴’을 요구한다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "残り、僕が埋めます。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t076",
+    "title": "병문안 — 푸딩과 충전기",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=문병객, 유우키=환자로 고정. goal/obstacle: 하나가 돌보려 하지만 유우키가 도움을 거절하고 속을 감춘다. info gap: 유우키의 휴대폰에서 8인 실행위원 방이 보이고, 충전기를 빌려준 사람의 이름을 기억하고 싶지 않다는 속내를 하나가 모른다. outcome: 유우키가 충전기를 돌려받지 않겠다고 거절한다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "貸した人の名前、覚えてたくないので。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t077",
+    "title": "신주쿠 개찰구 — 오사카로 가는 아키",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "role: 아키=관서벤 선배, 유우키=후배로 고정. goal/obstacle: 아키가 결혼식 간다며 오사카로 가지만 실제로는 어머니께 돈을 드리러 가고, 유우키가 캐묻는 것이 방해. info gap: 봉투가 결혼식 축의금이 아니라 어머니께 드릴 돈이라는 걸 유우키가 모른다. outcome: 아키가 편지를 쓰지 않았다고 인정하며 ‘後の祭り’라 말한다. register: 아키 관서벤 반말, 유우키 경어. item count: 3.",
+    "evidence": "書いてへん。後の祭りや。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t078",
+    "title": "백 엔 숍 — 두 개짜리 단톡방",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(ムカつく·仲間入り·過小評価·針小棒大)로 2~3개를 넘고, 마지막에 관용구 두 개가 연달아 붙는다. 역할·목표/방해(하나가 8인 방을 나갔다)·정보 비대칭(유우키가 그 사실을 모름)·결과(하나가 ‘8명이 좋았다’고 거절)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "針小棒大です。部屋は二人で十分。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t079",
+    "title": "기획 회의 — 손을 든 사람",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "role: 다나카=상사, 사토=부하로 고정. goal/obstacle: 사토가 신점 점장을 자원하지만 다나카가 앉히고, 결국 그에게 맡기는 것이 방해와 전환. info gap: 다나카는 가게가 부도 직전이라는 걸 알고 사토를 엮는다. outcome: 사토가 ‘まあ、いっか’로 수락하고 다나카가 네 번째라고 짚는다. register: 둘 다 경어. item count: 3.",
+    "evidence": "さっき、手を挙げましたよね。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t080",
+    "title": "방 찾기 — 인기 1위는 예산 밖",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 켄=선배, 유우키=후배로 고정. goal/obstacle: 5만5천 엔 이하 방을 찾는데 인기 1위가 8만7천이고 그 방이 켄의 방이라는 것이 방해. info gap: 켄이 사진 속 커튼을 알아보고, 유우키는 모른다. outcome: 켄이 2DK를 같이 보자고 하고 입단속을 부탁한다. register: 켄 반말, 유우키 경어. item count: 3.",
+    "evidence": "2DK、一緒に行くか。この話、口止めな。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t081",
+    "title": "시험 이틀 전 — 조명부터",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=선배/동기, 유우키=후배로 고정. goal/obstacle: 이틀 뒤 시험인데 조명이 깜빡이고 만화카페 3시간 팩이 아깝고 돈이 없다. info gap: 하나가 작년에 같은 강의를 듣고 한 자릿수 점수로 떨어졌다는 걸 유우키가 모른다. outcome: 하나가 같이 보자고 하고, 유우키가 응시료 3천 엔을 걱정하자 조명부터 고치자고 결정한다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "一緒に受かろう。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t082",
+    "title": "도청 전망대 — 소나기 삼십 분",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 유우키=동행으로 고정. goal/obstacle: 소나기를 피해 전망대에 왔는데 미나의 라이브에 8인 오프회가 찍혀 있고 하나는 그 방에서 빠져 있다. info gap: 하나가 라이브를 보고 자신이 빠진 걸 알지만 유우키는 이름만 들어 있다. outcome: 하나가 ‘이름 없이 나를 찍어 달라’고 하고 유우키가 망설인다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "撮って。私を。名前なしで。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t083",
+    "title": "영어 자료 — 이름이 빠졌다",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(過小評価·打ち消し·べきだ·毀誉褒貶)로 2~3개를 넘는다. 역할·목표/방해(영어 자료에서 사토 이름이 빠짐)·정보 비대칭(다나카가 ‘Sugar’ 오타를 앎)·결과(내일 고침)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "毀誉褒貶、気にしない立ちなんですけどね。"
+  },
+  {
+    "file": "dialogue-shorts-07.js",
+    "id": "t084",
+    "title": "버스타 신주쿠 — 후쿠오카행",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=후쿠오카로 떠나는 사진가, 유우키=배웅하는 후배로 고정. goal/obstacle: 미나가 잡은 일을 하나가 가고, 이름/크레디트 문제가 남아 있다. info gap: 유우키의 300엔 과자가 3천 엔 전부이고, 하나가 사진 뒷면에 자기 이름을 썼다는 걸 유우키가 모른다. outcome: 하나가 ‘오늘부터 아는 사람’이라 선언한다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "今日から、知ってる人。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t085",
+    "title": "인턴 첫날 — 검토하겠습니다",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(お疲れ様です·〜部·承知しました·顔色をうかがう)로 첫 7줄에 몰려 있다. 역할·목표/방해(첫 출근, 전 재고를 닷새 안에 세기)·정보 비대칭(다나카의 ‘検討’라는 말을 유우키가 가져다 씀)·결과(닷새를 받음)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "顔色をうかがう癖は、要りません。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t086",
+    "title": "심야 사무실 — AI가 쓴 기획서",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(手直し·目を通す·やめる·これから)로 2~3개를 넘는다. 역할·목표/방해(기획이 전부 반려됨, 제목만 AI가 씀)·정보 비대칭(하나가 AI 사용을 모름)·결과(유우키가 한 줄만 쓰고 하나가 인정함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "AIの文は、全部やめて。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t087",
+    "title": "도요스 미팅 — 완벽한 자료는 통하지 않는다",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(〜室·筋書き·取引·鶴の一声)로 2~3개를 넘는다. 역할·목표/방해(오늘 거래를 정하려는데 윗사람의 한마디가 남음)·정보 비대칭(다나카는 결정권이 위에 있음을 앎)·결과(‘検討します’가 답이 됨)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "上の人の鶴の一声が残ってるから。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t088",
+    "title": "발표 30분 전 — 숫자는 크게",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(〜時·やべー·腕が鳴る·腹を決める)로 2~3개를 넘는다. 역할·목표/방해(9시 발표, 30분 남음, 손이 떨림, 1억 엔은 AI가 만든 숫자)·정보 비대칭(하나가 숫자의 출처를 모름)·결과(유우키가 1억은 말하지 않기로 결정)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "腹を決めた。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t089",
+    "title": "회식 — 상사인지 아버지인지",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(主人·사역형·世話を焼く·油を売る)로 2~3개를 넘는다. 역할·목표/방해(회식 계산을 누가 하느냐, 사토가 ‘주인’을 자처하고 다나카가 상사로 맞섬)·정보 비대칭(다나카가 상사이자 계산 담당임을 유우키가 앎)·결과(다나카가 계산하고 유우키가 다음을 약속함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "油を売ってないで、帰ろう。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t090",
+    "title": "진보초 서점 — 성(城) 박사",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "item count + info gap: 아이템이 4개(一目置く·馬が合う·お時間よろしいですか·招き)인데, ‘一目置きますね’→‘置かれるんですか’, ‘馬が合いますね’→‘馬ではありません’처럼 뜻풀이 문답이 연달아 나온다. 질문이 정보 비대칭이 아니라 아이템 꺼내기용이고, 목표/방해도 다나카의 초대 하나뿐이라 막는 것이 없다. 장면 카드부터 다시 써야 한다.",
+    "evidence": "馬ではありません。上司と部下です。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t091",
+    "title": "도요스 창고 — 야간 알바의 향기",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(てきぱき·〜年間·マジっすか·お疲れ)로 2~3개를 넘는다. 역할·목표/방해(야간 창고 일, 유우키가 피곤해 손이 느림)·정보 비대칭(켄이 면접에 붙은 걸 유우키가 떨어진 줄 앎)·결과(켄이 한턱 내겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "お疲れ様です。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t092",
+    "title": "상점가 — 사진 먼저",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 유우키=촬영자로 고정. goal/obstacle: 하나가 ‘기다리지 않는 사람’ 사진을 원하는데 유우키가 ‘기다리는 사람’으로만 보인다고 하고, 눈을 감아 다시 찍어야 한다. info gap: 하나가 원하는 분위기를 유우키가 다르게 읽는다. outcome: 다시 찍고, 유우키가 우산을 돌려달라고 한다. register: 둘 다 반말. item count: 3.",
+    "evidence": "待ってる人にしか見えない。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t093",
+    "title": "카페 포장 — 사슴과 군(郡)",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 아키=카페 선배, 유우키=손님/후배로 고정. goal/obstacle: 5시까지 계란 타르트 다섯 개를 받아야 하는데 하나를 떨어뜨리고 나머지는 지금 만드는 중. info gap: 아키가 시간이 걸린다는 걸 알고 유우키는 모른다. outcome: 아키가 ‘たぶんは返事とちゃうで’라며 결정을 요구하고 유우키가 받아들인다. register: 아키 관서벤 반말, 유우키 경어. item count: 3.",
+    "evidence": "たぶんは、返事とちゃうで。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t094",
+    "title": "부두 밤 — 곰과 바다",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 유우키=동행으로 고정. goal/obstacle: 부두에서 사진을 찍으려는데 유우키가 얼굴을 안 내밀려 하고 바다가 어둡다. info gap: 유우키는 회사 사람들이 본다고 생각하고 하나는 아니라고 말한다. outcome: 거래가 끝난 뒤 찍기로 약속한다. register: 둘 다 반말. item count: 3.",
+    "evidence": "取引が終わってから、撮ろう。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t095",
+    "title": "축제 부스 — 50주년과 마이크",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 사토=선배/진행 코치, 유우키=사회자로 고정. goal/obstacle: 50주년 행사 사회를 맡았는데 마이크 배터리가 나가 있다. info gap: 사토가 마이크 상태를 묻고 유우키가 배터리 방전을 발견한다. outcome: 유우키가 ‘五十年、経ちました’로 즉석에서 넘기고 사토가 쓸 만하다고 인정한다. register: 사토 반말, 유우키 경어. item count: 3.",
+    "evidence": "五十年、経ちました。"
+  },
+  {
+    "file": "dialogue-shorts-08.js",
+    "id": "t096",
+    "title": "세탁방 — 진짜 답장",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(腰掛け·表向き·たぶん·やめる)로 2~3개를 넘는다. 역할·목표/방해(유우키가 답장을 묻고 사토가 ‘検討’로 피함)·정보 비대칭(사토가 이직을 준비하는 걸 유우키가 모름)·결과(사토가 다음 달 점장을 그만두겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "来月で店長をやめる。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t097",
+    "title": "심야 인쇄 — 할머니 사진",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=편의점 알바, 사토=손님/가게 운영자로 고정. goal/obstacle: 12장 사진을 아침까지 기후로 보내야 하는데 7장째에서 종이가 걸린다. info gap: 사토가 할머니 시설에 직접 보여 드리려 한다는 걸 유우키가 모른다. outcome: 유우키가 증명사진 한 장을 더 뽑고 종이를 넉넉히 넣겠다고 한다. register: 둘 다 경어. item count: 3.",
+    "evidence": "予め言ってくれれば、紙、多めに入れました。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t098",
+    "title": "베란다의 싹 — 비가 와서",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 사토=집주인으로 고정. goal/obstacle: 오늘 마감인 가게 게시물을 찍어야 하는데 사토가 얼굴도 손도 싫다고 하고, 비둘기 둥지 때문에 빨래를 못 한다. info gap: 사토가 몰래 매일 물을 주고 있었다는 걸 하나가 안다. outcome: 하나가 비둘기는 안 찍겠다고 하고 사토가 찍어도 된다고 허락한다. register: 둘 다 경어. item count: 3.",
+    "evidence": "毎朝、とても静かに。ペットボトルに穴、あけて。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t099",
+    "title": "발표 전날 — 화려하게 가자",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(筋書き·てきぱき·うきうき·やばい)로 2~3개를 넘는다. 역할·목표/방해(내일 9시 발표, 자정, 선배의 줄거리를 빌림, 막차 끊김)·정보 비대칭(하나가 줄거리 차용을 모름)·결과(유우키가 뛰자고 하고 하나가 거부)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "実はうきうきしてる。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t100",
+    "title": "도서관 — 제목만 읽은 선배",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "role: 켄=선배, 유우키=후배로 고정. goal/obstacle: 사립대 학비 책을 찾는데 전부 대출 중이고 예약이 세 건, 켄이 한 권을 갖고 있다. info gap: 켄이 읽은 척하지만 띠지와 목차만 봤다는 걸 유우키가 안다. outcome: 켄이 내일 반납하겠다고 하고 유우키가 휴관이라 짚는다. register: 켄 반말, 유우키 경어. item count: 3.",
+    "evidence": "本文、読んでないじゃないですか。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t101",
+    "title": "전시회 — 15시의 회의",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(顔が利く·口がうまい·お任せします·さる)로 2~3개를 넘는다. 역할·목표/방해(사토가 3시 면접을 숨기려는데 다나카가 이미 알고 있음)·정보 비대칭(다나카만 면접을 앎)·결과(다나카가 ‘3시 힘내라’고 하고 사토가 무서워함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "さる先週も二時間。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t102",
+    "title": "야간 버스 — 히메지까지",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "role: 아키=관서벤 선배, 유우키=후배로 고정. goal/obstacle: 동생을 배웅하는데 아키가 직접 봉투를 주면 싸움이 나서 유우키에게 부탁한다. info gap: 봉투가 어머니께 드릴 돈이라는 걸 유우키가 모른다. outcome: 유우키가 전해 주고, 동생이 봉투를 되돌려 놓는다. register: 아키 관서벤 반말, 유우키 경어. item count: 3.",
+    "evidence": "私が渡すと喧嘩になる。他人やから受け取るねん。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t103",
+    "title": "축제 전날 — 호객은 누가",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=가게 스태프, 사토=점장으로 고정. goal/obstacle: 축제 전날 15초 영상에 점장을 내보내려는데 사토가 얼굴도 목소리도 싫다고 하고, 회장이 호객 담당을 그에게 지목한다. info gap: 사토가 회장의 지목을 예상하지 못했다. outcome: 사토가 주방에 숨고 하나가 손님을 상대하겠다고 한다. register: 둘 다 경어. item count: 3.",
+    "evidence": "呼び込み、僕に白羽の矢が立ちました。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t104",
+    "title": "노트북 — 예산 3,000엔",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "outcome: 노트북을 사기로 한 뒤 OS 설치비를 두고 다투다가 켄의 이력서가 나오고, 마지막이 ‘縁かな’라는 질문과 ‘別に’ 농담으로 끝나 거래의 결과가 결정·거절·수락·책임으로 닫히지 않는다. 역할·목표/방해(3천 엔 노트북, 발표 일주일 전)·정보 비대칭(켄이 자기 노트북을 팔았고 이력서가 남아 있음)·말투·아이템 3은 통과.",
+    "evidence": "これ、縁かな。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t105",
+    "title": "영화관 — 가맹점의 영화",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(あの·ドタキャン·どきどき·だろうね)로 2~3개를 넘는다. 역할·목표/방해(사토가 두 시간을 기다렸지만 상대가 안 와 표가 두 장 남음)·정보 비대칭(사토의 데이트 파토를 유우키가 모름)·결과(유우키가 두 장을 받고 한 장을 남겨 둠)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "次こそ来るって信じて、どきどきして待ってたんですけど。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t106",
+    "title": "면접 가는 전철 — 別に",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "outcome: 켄의 면접이 어제였다는 반전과 ‘ヘコむ’까지는 좋지만, 마지막이 ‘別に’와 농담으로 끝나 장면의 결과가 결정·거절·수락·책임으로 닫히지 않는다. 역할·목표/방해(인명사고로 멈춘 전철, 유우키의 10시 알바)·정보 비대칭(켄의 면접이 어제였다는 걸 유우키가 모름)·말투·아이템 3은 통과.",
+    "evidence": "面接、昨日だった。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t107",
+    "title": "박물관 — 한 장만",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 유우키=관람객으로 고정. goal/obstacle: 하나가 사진을 찍으려는데 촬영 금지 표지가 많고 유우키가 찍히는 걸 싫어한다. info gap: 유우키의 할아버지가 사진을 기증했고 학예사가 그 이름을 안다는 걸 유우키가 모른다. outcome: 학예사가 한 장을 빌려주고 유우키가 ‘한 장이면 충분하다’고 한다. register: 둘 다 반말. item count: 2.",
+    "evidence": "一枚で十分だ。"
+  },
+  {
+    "file": "dialogue-shorts-09.js",
+    "id": "t108",
+    "title": "오산바시 — 선언",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "role: 사토=점장/선배, 유우키=알바로 고정. goal/obstacle: 사토가 이직을 말하려는데 말을 못 꺼내고 담배를 끊겠다는 말로 돌려 말한다. info gap: 사토가 6월부터 가게를 떠난다는 걸 유우키가 모른다. outcome: 사토가 담배를 맡아 달라고 하고 유우키가 다음 달까지 맡겠다고 수락한다. register: 사토 반말, 유우키 경어. item count: 3.",
+    "evidence": "預かります。来月まで。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t109",
+    "title": "장마 첫날 — 자전거를 두고 가는 법",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(びしょびしょ·梅雨入り·ザーザー·あら)로 2~3개를 넘는다. 역할·목표/방해(비 오는 밤 우산을 빌리려는데 가게 비품이라 안 되고 우산은 하나뿐)·정보 비대칭(내일이 아키의 휴일인 걸 유우키가 모름)·결과(아키가 역까지 데려다줌)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "あら、知らんかったん？"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t110",
+    "title": "자막 없는 영화 — 마지막 전철",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(たぶん·今にも·まさか·でしょうね)로 2~3개를 넘는다. 역할·목표/방해(자막 없이 영화를 보려는데 유우키가 졸리고 막차가 끊김)·정보 비대칭(하나가 영화를 다섯 번 봐 결말을 앎)·결과(하나가 바닥에서 자겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "たぶん、今にも寝るよね。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t111",
+    "title": "사진 인화 — 복사기 앞 30분",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=손님, 켄=점원/선배로 고정. goal/obstacle: 증명사진을 인쇄하려는데 화면째로 나왔고 종이가 한 장뿐이며 켄도 ‘예비’가 필요하다. info gap: 켄의 예비 사진이 면접 결과와 연결되어 있다는 걸 유우키가 모른다. outcome: 켄이 자기 이름을 사진에 써 둔다. register: 켄 반말, 유우키 경어. item count: 3.",
+    "evidence": "俺の名前、書いとく。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t112",
+    "title": "쌀 5킬로 — 우체국 마감 5분 전",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(漢語数詞·もし·～んだって·そのうえ)로 2~3개를 넘는다. 역할·목표/방해(5분 뒤 우체국 마감, 부재자 통지서와 수령증을 집에 둠)·정보 비대칭(켄의 소포가 제2신졸 이력서라는 걸 유우키가 모름)·결과(내일 다시 오기로 하고 켄이 도와주겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "そのうえ、傘も忘れてきました。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t113",
+    "title": "이사 — 상자 세 개를 맡기다",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "item count: 아이템이 4개(〜畳·お邪魔します·片づける·仕方ない)로 2~3개를 넘는다. 역할·목표/방해(6조 방에 상자 세 개, 업자비 1만 엔, 유우키는 3천 엔)·정보 비대칭(상자 하나에 유우키의 이름이 적혀 있음)·결과(유우키가 상자를 받아들임)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+    "evidence": "捨てられなかっただけ。仕方ないでしょ。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t114",
+    "title": "생일 전날 — 3,000엔의 선택",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=후배, 하나=선배로 고정. goal/obstacle: 내일이 하나의 생일인데 유우키에게 3천 엔뿐이고 입욕료가 520엔씩이다. info gap: 하나는 유우키가 생일을 아는 줄 몰랐다. outcome: 유우키가 ‘오늘은 같이 들어가자’고 하고 하나가 받아들인다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "今日は一緒に入りませんか。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t115",
+    "title": "경어 연습 — 마감 후 30분",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 아키=카페 선배, 유우키=알바로 고정. goal/obstacle: 배달 면접을 앞두고 연습하는데 유우키의 ‘집에서 가까워서’라는 솔직한 답이 불합격감이다. info gap: 아키가 면접에서 무엇을 말해야 하는지 알고 유우키는 모른다. outcome: 아키가 면접 뒤 가게로 오라고 하고 유우키가 ‘もちろんです’로 답한다. register: 아키 관서벤 반말, 유우키 경어. item count: 3.",
+    "evidence": "本当のこと言たらあかん。練習や。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t116",
+    "title": "하이쿠 — 5·7·5의 고백",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 아키=카페 선배, 유우키=알바로 고정. goal/obstacle: 아키가 자기 하이쿠를 읽어 주려는데 유우키가 ‘우산 하나인데 어깨가 젖는 건 모순’이라며 논리로 따진다. info gap: 하이쿠의 ‘둘’이 함께 우산을 쓰는 사이라는 걸 유우키가 모른다. outcome: 아키가 ‘둘이야’라 고백하고 이름 없이 마음만 올리겠다고 한다. register: 아키 관서벤 반말, 유우키 경어. item count: 2.",
+    "evidence": "傘は一つ。入る人は二人。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t117",
+    "title": "오해 — 빨래와 성지순례",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 유우키=알바, 아키=카페 선배(전화)로 고정. goal/obstacle: 하나가 상자를 가지러 왔는데 창가의 앞치마를 보고 다른 여자로 오해해 다음 주 약속을 취소한다. info gap: 하나는 앞치마가 아키의 것인 줄 모르고 유우키는 안다. outcome: 통화로 오해가 풀리고, 하나가 자기 빨래를 몰래 해 달라고 하자 유우키가 거절한다. register: 하나 반말, 유우키 경어, 아키 관서벤 반말. item count: 2.",
+    "evidence": "次は私のを、こっそり洗って。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t118",
+    "title": "장보기 — 3,000엔의 냄비",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=후배, 하나=선배로 고정. goal/obstacle: 3천 엔으로 냄비를 사려는데 냄비 2,980엔에 우유 210엔이면 예산을 넘는다. info gap: 하나가 유우키가 전기포트로 된장국을 만들었다는 걸 모른다. outcome: 하나가 190엔을 내고 둘이 우산을 함께 쓴다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "雨が強くならないうちに、帰ろ。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t119",
+    "title": "일요일 아침 — 곰팡이와 계란",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 아키=카페 선배, 유우키=알바로 고정. goal/obstacle: 아키가 곰팡이를 청소하러 왔는데 유우키가 방충망이 찢어져 창문을 못 열고 청소를 게을리한 걸 숨긴다. info gap: 아키가 석 달 전부터 알고 있었다. outcome: 아키가 ‘계란 먹고 나서 말해’라 하고 유우키가 먼저 말해 달라고 한다. register: 아키 관서벤 반말, 유우키 경어. item count: 3.",
+    "evidence": "三ヶ月前から知ってる。"
+  },
+  {
+    "file": "dialogue-shorts-10.js",
+    "id": "t120",
+    "title": "스모 중계 — 비 오는 일요일",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 켄=선배, 유우키=후배, 아키=카페 선배로 고정. goal/obstacle: 켄이 2차 면접 결과 메일을 안 보려고 버티고, 유우키가 결과를 캐묻는다. info gap: 메일 제목이 ‘二次面接のご案内’인데 켄은 떨어졌다고 말하고 유우키가 합격임을 알아챈다. outcome: 유우키에게 합격 전화가 오고 켄이 ‘내 2차보다 빠르네’라 한다. register: 켄 반말, 유우키 경어, 아키 관서벤 반말. item count: 3.",
+    "evidence": "「二次面接のご案内」。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t121",
+    "title": "마감 십 분 전 — 재떨이와 노트",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 아키=점장, 유우키=알바로 고정. goal/obstacle: 폐점 10분 전, 금전등록기가 8천 엔 모자란다. info gap: 아키가 모자란 걸 알고 유우키는 지갑을 보고 눈치챈다. outcome: 아키가 유우키의 3천 엔을 받는 대신 커피를 서비스하며 수락의 뜻을 보인다. register: 아키 관서벤 반말, 유우키 경어. item count: 3.",
+    "evidence": "お待たせしました。一杯、サービス。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t122",
+    "title": "마감 후 셋 — 남은 그래놀라",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 아키=점장, 유우키=알바로 고정. goal/obstacle: 하나가 사진을 다시 찍으러 왔는데 그래놀라가 팔렸고 한 봉지는 예약되어 있다. info gap: 아키가 남동생에게 보내려고 매주 사 두었다는 걸 하나가 모른다. outcome: 유우키가 한 봉지를 먹은 걸 인정하고 대신 사 오기로 한다. register: 하나 반말, 아키 관서벤 반말, 유우키 경어. item count: 3.",
+    "evidence": "代わり、買ってきて。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t123",
+    "title": "시험 끝나면 어디 — 지도 위의 논쟁",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=선배, 유우키=후배로 고정. goal/obstacle: 시험 뒤 여행을 계획하는데 유우키에게 돈이 없고 재시험 3천 엔이 필요하다. info gap: 하나가 유우키 가방의 재시험 납부서를 보고 유우키는 숨기려 한다. outcome: 하나가 ‘당일치기로 기다리겠다’고 결정한다. register: 둘 다 반말. item count: 3.",
+    "evidence": "日帰りで待ってる。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t124",
+    "title": "아침 중정 — 벤치에서 자는 선배",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 켄=선배, 유우키=후배로 고정. goal/obstacle: 1교시 시험 전에 작년 노트를 구해야 하는데 켄이 버렸다고 하고 복사실은 9시에 연다. info gap: 켄이 노트를 다시 정리해 두었다는 걸 유우키가 모른다. outcome: 켄이 마지막 페이지를 읽으라고 하고 유우키가 합격하겠다고 답한다. register: 켄 반말, 유우키 경어. item count: 3.",
+    "evidence": "読め。「受かる訳ない」って書いてある。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t125",
+    "title": "테라스 라이브 — 숲의 소다",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 아키=점장으로 고정. goal/obstacle: 신작을 테라스에서 라이브로 내보내려는데 아키가 얼굴도 손도 싫다고 하고 벌이 나타난다. info gap: 아키는 생방송인 걸 알고 하나는 당황한다. outcome: 예약이 다섯 건 늘고 아키가 다음 주에도 하되 얼굴은 안 내보내기로 한다. register: 하나 반말, 아키 관서벤 반말. item count: 3.",
+    "evidence": "予約、五件。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t126",
+    "title": "옥상 텃밭 — 떨어진 날",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=후배, 켄=선배로 고정. goal/obstacle: 유우키가 면접 결과를 묻는데 켄이 화분 얘기로 돌린다. info gap: 유우키는 켄이 화분을 찬 걸 보고 떨어진 걸 알고, 켄이 인정한다. outcome: 켄이 묘를 보여주겠다고 하고 유우키가 좋다고 한다. register: 켄 반말, 유우키 경어. item count: 3.",
+    "evidence": "…落ちた。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t127",
+    "title": "온수기 고장 — 점장의 이직",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "role: 사토=점장, 유우키=알바로 고정. goal/obstacle: 9시 개점인데 온수가 안 나오고 수리는 11시, 사토의 면접도 11시다. info gap: 유우키가 사토의 면접을 알고 사토는 그가 아는 걸 모른다. outcome: 사토가 가게를 유우키에게 맡기고 유우키가 ‘いっかじゃない’라고 받아친다. register: 사토 반말, 유우키 경어. item count: 3.",
+    "evidence": "行ってください。僕、店、見ます。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t128",
+    "title": "체육관 — 손가락과 목",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 켄=선배, 유우키=후배로 고정. goal/obstacle: 켄이 농구를 하자는데 유우키는 내일 시험이고 손가락이 아프며, 켄의 지원서 마감은 오늘 밤이다. info gap: 켄이 이름 한 줄만 썼다는 걸 유우키가 안다. outcome: 켄이 쓰겠다고 하고 ‘쓰면 한 골’을 제안한다. register: 켄 반말, 유우키 경어. item count: 3.",
+    "evidence": "書いたら、一本。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t129",
+    "title": "모의 면접 — 구두 밑창",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=후배, 켄=면접 연습생, 아키=면접관으로 고정. goal/obstacle: 켄의 모의 면접인데 지원 동기가 틀리고 목소리가 작고 구두 밑창이 벗겨졌다. info gap: 아키가 가게가 역 앞이 아니라는 걸 알고 켄은 준비하지 않았다. outcome: 아키가 구두를 빌려주고 켄이 붙으면 갚겠다고 한다. register: 아키 관서벤 반말, 켄 경어(면접 역할극), 유우키 반말. item count: 3.",
+    "evidence": "受かったらでいい。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t130",
+    "title": "보건실 — 세 시간 수면",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=선배, 유우키=후배로 고정. goal/obstacle: 유우키가 네 시간 잠으로 시험을 보려는데 하나가 재우려 한다. info gap: 하나가 유우키의 수면 시간이 세 시간인 걸 안다. outcome: 하나가 재시험 3천 엔을 ‘내년 여행 동행자’ 투자라며 내겠다고 한다. register: 하나 반말, 유우키 경어. item count: 3.",
+    "evidence": "来年の旅行の同行者。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t131",
+    "title": "시험 끝난 밤 — 배낭 무게",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=선배, 유우키=후배로 고정. goal/obstacle: 하나가 혼자 여행을 가려는데 배낭이 무겁고, 유우키는 내일 알바라 1박이 안 된다. info gap: 하나가 둘의 계획을 혼자 만들었다는 걸 유우키가 뒤늦게 안다. outcome: 유우키가 역까지 가방을 들어 주겠다고 한다. register: 둘 다 반말. item count: 2.",
+    "evidence": "駅まで持つ。"
+  },
+  {
+    "file": "dialogue-shorts-11.js",
+    "id": "t132",
+    "title": "옥상 — 결과 전날 밤",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=선배, 유우키=후배로 고정. goal/obstacle: 내일 결과가 나오는데 유우키가 떨어지면 삿포로로 돌아가겠다고 한다. info gap: 하나가 방의 상자 세 개를 보고 유우키의 마음을 알아챈다. outcome: 하나가 ‘낮에 여기서 기다리겠다’고 결정한다. register: 둘 다 반말. item count: 3.",
+    "evidence": "昼、ここで待ってる。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t133",
+    "title": "응모 마감 오 분 전 — 빈 이름",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 아키=점장, 유우키=알바로 고정. goal/obstacle: 23:59 응모 마감인데 배터리 12%, 손가락이 떨리고 두 번째 이름을 못 정했다. info gap: 하나가 누구와 갈지 아직 못 정한 걸 아키가 짐작한다. outcome: 하나가 이름 한 칸을 비운 채 전송하고 나중에 채우겠다고 한다. register: 하나 반말, 아키 관서벤 반말, 유우키 반말. item count: 3.",
+    "evidence": "二人分の名前、今日は一人分しか決まらないの。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t134",
+    "title": "이십일 일 — 묻지 않은 이유",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=후배, 켄=선배로 고정. goal/obstacle: 유우키가 21일을 비워 두라는 말을 받았는데 그게 무슨 뜻인지 몰라 켄에게 묻는다. info gap: 켄이 ‘비워 둬’가 완곡한 거절일 수 있다는 걸 안다. outcome: 유우키가 일요일 오전은 안 된다고 하고 켄이 오후에 이름을 써서 오라고 한다. register: 유우키 경어, 켄 반말. item count: 3.",
+    "evidence": "空けておけ、は断らない断り方だ。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t135",
+    "title": "라면 두 그릇 — 명세서 두 장",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=후배, 하나=선배로 고정. goal/obstacle: 하나가 저녁을 만들어 줬는데 유우키가 더치페이를 고집한다. info gap: 하나의 책상 위에 결제 명세서 두 장이 있는 걸 유우키가 본다. outcome: 하나가 ‘당첨되면 같이 갚으러 가자’고 했다가 스스로 ‘별로’라 접는다. register: 둘 다 반말. item count: 2.",
+    "evidence": "当たったら、一緒に返しに行く？"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t136",
+    "title": "이자카야 — 반대와 정가",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 아키=점장, 하나=사진가로 고정. goal/obstacle: 하나가 표 한 장을 정가로 팔려는데 아키가 ‘せこい’라며 반대한다. info gap: 아키도 예전에 세 건이 있었고 표를 팔아 같은 자리를 다시 샀다는 걸 하나가 모른다. outcome: 하나가 ‘나랑 같잖아’라며 깨닫는다. register: 둘 다 관서벤 반말. item count: 3.",
+    "evidence": "誰かと行くため。決めてへんけど。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t137",
+    "title": "당첨 — 두 장",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 하나=사진가, 유우키=후배로 고정. goal/obstacle: 하나가 표 한 장을 유우키에게 주고 싶지만 말을 못 꺼내고, 유우키는 미나에게 팔라고 한다. info gap: 하나의 속내를 유우키가 모른다. outcome: 하나가 ‘두 장 잡은 게 누구 때문인지’ 묻는 고백으로 끝난다. register: 둘 다 반말. item count: 2.",
+    "evidence": "二枚取ったの、誰のためだと思ってる？"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t138",
+    "title": "새벽 강변 — 한 장의 주인",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=후배, 켄=선배로 고정. goal/obstacle: 켄이 2차 면접에서 떨어진 뒤 새벽 강변에서 속을 감춘다. info gap: 켄이 떨어진 걸 유우키가 모르고, 켄이 인정한다. outcome: 켄이 11월까지 일하겠다고 결정한다. register: 둘 다 반말. item count: 2.",
+    "evidence": "十一月。それまで働く。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t139",
+    "title": "정산 — 일요일의 값",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=인턴, 다나카=상사로 고정. goal/obstacle: 유우키가 가불을 원하는데 다나카가 규정과 윗선을 핑계로 막는다. info gap: 다나카가 규정을 알고 유우키는 모른다. outcome: 유우키가 일요일 배달로 7천 엔을 벌겠다고 하고 다나카의 ‘検討’가 사실상 승인이 된다. register: 둘 다 경어. item count: 3.",
+    "evidence": "入れてください。検討します。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t140",
+    "title": "표를 사는 사람 — 정가와 코스파",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "item count + info gap: 아이템이 4개(オフ会·ガチ恋·コスパ·フレネミー)인데 ‘オフ会？’→‘フォロワーの集まり’, ‘ガチ恋の子もいる’, ‘コスパ、最高じゃん’처럼 뜻풀이 문답이 이어진다. 질문이 인물의 정보 비대칭이 아니라 단어 꺼내기용이고, 표 거래도 정의 설명에 밀린다. 장면 카드부터 다시 써야 한다.",
+    "evidence": "フォロワーの集まり。ガチ恋の子もいる。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t141",
+    "title": "창고 — 팔 수 없는 것",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 아키=점장, 유우키=알바로 고정. goal/obstacle: 재고를 세는데 42개 중 2개가 모자라고 유우키가 하나를 먹었다. info gap: 아키가 범인이 유우키인 걸 알고 유우키가 인정한다. outcome: 아키가 하나는 가져가라고 하고 3천 엔을 닷새 안에 갚겠다고 한다. register: 둘 다 반말. item count: 3.",
+    "evidence": "三千円、返す。五日で。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t142",
+    "title": "세미나실 — 오 분과 한 가지 질문",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=발표자, 하나=청중/선배로 고정. goal/obstacle: 5분 발표를 연습하는데 4분 20초에 끝나고, 하나가 일요일 계획을 묻는다. info gap: 하나가 유우키에게 편지를 남겼지만 내용은 유우키가 모른다. outcome: 하나가 ‘나중에 읽어 봐, 중요한 얘기니까’라며 편지를 두고 간다. register: 둘 다 반말(발표 대사만 경어 역할극). item count: 2.",
+    "evidence": "あとで読んで。大事な話だから。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t143",
+    "title": "리허설 스튜디오 — 돌아온 표",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 미나=사진가, 하나=사진가로 고정. goal/obstacle: 미나가 일요일 촬영이 잡혀 표를 돌려주려는데 하나가 받지 않으려 한다. info gap: 미나가 하나가 다른 표를 ‘넷충’에게 팔았는지 의심하고, 하나는 누구와 갈지 못 정했다고 말한다. outcome: 하나가 ‘팔지 않겠다’고 결정한다. register: 둘 다 반말. item count: 2.",
+    "evidence": "誰に売るか決めてないんじゃない。誰と行くか、決めてないの。"
+  },
+  {
+    "file": "dialogue-shorts-12.js",
+    "id": "t144",
+    "title": "일요일 당직 — 두 장과 한 장",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "role: 유우키=알바, 하나=사진가로 고정. goal/obstacle: 하나가 편지를 읽고 같이 가자는데 유우키는 7시까지 일하고 행사는 6시 반에 시작한다. info gap: 하나가 4월에 유우키의 노트를 열어 본 걸 유우키가 모른다. outcome: 유우키가 ‘뛸게’라며 같이 가기로 한다. register: 둘 다 반말. item count: 2.",
+    "evidence": "今の別に、初めて意味あったね。"
+  }
+]

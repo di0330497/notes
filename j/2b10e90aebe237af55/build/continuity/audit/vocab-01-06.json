@@ -1,0 +1,164 @@
+[
+  {
+    "file": "dialogue-vocab-01.js",
+    "id": "v011",
+    "title": "조별 과제 마감일 — 도서관에서",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 tagged expressions in 18 lines turn the group-project crisis into a word list, and the final 一休み is tacked onto the closing beat. Role, goal/obstacle (submit before the 4:30 box), info gap (jihu already printed every copy), outcome (they decide to run), and register all pass. With 4+ items this is REBUILD, not a trim.",
+    "evidence": "じゃあ、一休みは後。走るよ。"
+  },
+  {
+    "file": "dialogue-vocab-01.js",
+    "id": "v012",
+    "title": "신입의 첫 기획 — 선배와의 짧은 면담",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 business idioms in 18 lines, with 恩返し and 安売り dropped in as closing prompts, so the meeting reads as an idiom list. Role (sato senior, ken new hire), goal/obstacle (ken learns his proposal was reassigned), info gap (sato knows the outcome), outcome (ten more minutes), and register (casual vs polite) pass. 4+ items, so REBUILD.",
+    "evidence": "恩返し、ですか。"
+  },
+  {
+    "file": "dialogue-vocab-01.js",
+    "id": "v013",
+    "title": "이사 첫날 — 새집에서",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Goal/obstacle (criterion 2) and outcome (criterion 4) fail alongside item count: the first-arrival spat dissolves into rain, shelf depth, a leak, cherry blossoms, and a seedling, so no single obstacle drives the scene, and it ends on a thank-you rather than a decision. Criterion 6 fails with 8 items. Role, info gap, and register pass. Three failures, so REBUILD.",
+    "evidence": "……芽生え、持ってきた。"
+  },
+  {
+    "file": "dialogue-vocab-02.js",
+    "id": "v021",
+    "title": "아침 강의 — 졸음과 첫인상",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 body/sleep idioms in 17 lines, including 金縛り and 肩こり inserted into a neck ache, so the scene functions as a word list. Role (classmates), goal/obstacle (photo for the presentation cover vs jihu's sleepiness), info gap (hana already took the photo), outcome (jihu uses it), and register pass. 4+ items, so REBUILD.",
+    "evidence": "金縛りにあったみたいに、首が動かない。"
+  },
+  {
+    "file": "dialogue-vocab-02.js",
+    "id": "v022",
+    "title": "야간 아르바이트 — 시프트 대타",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 shift/work idioms in 17 lines, with two tagged words in one line (区切り and 繰り延べ), so the shift conflict is a vocabulary frame. Role (sato senior, jihu part-timer), goal/obstacle (jihu wants shifts vs slots already filled), info gap (sato left his own slot open), outcome (jihu takes responsibility), and register pass. 4+ items, so REBUILD.",
+    "evidence": "区切りなんて、繰り延べればいいです。三月までに、三万。"
+  },
+  {
+    "file": "dialogue-vocab-02.js",
+    "id": "v023",
+    "title": "새집 첫날 — 이삿짐과 이웃",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Goal/obstacle (criterion 2) fails alongside item count: the move-in has no single obstacle, and the scene tours layout, view, rent, furniture, wall patches, parcels, and an umbrella. Criterion 6 fails with 8 items. Role (aki neighbor, jihu new tenant), info gap (aki knows the previous tenant's umbrella), outcome (jihu offers to repay the fee), and register (Kansai casual vs polite) pass. Two failures, so REBUILD.",
+    "evidence": "見出しに騙されたんちゃう。"
+  },
+  {
+    "file": "dialogue-vocab-03.js",
+    "id": "v031",
+    "title": "발표 전날 — 미뤄 둔 자료",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 presentation/work idioms in 18 lines, with 思いやり dropped in only as an accusation, so the strong order-change conflict is still a word list. Role (classmates), goal/obstacle (finish three slides vs hana's unannounced order change), info gap (jihu already told the professor he would go third), outcome (they clean up together), and register pass. 4+ items, so REBUILD.",
+    "evidence": "思いやりが無い。"
+  },
+  {
+    "file": "dialogue-vocab-03.js",
+    "id": "v032",
+    "title": "발표 보류 — 회의실의 낮은 목소리",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 business idioms in 18 lines, including the 骨抜き/骨 retort, so the hushed meeting is an idiom drill. Role (jihu intern, tanaka senior), goal/obstacle (is the presentation shelved vs tanaka's cryptic warnings), info gap (tanaka is leaving), outcome (jihu is handed the facilitation), and register pass. 4+ items, so REBUILD.",
+    "evidence": "骨抜きじゃないですか。"
+  },
+  {
+    "file": "dialogue-vocab-03.js",
+    "id": "v033",
+    "title": "데이트 후 귀갓길 — 말투가 신경 쓰여",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 speech/relationship idioms in 18 lines, and 戸締まり is tacked onto the reconciliation ending, so the date conversation is a word list. Role (couple), goal/obstacle (hana wants an explanation vs jihu's deflection), info gap (why he was cold on the phone), outcome (he will speak first next time), and register pass. 4+ items, so REBUILD.",
+    "evidence": "戸締まり、見るから。"
+  },
+  {
+    "file": "dialogue-vocab-04.js",
+    "id": "v041",
+    "title": "카페 아르바이트 첫날 — 손에 익지 않는 일",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 手-compound idioms in 17 lines, starting with 手始め on the first task, so the first-day card is a vocabulary series. Role (aki owner, hana new hire), goal/obstacle (survive the opening vs the old machine and spilled beans), info gap (aki knows the machine and his own first-day spill), outcome (he reassures her), and register (Kansai casual vs polite) pass. 4+ items, so REBUILD.",
+    "evidence": "手始めは椅子って言われたので、六つ全部拭きました。"
+  },
+  {
+    "file": "dialogue-vocab-04.js",
+    "id": "v042",
+    "title": "면접 끝난 날 — 결과를 기다리며",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 心/耳/歯 idioms in 18 lines, so the interview-result conversation is a word list. Role (two friends), goal/obstacle (wait for the result vs ken's anxiety and notification off), info gap (ken has not opened the result), outcome (he passed, placement Hokkaido), and register pass. 4+ items, so REBUILD.",
+    "evidence": "結果を心待ちにしてる自分が、一番嫌なんだ。"
+  },
+  {
+    "file": "dialogue-vocab-04.js",
+    "id": "v043",
+    "title": "첫 외근 전날 — 신입의 몸가짐",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 身/手 idioms in 18 lines, and 身代わり pulls the talk into a detour, so the outside-visit prep is a word list. Role (jihu intern, tanaka team leader), goal/obstacle (prepare for the client visit vs shirt and name-card problems), info gap (the client wants jihu's one line), outcome (jihu accepts the instructions), and register pass. 4+ items, so REBUILD.",
+    "evidence": "身代わりは、立てないんですか。"
+  },
+  {
+    "file": "dialogue-vocab-05.js",
+    "id": "v051",
+    "title": "발표 전날 — 반쯤 남은 자료",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Outcome (criterion 4) fails alongside item count: hana asks whether jihu will come to the exhibition, he answers 別に, and the scene ends on that deflection with no decision, refusal, acceptance, or responsibility. Criterion 6 fails with 7 items. Role, goal/obstacle (finish the slides by 22:00), info gap (the 札幌 memo), and register pass. Two failures, so REBUILD.",
+    "evidence": "……別に、ね。"
+  },
+  {
+    "file": "dialogue-vocab-05.js",
+    "id": "v052",
+    "title": "편의점 알바 — 부풀린 근무표",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 work idioms in 18 lines, with 前借り, 足止め, and 早引け stacked as excuses, so the timesheet confrontation is a word list. Role (sato senior, jihu part-timer), goal/obstacle (explain the two extra hours vs sato's evidence), info gap (the notice came in jihu's name), outcome (sato fixes it quietly and adds a Saturday shift), and register pass. 4+ items, so REBUILD.",
+    "evidence": "前借りを断られて、書き足しました。"
+  },
+  {
+    "file": "dialogue-vocab-05.js",
+    "id": "v053",
+    "title": "냉전 끝 — 늦은 화해",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 6 relationship idioms in 18 lines is still double the 2-3 limit, and 遅咲き is tacked onto the emotional climax. Role (couple), goal/obstacle (reconcile vs a week of silence), info gap (jihu came to the exhibition), outcome (he will go), and register pass. 4+ items, so REBUILD.",
+    "evidence": "……遅咲きで、いいから。"
+  },
+  {
+    "file": "dialogue-vocab-06.js",
+    "id": "v061",
+    "title": "영화 동아리 상영회 — 날짜를 잡다",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Outcome (criterion 4) fails alongside item count: the stated goal is to set the date, but after 18 lines the date is still unsettled and the scene ends on jihu's 別に、気にしてない. Criterion 6 fails with 8 items. Role (film club), goal/obstacle (room only Saturday vs ken's job deadline), info gap (hana's secret double feature), and register pass. Two failures, so REBUILD.",
+    "evidence": "……別に、気にしてない。"
+  },
+  {
+    "file": "dialogue-vocab-06.js",
+    "id": "v062",
+    "title": "발표를 앞둔 팀 — 마감과 뒷말",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Item count (criterion 6) fails: 8 presentation idioms in 18 lines, from 追い込み to 胴上げ, so the deadline meeting is a word list. Role (tanaka boss, jihu junior, sato sales), goal/obstacle (finish the deck vs the bento order and late number changes), info gap (upper management prefers clean numbers), outcome (jihu is assigned the opening), and register pass. 4+ items, so REBUILD.",
+    "evidence": "秒読みだ。"
+  },
+  {
+    "file": "dialogue-vocab-06.js",
+    "id": "v063",
+    "title": "시험이 끝나면 — 당일치기 바다 계획",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Outcome (criterion 4) fails alongside item count: the trip is discussed but never decided, and the scene ends on a joke about next year's somersault. Criterion 6 fails with 7 items. Role (friends; aki works at the cafe), goal/obstacle (day trip vs November cold and road closures), info gap (aki checked the roads), and register pass. Two failures, so REBUILD.",
+    "evidence": "浅い所で練習して。"
+  }
+]

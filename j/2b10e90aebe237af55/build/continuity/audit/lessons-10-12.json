@@ -1,0 +1,326 @@
+[
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e109",
+    "title": "시험 공부 — 단어",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Yuuki = quiz writer, Ken = friend); goal/obstacle is writing the さっき entry; info gap is Ken knowing the bakery opened last month; outcome is the 10th question finished; register consistent (both plain); 3 items.",
+    "evidence": "それ、先月だろ。俺、先月そこで買った。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e110",
+    "title": "시험 공부 — 발음",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Yuuki = recording, Ken = voice sample); goal/obstacle is the 長音 take blocked by Ken's おばあさん/しょがない; info gap is Ken not knowing his own pronunciation; outcome is using both voices and re-recording; register consistent; 3 items.",
+    "evidence": "高校から「しょがない」って言ってる。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e111",
+    "title": "시험 공부 — 시험",
+    "lv": "5",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Sato = senior submitting the application, Yuuki = candidate); goal/obstacle is the plain-Japanese test vs. Yuuki's 敬語 dodge; info gap is Sato submitting Yuuki's name; outcome is the Friday deadline; the 検討します switch is explicitly flagged by Sato; 3 items.",
+    "evidence": "来年の先生、君の名前で出した。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e112",
+    "title": "발음 연습 — 장음",
+    "lv": "5",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Hana = recording, Yuuki = helper); goal/obstacle is fitting the intro into 15 seconds; info gap is Yuuki hearing the 1-second breath; outcome is the take fitting and the subtitle fix; register consistent; 3 items.",
+    "evidence": "足りないのは、息。最初に1秒吸ってる。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e113",
+    "title": "발음 연습 — 악센트",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Hana = videographer, Aki = shop owner/voice, Yuuki = helper); goal/obstacle is recording 「あき」 vs. Aki's lost accent; info gap is her Osaka/grandmother backstory; outcome is cat + photo + one final あき; register consistent (Aki Kansai); 3 items.",
+    "evidence": "声も祖母ならいいけど、録れない。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e114",
+    "title": "발음 연습 — 연습",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "[items] Four tagged customer phrases (いらっしゃいませ, ご注文は以上でよろしいでしょうか, 少々お待ちください, またお越しくださいませ) exceed the 2–3 limit; the last-take goal, the misunderstanding about store noise, the final-line decision, roles, and register pass.",
+    "evidence": "……じゃあ、言うよ。またお越しくださいませ。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e115",
+    "title": "언어 학습 — 학습법",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Yuuki = new teacher, Aki = shop owner); goal/obstacle is learning to teach 敬語 vs. Aki refusing; info gap is her 'one week' being a lie; outcome is bringing the notebook and both admitting three days; register consistent; 3 items.",
+    "evidence": "覚えてない。真似してただけ。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e116",
+    "title": "언어 학습 — 실수",
+    "lv": "5",
+    "verdict": "REPAIR",
+    "reason": "[register] Sato speaks plain throughout (本番はいつ？ / 嫌だな / 図星) but switches to ます only in '一つずつ聞きます。', and Aki, otherwise Kansai plain, inserts the standard polite 'じゃありません。' for the item line; roles, goal/obstacle, info gap, outcome, and 3 items pass.",
+    "evidence": "一つずつ聞きます。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e117",
+    "title": "언어 학습 — 동기",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Aki = shop owner, Yuuki = teacher); goal/obstacle is Aki asking why he keeps teaching vs. his evasions; info gap is her counting his three mistakes; outcome is the Friday answer; register consistent; 3 items.",
+    "evidence": "今日、三回間違えた。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e118",
+    "title": "뉴스 — 기사 읽기",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Tanaka = 担当, Yuuki = student/worker, Aki = server); goal/obstacle is reading the article before the shift vs. its muddled structure; info gap is Tanaka's name in paragraph 6; outcome is opening the presentation with his name; register consistent (Tanaka plain, Yuuki polite); 3 items.",
+    "evidence": "……あ。6段落目に、会社の名前。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e119",
+    "title": "뉴스 — 통계",
+    "lv": "5",
+    "verdict": "REPAIR",
+    "reason": "[items] Four tagged items (お決まりですか, ～はずだった, そして, ～わけにはいかない) exceed the 2–3 limit; the 41st-voice reveal, 5-minute assignment, roles, register, and outcome pass.",
+    "evidence": "お決まりですか。"
+  },
+  {
+    "file": "dialogue-lessons-10.js",
+    "id": "e120",
+    "title": "뉴스 — 사회 문제",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Yuuki = staff, Tanaka = customer/mentor); goal/obstacle is arguing the real cause vs. the 5-minute cap; info gap is Tanaka learning he will be contradicted; outcome is 5 minutes with Tanaka filling the rest; the 検討します switch is marked as mimicry; 3 items.",
+    "evidence": "足りないからじゃなくて、辞める人が多いからです。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e121",
+    "title": "비즈니스 미팅 — 계약",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "[role] Sato shows the second-floor unit and sets the rent and bath terms (六万、三月から、風呂は一階の店のを借りる) like the landlord, then says he is only the first-floor tenant and cannot be the guarantor; no one with lease authority is established. The guarantor/reason-line goal, info gap, Friday deadline, register, and 3 items pass.",
+    "evidence": "僕は一階の借主。上の保証人にはなれない。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e122",
+    "title": "비즈니스 미팅 — 일정",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Hana = videographer, Sato = shop, Yuuki = presenter); goal/obstacle is the 16:30 light vs. the 14:00 change; info gap is Yuuki learning the time moved (Sato already knew); outcome is running to make it; register consistent; 3 items.",
+    "evidence": "……あ。発表、十四時に変わったそうです。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e123",
+    "title": "비즈니스 미팅 — 협상",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "[register] Yuuki speaks polite to Aki but drops to the plain imperative '空けて' in the same line as polite '決めましょう'; the plate negotiation, info gap, 31st decision, roles, and 2 items pass.",
+    "evidence": "じゃあ、名前の欄は空けて。三十一日に決めましょう。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e124",
+    "title": "프레젠테이션 — 발표",
+    "lv": "5",
+    "verdict": "REBUILD",
+    "reason": "[items] Four tagged items (はい, ～に比べて, ～というのは, わかります) exceed the 2–3 limit. [register] Tanaka speaks plain throughout but switches to polite in '……わかります。' and mixes '私です。二十年、一度も言わなかった。'; the 41st-voice reveal, goal/obstacle, and outcome pass.",
+    "evidence": "……わかります。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e125",
+    "title": "프레젠테이션 — 질의응답",
+    "lv": "5",
+    "verdict": "REBUILD",
+    "reason": "[items] Four tagged items (～おそれがある, はい, ～にとって, ～じゃありませんでした) exceed the 2–3 limit. [register] Tanaka's only polite line, '今の、答えじゃありませんでした。', breaks his otherwise plain speech. The consent gap, contract-line outcome, roles, goal, and info pass.",
+    "evidence": "今の、答えじゃありませんでした。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e126",
+    "title": "프레젠테이션 — 피드백",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "[register] Tanaka speaks plain throughout but switches to polite only in '悪い発表じゃありませんでした。'; the evaluation/contract-line thread, role, goal, info gap, outcome, and 2 items pass.",
+    "evidence": "悪い発表じゃありませんでした。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e127",
+    "title": "협상 — 가격",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Hana = buyer, Aki = seller, Yuuki = helper); goal/obstacle is 10 cakes within 30,000 vs. the 35,000 quote; info gap is Hana photographing Aki's face as leverage; outcome is 10 for 30,000 with the photo to be deleted; register consistent; 2 items.",
+    "evidence": "今の顔、撮った。これで五千円。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e128",
+    "title": "협상 — 조건",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Sato = boss/lender, Yuuki = borrower); goal/obstacle is the 30,000 shortfall vs. Sato's conditions; info gap is Sato hearing it from Tanaka; outcome is acceptance with かしこまりました; register consistent; 3 items.",
+    "evidence": "三月の引っ越し、三万円足りないんだって。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e129",
+    "title": "협상 — 양보",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Sato = recommender, Yuuki = candidate); goal/obstacle is Yuuki declining vs. the Wednesday class stopping; info gap is the class closure; outcome is Sato yielding and Yuuki taking the monthly assistant role; register consistent; 3 items.",
+    "evidence": "辞退すると、水曜の教室が止まるおそれがある。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e130",
+    "title": "자연·등산 — 준비",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Ken = senior, Yuuki = junior); goal/obstacle is the Asahikawa trip vs. Ken not packing; info gap is packing would mean committing; outcome is Ken paying and Yuuki committing to the water/map; register consistent (マジっすか is marked 半敬語); 3 items.",
+    "evidence": "詰めたら、行くことになる。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e131",
+    "title": "자연·등산 — 날씨",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Ken = guide/senior, Yuuki = junior); goal/obstacle is going up vs. thunder/clouds; info gap is Asahikawa's snow still showing sky; outcome is going up and waiting for the result; register consistent; 3 items.",
+    "evidence": "旭川は、雪でも空が見える。"
+  },
+  {
+    "file": "dialogue-lessons-11.js",
+    "id": "e132",
+    "title": "자연·등산 — 경치",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "[register] Yuuki uses です/ます (笑ってません / はじめてです / 撮らないんですか / 描きます) but answers Ken's '見えないな' with the plain '曇ってるから。'; the Fuji/location info gap, the five-minute drawing outcome, roles, and 2 items pass.",
+    "evidence": "曇ってるから。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e133",
+    "title": "바다·수영 — 준비",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "[register] Hana mixes polite and plain in one line ('降らないですよね。空、全部青い。'). [outcome] The scene ends on the lost sock with tomorrow's money — no decision, refusal, acceptance, or responsibility about it; roles, goal/obstacle, info gap, and 2 items pass.",
+    "evidence": "……明日の金が入ってた。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e134",
+    "title": "바다·수영 — 안전",
+    "lv": "2",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Yuuki/Hana = beachgoers); goal/obstacle is lunch vs. the full restaurant and slippery rocks; info gap is Yuuki knowing the wet rock/tide; outcome is Hana accepting his help and changing the train; register consistent (both polite); 2 items.",
+    "evidence": "足元にお気をつけくださいと書いてあります。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e135",
+    "title": "바다·수영 — 추억",
+    "lv": "2",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Hana/Yuuki = friends); goal/obstacle is going to Hokkaido's sea vs. his 今度 evasions; info gap is 今度 being a postponement word; outcome is next winter set and both putting it in the schedule; register consistent; 2 items.",
+    "evidence": "今度って言葉は、全部後回しにする時に使うんだ。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e136",
+    "title": "캠핑 — 장비",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Ken = camper/senior, Yuuki = junior); goal/obstacle is a tent vs. the hole in it; info gap is Ken selling his rods 'to himself' and having a third tent; outcome is Yuuki returning it and Ken saying no need; register consistent; 2 items.",
+    "evidence": "釣り。……竿、全部売ったけど。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e137",
+    "title": "캠핑 — 불",
+    "lv": "2",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Ken/Yuuki = campers); goal/obstacle is starting the fire vs. wind/wet paper; info gap is the money in Yuuki's sock, not his wallet; outcome is two bags for the two kinds of money; register consistent (Yuuki polite, Ken plain); 2 items.",
+    "evidence": "財布じゃなくて、靴下に入ってるよ。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e138",
+    "title": "캠핑 — 요리",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Ken = cook/senior, Yuuki = helper); goal/obstacle is filleting the fish without experience; info gap is Ken doubting 'once' and Yuuki's shaking hand; outcome is deciding to eat with honesty deferred to tomorrow; register consistent; 2 items.",
+    "evidence": "一度って言えば、出来るって思われる。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e139",
+    "title": "시장 — 생선",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "[register] Yuuki speaks polite to Aki but drops to plain in '残したら、返さないといけないから。'; the fish choice, info gap, purchase outcome, roles, and 2 items pass.",
+    "evidence": "残したら、返さないといけないから。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e140",
+    "title": "시장 — 채소",
+    "lv": "2",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Aki = seller, Yuuki = buyer); goal/obstacle is buying tomatoes vs. separating store and personal money; info gap is why Yuuki pays separately; outcome is one today and one tomorrow; register consistent; 2 items.",
+    "evidence": "言えないから、別に払うんです。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e141",
+    "title": "시장 — 값",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "[register] Yuuki mixes polite and plain in one line — '多いんです。で、来ない。' — and otherwise uses です/ます with Aki; the price/size/今度 thread, roles, info, and Sunday outcome pass.",
+    "evidence": "その今度、一番多いんです。で、来ない。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e142",
+    "title": "생선가게 — 종류",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "[register] Yuuki uses です/ます with Sato (鯛にしました / 重いです / 下してもらえますか) but answers 'なんで' with the plain '安かったから。'; the fish choice, info gap, carry outcome, roles, and 2 items pass.",
+    "evidence": "安かったから。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e143",
+    "title": "생선가게 — 손질",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "[register] Yuuki speaks polite to Sato but drops to plain in '一度もやった事が無いから。' and '次も頼む。'; the filleting thread, info gap, acceptance, roles, and 2 items pass.",
+    "evidence": "一度もやった事が無いから。"
+  },
+  {
+    "file": "dialogue-lessons-12.js",
+    "id": "e144",
+    "title": "생선가게 — 조리",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: roles fixed (Sato = cook/boss, Yuuki = apprentice); goal/obstacle is cooking vs. too much salt and Yuuki's impatience; info gap is Sato knowing he can't wait; outcome is Yuuki agreeing to come at 6; register consistent; 2 items.",
+    "evidence": "……待てないです。"
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t217",
+    "title": "한여름의 겨울 드라마",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: the want is for jihu to send the photos he promised; his delay is the obstacle, aki knows he has sent none, and he ends by promising next week. Register is steady and there are 3 items.",
+    "evidence": "「一枚も送ってないやろ。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t218",
+    "title": "천장이 부풀었다 — 누수",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: the leak is the obstacle, the landlord is away until the 17th, ken knows the cheap-rent tie is breaking and that jihu sent zero photos, and the outcome is tomorrow at the management company. 3 items.",
+    "evidence": "「大家さん、盆に大阪。17日まで戻らない。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t219",
+    "title": "축제 전날 — 연습은 안 한다",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over the 2-3 limit; the yes/no exchange is pure item filler. The festival/video conflict and outcome are sound.",
+    "evidence": "「ほんとに？」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t220",
+    "title": "편의점 아침 — 전화는 받지 않는다",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged keigo expressions, one over. Role, goal (avoid the Obon call), info gap (both are hiding), and outcome hold.",
+    "evidence": "「失礼いたします、って伝えますか。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t221",
+    "title": "후지산이냐, 다카오산이냐",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: ken wants one last trip before the interview result; money and jihu's waiting anxiety block it, and ken knows jihu is restless. Outcome is a 3,000-yen mountain trip. 3 items.",
+    "evidence": "「山、行こう。三千円の範囲で。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t222",
+    "title": "회의실 — 검토합니다의 뜻",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, a grab bag one over the limit. The treatment/evasion thread and the \"who told you\" reveal work.",
+    "evidence": "「心頭滅却で乗り切ります。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t223",
+    "title": "炉端 — 못 본 척",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana spots Mina across the room and wants to act normal; her friends do not know the history. Outcome is not going, plus a drink. 3 items.",
+    "evidence": "「行かない。見送りは、私の方が上手。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t224",
+    "title": "소극장 — 눈물은 조명 탓",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana probes whether ken liked the play and will join; he denies crying and hides who invited him. Outcome is backstage. 3 items.",
+    "evidence": "「裏方。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t225",
+    "title": "여름 호러전 — 24도에서",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana wants jihu to admit he was scared; he keeps denying it. She knows he closed his eyes, and the outcome is she will not take the photo. 3 items.",
+    "evidence": "「……怖かった。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t226",
+    "title": "치라시 마감 — 3,000엔",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over. The deadline/old-shop avoidance and the 3,000-yen payoff are solid.",
+    "evidence": "「商店街の写真、三軒入れたい。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t227",
+    "title": "현관의 지오라마",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: the diorama is due tomorrow and a building is missing; ken has been looking for it and jihu forgot it. Outcome is to make it today. 3 items.",
+    "evidence": "「今日、作る。」"
+  },
+  {
+    "file": "dialogue-shorts-19.js",
+    "id": "t228",
+    "title": "골목 공사 — 검토합니다",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: sato wants aki to join his shop; aki wants to stay, and sato already knows her answer. Outcome is to decide after Obon. 3 items.",
+    "evidence": "「盆が終わったら、考えるわ。」"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t229",
+    "title": "AI 기획서 — 첫 검토",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants feedback on the AI proposal; tanaka grills him on its positioning. Tanaka spots the one human line, and the outcome is to explain it Friday. 3 items.",
+    "evidence": "金曜、5分。この一行の説明を。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t230",
+    "title": "평가 전날 — 매점 앞",
+    "lv": "3",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over; the \"invitation\" question is an item-pull that does not follow the \"stopgap job\" offer. The job-offer conflict and outcome work.",
+    "evidence": "招き、ですか。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t231",
+    "title": "야간 재고 — 창고의 소리",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: ken plans to quit in September; jihu tries to talk him out and has his own evaluation. Ken reverses, and the outcome is an invitation for next year. 3 items.",
+    "evidence": "辞めないと、決めた。今、決めた。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t232",
+    "title": "번역 알바 — 서점가 카페",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants to finish the translation; the editor ordered the subject name erased. Hana knows a Tanaka, and the outcome is she will credit jihu. 3 items.",
+    "evidence": "あんたの。翻訳した人。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t233",
+    "title": "발표 리허설 — 회의실",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over; the \"room\" tag is a bare noun. The rehearsal critique and the Sato reveal are strong.",
+    "evidence": "会議室、5分だけ見てください。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t234",
+    "title": "얼룩진 셔츠 — 코인세탁방",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu needs a white shirt by 11; the red-pen stain and 3,000 yen block him. Hana thinks blood, he reveals the pen, and the outcome is to dry it at her place. 3 items.",
+    "evidence": "……たぶん、行きます。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t235",
+    "title": "부두 산책 — 지도 메일",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu is waiting for 11 and cannot open Tanaka's map mail (battery). Hana opens it and finds a 19:00 ramen shop with no date; the outcome is his decision to say his usual \"nothing\" line. 3 items.",
+    "evidence": "……日付が、書いてありません。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t236",
+    "title": "화단 손질 — 사기 전화",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu waters the office flower bed unasked; tanaka questions him and a scam call interrupts. The son/flowers backstory lands, and the outcome is watering again tomorrow. 3 items.",
+    "evidence": "……明日も、水、あげます。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t237",
+    "title": "발주서 — 카페 예약",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants the new store order under Sato's name; an individual name is refused. The account is under aki's name, and the outcome is her decision to inherit. 3 items.",
+    "evidence": "……私の名前や。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t238",
+    "title": "공원 — 해바라기와 온도",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants to rehearse; hana gives him five minutes and critiques his speed. She knows he is nervous, and the outcome is she will photograph him. 3 items.",
+    "evidence": "ある。写真、撮るから。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t239",
+    "title": "시장 뒷길 — 배 세 척",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: sato wants jihu as the fourth employee; jihu refuses and sato's own offer came back as \"under review\". The reveal is that Tanaka recommended jihu, and the outcome is sato letting it go. 3 items.",
+    "evidence": "慣れるな。……まあ、いっか。"
+  },
+  {
+    "file": "dialogue-shorts-20.js",
+    "id": "t240",
+    "title": "고가 아래 라멘집 — 제안",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over. The evaluation reveal and the April job offer are strong.",
+    "evidence": "鶴の一声が要りましたけどね。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t241",
+    "title": "새 신발 — 카페 카운터",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana wants her umbrella back and sells jihu the new shoes; he refuses. She knows his size from his deliveries, and the outcome is 3,000 yen and going home together tomorrow. 3 items.",
+    "evidence": "明日。一緒に帰るから。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t242",
+    "title": "원정 경기 전날 — 대학 체육관",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 basic grammar items, one over; the \"which number\" question exists only to use that item. The typhoon/away-match conflict is clear.",
+    "evidence": "どの番がいい？"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t243",
+    "title": "태풍 전날 — 낫과 흙",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: aki wants the harvest in before the typhoon; the 3 p.m. train shutdown blocks it. She rarely says she is helped, and the outcome is a conditional offer of the field. 3 items.",
+    "evidence": "来年も来ます。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t244",
+    "title": "이삿날 — 책장과 현관",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: sato is moving in a typhoon with no truck or electricity; jihu helps. Sato has thrown away all his books, and the outcome is \"go home\" after the futon offer. 3 items.",
+    "evidence": "帰れ。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t245",
+    "title": "영화가 끝난 뒤 — 좌석 한쪽",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over; the \"suddenly\" line is a bare adverb tag. The blackout/missed-ending conflict and outcome work.",
+    "evidence": "突然、自信だけある。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t246",
+    "title": "수묵화 앞에서 — 미술관",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: aki wants to see the exhibition before it closes; the typhoon and closing announcement block it. The mother/grandmother backstory is the gap, and the outcome is to leave. 3 items.",
+    "evidence": "雨、強くなってきた。帰るで。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t247",
+    "title": "골목 노포 — 저녁 손님",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: tanaka visits the shop on a typhoon day; sato serves him and jihu returns a lighter. Tanaka admits he knew about the store since May, and the outcome is \"too late\". 3 items.",
+    "evidence": "…もう遅いです。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t248",
+    "title": "캠핑 취소 — 불 피우기 전",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Criterion 6 (items): 4 tagged items, three of them rain onomatopoeia in consecutive lines, so the scene reads as a rain-word drill. Per the brief, a vocabulary-list scene with 4+ items is a REBUILD; the camping conflict alone does not carry it.",
+    "evidence": "ザーザー降ってきた。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t249",
+    "title": "사진 공모전 — 전시장 입구",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana wants jihu to see the award photo before the 5 p.m. close; his delivery shift blocks it. The photo is his umbrella, and the outcome is he refuses to return it. 3 items.",
+    "evidence": "じゃあ、返さない。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t250",
+    "title": "동물원 — 호랑이 우리 앞",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana wants a tiger photo before the 4 p.m. close; the tiger will not move and it rains. Aki's brother backstory is the gap, and the outcome is one photo. 2 items.",
+    "evidence": "一枚だけ。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t251",
+    "title": "이사 준비 — 검진 결과",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: aki wants to help ken move and learn his test result; he hides the re-exam. She finds it, and the outcome is he will go and she will go with him. 3 items.",
+    "evidence": "行く。行かないと入れないし。"
+  },
+  {
+    "file": "dialogue-shorts-21.js",
+    "id": "t252",
+    "title": "여름 회식 — 이자카야",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants his internship extended; tanaka evades with \"under review\". Tanaka's electricity is out and he lives alone, and the outcome is sato lets him stay over. 3 items.",
+    "evidence": "まいっか。泊まれ。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t253",
+    "title": "천장의 양동이 — 관리회사 전화",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants the roof fixed; the management company will not answer and the landlord is in Osaka. Ken knows their \"fix it only if reported first\" rule, and the outcome is to report first next time. 2 items.",
+    "evidence": "…先に言ってください。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t254",
+    "title": "돌려주지 않는 이유 — 카페",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over; the counter tag is a meta grammar note and the \"three things\" line is a counting drill. The umbrella/title conflict and outcome hold.",
+    "evidence": "三つ、借りてますね。傘、写真、題名。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t255",
+    "title": "연장 대신 기획 — 진보초 사무실",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants his contract extended; tanaka refuses (budget, April hire). Tanaka reveals the name was decided at the top, and the outcome is jihu writing the September plan. 3 items.",
+    "evidence": "書きます。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t256",
+    "title": "지워진 이름 — 요코하마 가게",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: sato wants jihu as the fourth employee; jihu hesitates. Sato erased his name to wait for an answer, and the outcome is one chance in September. 3 items.",
+    "evidence": "一度で決めろ。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t257",
+    "title": "가게 앞의 종이 한 장 — 나카메구로",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: aki's new shop has only three regulars; hana put up a flyer. Aki knows hana did it and that two neighbors came, and the outcome is to leave it up and sign her name next time. 2 items.",
+    "evidence": "剥がへん。次は、名前を書け。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t258",
+    "title": "세 개 남은 상자 — 도요스 창고",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants ken to book the re-exam; ken avoids it. Aki already booked it, and the outcome is ken will call himself. 2 items.",
+    "evidence": "じゃあ、掛けてください。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t259",
+    "title": "푸른 은행나무 — 사람이 든 사진",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana needs a photo with a person; jihu refuses to be photographed. She knows he has refused since April, and the outcome is he asks for the camera to shoot her. 3 items.",
+    "evidence": "撮ってる方が、好きなので。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t260",
+    "title": "간판은 안에 — 옛 가게 앞",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: sato wants to keep the old signboard; aki says the new shop needs a new name. The date on the back is the gap, and the outcome is old name inside, new name outside. 3 items.",
+    "evidence": "…中に掛ける。外は、新しい名前。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t261",
+    "title": "이름을 넣는 조건 — 편집실",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: mina wants a 15-second promo; hana demands credit. Mina admits there is no name-erasure clause, and the outcome is hana will keep asking until it passes. 3 items.",
+    "evidence": "通すまで、言う。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t262",
+    "title": "부탁받지 않은 물 — 도요스 공원",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants to know who wrote his name; tanaka answers indirectly. The reason is the unasked watering, and the outcome is tanaka \"under review\" (= no rest), which jihu calls out. 2 items.",
+    "evidence": "…検討します。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t263",
+    "title": "백 장 중 한 장 — 고엔지 공원",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu must choose one of 100 photos for his mother; he cannot choose. Hana knows which photo is \"alive\", and the outcome is sending the umbrella photo. 2 items.",
+    "evidence": "…送ります。"
+  },
+  {
+    "file": "dialogue-shorts-22.js",
+    "id": "t264",
+    "title": "네 번째 자리 — 요코하마 이자카야",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants the fourth slot; sato chose ken. Sato reveals ken got it by showing up on the 5th, and the outcome is jihu gets September planning and Saturdays. 3 items.",
+    "evidence": "九月、企画。それと、土曜だけ。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t265",
+    "title": "이사할 방 — 평수와 마당",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants an apartment before next month; the best one is behind aki's shop and she claims the yard. Outcome is the 5:30 chair duty for 5,000 yen off. 3 items.",
+    "evidence": "……五時半ですね。仕方ないです。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t266",
+    "title": "카페 아침 — 늦잠과 새 앞치마",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Criteria 5 and 6 fail: jihu switches from plain forms to polite forms with the same boss (register), and the scene carries 4 tagged items, one over. Two failures, so REBUILD.",
+    "evidence": "ごめん。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t267",
+    "title": "교토의 절 — 조용한 소나기",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana waits for the 6 p.m. result with a 2% battery; jihu saw the envelope two hours earlier. Outcome is a rejection and the next review in November. 3 items.",
+    "evidence": "知ってた。封筒、軽かったもん。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t268",
+    "title": "도서관 — 탐정 소설과 정관",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu needs a guarantor; aki cannot (income) and ken is moving to Asahikawa. Ken refuses but offers to move boxes, and the outcome is \"free\". 2 items.",
+    "evidence": "無料の。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t269",
+    "title": "실험실 — 무거운 문 너머",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu needs 30 minutes in the lab; the heavy door locks him out. Ken knows it pulls, and the outcome is the key tomorrow and ken fetching the bags. 3 items.",
+    "evidence": "鍵、明日でいい。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t270",
+    "title": "새 케이크 — 가차 없는 평가",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: aki wants honest feedback on the cake; hana photo-first politeness blocks it. Aki halved the sugar, and the outcome is taste next week and another shoot. 2 items.",
+    "evidence": "……今日は写真の為に作った。味は来週。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t271",
+    "title": "학식 점심 — 지방과 부양",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu needs a guarantor; ken is moving to Asahikawa. Ken reveals his parents are there and he is the son, and the outcome is ken's decision. 3 items.",
+    "evidence": "仕方なくない。決めた。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t272",
+    "title": "미술관 — 오래된 초상화",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana and aki view a portrait; aki reveals it is her grandmother and the ryokan was sold. Outcome is one photo of the sign. 3 items.",
+    "evidence": "……一枚だけな。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t273",
+    "title": "체육관 — 허리와 촉탁 이야기",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: ken is running on an injured back; jihu wants him to take care. Ken offers his post, and the outcome is he will fix it while running. 3 items.",
+    "evidence": "治す。走りながら。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t274",
+    "title": "오타루 새벽 — 돛배와 노래",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana wants light for a photo at the 5:10 first train; rain and a stationary boat block it. The umbrella is the one jihu borrowed, and the outcome is he holds it and shoots. 3 items.",
+    "evidence": "当たり前。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t275",
+    "title": "영화관 — 걸작과 자물쇠",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: aki wants to see the 10 p.m. movie; she locked the shop key inside. Jihu has been pocketing it, and the outcome is they run. 3 items.",
+    "evidence": "走るで。"
+  },
+  {
+    "file": "dialogue-shorts-23.js",
+    "id": "t276",
+    "title": "이자카야 — 삼촌과 시대극",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over. The guarantor negotiation and tanaka's May reveal are strong.",
+    "evidence": "……保証人、僕では駄目でしょうね。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t277",
+    "title": "검토의 답 — 진보초 회의실",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants an extension; tanaka refuses and reveals the article position and an April seat. Outcome is no extension but a seat from April. 3 items.",
+    "evidence": "四月から、席がある。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t278",
+    "title": "예약 — 편의점 앞",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over; the formal conjunction is odd in a casual scene. The booking conflict and outcome hold.",
+    "evidence": "しかし、一人で行く。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t279",
+    "title": "열쇠 반납 — 옛 가게",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over. The key/photo conflict and the one-photo trade are strong.",
+    "evidence": "取引や。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t280",
+    "title": "옛 간판 — 가게 영업 후",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 6 (items): 4 tagged items, one over; the \"master\" tag is a bare noun. The signboard/inheritance conflict and outcome hold.",
+    "evidence": "主人、看板、届けたぞ。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t281",
+    "title": "이름 칸 — 도서관 전시실",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana's photo is recommended again but her name is replaced by Mina. She submitted via her real account, and the outcome is she will not erase it. 3 items.",
+    "evidence": "……あなたが、言う？"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t282",
+    "title": "삼천 엔 — 비 오는 창가",
+    "lv": "4",
+    "verdict": "REBUILD",
+    "reason": "Criteria 4 and 6 fail: 4 tagged items, one over, and the scene ends on disappointment plus an idiom correction, with no decision, refusal, acceptance, or responsibility. Two failures, so REBUILD.",
+    "evidence": "……その言葉、合ってます？"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t283",
+    "title": "막차 앞 — 에노시마 바다",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana wants a photo before the last train; only two trains remain and jihu wants to repay 1,800 yen. Outcome is one photo. 3 items.",
+    "evidence": "じゃあ、写真、一枚でいい。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t284",
+    "title": "재검사 — 병원 앞",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: aki wants the truth about ken's re-exam; he evades. Outcome is he admits he was glad she came, and she says tell me first next time. 3 items.",
+    "evidence": "今度は、先に言え。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t285",
+    "title": "계약직 — 찻집",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: jihu wants his contract terms; tanaka lectures on integrity and reveals the first year is a contract employee. Outcome is jihu will read it. 3 items.",
+    "evidence": "……見ます。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t286",
+    "title": "논공행상 — 선술집",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "All six pass: sato wants credit for the new store; the report lists only the store name. Tanaka overhears jihu's \"but\", and the outcome is tanaka paying. 3 items.",
+    "evidence": "足りる。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t287",
+    "title": "비 갠 뒤 — 버스 정류장",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "All six pass: hana wants jihu at the exhibition; his Friday shift blocks it. She changed her shift to 19:00, and the outcome is he agrees to come and take the photo. 2 items.",
+    "evidence": "あります。"
+  },
+  {
+    "file": "dialogue-shorts-24.js",
+    "id": "t288",
+    "title": "모기 — 자취방",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Criterion 4 (outcome): the scene ends on hana's question about his \"nothing\" with no decision, refusal, acceptance, or responsibility from jihu. Role, goal, info gap, register, and 3 items hold.",
+    "evidence": "その『別に』、今年、何回目？"
+  }
+]
