@@ -3186,6 +3186,141 @@
   "evidence": "…冬の、短い雨。"
  },
  {
+  "file": "dialogue-ko-01.js",
+  "id": "u011",
+  "title": "마감 뒤 백룸 — '검토'는 거절",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass (item count exempt for dialogue-ko textbook scenes). Roles fixed (Aki=senior, Jihu=junior part-timer); Jihu wants Saturday off, blocked by the already-filled shift; he misreads 検討 as a positive answer while Aki knows it is a refusal; he accepts the Sunday shift; Jihu polite / Aki casual.",
+  "evidence": "月曜日に。検討すると言われました。"
+ },
+ {
+  "file": "dialogue-ko-02.js",
+  "id": "u021",
+  "title": "가전 매장 이어폰 코너 — 割引과 値引き",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass (item count exempt). The 3,000-yen earphone purchase is the goal, the budget and Jihu's fear of haggling are the obstacles, he thinks 値引き must be requested while Hana knows the tag says at the register, and the 2,700-yen total resolves it; both casual.",
+  "evidence": "……値引きって、店員さんに自分で言うやつだよね。"
+ },
+ {
+  "file": "dialogue-ko-03.js",
+  "id": "u031",
+  "title": "개점 준비 — 手가 붙어도 손이 아닌 말",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass (item count exempt). Aki is the owner opening on the 3rd, Jihu the helper; the old address on the order form is a real obstacle (with the staffing worry), Jihu spots what Aki forgot, and they decide to call tomorrow morning; Aki's Kansai casual and Jihu's casual are consistent.",
+  "evidence": "前の店の住所になってる。"
+ },
+ {
+  "file": "dialogue-ko-04.js",
+  "id": "u041",
+  "title": "이삿날 — 手狭한 방과 建前",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass (item count exempt). The moving-day scene has a real problem in the cleaning-fee clause; Jihu misreads 建前 and Ken reveals 本音, the handwritten 特約 is a genuine gap, and they decide to call now; all three friends speak casual consistently.",
+  "evidence": "建前って建物の前でしょ。玄関、もう洗っておいたよ。"
+ },
+ {
+  "file": "dialogue-ko-05.js",
+  "id": "u051",
+  "title": "학원제 사흘 전 — 마음가짐과 타협점",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass (item count exempt). The festival prep has a real conflict: 40 copies and 40 name tags vs 20 attendees, and the 7:00 delivery permit hidden on the back of the 心得; the 6:30 arrival and 10 name tags settle it; all students casual.",
+  "evidence": "じゃ、折り合い。六時半に来て。名札は十枚で足りる。"
+ },
+ {
+  "file": "dialogue-ko-06.js",
+  "id": "u061",
+  "title": "축제 예산 회의 — 어긋난 연락, 남은 납득",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass (item count exempt). The budget meeting has a real goal (finish by 9), obstacles (fees half, late flyers, supply costs), a gap (the draft says one carry-over, the handout two), and a decision (30,000 yen to fees); Jihu's polite register and Hana/Ken's casual register are consistent per speaker.",
+  "evidence": "…あの、この下書きです。繰越が一回なのに、配った資料は二回です。"
+ },
+ {
+  "file": "dialogue-ko-07.js",
+  "id": "u071",
+  "title": "대학 앞 카페 — 서른 명짜리 명단",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass (item count exempt). The 30-name list vs Aki's 12 is a real conflict; the 水増し accusation and Jihu's empty-chair reason are the gap; writing 予備18 settles it; Aki's Kansai casual and Jihu's casual are consistent.",
+  "evidence": "それ、水増しや。名簿で数を足したらあかん。"
+ },
+ {
+  "file": "dialogue-ko-08.js",
+  "id": "u081",
+  "title": "새벽 빵집 — 좋아하는 대로",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass (item count exempt). The 6:00 opening is blocked by Jihu baking only his favorite flavor; Aki's regulars buy only salt bread and the sign was a customer's request, which is the gap; he goes to apologize and bake again; Jihu/Sato polite and Aki casual are consistent.",
+  "evidence": "六時に来る顔なじみの人、塩しか買わへんの。"
+ },
+ {
+  "file": "dialogue-daily.js",
+  "id": "d368",
+  "title": "SNS DM — 주말 카페 약속",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Daily chat exception: the plan is settled — 11:00 at the station, with details to follow tomorrow. Roles fixed (friends), Hana introduces the new cafe, both casual, and the agreement is the outcome.",
+  "evidence": "十一時に駅の前で待ち合わせでいい？"
+ },
+ {
+  "file": "dialogue-daily.js",
+  "id": "d369",
+  "title": "고백 — 친구에서 연인으로",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "Daily chat exception: the plan is settled — Sunday at the aquarium. Hana's confession is the goal, fear of rejection is the beat, Jihu's mutual feelings are the gap, both casual.",
+  "evidence": "実は、前からユウキのことが好きみたいだ。"
+ },
+ {
+  "file": "dialogue-daily.js",
+  "id": "d370",
+  "title": "택배 재배달 — 배송 조회와 부재",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Daily chat exception: the plan is settled — redelivery tonight after 8:30. Roles fixed (customer/courier), the locker and missed notice are the gap, both polite.",
+  "evidence": "あー、宅配ボックスに入ってますね。暗証番号は通知に書いてありますよ。"
+ },
+ {
+  "file": "dialogue-daily.js",
+  "id": "d371",
+  "title": "구청 전입신고 — 서류와 창구",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Daily chat exception: the next action is settled — finish the move-in filing, then the insurance counter, about 10 minutes. Roles fixed (resident/clerk), the clerk knows the sequence, both polite.",
+  "evidence": "先に転入の手続きを済ませてから、隣の窓口でお願いします。"
+ },
+ {
+  "file": "dialogue-daily.js",
+  "id": "d372",
+  "title": "수강신청 — 인기 강의와 시간표",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Daily chat exception: the next action is settled — decide tonight while checking the timetable. Hana knows the course is a lottery, Jihu doesn't; both casual.",
+  "evidence": "それ、人気だから抽選になるそうだよ。"
+ },
+ {
+  "file": "dialogue-daily.js",
+  "id": "d373",
+  "title": "시프트 교대 부탁 — 알바 단톡",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "Daily chat exception: the plan is settled (Hana covers Friday; Jihu tells the manager tonight), but criterion 3 fails: Hana asks 試験？, Jihu reveals the birthday party, and her closing line still says テスト, so the reveal does not land. The swap itself is agreed; one line fixes it.",
+  "evidence": "オッケー。テスト、頑張ってね！"
+ },
+ {
+  "file": "dialogue-extra-01.js",
+  "id": "x001",
+  "title": "시험 공부 — 남은 문제와 수상한 과외",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "Criteria 2 (goal/obstacle) and 6 (item count) fail: six 品詞 items (第・目・番, 小数・分数, 悩む, 騙す, 似る, 頬) exceed 2–3, and the exam goal (half of statistics left, library closing in an hour) is abandoned when the tutoring ad appears; the ad thread has no obstacle and the scene ends on a new plan. The scratched-face gap is promising but needs its own scene.",
+  "evidence": "分数を小数に直すと、違う数になる。"
+ },
+ {
   "file": "dialogue-lessons-01.js",
   "id": "e001",
   "title": "카페 — 첫 주문",
@@ -5935,8 +6070,8 @@
   "id": "t001",
   "title": "매칭앱 상대가 선배의 애인 — 옥상",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "결과·아이템 7. 배신 공개와 '3년 전 내가 찍은 달' 정보는 좋지만, 마지막이 기후 농담('気候のせいにしていい?')으로 끝나 관계에 대한 결정이 없다. 風/天/空/月/望/日/候 7개 태그라 단어장 구조.",
+  "verdict": "REPAIR",
+  "reason": "결과. 태그가 전부 한자라 기준 6은 예외(한자 교재). 역할·목표/방해·정보 비대칭·말투는 통과하지만, 마지막이 기후 농담('気候のせいにしていい?')으로 끝나 관계에 대한 결정이 없다.",
   "evidence": "気候のせいにしていい?"
  },
  {
@@ -5944,9 +6079,9 @@
   "id": "t002",
   "title": "물가고 — 커피 세 잔의 값",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "아이템 7·정보 비대칭. 22줄에 7개(春/節/雰/雲/雨/雪/雷)를 넣었고, 중반 雲行き→雨→雪→雷가 정보 교환이 아니라 아이템 확인용 농담 Q&A다. 임금 스레드와 별개로 단어장 비트가 붙어 재작성.",
-  "evidence": "四月に雪とか嫌やわ。"
+  "verdict": "KEEP",
+  "reason": "1~5 통과. 태그 7개는 전부 한자라 기준 6 예외. 아키=사장, 유우키=알바 고정. 임금 인상이 목표, '무리'가 방해, 커피를 쏟은 것이 정보 비대칭, '来月から上げたる' 결정이 남는다.",
+  "evidence": "ええわ。給料、来月から上げたる。"
  },
  {
   "file": "dialogue-shorts-01.js",
@@ -5954,7 +6089,7 @@
   "title": "3년 만의 전 애인 — 안개 산길",
   "lv": "4",
   "verdict": "REPAIR",
-  "reason": "결과. 청첩장·축사 정보 비대칭과 켄의 '別に' 스톤월링은 좋지만, 마지막이 폭풍 농담('別に、で死ぬよ')이라 전 애인 인사에 대한 결정이 없다. 나머지 5개 통과, 아이템 3.",
+  "reason": "결과. 청첩장·축사 정보 비대칭과 켄의 '別に' 스톤월링은 좋지만, 마지막이 폭풍 농담('別に、で死ぬよ')이라 전 애인 인사에 대한 결정이 없다. 나머지 기준 통과, 태그 3개.",
   "evidence": "別に、で死ぬよ。"
  },
  {
@@ -5962,17 +6097,17 @@
   "id": "t004",
   "title": "동아리 회비 — 한 명이 안 냈다",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "정보 비대칭·아이템 7. '何人/十九人/二ページ/三番' 질문이 숫자 아이템을 꺼내는 용도라 회비 미납 미스터리가 숫자 드릴이 된다. 태그 7개.",
-  "evidence": "新入生、全部で何人だっけ?"
+  "verdict": "KEEP",
+  "reason": "1~5 통과. 태그 7개는 전부 한자라 기준 6 예외. 동아리 회비 감사가 목표, 빠진 페이지·3번이 방해, 하나가 미납자라는 정보가 드러나고 '私'라는 책임이 남는다.",
+  "evidence": "私。"
  },
  {
   "file": "dialogue-shorts-01.js",
   "id": "t005",
   "title": "동거 제안 — 9인실이었다",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "결과·아이템 7. 9인실·보증인 문제를 '九人ならな' 조건문으로 남기고 끝난다. 유우키가 수락도 거절도 하지 않고, 숫자 태그 7개가 줄을 끌고 간다.",
+  "verdict": "REPAIR",
+  "reason": "결과. 태그 7개는 전부 한자라 기준 6 예외. 9인실·보증인 정보 비대칭은 좋지만, 마지막이 '九人ならな' 조건문이라 유우키가 수락도 거절도 하지 않는다.",
   "evidence": "九人ならな。"
  },
  {
@@ -5980,8 +6115,8 @@
   "id": "t006",
   "title": "물가고 — 알바 두 개와 헬스장",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "결과·아이템 7. 두 알바·수면 부족이 켄의 '別に'로 끝나 결정이 없고, 八時/六時/七時/四時 숫자 태그가 대화를 대신한다.",
+  "verdict": "REPAIR",
+  "reason": "결과. 태그 7개는 전부 한자라 기준 6 예외. 두 알바·수면 부족의 목표/방해는 있지만, 켄의 '別に'로 끝나 결정이 없다.",
   "evidence": "別に。"
  },
  {
@@ -5989,8 +6124,8 @@
   "id": "t007",
   "title": "생성AI 리포트 — 같은 문장",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "결과·아이템 7. AI 표절 발각이 선생님 주식 농담으로 끝나고 학생들은 아무 결정도 하지 않는다. 百/千/白/先/早/男/音 태그.",
+  "verdict": "REPAIR",
+  "reason": "결과. 태그 7개는 전부 한자라 기준 6 예외. AI 표절 발각의 정보 비대칭은 좋지만, 선생님 주식 농담으로 끝나 학생들의 결정이 없다.",
   "evidence": "怖いこと言わないで。"
  },
  {
@@ -5998,53 +6133,53 @@
   "id": "t008",
   "title": "추시 콘서트 — 유카타와 짐꾼",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "정보 비대칭·아이템 7. 중반이 '左は?'로 竹/王/玉을 꺼내는 선반 투어라 갈등이 아니라 단어장이다.",
-  "evidence": "左は?"
+  "verdict": "KEEP",
+  "reason": "1~5 통과. 태그 7개는 전부 한자라 기준 6 예외. 유카타 대여가 목표, 아키가 짐꾼으로 정한 것이 방해, 같은 색 예약이 정보 비대칭, '走ればいい'가 결정.",
+  "evidence": "走ればいい。"
  },
  {
   "file": "dialogue-shorts-01.js",
   "id": "t009",
   "title": "프레너미 — 벽이 얇은 수선방",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "아이템 1. 태그된 아이템이 糸 하나뿐이라 2~3개 기준에 못 미친다. 역할·얇은 벽 정보·서로 사과하는 결과는 통과.",
-  "evidence": "糸、貸して。"
+  "verdict": "KEEP",
+  "reason": "1~5 통과. 태그는 糸 하나뿐이지만 한자 교재라 기준 6은 보지 않는다. 얇은 벽으로 들린 악담이 정보 비대칭, 서로 사과하는 결과가 남는다.",
+  "evidence": "私も言ってた。"
  },
  {
   "file": "dialogue-shorts-01.js",
   "id": "t010",
   "title": "상사의 「検討します」",
   "lv": "4",
-  "verdict": "REPAIR",
-  "reason": "아이템 7. 前/同/国/会/自/行/後를 22줄에 태그했다. '検討します' 정보 비대칭과 귀국 결정은 좋아서 태그만 3개로 줄이면 된다.",
-  "evidence": "前の会議、出席してましたね。"
+  "verdict": "KEEP",
+  "reason": "1~5 통과. 태그 7개는 전부 한자라 기준 6 예외. 유학 허가가 목표, 전례 없음·'検討します'가 방해, 이미 보류가 정해진 정보 비대칭, 귀국 결정이 남는다.",
+  "evidence": "国に帰ります。"
  },
  {
   "file": "dialogue-shorts-01.js",
   "id": "t011",
   "title": "부계정이 들킴 — 동쪽 출구",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "아이템 7. 今/内/東/間/場/合/回 태그. 계정 발각과 '今回だけ' 결정은 살아 있어 태그만 줄이면 된다.",
-  "evidence": "今、東口です。"
+  "verdict": "KEEP",
+  "reason": "1~5 통과. 태그 7개는 전부 한자라 기준 6 예외. 비공개 계정을 지키려는 목표, 사토가 다 본 것이 방해/정보 비대칭, '今回だけ' 비밀 유지가 결정.",
+  "evidence": "今回だけ、内緒にします。"
  },
  {
   "file": "dialogue-shorts-01.js",
   "id": "t012",
   "title": "고향 친구의 도쿄 자랑 — 공원 앞",
   "lv": "4",
-  "verdict": "REPAIR",
-  "reason": "아이템 7. 京/家/外/理/当/公/通 태그. 허세/들통 스레드와 '引っ越す' 결정은 살아 있어 태그만 줄이면 된다.",
-  "evidence": "東京は初めて?"
+  "verdict": "KEEP",
+  "reason": "1~5 통과. 태그 7개는 전부 한자라 기준 6 예외. 도쿄에서 잘 사는 척이 목표, 아키가 들통내는 것이 방해, 친구 월세 5만 엔 정보가 비대칭, '引っ越す' 결정이 남는다.",
+  "evidence": "家、引っ越す。"
  },
  {
   "file": "dialogue-shorts-02.js",
   "id": "t013",
   "title": "열쇠를 받은 날 — 서른 분짜리 계약",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "결과·아이템 4. 25만 엔 문제를 켄의 '後じゃ遅い' 핀잔으로 남기고 끝난다. 유우키가 돌려줄지 결정하지 않는다.",
+  "verdict": "REPAIR",
+  "reason": "결과. 품사 태그 4개는 기준 6 예외(표현/문형/문법/구어체 아님). 25만 엔 문제를 켄의 '後じゃ遅い' 핀잔으로 남기고 끝나 유우키가 돌려줄지 결정하지 않는다.",
   "evidence": "後じゃ遅い。"
  },
  {
@@ -6629,7 +6764,7 @@
   "title": "백 엔 숍 — 두 개짜리 단톡방",
   "lv": "3",
   "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(ムカつく·仲間入り·過小評価·針小棒大)로 2~3개를 넘고, 마지막에 관용구 두 개가 연달아 붙는다. 역할·목표/방해(하나가 8인 방을 나갔다)·정보 비대칭(유우키가 그 사실을 모름)·결과(하나가 ‘8명이 좋았다’고 거절)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "reason": "item count: 표현 아이템이 4개(ムカつく·仲間入り·過小評価·針小棒大)로 2~3개를 넘고, 마지막에 관용구 두 개가 연달아 붙는다. 역할·목표/방해(하나가 8인 방을 나갔다)·정보 비대칭(유우키가 그 사실을 모름)·결과(하나가 ‘8명이 좋았다’고 거절)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
   "evidence": "針小棒大です。部屋は二人で十分。"
  },
  {
@@ -6674,7 +6809,7 @@
   "title": "영어 자료 — 이름이 빠졌다",
   "lv": "4",
   "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(過小評価·打ち消し·べきだ·毀誉褒貶)로 2~3개를 넘는다. 역할·목표/방해(영어 자료에서 사토 이름이 빠짐)·정보 비대칭(다나카가 ‘Sugar’ 오타를 앎)·결과(내일 고침)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "reason": "item count: 표현/문형 아이템이 4개(過小評価·打ち消し·べきだ·毀誉褒貶)로 2~3개를 넘는다. 역할·목표/방해(영어 자료에서 사토 이름이 빠짐)·정보 비대칭(다나카가 ‘Sugar’ 오타를 앎)·결과(내일 고침)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
   "evidence": "毀誉褒貶、気にしない立ちなんですけどね。"
  },
  {
@@ -6691,8 +6826,8 @@
   "id": "t085",
   "title": "인턴 첫날 — 검토하겠습니다",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(お疲れ様です·〜部·承知しました·顔色をうかがう)로 첫 7줄에 몰려 있다. 역할·목표/방해(첫 출근, 전 재고를 닷새 안에 세기)·정보 비대칭(다나카의 ‘検討’라는 말을 유우키가 가져다 씀)·결과(닷새를 받음)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 유우키=인턴, 다나카=선배로 고정. goal/obstacle: 첫 출근, 전 재고를 닷새 안에 세야 함. info gap: 다나카의 ‘検討’라는 말을 유우키가 가져다 써서 혼남. outcome: 닷새를 받고 수락. register: 둘 다 경어. item count: 표현 3개(품사 1개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "顔色をうかがう癖は、要りません。"
  },
  {
@@ -6700,8 +6835,8 @@
   "id": "t086",
   "title": "심야 사무실 — AI가 쓴 기획서",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(手直し·目を通す·やめる·これから)로 2~3개를 넘는다. 역할·목표/방해(기획이 전부 반려됨, 제목만 AI가 씀)·정보 비대칭(하나가 AI 사용을 모름)·결과(유우키가 한 줄만 쓰고 하나가 인정함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 하나=동료/친구, 유우키=사무실 인턴으로 고정. goal/obstacle: 기획이 전부 반려됐고 제목만 AI가 씀. info gap: 하나가 AI 사용을 모름. outcome: 유우키가 한 줄만 쓰고 하나가 인정. register: 둘 다 반말. item count: 표현 2개(품사 2개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "AIの文は、全部やめて。"
  },
  {
@@ -6709,8 +6844,8 @@
   "id": "t087",
   "title": "도요스 미팅 — 완벽한 자료는 통하지 않는다",
   "lv": "4",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(〜室·筋書き·取引·鶴の一声)로 2~3개를 넘는다. 역할·목표/방해(오늘 거래를 정하려는데 윗사람의 한마디가 남음)·정보 비대칭(다나카는 결정권이 위에 있음을 앎)·결과(‘検討します’가 답이 됨)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 유우키=인턴, 다나카=거래처/선배로 고정. goal/obstacle: 오늘 거래를 정하려는데 윗사람의 한마디가 남음. info gap: 다나카는 결정권이 위에 있음을 앎. outcome: ‘検討します’가 답이 됨. register: 둘 다 경어. item count: 표현 2개(품사 2개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "上の人の鶴の一声が残ってるから。"
  },
  {
@@ -6718,8 +6853,8 @@
   "id": "t088",
   "title": "발표 30분 전 — 숫자는 크게",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(〜時·やべー·腕が鳴る·腹を決める)로 2~3개를 넘는다. 역할·목표/방해(9시 발표, 30분 남음, 손이 떨림, 1억 엔은 AI가 만든 숫자)·정보 비대칭(하나가 숫자의 출처를 모름)·결과(유우키가 1억은 말하지 않기로 결정)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 하나=선배, 유우키=발표자로 고정. goal/obstacle: 9시 발표 30분 전, 손이 떨리고 1억 엔은 AI가 만든 숫자. info gap: 하나가 숫자의 출처를 모름. outcome: 유우키가 1억은 말하지 않기로 결정. register: 둘 다 반말. item count: 표현 3개(품사 1개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "腹を決めた。"
  },
  {
@@ -6727,8 +6862,8 @@
   "id": "t089",
   "title": "회식 — 상사인지 아버지인지",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(主人·사역형·世話を焼く·油を売る)로 2~3개를 넘는다. 역할·목표/방해(회식 계산을 누가 하느냐, 사토가 ‘주인’을 자처하고 다나카가 상사로 맞섬)·정보 비대칭(다나카가 상사이자 계산 담당임을 유우키가 앎)·결과(다나카가 계산하고 유우키가 다음을 약속함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 사토=선배, 다나카=상사, 유우키=후배로 고정. goal/obstacle: 회식 계산을 누가 하느냐, 사토가 ‘주인’을 자처하고 다나카가 상사로 맞섬. info gap: 다나카가 상사이자 계산 담당임을 유우키가 앎. outcome: 다나카가 계산하고 유우키가 다음을 약속. register: 사토 반말, 다나카 경어, 유우키 경어. item count: 표현 2개+문형 1개(품사 1개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "油を売ってないで、帰ろう。"
  },
  {
@@ -6737,7 +6872,7 @@
   "title": "진보초 서점 — 성(城) 박사",
   "lv": "3",
   "verdict": "REBUILD",
-  "reason": "item count + info gap: 아이템이 4개(一目置く·馬が合う·お時間よろしいですか·招き)인데, ‘一目置きますね’→‘置かれるんですか’, ‘馬が合いますね’→‘馬ではありません’처럼 뜻풀이 문답이 연달아 나온다. 질문이 정보 비대칭이 아니라 아이템 꺼내기용이고, 목표/방해도 다나카의 초대 하나뿐이라 막는 것이 없다. 장면 카드부터 다시 써야 한다.",
+  "reason": "item count + info gap: 표현 아이템이 4개(一目置く·馬が合う·お時間よろしいですか·招き)인데, ‘一目置きますね’→‘置かれるんですか’, ‘馬が合いますね’→‘馬ではありません’처럼 뜻풀이 문답이 연달아 나온다. 질문이 정보 비대칭이 아니라 아이템 꺼내기용이고, 목표/방해도 다나카의 초대 하나뿐이라 막는 것이 없다. 장면 카드부터 다시 써야 한다.",
   "evidence": "馬ではありません。上司と部下です。"
  },
  {
@@ -6745,8 +6880,8 @@
   "id": "t091",
   "title": "도요스 창고 — 야간 알바의 향기",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(てきぱき·〜年間·マジっすか·お疲れ)로 2~3개를 넘는다. 역할·목표/방해(야간 창고 일, 유우키가 피곤해 손이 느림)·정보 비대칭(켄이 면접에 붙은 걸 유우키가 떨어진 줄 앎)·결과(켄이 한턱 내겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 켄=선배, 유우키=후배로 고정. goal/obstacle: 야간 창고 일, 유우키가 피곤해 손이 느림. info gap: 켄이 면접에 붙은 걸 유우키가 떨어진 줄 앎. outcome: 켄이 한턱 내겠다고 함. register: 켄 반말, 유우키 경어. item count: 표현 2개(품사 2개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "お疲れ様です。"
  },
  {
@@ -6790,8 +6925,8 @@
   "id": "t096",
   "title": "세탁방 — 진짜 답장",
   "lv": "4",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(腰掛け·表向き·たぶん·やめる)로 2~3개를 넘는다. 역할·목표/방해(유우키가 답장을 묻고 사토가 ‘検討’로 피함)·정보 비대칭(사토가 이직을 준비하는 걸 유우키가 모름)·결과(사토가 다음 달 점장을 그만두겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 사토=점장, 유우키=인턴으로 고정. goal/obstacle: 유우키가 답장을 묻고 사토가 ‘検討’로 피함. info gap: 사토가 이직을 준비하는 걸 유우키가 모름. outcome: 사토가 다음 달 점장을 그만두겠다고 함. register: 사토 반말, 유우키 경어. item count: 표현 3개(품사 1개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "来月で店長をやめる。"
  },
  {
@@ -6817,8 +6952,8 @@
   "id": "t099",
   "title": "발표 전날 — 화려하게 가자",
   "lv": "4",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(筋書き·てきぱき·うきうき·やばい)로 2~3개를 넘는다. 역할·목표/방해(내일 9시 발표, 자정, 선배의 줄거리를 빌림, 막차 끊김)·정보 비대칭(하나가 줄거리 차용을 모름)·결과(유우키가 뛰자고 하고 하나가 거부)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 하나=선배, 유우키=후배로 고정. goal/obstacle: 내일 9시 발표, 자정, 선배의 줄거리를 빌림, 막차 끊김. info gap: 하나가 줄거리 차용을 모름. outcome: 유우키가 뛰자고 하고 하나가 거부. register: 둘 다 반말. item count: 표현 2개(품사 2개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "実はうきうきしてる。"
  },
  {
@@ -6835,8 +6970,8 @@
   "id": "t101",
   "title": "전시회 — 15시의 회의",
   "lv": "4",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(顔が利く·口がうまい·お任せします·さる)로 2~3개를 넘는다. 역할·목표/방해(사토가 3시 면접을 숨기려는데 다나카가 이미 알고 있음)·정보 비대칭(다나카만 면접을 앎)·결과(다나카가 ‘3시 힘내라’고 하고 사토가 무서워함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 사토=면접 지원자, 다나카=부장으로 고정. goal/obstacle: 사토가 3시 면접을 숨기려는데 다나카가 이미 알고 있음. info gap: 다나카만 면접을 앎. outcome: 다나카가 ‘3시 힘내라’고 하고 사토가 무서워함. register: 둘 다 경어. item count: 표현 3개(품사 1개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "さる先週も二時間。"
  },
  {
@@ -6863,7 +6998,7 @@
   "title": "노트북 — 예산 3,000엔",
   "lv": "3",
   "verdict": "REPAIR",
-  "reason": "outcome: 노트북을 사기로 한 뒤 OS 설치비를 두고 다투다가 켄의 이력서가 나오고, ‘返して’와 ‘縁かな’로 끝나 결정·거절·수락·책임이 남지 않는다. 역할·목표/방해(3천 엔 노트북, 발표 일주일 전)·정보 비대칭(켄이 자기 노트북을 팔았고 이력서가 남아 있음)·말투·아이템 3은 통과.",
+  "reason": "outcome: 노트북을 사기로 한 뒤 OS 설치비를 두고 다투다가 켄의 이력서가 나오고, 마지막이 ‘縁かな’라는 질문과 ‘別に’ 농담으로 끝나 거래의 결과가 결정·거절·수락·책임으로 닫히지 않는다. 역할·목표/방해(3천 엔 노트북, 발표 일주일 전)·정보 비대칭(켄이 자기 노트북을 팔았고 이력서가 남아 있음)·말투·아이템 3은 통과.",
   "evidence": "これ、縁かな。"
  },
  {
@@ -6871,8 +7006,8 @@
   "id": "t105",
   "title": "영화관 — 가맹점의 영화",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(あの·ドタキャン·どきどき·だろうね)로 2~3개를 넘는다. 역할·목표/방해(사토가 두 시간을 기다렸지만 상대가 안 와 표가 두 장 남음)·정보 비대칭(사토의 데이트 파토를 유우키가 모름)·결과(유우키가 두 장을 받고 한 장을 남겨 둠)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 사토=선배, 유우키=후배로 고정. goal/obstacle: 사토가 두 시간을 기다렸지만 상대가 안 와 표가 두 장 남음. info gap: 사토의 데이트 파토를 유우키가 모름. outcome: 유우키가 두 장을 받고 한 장을 남겨 둠. register: 둘 다 경어. item count: 표현 2개(품사 2개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "次こそ来るって信じて、どきどきして待ってたんですけど。"
  },
  {
@@ -6881,7 +7016,7 @@
   "title": "면접 가는 전철 — 別に",
   "lv": "3",
   "verdict": "REPAIR",
-  "reason": "outcome: 켄의 면접이 어제였다는 반전 뒤 ‘ヘコむ’까지는 좋지만 마지막이 ‘別に’와 농담으로 끝나 결정·거절·수락·책임이 남지 않는다. 역할·목표/방해(인명사고로 멈춘 전철, 유우키의 10시 알바)·정보 비대칭(켄의 면접이 어제였다는 걸 유우키가 모름)·말투·아이템 3은 통과.",
+  "reason": "outcome: 켄의 면접이 어제였다는 반전과 ‘ヘコむ’까지는 좋지만, 마지막이 ‘別に’와 농담으로 끝나 장면의 결과가 결정·거절·수락·책임으로 닫히지 않는다. 역할·목표/방해(인명사고로 멈춘 전철, 유우키의 10시 알바)·정보 비대칭(켄의 면접이 어제였다는 걸 유우키가 모름)·말투·아이템 3은 통과.",
   "evidence": "面接、昨日だった。"
  },
  {
@@ -6907,8 +7042,8 @@
   "id": "t109",
   "title": "장마 첫날 — 자전거를 두고 가는 법",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(びしょびしょ·梅雨入り·ザーザー·あら)로 2~3개를 넘는다. 역할·목표/방해(비 오는 밤 우산을 빌리려는데 가게 비품이라 안 되고 우산은 하나뿐)·정보 비대칭(내일이 아키의 휴일인 걸 유우키가 모름)·결과(아키가 역까지 데려다줌)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 아키=점장, 유우키=알바로 고정. goal/obstacle: 비 오는 밤 우산을 빌리려는데 가게 비품이라 안 되고 우산은 하나뿐. info gap: 내일이 아키의 휴일인 걸 유우키가 모름. outcome: 아키가 역까지 데려다줌. register: 아키 관서벤 반말, 유우키 경어. item count: 표현 1개(품사 3개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "あら、知らんかったん？"
  },
  {
@@ -6916,8 +7051,8 @@
   "id": "t110",
   "title": "자막 없는 영화 — 마지막 전철",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(たぶん·今にも·まさか·でしょうね)로 2~3개를 넘는다. 역할·목표/방해(자막 없이 영화를 보려는데 유우키가 졸리고 막차가 끊김)·정보 비대칭(하나가 영화를 다섯 번 봐 결말을 앎)·결과(하나가 바닥에서 자겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 하나=선배, 유우키=후배로 고정. goal/obstacle: 자막 없이 영화를 보려는데 유우키가 졸리고 막차가 끊김. info gap: 하나가 영화를 다섯 번 봐 결말을 앎. outcome: 하나가 바닥에서 자겠다고 함. register: 하나 반말, 유우키 경어. item count: 표현 2개(품사 2개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "たぶん、今にも寝るよね。"
  },
  {
@@ -6934,8 +7069,8 @@
   "id": "t112",
   "title": "쌀 5킬로 — 우체국 마감 5분 전",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(漢語数詞·もし·～んだって·そのうえ)로 2~3개를 넘는다. 역할·목표/방해(5분 뒤 우체국 마감, 부재자 통지서와 수령증을 집에 둠)·정보 비대칭(켄의 소포가 제2신졸 이력서라는 걸 유우키가 모름)·결과(내일 다시 오기로 하고 켄이 도와주겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 유우키=후배, 켄=선배로 고정. goal/obstacle: 5분 뒤 우체국 마감, 부재자 통지서와 수령증을 집에 둠. info gap: 켄의 소포가 제2신졸 이력서라는 걸 유우키가 모름. outcome: 내일 다시 오기로 하고 켄이 도와주겠다고 함. register: 켄 반말, 유우키 경어. item count: 표현 1개(품사 3개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "そのうえ、傘も忘れてきました。"
  },
  {
@@ -6943,8 +7078,8 @@
   "id": "t113",
   "title": "이사 — 상자 세 개를 맡기다",
   "lv": "3",
-  "verdict": "REPAIR",
-  "reason": "item count: 아이템이 4개(〜畳·お邪魔します·片づける·仕方ない)로 2~3개를 넘는다. 역할·목표/방해(6조 방에 상자 세 개, 업자비 1만 엔, 유우키는 3천 엔)·정보 비대칭(상자 하나에 유우키의 이름이 적혀 있음)·결과(유우키가 상자를 받아들임)·말투는 통과. 넷 중 하나만 덜어내면 된다.",
+  "verdict": "KEEP",
+  "reason": "role: 하나=선배, 유우키=후배로 고정. goal/obstacle: 6조 방에 상자 세 개, 업자비 1만 엔, 유우키는 3천 엔. info gap: 상자 하나에 유우키의 이름이 적혀 있음. outcome: 유우키가 상자를 받아들임. register: 하나 반말, 유우키 경어. item count: 표현 1개(품사 3개는 어휘 태그로 제외) — 기준 6 통과.",
   "evidence": "捨てられなかっただけ。仕方ないでしょ。"
  },
  {
@@ -7187,7 +7322,7 @@
   "title": "표를 사는 사람 — 정가와 코스파",
   "lv": "3",
   "verdict": "REBUILD",
-  "reason": "item count + info gap: 아이템이 4개(オフ会·ガチ恋·コスパ·フレネミー)인데 ‘オフ会？’→‘フォロワーの集まり’, ‘ガチ恋の子もいる’, ‘コスパ、最高じゃん’처럼 뜻풀이 문답이 이어진다. 질문이 인물의 정보 비대칭이 아니라 단어 꺼내기용이고, 표 거래도 정의 설명에 밀린다. 장면 카드부터 다시 써야 한다.",
+  "reason": "item count + info gap: 표현 아이템이 4개(オフ会·ガチ恋·コスパ·フレネミー)인데 ‘オフ会？’→‘フォロワーの集まり’, ‘ガチ恋の子もいる’, ‘コスパ、最高じゃん’처럼 뜻풀이 문답이 이어진다. 질문이 인물의 정보 비대칭이 아니라 단어 꺼내기용이고, 표 거래도 정의 설명에 밀린다. 장면 카드부터 다시 써야 한다.",
   "evidence": "フォロワーの集まり。ガチ恋の子もいる。"
  },
  {
@@ -7339,9 +7474,9 @@
   "id": "t157",
   "title": "진로 상담 — 창가 자리",
   "lv": "4",
-  "verdict": "KEEP",
-  "reason": "No criterion failed: Aki is the employer, Yuuki the part-timer; Yuuki wants more July shifts for money, blocked by Aki's staffing problem; Aki knows someone asked her to watch him, Yuuki does not know who; the outcome is Aki covering the third; register consistent; 3 items.",
-  "evidence": "あと、一人に頼まれた。"
+  "verdict": "REPAIR",
+  "reason": "Criterion 5 (register) fails: Yuuki speaks polite to Aki throughout but drops to plain in \"倍働いて、倍使っちゃうんで。\" and \"なんで。\" Roles, goal (more July shifts), gap (the person who asked Aki to watch him), outcome (Aki covers the third), and 3 items pass; fix the two lines.",
+  "evidence": "倍働いて、倍使っちゃうんで。"
  },
  {
   "file": "dialogue-shorts-14.js",
@@ -7564,9 +7699,9 @@
   "id": "t182",
   "title": "개점 준비 — 편의점 백룸",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Criterion 6 (item count) fails: 4 tagged items — ふだん, しまった, ぎゅうぎゅう, それで — in 22 lines, over the 2–3 limit. Two are interjections/adverbs inserted into the shift talk, so the negotiation reads as a vocabulary list; rebuild with 2–3.",
-  "evidence": "ぎゅうぎゅうに詰めとく。交代、無し。"
+  "verdict": "KEEP",
+  "reason": "No criterion failed under the new exception: all four items are 품사 (ふだん, しまった, ぎゅうぎゅう, それで), not 표현/문형/문법/구어체, so criterion 6 does not apply. Roles (Sato=manager, Yuuki=part-timer), goal (Sunday off vs. the already-staffed shift), gap (Sato already covered Sunday; Yuuki hid his plan), outcome (Yuuki gives up Sunday and takes Saturday night), and register all pass.",
+  "evidence": "聞かなかったことにしとく。"
  },
  {
   "file": "dialogue-shorts-16.js",
@@ -7619,7 +7754,7 @@
   "title": "비 오는 가마쿠라 — 자료관",
   "lv": "3",
   "verdict": "REBUILD",
-  "reason": "Criteria 6 and 3 fail: 4 idioms — 土砂降り, 泣きっ面に蜂, 山紫水明, 汽車 — in 21 lines, and each is answered by a literal gloss (\"蜂は出ません\", \"山も水も見えてます\"), so the rain date is a dictionary drill with no real information gap. Rebuild.",
+  "reason": "Criterion 6 (item count) and criterion 3 (info gap) fail: 4 idioms — 土砂降り, 泣きっ面に蜂, 山紫水明, 汽車 — in 21 lines, and each is answered by a literal gloss (\"蜂は出ません\", \"山も水も見えてます\"), so the rain date is a dictionary drill with no real information gap. Rebuild.",
   "evidence": "泣きっ面に蜂。"
  },
  {
@@ -7880,7 +8015,7 @@
   "title": "한여름의 겨울 드라마",
   "lv": "3",
   "verdict": "KEEP",
-  "reason": "All six pass: the want is the snow photos jihu promised; his delay is the obstacle, aki knows he has sent none, and he ends by promising next week. Register is steady and there are 3 items.",
+  "reason": "All six pass: the want is for jihu to send the photos he promised; his delay is the obstacle, aki knows he has sent none, and he ends by promising next week. Register is steady and there are 3 items.",
   "evidence": "「一枚も送ってないやろ。」"
  },
  {
@@ -7916,7 +8051,7 @@
   "title": "후지산이냐, 다카오산이냐",
   "lv": "4",
   "verdict": "KEEP",
-  "reason": "All six pass: ken wants one last trip before the interview result; money and jihu waiting anxiety block it, and ken knows jihu is restless. Outcome is a 3,000-yen mountain trip. 3 items.",
+  "reason": "All six pass: ken wants one last trip before the interview result; money and jihu's waiting anxiety block it, and ken knows jihu is restless. Outcome is a 3,000-yen mountain trip. 3 items.",
   "evidence": "「山、行こう。三千円の範囲で。」"
  },
  {
@@ -8042,7 +8177,7 @@
   "title": "부두 산책 — 지도 메일",
   "lv": "3",
   "verdict": "KEEP",
-  "reason": "All six pass: jihu is waiting for 11 and cannot open Tanaka map mail (battery). Hana opens it and finds a 19:00 ramen shop with no date; the outcome is his resolve to stop saying \"nothing\". 3 items.",
+  "reason": "All six pass: jihu is waiting for 11 and cannot open Tanaka's map mail (battery). Hana opens it and finds a 19:00 ramen shop with no date; the outcome is his decision to say his usual \"nothing\" line. 3 items.",
   "evidence": "……日付が、書いてありません。"
  },
  {
@@ -8060,7 +8195,7 @@
   "title": "발주서 — 카페 예약",
   "lv": "3",
   "verdict": "KEEP",
-  "reason": "All six pass: jihu wants the new store order under Sato name; an individual name is refused. The account is under aki name, and the outcome is her decision to inherit. 3 items.",
+  "reason": "All six pass: jihu wants the new store order under Sato's name; an individual name is refused. The account is under aki's name, and the outcome is her decision to inherit. 3 items.",
   "evidence": "……私の名前や。"
  },
  {
@@ -8078,7 +8213,7 @@
   "title": "시장 뒷길 — 배 세 척",
   "lv": "3",
   "verdict": "KEEP",
-  "reason": "All six pass: sato wants jihu as the fourth employee; jihu refuses and sato own offer came back as \"under review\". The reveal is that Tanaka recommended jihu, and the outcome is sato letting it go. 3 items.",
+  "reason": "All six pass: sato wants jihu as the fourth employee; jihu refuses and sato's own offer came back as \"under review\". The reveal is that Tanaka recommended jihu, and the outcome is sato letting it go. 3 items.",
   "evidence": "慣れるな。……まあ、いっか。"
  },
  {
@@ -8104,9 +8239,9 @@
   "id": "t242",
   "title": "원정 경기 전날 — 대학 체육관",
   "lv": "4",
-  "verdict": "REPAIR",
-  "reason": "Criterion 6 (items): 4 basic grammar items, one over; the \"which number\" question exists only to use that item. The typhoon/away-match conflict is clear.",
-  "evidence": "どの番がいい？"
+  "verdict": "KEEP",
+  "reason": "Criteria 1–5 pass; the four tags are all 품사, so criterion 6 is not applied under the new item-count rule (only 표현/문형/문법/구어체 tags can fail). Role, goal/obstacle (typhoon vs. away match), info gap (ken registered him and paid), and outcome (ken will come watch) hold.",
+  "evidence": "見に行く。負けたら笑う。"
  },
  {
   "file": "dialogue-shorts-21.js",
@@ -8177,7 +8312,7 @@
   "title": "동물원 — 호랑이 우리 앞",
   "lv": "3",
   "verdict": "KEEP",
-  "reason": "All six pass: hana wants a tiger photo before the 4 p.m. close; the tiger will not move and it rains. Aki brother backstory is the gap, and the outcome is one photo. 2 items.",
+  "reason": "All six pass: hana wants a tiger photo before the 4 p.m. close; the tiger will not move and it rains. Aki's brother backstory is the gap, and the outcome is one photo. 2 items.",
   "evidence": "一枚だけ。"
  },
  {
@@ -8195,7 +8330,7 @@
   "title": "여름 회식 — 이자카야",
   "lv": "4",
   "verdict": "KEEP",
-  "reason": "All six pass: jihu wants his internship extended; tanaka evades with \"under review\". Tanaka electricity is out and he lives alone, and the outcome is sato lets him stay over. 3 items.",
+  "reason": "All six pass: jihu wants his internship extended; tanaka evades with \"under review\". Tanaka's electricity is out and he lives alone, and the outcome is sato lets him stay over. 3 items.",
   "evidence": "まいっか。泊まれ。"
  },
  {
@@ -8240,7 +8375,7 @@
   "title": "가게 앞의 종이 한 장 — 나카메구로",
   "lv": "3",
   "verdict": "KEEP",
-  "reason": "All six pass: aki new shop has only three regulars; hana put up a flyer. Aki knows hana did it and that two neighbors came, and the outcome is to leave it up and sign her name next time. 2 items.",
+  "reason": "All six pass: aki's new shop has only three regulars; hana put up a flyer. Aki knows hana did it and that two neighbors came, and the outcome is to leave it up and sign her name next time. 2 items.",
   "evidence": "剥がへん。次は、名前を書け。"
  },
  {
@@ -8312,7 +8447,7 @@
   "title": "이사할 방 — 평수와 마당",
   "lv": "3",
   "verdict": "KEEP",
-  "reason": "All six pass: jihu wants an apartment before next month; the best one is behind aki shop and she claims the yard. Outcome is the 5:30 chair duty for 5,000 yen off. 3 items.",
+  "reason": "All six pass: jihu wants an apartment before next month; the best one is behind aki's shop and she claims the yard. Outcome is the 5:30 chair duty for 5,000 yen off. 3 items.",
   "evidence": "……五時半ですね。仕方ないです。"
  },
  {
@@ -8366,7 +8501,7 @@
   "title": "학식 점심 — 지방과 부양",
   "lv": "4",
   "verdict": "KEEP",
-  "reason": "All six pass: jihu needs a guarantor; ken is moving to Asahikawa. Ken reveals his parents are there and he is the son, and the outcome is ken decision. 3 items.",
+  "reason": "All six pass: jihu needs a guarantor; ken is moving to Asahikawa. Ken reveals his parents are there and he is the son, and the outcome is ken's decision. 3 items.",
   "evidence": "仕方なくない。決めた。"
  },
  {
@@ -8411,7 +8546,7 @@
   "title": "이자카야 — 삼촌과 시대극",
   "lv": "4",
   "verdict": "REPAIR",
-  "reason": "Criterion 6 (items): 4 tagged items, one over. The guarantor negotiation and tanaka May reveal are strong.",
+  "reason": "Criterion 6 (items): 4 tagged items, one over. The guarantor negotiation and tanaka's May reveal are strong.",
   "evidence": "……保証人、僕では駄目でしょうね。"
  },
  {
@@ -8456,7 +8591,7 @@
   "title": "이름 칸 — 도서관 전시실",
   "lv": "4",
   "verdict": "KEEP",
-  "reason": "All six pass: hana photo is recommended again but her name is replaced by Mina. She submitted via her real account, and the outcome is she will not erase it. 3 items.",
+  "reason": "All six pass: hana's photo is recommended again but her name is replaced by Mina. She submitted via her real account, and the outcome is she will not erase it. 3 items.",
   "evidence": "……あなたが、言う？"
  },
  {
@@ -8483,7 +8618,7 @@
   "title": "재검사 — 병원 앞",
   "lv": "4",
   "verdict": "KEEP",
-  "reason": "All six pass: aki wants the truth about ken re-exam; he evades. Outcome is he admits he was glad she came, and she says tell me first next time. 3 items.",
+  "reason": "All six pass: aki wants the truth about ken's re-exam; he evades. Outcome is he admits he was glad she came, and she says tell me first next time. 3 items.",
   "evidence": "今度は、先に言え。"
  },
  {
@@ -8501,7 +8636,7 @@
   "title": "논공행상 — 선술집",
   "lv": "4",
   "verdict": "KEEP",
-  "reason": "All six pass: sato wants credit for the new store; the report lists only the store name. Tanaka overhears from jihu \"but\", and the outcome is tanaka paying. 3 items.",
+  "reason": "All six pass: sato wants credit for the new store; the report lists only the store name. Tanaka overhears jihu's \"but\", and the outcome is tanaka paying. 3 items.",
   "evidence": "足りる。"
  },
  {
@@ -8519,16 +8654,817 @@
   "title": "모기 — 자취방",
   "lv": "4",
   "verdict": "REPAIR",
-  "reason": "Criterion 4 (outcome): the scene ends on hana question about his \"nothing\" with no decision, refusal, acceptance, or responsibility from jihu. Role, goal, info gap, register, and 3 items hold.",
+  "reason": "Criterion 4 (outcome): the scene ends on hana's question about his \"nothing\" with no decision, refusal, acceptance, or responsibility from jihu. Role, goal, info gap, register, and 3 items hold.",
   "evidence": "その『別に』、今年、何回目？"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t289",
+  "title": "축제 부스 — 참신한 간판 아이디어",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템이 4개(一番·例えば·気を引く·オフ会)로 상한 2~3을 넘고, 특히 オフ会는 간판 장면에 필요 없는 화제라 마지막 두 줄이 어휘 확인용으로 붙는다. 역할·목표·결과는 살아 있으나 4개는 재작성 대상.",
+  "evidence": "オフ会って、うちのブースに関係ある？"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t290",
+  "title": "가을 아침 박물관 — 이슬 내린 날",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "켄=선배, 유우키=후배로 역할이 고정되고, 마지막 편지를 보려는 목표와 자기 편지라 못 여는 방해가 있다. 유우키가 모르는 사실을 켄이 드러내고, 전화를 끄고 라멘으로 끝나는 결과가 남는다. 아이템 3.",
+  "evidence": "……出すつもりはなかった。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t291",
+  "title": "오타루 운하 — 저녁 산책",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "아키의 유리 가게 볼일과 유우키의 호기심이 목표/방해로 맞물리고, 이름을 새길 사람을 아키가 숨기는 정보 격차가 있다. 막차를 잡는 결과와 '帰りの車内で話すわ'가 남는다. 아이템 3.",
+  "evidence": "帰りの車内で話すわ。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t292",
+  "title": "자취방 수리 — 선배가 온 날",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "12시 집주인 오기 전에 물을 막아야 하는 목표, 3만 엔·윗집 누수라는 방해, 전 세입자 메모로 유우키가 피해자임을 아는 전환이 있다. '写真を見せろ'가 결과로 남는다. 아이템 3.",
+  "evidence": "三年前から、ずっと漏れてたんだ。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t293",
+  "title": "댄스 연습 — 체육관의 벌",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6과 4가 어긋난다. 아이템 4개(テンション上がる·追っかけ·大胆不敵·パねぇ)에, 댄스 연습→벌→신청서→마지막 무대로 흐름이 끊겨 마지막이 결정이 아닌 뒤늦은 고백으로 끝난다.",
+  "evidence": "パねぇ。ほめてる。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t294",
+  "title": "가게 사무실 — 배포와 인사",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(又は·折り返しご連絡します·意思表示·リモートワーク)로, 전단 교정 장면이 어휘 확인으로 바뀌고 마지막 재택 신청도 아이템을 꺼내기 위한 대화로 흐른다.",
+  "evidence": "「電話、又は、メール」で。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t295",
+  "title": "체험 농장 — 흙 묻은 무릎",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6과 2가 어긋난다. 아이템 4개(どんな·ガングロ·腐女子·ネト充)이고, 옷→갸루 사진→친구→배터리→손 사진으로 목표 없이 화제만 옮겨 다닌다.",
+  "evidence": "ガングロの写真、見る？"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t296",
+  "title": "골목 라멘집 — 논문 초록",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "켄=선배, 유우키=후배. 회사 작문의 마지막 한 줄을 못 정하는 목표/방해, 취직을 모르던 유우키가 제목을 듣는 정보 격차, '続ける人です'라는 판단이 결과로 남는다.",
+  "evidence": "「辞める」または「続ける」。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t297",
+  "title": "천문대 — 별을 보는 밤",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "8시 전에 별똥별을 보려는 목표와 구름·10분이라는 방해, 도쿄로 돌아갈지를 두고 하나가 묻고 유우키가 피하는 정보 격차, 'まだ、決めてないです' 뒤에 별이 지는 결과가 있다.",
+  "evidence": "星じゃなくて、あんたに聞いてる。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t298",
+  "title": "부속 농장 — 부고가 온 날",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "하나가 부고를 받은 유우키의 이야기를 꺼내게 하려는 목표, 유우키가 '話を、そらさないで'로 막는 방해, 누가 죽었는지 모르는 정보 격차, '食べに行こう' 결정이 남는다.",
+  "evidence": "話を、そらさないで。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t299",
+  "title": "카페 마감 — 새 메뉴 시험",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "세 시제품 중 하나를 고르는 목표, 'のちほど'로 미루는 아키의 방해, 연말 폐점을 유우키가 모르는 정보 격차, 유우키가 아키를 위해 가장 약한 걸 고르는 결과가 남는다.",
+  "evidence": "一番、弱いのに。先輩が飲みやすいように。"
+ },
+ {
+  "file": "dialogue-shorts-25.js",
+  "id": "t300",
+  "title": "견직물 공방 — 실 한 가닥",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "스트랩 두 개를 만들어 교환하는 목표, 실이 끊어지는 방해, 아키가 이유를 숨기는 정보 격차, '来年も、来ます'→'来て' 수락이 남는다. 아이템 2.",
+  "evidence": "替えない。切れた所から、続ける。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t301",
+  "title": "가부키 공연 — 무대 위의 세 시간",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "아키가 가부키를 다시 보러 가려는 목표, 표를 샀다는 걸 숨기는 방해, 유우키가 '손님이 남긴 표'라는 거짓말을 알아채는 정보 격차, '土曜、行くつもりです' 결정이 남는다.",
+  "evidence": "……買うた。先に。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t302",
+  "title": "구청 창구 — 서류와 잡담",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "기준 5만 어긋난다. 유우키가 하나에게 'です·ます'로 말하다가 'あ、僕の住所、親の家になってる。'·'3,000円ある。2,700円になるけど。'에서 완전한 반말로 내려간다. 주민세·부모 주소·표면상 이야기라는 카드와 아이템 2는 유지된다.",
+  "evidence": "3,000円ある。2,700円になるけど。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t303",
+  "title": "카페 마감 — 수건과 영수증",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "아키가 시제품 값을 자기 돈으로 내는 걸 숨기는 목표, 영수증을 발견하는 유우키의 방해, '店の金やない。私の金'이라는 정보 전환, '落とさん' 거절이 남는다. 아이템 2.",
+  "evidence": "店の金やない。私の金。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t304",
+  "title": "도서관 — 시험 전날의 잡담",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "3장을 8시까지 배우려는 목표, 시프트와 결석이라는 방해, 하나가 수업을 안 들은 걸 유우키가 아는 정보 격차, '7時から席、取ります' 결정이 남는다.",
+  "evidence": "出てない。撮影。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t305",
+  "title": "비 오는 카페 — 손목과 식빵",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "손목과 학비를 숨기는 아키를 도우려는 유우키의 목표, '言わん'이라는 거절, 야간 근무표를 발견하는 정보 격차, 'お疲れ、今日は終わり'로 거절이 남는다.",
+  "evidence": "言わん。弟の前で、泣くわけにはいかん。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t306",
+  "title": "축제 준비 — 예산과 울타리",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "예산과 소방 검사를 통과시키려는 목표, 울타리를 줄이면 검사가 안 통과한다는 방해, 서류상 前倒し라는 정보 격차, '消すなよ'로 책임자 이름을 남기는 결정이 있다.",
+  "evidence": "違う。書類の上では前倒し。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t307",
+  "title": "농장 체험 — 흙과 하늘",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "한 줄을 끝내려는 목표, 허리와 켄의 회피가 방해, 면접 날 잤다는 정보를 유우키가 캐내고, '通ったら行く' 결정이 남는다.",
+  "evidence": "面接の日、寝てた。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t308",
+  "title": "병원 대기실 — 검사 결과",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "재검사 결과를 기다리는 켄을 지키려는 목표, '帰れ'라는 방해, 결과를 모르는 유우키와 아는 켄의 정보 격차, '異常なし' 뒤 '自分で言ってください' 거절이 남는다.",
+  "evidence": "先輩の体です。見てる方が心配でならない。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t309",
+  "title": "도서관 — 빨간 펜과 메모",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기획서 피드백을 받으려는 목표, '中身が薄い'라는 방해, 채용 감축을 유우키가 모르는 정보 격차, '名前、出さないでください' 거절이 남는다.",
+  "evidence": "中身が薄い。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t310",
+  "title": "신사 참배 — 눈 덮인 계단",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "5시까지 오마모리를 돌려주려는 목표, 닫힌 수여소와 젖은 계단이 방해, 돌려주면 끝난다는 아키의 속내를 유우키가 캐고, '返さんといて' 결정이 남는다.",
+  "evidence": "返したら、終わるやん。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t311",
+  "title": "신문부 — 세금 기사와 마감",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "세금 기사를 실을지 정하는 목표, 취직과 자존심의 방해, 켄이 자기 기사를 썼다는 정보 격차, '名前も' 포함 결정이 남는다.",
+  "evidence": "記事の中に、俺がいる。"
+ },
+ {
+  "file": "dialogue-shorts-26.js",
+  "id": "t312",
+  "title": "야구 중계 — 감독의 선택",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "경기 종료 후에도 야구를 보려는 사토의 목표, 9시 폐점과 유우키의 새벽 근무가 방해, 아키가 야구를 몰래 봤다는 정보 격차, '私も続ける' 결정이 남는다.",
+  "evidence": "見る。言わへんかっただけ。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t313",
+  "title": "한자 노트 — 틈과 턱",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "기준 2만 어긋난다. 노트를 돌려받으려는 목표는 '棚の上'에서 즉시 해결되고, 아키가 한 장을 주문서로 쓴 일은 방해가 아니라 뒷담화다. 역할·정보 격차·결과·말투·아이템 3은 유지된다.",
+  "evidence": "棚の上。忘れ物は全部そこ。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t314",
+  "title": "시장에서 — 물고기와 조개",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(腕によりをかける·そりゃそうだ·～によると·～かいもなく)로, 장보기 장면이 문형 확인 네 번으로 끊긴다. 지갑을 두고 왔다는 사건도 마지막에 아이템을 붙이기 위해 쓰인다.",
+  "evidence": "市場まで来た甲斐もなく、一円も持ってない。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t315",
+  "title": "재개발 설명회 — 발표되자마자",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "재개발 설명회에서 시장과 가게의 거취를 묻는 목표, '検討します'로 막는 다나카, 유우키가 세 번 같은 답을 듣는 정보 격차, '三回とも同じ答えや' 거절이 남는다.",
+  "evidence": "三回とも同じ答えや。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t316",
+  "title": "장보기 — 물가와 특매",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(自業自得·～も～ば·～に限る·うざい)이고, 월급·반값·두부 이야기가 각각 문형을 하나씩 달고 나열된다. 마지막 재개발 전단도 화제만 얹는다.",
+  "evidence": "安い日もあれば、高い日もある。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t317",
+  "title": "선배와 취업 이야기 — 일하는 방식",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(本気で·～ながらも·～一方で·かもね)이고, 취업 상담이 중반부터 문형 확인으로 바뀐다. 'かもね'는 대화 기능 없이 붙어 있다.",
+  "evidence": "楽かもね。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t318",
+  "title": "모교 행사 — 아이들이 배우는 곳",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(～ぐらい·な형용사＋です·天衣無縫·うっとり)로, 초등학생 체험 수업이 문법 확인과 어휘 나열로 끝난다. 'この人、真面目ですから'는 문형을 꺼내기 위한 줄이다.",
+  "evidence": "この人、真面目ですから。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t319",
+  "title": "카페 마감 — 쓰레기와 체면",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(自業自得·ぐっすり·軽佻浮薄·～つつも)가 후반에 몰려 있고, 쓰레기·수면 이야기가 어휘 확인으로 끊긴다.",
+  "evidence": "持てると言いつつも、顔が歪んでる。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t320",
+  "title": "연구실에서 — AI와 판단",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(心細い·～としたら·～かたわら·～べく). AI 리포트라는 갈등은 좋지만, 후반 질문이 문형을 하나씩 꺼내는 순서가 된다.",
+  "evidence": "間に合わせるべく、AIに書かせたん？"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t321",
+  "title": "번역 과제 — 말의 힘",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "번역을 5분 안에 맞추는 목표, 직역·장문이라는 방해, 왜 짧아야 하는지 하나가 아는 정보 격차, '両方、出す' 결정이 남는다. 아이템 3.",
+  "evidence": "長いのは逃げ。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t322",
+  "title": "공방 마지막 날 — 전통과 변화",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(百鬼夜行·パリピ·コスプレ·夜の踊り子)가 연속 네 줄에 붙어, 공방 마지막 날 이야기가 할로윈 어휘 목록으로 멈춘다.",
+  "evidence": "パリピもいます。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t323",
+  "title": "자료실에서 — 남은 종이",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "켄의 옛 리포트를 남기려는 목표, 폐기 규칙이라는 방해, 표지 이름으로 켄의 글임을 아는 정보 격차, '貸出の形にしとく' 결정이 남는다.",
+  "evidence": "規則では残せない。"
+ },
+ {
+  "file": "dialogue-shorts-27.js",
+  "id": "t324",
+  "title": "재개발 회의 — 합의를 쌓는 일",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "시장 가게를 남기려는 목표, '検討します'로 버티는 다나카, 40명 인터뷰를 다나카가 모르는 정보 격차, '資料として出せます' 수락이 남는다.",
+  "evidence": "……それは、君が書いたものですか。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t325",
+  "title": "도서관에서 — 의료 기사 읽기",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "의료 기사가 없어 못 읽는 목표/방해, 하나의 옛 사무소와 유우키의 계약서 지연을 서로 모르는 정보 격차, '五時、傘の下で待つ' 약속이 결과로 남는다.",
+  "evidence": "じゃあ五時。傘の下で、続きを待つ。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t326",
+  "title": "세미나실 — 복지 리포트",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "발표에 켄의 목소리를 넣으려는 목표, '声に価値があると思うか'라는 거절, 혼자 살며 서서 먹는다는 걸 유우키가 모르는 정보 격차, '名前は出すな' 조건부 수락이 남는다.",
+  "evidence": "名前は出すな。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t327",
+  "title": "카페에서 — 퍼진 게시물",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "폐점 게시물의 출처를 찾는 목표, 아키가 캡션을 썼다는 걸 숨기는 방해, 유우키가 찍은 사진과 아키의 글을 대조하는 정보 격차, '撮らせとく' 결정이 남는다.",
+  "evidence": "…私や。「十二月まで」って書いた。本当のことやから。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t328",
+  "title": "회사 탕비실 — 어제 회견",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(～によって·～模様だ·～べく·～得る). 계약서를 둘러싼 회견 장면은 좋지만, 후반 대사가 문형을 하나씩 확인하는 순서로 짜여 있다.",
+  "evidence": "出すのは簡単です。説明すべく、用意もしました。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t329",
+  "title": "카페 마감 — 외국인 손님",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "어머니 무릎 이야기를 듣고 싶은 아키의 목표, 외국인 손님과 유우키의 잡담이 방해, 손님이 폐점을 묻는다는 걸 아키가 모르는 정보 격차, '待たせる' 결정이 남는다.",
+  "evidence": "待たせる。私が聞きたいのは、膝の話やって。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t330",
+  "title": "연구실 — 멈춘 장치",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "내일 발표 전에 인쇄를 고치려는 목표, 기판 고장이라는 오진이 방해, 전원이 빠진 걸 유우키가 발견하는 전환, '差し込みます' 해결이 남는다.",
+  "evidence": "…抜けてます。充電が、二パーセントで。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t331",
+  "title": "극장 앞 — 어제의 무대",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "켄이 왜 극단을 그만뒀는지 하나가 캐는 목표, '別に'로 피하는 방해, 제안을 거절했다는 정보 격차, '幕を下ろす側が好きだ' 선언이 결과로 남는다.",
+  "evidence": "幕を下ろす側が好きだ。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t332",
+  "title": "동네 서점 — 마지막 한 줄",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "서가 팻말 한 줄을 써 달라는 목표, 이미 100장을 인쇄한 방해, 사토가 먼저 인쇄한 걸 유우키가 아는 정보 격차, 'じゃあ、書きます' 수락이 남는다.",
+  "evidence": "君の性格に鑑みて、断られる前に刷った。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t333",
+  "title": "캠퍼스 벤치 — 철학과 선생님",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "교수 답장을 기다리는 목표, 답장이 없는 방해, 하나의 이름이 지워졌다는 정보 격차, '断る' 결정이 남는다.",
+  "evidence": "名前の無い動画を、十本も作れない。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t334",
+  "title": "강의실 로비 — 피험자의 비밀",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "3,000엔을 받으려는 목표, 거짓말 실험이라는 방해, 켄이 조교라는 정보 격차, '返すな。始めるぞ' 거절이 남는다.",
+  "evidence": "嘘の実験だ。三十、嘘をつき続ける。見破られたら謝礼なし。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t335",
+  "title": "카페 마감 준비 — 어머니의 꿈",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "기준 4만 어긋난다. 3만 엔 부족이라는 목표/방해가 어머니의 전화로 장면 밖에서 해소되고, 마지막은 결정이 아니라 어머니의 꿈을 해설하는 회고로 끝난다. 역할·정보 격차·말투·아이템 3은 유지된다.",
+  "evidence": "学費は、送っといたって。"
+ },
+ {
+  "file": "dialogue-shorts-28.js",
+  "id": "t336",
+  "title": "회사 탕비실 — 세대 이야기",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "아들에게 편지를 쓰려는 다나카의 목표, '検討します'밖에 못 하는 자기 습관이 방해, 유우키가 도쿄 2년을 고백하는 정보 격차, '手紙に書けばいい' 해결이 남는다.",
+  "evidence": "口で言うと、そう言ってしまう。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t337",
+  "title": "동네 축제 — 예년보다 더",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(とても·あの·顔が利く·お馴染み)인데 とても·あの는 어휘 목표가 아니라 filler다. 사진 허가라는 목표는 있지만 후반이 '顔が利く' 확인으로 흐른다.",
+  "evidence": "あの人、会長さん。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t338",
+  "title": "주말 농장 — 일손과 농지",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(予め·腕が鳴る·世話を焼く·そうそう)이고, 밭일 장면이 'そうそう、その返事'처럼 어휘를 받아 주는 대사로 끊긴다.",
+  "evidence": "せや。そうそう、その返事。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t339",
+  "title": "정전된 카페 — 어둠과 전력",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "정전 속에서 사진을 찍으려는 목표, 케이크가 사라진 방해, 하나가 접시를 옮긴 걸 아키가 오해하는 정보 격차, 'てきぱき戻して' 결정이 남는다.",
+  "evidence": "写真のために出したんか。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t340",
+  "title": "버스 정류장 — 안전과 속도",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "9시 면접에 가려는 목표, 택시비가 없다는 방해, 검사 결과를 들으러 간다는 정보를 켄이 숨기는 격차, '一緒に行きます' 결정이 남는다.",
+  "evidence": "会社には言ってない。さる十七日に予約した。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t341",
+  "title": "부동산 앞 — 집과 제도",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(立ち退き·腰が低い·腰掛け·おしゃれ)로, 腰 두 개가 연속으로 붙고 'おしゃれ'는 방 묘사에 끼어든다. 방을 구하는 목표와 사토의 정보 제공은 살아 있다.",
+  "evidence": "腰掛けでいいです。三年でも。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t342",
+  "title": "카페에서 — 광고와 신뢰",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(口がうまい·ぶっちゃけ·見栄を張る·太鼓判を押す)이고, 전단 홍보 장면이 사토의 변명을 어휘로 받아치는 대화로 변한다.",
+  "evidence": "ぶっちゃけ、看板は拾い物です。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t343",
+  "title": "회의실 — 현장과 숫자",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(白羽の矢·大人気·よく·静かな退職)인데 大人気·よく는 filler다. 본사 발표라는 목표는 좋지만 후반이 어휘 확인과 설명으로 늘어진다.",
+  "evidence": "よく見ていますね。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t344",
+  "title": "도서관 — 판결의 순간",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "봉투를 열게 하려는 목표, 불합격이 두려운 방해, 이미 열어 봤다는 정보를 켄이 숨기는 격차, '来月、もう一度' 결정이 남는다.",
+  "evidence": "……昨夜、一度開けた。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t345",
+  "title": "세미나실 — 제도와 운용",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "첫 발표자를 세우려는 목표, 유우키가 세 번째라 거절하는 방해, 하나가 6시 촬영을 숨긴 정보 격차, '一番に変えといた' 결정이 남는다.",
+  "evidence": "一番に変えといた。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t346",
+  "title": "교류 센터 — 숫자와 사람",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "촬영 상대가 취소된 목표/방해, 사토가 새 참가자라는 정보 격차, '敬語じゃ、昼の休みが取れない' 설명 뒤 사진 촬영 수락이 남는다.",
+  "evidence": "敬語じゃ、昼の休みが取れないんです。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t347",
+  "title": "오타루 골목 — 관광의 축",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "기준 5만 어긋난다. 유우키가 하나에게 'です·ます'로 말하다가 '夕方、荷物を運んだんで。'·'言うと、撮るでしょ。'에서 반말로 내려간다. 창고 촬영 목표·예약 방해·열쇠 정보·5분 촬영 결과는 유지된다.",
+  "evidence": "夕方、荷物を運んだんで。"
+ },
+ {
+  "file": "dialogue-shorts-29.js",
+  "id": "t348",
+  "title": "운동장 — 강함의 정의",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "켄이 부를 그만두는 이유를 유우키가 캐는 목표, '別に'로 피하는 방해, 졸업이라는 정보, '馬が合うな' 수용이 결과로 남는다.",
+  "evidence": "そういうところ、好きだ。馬が合うな。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t349",
+  "title": "종교 발표 — 도서관에서 초안 읽기",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "5분 발표에 맞추려는 목표, 8분 원고라는 방해, 유우키가 개인 이야기를 지운 걸 하나가 아는 정보 격차, '一分、入れる' 결정이 남는다.",
+  "evidence": "五分で宗教を語るには、正直無理がある。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t350",
+  "title": "전쟁 다큐 상영 후 — 귀갓길",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "켄이 왜 세 번 봤는지 유우키가 캐는 목표, '別に'로 피하는 방해, 할아버지가 영화에 나온다는 정보 격차, '来月、話を聞く' 결정이 남는다.",
+  "evidence": "祖父が映ってる。十秒だけ。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t351",
+  "title": "정전 합의 기사 — 카페 카운터",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(～に対して·～ともなると·白紙に戻す·春夏秋冬)로, 어머니의 계약 백지화 이야기 사이에 문형이 하나씩 끼어든다.",
+  "evidence": "塗った。春夏秋冬、一人で見るつもりや。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t352",
+  "title": "대피 훈련 — 세미나실 복도",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "대피 훈련 중 원고를 마저 쓰려는 목표, 복도 통제라는 방해, 지도를 유우키가 그렸다는 걸 켄이 아는 정보 격차, '図書館まで歩こう' 결정이 남는다.",
+  "evidence": "知ってる。去年の模型も君だ。自分の建物だけ抜けてた。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t353",
+  "title": "직판장 앞 — 값과 맛",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(銀杏·手堅い·～にかまけて·気に入る)인데 銀杏는 배경 사물이고, 장보기 장면이 어휘 확인 네 번으로 끊긴다.",
+  "evidence": "銀杏、落ちてる。踏むなよ、臭いから。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t354",
+  "title": "인턴 첫 주 — 에너지 설명회",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(～のではないだろうか·～に基づいて·～得る·紹介する)이고, 인턴 첫날 장면 후반이 문형 확인으로 바뀐다.",
+  "evidence": "数字から得られる結論だけで十分です。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t355",
+  "title": "리포트와 AI — 도서관 열람실",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(ゲゲゲの〜·～ばそれまでだ·～を抜きにして·喜ぶ)인데 喜ぶ는 filler다. AI 인용이라는 갈등은 좋지만 어휘가 후반을 차지한다.",
+  "evidence": "落ちたらそれまでだと思ってました。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t356",
+  "title": "역 앞 유세 — 투표 전날",
+  "lv": "4",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(および·〜人·メイド喫茶·～ともなると)인데 〜人는 조수사 확인이다. 전단 배포 장면이 유세 흉내와 어휘 확인으로 늘어진다.",
+  "evidence": "駅前の人、三人とも候補者に見えます。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t357",
+  "title": "서점 — 팔리지 않으면 그만",
+  "lv": "3",
+  "verdict": "REBUILD",
+  "reason": "기준 6. 아이템 4개(い형용사～かったです·春夏秋冬·気に入る·～ばそれまでだ)로, 서점 반품 장면이 문법 확인과 어휘 나열로 끝난다.",
+  "evidence": "黙って買った。嬉しかったです、って店主さんに言った。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t358",
+  "title": "마지막 회 — 거실 소파",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "기준 5만 어긋난다. 유우키가 'です·ます'로 말하다가 '順番、待ってたのに。' 한 줄에서 반말로 내려간다. 6인 모임의 역할, 계약서 정보 격차, 'そのつもりです' 결과는 유지된다.",
+  "evidence": "順番、待ってたのに。"
+ },
+ {
+  "file": "dialogue-shorts-30.js",
+  "id": "t359",
+  "title": "공원 입구 — 달리기 약속",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "기준 5만 어긋난다. 유우키가 '走って来ました'·'嫌です'로 경어를 쓰다가 '返そうと思って。'·'返さないと、写真の題名が嘘になると思って。'에서 반말로 내려간다. 우산 반환 목표·3개월 지연·사진 제목 정보·'返さないで' 결과는 유지된다.",
+  "evidence": "返そうと思って。"
+ },
+ {
+  "file": "dialogue-slang-01.js",
+  "id": "s011",
+  "title": "옛 뉴스 아카이브 — 2000년대 초 유행어",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "Goal/obstacle and outcome fail: the packing conflict is dropped after three lines, and ken's closing request to keep the box until spring is left unanswered — no decision, refusal or acceptance. Role, info gap (jihu evades where he is moving) and register pass.",
+  "evidence": "その言い方、やめろ。…春まで、この箱、預かってくれ。"
+ },
+ {
+  "file": "dialogue-slang-01.js",
+  "id": "s012",
+  "title": "창고에서 나온 2008년 잡지 — 일하는 말들",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "Goal/obstacle and outcome fail: the warehouse deadline is stated but nothing blocks the magazine tour, and the scene ends on the joke deferral 検討します rather than a decision. Role, info gap (the generational 2008 memories) and register pass.",
+  "evidence": "検討します。"
+ },
+ {
+  "file": "dialogue-slang-01.js",
+  "id": "s013",
+  "title": "앨범 정리 — 2000년대 학교와 놀이 문화",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "Passes 1-5: hana's exhibition selection is the goal, her hesitation over the childhood photo is the obstacle, jihu's discovery that the album is hers is the info gap, and まだ。名前だけ、書いておく。 is a decision. Role and register hold; the album terms are lesson content.",
+  "evidence": "…まだ。名前だけ、書いておく。"
+ },
+ {
+  "file": "dialogue-slang-02.js",
+  "id": "s021",
+  "title": "옛 신문 스크랩 — 2000년대 사회 유행어",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Passes 1-5: tanaka's drawer cleanup before the 1 p.m. truck is the goal, the scrapbook detour is the obstacle, the nameplate with jihu's name is the info gap, and あとは本人で。 leaves the responsibility with jihu. Role and register hold; the scrapbook terms are lesson content.",
+  "evidence": "空けてあるんですね。…鍵、ここに置きます。あとは本人で。"
+ },
+ {
+  "file": "dialogue-slang-02.js",
+  "id": "s022",
+  "title": "옛 영상 클립 — 2010년대 TV 유행어",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "Goal/obstacle and outcome fail: ken's mock impatience is denied immediately, so there is no obstacle, and the scene ends on …今度はね。 with nothing decided. The erased student-council credit is a real info gap; role and register pass.",
+  "evidence": "…今度はね。"
+ },
+ {
+  "file": "dialogue-slang-02.js",
+  "id": "s023",
+  "title": "옛 게시판 스크린샷 — 2000년대 인터넷 말투",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "Passes 1-5: hana needs the blank line filled before the 6 p.m. delivery, the clock and jihu's reluctance are the obstacle, the old posts describing jihu are the info gap, and この通りで働きたい。それで書く。 is a decision. Role and register hold.",
+  "evidence": "…この通りで働きたい。それで書く。"
+ },
+ {
+  "file": "dialogue-slang-03.js",
+  "id": "s031",
+  "title": "옛 사진첩 — 2015~2019년 유행어",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "Goal/obstacle, info gap and outcome fail: the two only browse a found phone's photos, both discover the izakaya connection together, and 写真だけ返してやれ is met with 別に、急いでないです。 — a deferral, not a decision. Role and register pass.",
+  "evidence": "別に、急いでないです。"
+ },
+ {
+  "file": "dialogue-slang-03.js",
+  "id": "s032",
+  "title": "옛 계정 정리 — 2010년대 SNS 문화",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "Outcome fails: the umbrella and the deleted name are set up, but the scene ends on 偶然ね。 with no apology, return or decision. Goal/obstacle (hana pushes the cleanup while jihu evades), info gap (the umbrella post), role and register pass.",
+  "evidence": "偶然ね。"
+ },
+ {
+  "file": "dialogue-slang-03.js",
+  "id": "s033",
+  "title": "타피오카와 오시활 — 2010년대 추억",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "Outcome fails: hana's unspoken umbrella is met with 写真より、口の方が早い。 — advice, not a decision, and the scene ends before she acts. Goal/obstacle (she cannot ask for it back), info gap (ken did not know), role and register pass.",
+  "evidence": "写真より、口の方が早い。"
+ },
+ {
+  "file": "dialogue-slang-04.js",
+  "id": "s041",
+  "title": "옛날 유행어 — 가라케 시절 이야기",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "Passes 1-5: ken's demand to clear the box before tomorrow's photo is the goal, jihu's inability to let go is the obstacle, the mother's garake and its draft are the info gap, and 充電器、借ります。 is a decision. Role and register hold.",
+  "evidence": "充電器、借ります。"
+ },
+ {
+  "file": "dialogue-slang-04.js",
+  "id": "s042",
+  "title": "2010년대 오타활 추억",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "Goal/obstacle and outcome fail: the exhibition-photo search has no obstacle — aki only asks and hana answers — and 次の時は、名前、書いとき。 is an instruction, not a decision. The withheld 他一名 is a real info gap; role and register pass.",
+  "evidence": "次の時は、名前、書いとき。"
+ },
+ {
+  "file": "dialogue-slang-04.js",
+  "id": "s043",
+  "title": "옛 SNS 말투 — 그때 우리",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Passes 1-5: sato wants someone to see his account before deleting it, jihu's feigned disinterest is the obstacle, sato's old posts are the info gap, and 消すのは、止めます。 is a decision. Role and register hold.",
+  "evidence": "消すのは、止めます。今日は、そのために来ました。"
+ },
+ {
+  "file": "dialogue-slang-05.js",
+  "id": "s051",
+  "title": "옛 유행어 퀴즈 — 2010년대와 코로나 초기",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "Passes 1-5: hana wants jihu to see the account before deleting it, his skepticism is the obstacle, the cropped Mina photo and the name are the info gap, and 消さない。名前だけは、消したくないし。 is a decision. Role and register hold.",
+  "evidence": "…消さない。名前だけは、消したくないし。"
+ },
+ {
+  "file": "dialogue-slang-05.js",
+  "id": "s052",
+  "title": "회사 점심 — 재택과 물가",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "Goal/obstacle, info gap and outcome fail: the promised 契約の話 is never raised, the food-price talk is a lecture rather than a gap, and the closer is the running gag 検討します, so no contract decision lands. Role and register pass.",
+  "evidence": "検討します。"
+ },
+ {
+  "file": "dialogue-slang-05.js",
+  "id": "s053",
+  "title": "대학 점심 — 뉴스와 AI 이야기",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Passes 1-5: hana wants feedback on the 15-second script, ken's AI critique is the obstacle, the AI-written last line and ken's own AI interview are the info gap, and …十分要る。 accepts the 大谷ルール. Role and register hold.",
+  "evidence": "…十分要る。"
+ },
+ {
+  "file": "dialogue-slang-06.js",
+  "id": "s061",
+  "title": "점심시간 — 연수입 벽과 절약",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "Goal/obstacle and info gap fail: the contract talk jihu fled is never resolved, and the goods (ボンドロ, スマホ農場, パキパキスクイーズ) are shown rather than withheld. The nameplate decision 今月で外す。 does land; role and register pass.",
+  "evidence": "二十年前だ。今月で外す。……検討は、終わった。"
+ },
+ {
+  "file": "dialogue-slang-06.js",
+  "id": "s062",
+  "title": "이자카야 — 연애 이야기",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "Goal/obstacle, info gap and outcome fail: the invitation thread is dropped, the scene is a quiz (はい、色恋。次の質問。) with questions used to surface items, and 別に、行く日を決めてないだけだ。 leaves nothing decided. Role and register pass.",
+  "evidence": "……友達。はい、色恋。次の質問。"
+ },
+ {
+  "file": "dialogue-slang-06.js",
+  "id": "s063",
+  "title": "친구 집 — SNS와 취미 계정",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "Passes 1-5: aki's box pickup frames ken's account deletion, aki's curiosity is the obstacle, the two-year regular reveal is the info gap, and 消さない。…引っ越すまで、セットログだけ続ける。 is a decision. Role and register hold.",
+  "evidence": "消さない。……引っ越すまで、セットログだけ続ける。"
  },
  {
   "file": "dialogue-vocab-01.js",
   "id": "v011",
   "title": "조별 과제 마감일 — 도서관에서",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 tagged expressions in 18 lines turn the group-project crisis into a word list, and the final 一休み is tacked onto the closing beat. Role, goal/obstacle (submit before the 4:30 box), info gap (jihu already printed every copy), outcome (they decide to run), and register all pass. With 4+ items this is REBUILD, not a trim.",
+  "verdict": "KEEP",
+  "reason": "All five pass: role (hana and jihu are classmates, stable), goal/obstacle (submit the group project before the 4:30 box vs the senior taking the print slot and the dead group chat), info gap (jihu already printed every copy; hana does not know), outcome (they decide to run, with the copies in his bag), register (both casual). Reads as a dialogue.",
   "evidence": "じゃあ、一休みは後。走るよ。"
  },
  {
@@ -8536,107 +9472,107 @@
   "id": "v012",
   "title": "신입의 첫 기획 — 선배와의 짧은 면담",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 business idioms in 18 lines, with 恩返し and 安売り dropped in as closing prompts, so the meeting reads as an idiom list. Role (sato senior, ken new hire), goal/obstacle (ken learns his proposal was reassigned), info gap (sato knows the outcome), outcome (ten more minutes), and register (casual vs polite) pass. 4+ items, so REBUILD.",
-  "evidence": "恩返し、ですか。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (sato senior, ken new hire), goal/obstacle (ken wants to know his proposal's fate vs sato's oblique bad news), info gap (sato knows the proposal was reassigned and the budget cut), outcome (sato gives him ten more minutes; his name stays in the file), register (sato casual, ken polite).",
+  "evidence": "十分、使え。……まあ、いっか。"
  },
  {
   "file": "dialogue-vocab-01.js",
   "id": "v013",
   "title": "이사 첫날 — 새집에서",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "Goal/obstacle (criterion 2) and outcome (criterion 4) fail alongside item count: the first-arrival spat dissolves into rain, shelf depth, a leak, cherry blossoms, and a seedling, so no single obstacle drives the scene, and it ends on a thank-you rather than a decision. Criterion 6 fails with 8 items. Role, info gap, and register pass. Three failures, so REBUILD.",
-  "evidence": "……芽生え、持ってきた。"
+  "verdict": "REPAIR",
+  "reason": "Outcome (criterion 4) fails: the scene ends on hana's thank-you for the seedling, while the first-arrival claim and the move-in problems are left unresolved, so no decision, refusal, acceptance, or responsibility about the scene's goal remains. Role, goal/obstacle, info gap, and register pass; it still reads as a dialogue, so this is a REPAIR, not a rebuild.",
+  "evidence": "……ありがと。別に、って言うと思った。"
  },
  {
   "file": "dialogue-vocab-02.js",
   "id": "v021",
   "title": "아침 강의 — 졸음과 첫인상",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 body/sleep idioms in 17 lines, including 金縛り and 肩こり inserted into a neck ache, so the scene functions as a word list. Role (classmates), goal/obstacle (photo for the presentation cover vs jihu's sleepiness), info gap (hana already took the photo), outcome (jihu uses it), and register pass. 4+ items, so REBUILD.",
-  "evidence": "金縛りにあったみたいに、首が動かない。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (classmates), goal/obstacle (jihu needs a face photo for the presentation cover vs his sleepiness and embarrassment), info gap (hana already took an unflattering photo without telling him), outcome (jihu decides to use it; hana will caption it 'honest'), register (both casual).",
+  "evidence": "……じゃあ、その写真、使う。"
  },
  {
   "file": "dialogue-vocab-02.js",
   "id": "v022",
   "title": "야간 아르바이트 — 시프트 대타",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 shift/work idioms in 17 lines, with two tagged words in one line (区切り and 繰り延べ), so the shift conflict is a vocabulary frame. Role (sato senior, jihu part-timer), goal/obstacle (jihu wants shifts vs slots already filled), info gap (sato left his own slot open), outcome (jihu takes responsibility), and register pass. 4+ items, so REBUILD.",
-  "evidence": "区切りなんて、繰り延べればいいです。三月までに、三万。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (sato senior, jihu part-timer), goal/obstacle (jihu wants shifts to cover 30,000 yen vs the slots already filled from another store), info gap (sato left his own slot open for jihu), outcome (sato tells him to write his name as the responsible person), register (sato casual, jihu polite).",
+  "evidence": "名前、書いとけ。……まあ、いっか。"
  },
  {
   "file": "dialogue-vocab-02.js",
   "id": "v023",
   "title": "새집 첫날 — 이삿짐과 이웃",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Goal/obstacle (criterion 2) fails alongside item count: the move-in has no single obstacle, and the scene tours layout, view, rent, furniture, wall patches, parcels, and an umbrella. Criterion 6 fails with 8 items. Role (aki neighbor, jihu new tenant), info gap (aki knows the previous tenant's umbrella), outcome (jihu offers to repay the fee), and register (Kansai casual vs polite) pass. Two failures, so REBUILD.",
-  "evidence": "見出しに騙されたんちゃう。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (aki neighbor, jihu new tenant), goal/obstacle (jihu is settling in vs the half-delivered luggage and the layout that will not fit the shelf), info gap (aki knows about the previous tenant's umbrella and the three parcels), outcome (jihu offers to repay the 3,000-yen fee), register (aki Kansai casual, jihu polite).",
+  "evidence": "手数料、3,000円ずつ返します。"
  },
  {
   "file": "dialogue-vocab-03.js",
   "id": "v031",
   "title": "발표 전날 — 미뤄 둔 자료",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 presentation/work idioms in 18 lines, with 思いやり dropped in only as an accusation, so the strong order-change conflict is still a word list. Role (classmates), goal/obstacle (finish three slides vs hana's unannounced order change), info gap (jihu already told the professor he would go third), outcome (they clean up together), and register pass. 4+ items, so REBUILD.",
-  "evidence": "思いやりが無い。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (classmates), goal/obstacle (finish three slides vs hana's unannounced order change and jihu's competing claim on third), info gap (mutual: hana did not tell the professor; jihu already emailed him), outcome (jihu explains the email and they agree to clean up together), register (both casual).",
+  "evidence": "紙、剥がそう。後片付け、一緒に。"
  },
  {
   "file": "dialogue-vocab-03.js",
   "id": "v032",
   "title": "발표 보류 — 회의실의 낮은 목소리",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 business idioms in 18 lines, including the 骨抜き/骨 retort, so the hushed meeting is an idiom drill. Role (jihu intern, tanaka senior), goal/obstacle (is the presentation shelved vs tanaka's cryptic warnings), info gap (tanaka is leaving), outcome (jihu is handed the facilitation), and register pass. 4+ items, so REBUILD.",
-  "evidence": "骨抜きじゃないですか。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (jihu intern, tanaka senior), goal/obstacle (find out whether the presentation is shelved vs tanaka's coded warnings and the ears beyond the wall), info gap (tanaka knows he will be gone next month), outcome (tanaka hands jihu the facilitation and stays to read the materials), register (jihu polite, tanaka terse casual).",
+  "evidence": "仕切り、君が持って。"
  },
  {
   "file": "dialogue-vocab-03.js",
   "id": "v033",
   "title": "데이트 후 귀갓길 — 말투가 신경 쓰여",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 speech/relationship idioms in 18 lines, and 戸締まり is tacked onto the reconciliation ending, so the date conversation is a word list. Role (couple), goal/obstacle (hana wants an explanation vs jihu's deflection), info gap (why he was cold on the phone), outcome (he will speak first next time), and register pass. 4+ items, so REBUILD.",
-  "evidence": "戸締まり、見るから。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (couple), goal/obstacle (hana wants an explanation for jihu's cold phone manner vs his deflection), info gap (hana does not know about the money call with his mother), outcome (jihu commits to speaking first next time; hana says she will not go back), register (both casual).",
+  "evidence": "音、聞こえるまで。次は、先に言う。"
  },
  {
   "file": "dialogue-vocab-04.js",
   "id": "v041",
   "title": "카페 아르바이트 첫날 — 손에 익지 않는 일",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 手-compound idioms in 17 lines, starting with 手始め on the first task, so the first-day card is a vocabulary series. Role (aki owner, hana new hire), goal/obstacle (survive the opening vs the old machine and spilled beans), info gap (aki knows the machine and his own first-day spill), outcome (he reassures her), and register (Kansai casual vs polite) pass. 4+ items, so REBUILD.",
-  "evidence": "手始めは椅子って言われたので、六つ全部拭きました。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (aki owner, hana first-day hire), goal/obstacle (get through the opening vs the old machine, the spilled beans, and the first customer), info gap (aki knows the machine is old and that he spilled beans on his own first day), outcome (he reassures her that a first day happens once), register (aki Kansai casual, hana polite).",
+  "evidence": "初日は一度しか来へん。私も初日、豆を全部床に撒いた。写真より、覚えてるで。"
  },
  {
   "file": "dialogue-vocab-04.js",
   "id": "v042",
   "title": "면접 끝난 날 — 결과를 기다리며",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 心/耳/歯 idioms in 18 lines, so the interview-result conversation is a word list. Role (two friends), goal/obstacle (wait for the result vs ken's anxiety and notification off), info gap (ken has not opened the result), outcome (he passed, placement Hokkaido), and register pass. 4+ items, so REBUILD.",
-  "evidence": "結果を心待ちにしてる自分が、一番嫌なんだ。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (two friends), goal/obstacle (wait for the interview result vs ken's anxiety and his notifications being off), info gap (ken has not opened the result; jihu does not know it), outcome (ken opens it: he passed, placement Hokkaido), register (both casual).",
+  "evidence": "…受かった。…勤務地、北海道だって。"
  },
  {
   "file": "dialogue-vocab-04.js",
   "id": "v043",
   "title": "첫 외근 전날 — 신입의 몸가짐",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 身/手 idioms in 18 lines, and 身代わり pulls the talk into a detour, so the outside-visit prep is a word list. Role (jihu intern, tanaka team leader), goal/obstacle (prepare for the client visit vs shirt and name-card problems), info gap (the client wants jihu's one line), outcome (jihu accepts the instructions), and register pass. 4+ items, so REBUILD.",
-  "evidence": "身代わりは、立てないんですか。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (jihu intern, tanaka team leader), goal/obstacle (prepare for the client visit vs the one clean shirt and the name-card count), info gap (tanaka knows the client wants jihu's one line and that the April papers all say the same thing), outcome (tanaka says the trait will help tomorrow and gives the meeting point; jihu accepts), register (tanaka casual, jihu polite).",
+  "evidence": "その親譲りが、明日は役に立つ。…出迎えは改札を出て右だ。"
  },
  {
   "file": "dialogue-vocab-05.js",
   "id": "v051",
   "title": "발표 전날 — 반쯤 남은 자료",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Outcome (criterion 4) fails alongside item count: hana asks whether jihu will come to the exhibition, he answers 別に, and the scene ends on that deflection with no decision, refusal, acceptance, or responsibility. Criterion 6 fails with 7 items. Role, goal/obstacle (finish the slides by 22:00), info gap (the 札幌 memo), and register pass. Two failures, so REBUILD.",
+  "verdict": "REPAIR",
+  "reason": "Outcome (criterion 4) fails: hana asks whether jihu will come to the exhibition, he answers '別に,' and the scene ends on that non-answer, leaving no decision, refusal, acceptance, or responsibility. Role, goal/obstacle (finish the slides by 22:00), info gap (the 札幌 memo), and register pass; it is still a dialogue, so REPAIR.",
   "evidence": "……別に、ね。"
  },
  {
@@ -8644,26 +9580,26 @@
   "id": "v052",
   "title": "편의점 알바 — 부풀린 근무표",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 work idioms in 18 lines, with 前借り, 足止め, and 早引け stacked as excuses, so the timesheet confrontation is a word list. Role (sato senior, jihu part-timer), goal/obstacle (explain the two extra hours vs sato's evidence), info gap (the notice came in jihu's name), outcome (sato fixes it quietly and adds a Saturday shift), and register pass. 4+ items, so REBUILD.",
-  "evidence": "前借りを断られて、書き足しました。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (sato senior, jihu part-timer), goal/obstacle (sato confronts the two extra hours vs jihu's excuses), info gap (the notice came in jihu's name and sato knows he wrote the hours), outcome (sato decides to fix it quietly and adds a Saturday shift), register (sato casual, jihu polite).",
+  "evidence": "今度は消さない。消すのは君だ。……まあ、いっか。"
  },
  {
   "file": "dialogue-vocab-05.js",
   "id": "v053",
   "title": "냉전 끝 — 늦은 화해",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 6 relationship idioms in 18 lines is still double the 2-3 limit, and 遅咲き is tacked onto the emotional climax. Role (couple), goal/obstacle (reconcile vs a week of silence), info gap (jihu came to the exhibition), outcome (he will go), and register pass. 4+ items, so REBUILD.",
-  "evidence": "……遅咲きで、いいから。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (couple), goal/obstacle (hana wants to end the cold war vs jihu's silence and deflection), info gap (hana did not know jihu came to the exhibition and stood outside), outcome (jihu decides to go to the exhibition; they agree about the umbrella), register (both casual).",
+  "evidence": "前向きに、考える。展示、行く。"
  },
  {
   "file": "dialogue-vocab-06.js",
   "id": "v061",
   "title": "영화 동아리 상영회 — 날짜를 잡다",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Outcome (criterion 4) fails alongside item count: the stated goal is to set the date, but after 18 lines the date is still unsettled and the scene ends on jihu's 別に、気にしてない. Criterion 6 fails with 8 items. Role (film club), goal/obstacle (room only Saturday vs ken's job deadline), info gap (hana's secret double feature), and register pass. Two failures, so REBUILD.",
+  "verdict": "REPAIR",
+  "reason": "Outcome (criterion 4) fails: the stated goal is to set the screening date, but after the double-feature reveal the date is still unsettled and the scene ends on jihu's '別に、気にしてない.' Role, goal/obstacle (the room is only free on Saturdays), info gap (hana's secret double feature), and register pass; it still reads as a dialogue, so REPAIR.",
   "evidence": "……別に、気にしてない。"
  },
  {
@@ -8671,17 +9607,341 @@
   "id": "v062",
   "title": "발표를 앞둔 팀 — 마감과 뒷말",
   "lv": "4",
-  "verdict": "REBUILD",
-  "reason": "Item count (criterion 6) fails: 8 presentation idioms in 18 lines, from 追い込み to 胴上げ, so the deadline meeting is a word list. Role (tanaka boss, jihu junior, sato sales), goal/obstacle (finish the deck vs the bento order and late number changes), info gap (upper management prefers clean numbers), outcome (jihu is assigned the opening), and register pass. 4+ items, so REBUILD.",
-  "evidence": "秒読みだ。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (tanaka boss, jihu junior, sato sales), goal/obstacle (finish the presentation vs sato's 100-bento order and the late number changes), info gap (tanaka knows upper management prefers clean numbers; jihu knows the field numbers), outcome (tanaka assigns jihu the opening and refuses a middle relay), register (tanaka casual, jihu and sato polite).",
+  "evidence": "……皮切りは君に頼む。"
  },
  {
   "file": "dialogue-vocab-06.js",
   "id": "v063",
   "title": "시험이 끝나면 — 당일치기 바다 계획",
   "lv": "3",
-  "verdict": "REBUILD",
-  "reason": "Outcome (criterion 4) fails alongside item count: the trip is discussed but never decided, and the scene ends on a joke about next year's somersault. Criterion 6 fails with 7 items. Role (friends; aki works at the cafe), goal/obstacle (day trip vs November cold and road closures), info gap (aki checked the roads), and register pass. Two failures, so REBUILD.",
-  "evidence": "浅い所で練習して。"
+  "verdict": "KEEP",
+  "reason": "All five pass: role (friends; aki works at the cafe), goal/obstacle (plan a day trip to the sea vs the November cold, the weather, and the road closures), info gap (aki checked the road conditions; jihu did not), outcome (they decide to go, and aki takes responsibility for the shopping), register (aki Kansai casual, hana and jihu casual).",
+  "evidence": "私が行く。江の島の分もな。"
+ },
+ {
+  "file": "dialogue-vocab-07.js",
+  "id": "v071",
+  "title": "편의점 첫 출근 — 이름 대기부터",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "role: 지후=선배 알바, 하나=첫 출근으로 고정. goal/obstacle: 카드값을 벌겠다는 목표는 있으나 장면을 끄는 방해가 없고, info gap도 손님 응대 용어를 캐묻는 질문이 대부분이라 어휘 꺼내기용에 가까움. outcome: 이름표에 이름을 쓰라는 말에 '別に'로 끝나 결정·거절·수락이 남지 않음. register: 둘 다 반말 일관. 첫 출근·들치기·우산이라는 상황은 있어 맨 단어장은 아니므로 REPAIR.",
+  "evidence": "この時間、客の目当てって何？"
+ },
+ {
+  "file": "dialogue-vocab-07.js",
+  "id": "v072",
+  "title": "오랜 친구와의 오해 — 뒤집힌 기분",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "role: 오랜 친구로 고정. goal/obstacle: 지후가 아사히카와行을 캐묻고 켄이 피하는 구도로 성립. info gap: 하나가 양쪽에 서로 안다고 다르게 전한 오해가 있음. outcome: '俺の代わり、入ってくれ' 요청에 답 없이 '店、入るか'로 끝나 결정·수락이 남지 않음. register: 둘 다 반말 일관. outcome만 실패 → REPAIR.",
+  "evidence": "俺の代わり、入ってくれ。"
+ },
+ {
+  "file": "dialogue-vocab-07.js",
+  "id": "v073",
+  "title": "이직 고민 — 아직 새벽은 멀어도",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "role: 인턴/상사 고정. goal/obstacle: 계약을 두고 상사의 '検討' 회피가 방해. info gap: 상사의 귀향과 자리 공백을 인턴이 모름. outcome: '契約、書きます'로 결정남. register: 인턴이 '開いてた' 한 줄만 평범형으로 떨어져 경어체가 흔들림. register만 실패 → REPAIR.",
+  "evidence": "六時のカフェ、開いてた。"
+ },
+ {
+  "file": "dialogue-vocab-08.js",
+  "id": "v081",
+  "title": "첫 면접 전날 — 스터디에서 갈린 말",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "role: 후배/동기/선배 고정. goal/obstacle: 면접 준비와 암기만 한 상태가 방해. info gap: 사토가 소개자로 동석한다는 사실을 지후가 모름. outcome: 사토의 조언 뒤 '……別に'로 끝나 면접 준비에 대한 결정·수락이 없음. register: 지후 경어, 사토·켄 반말로 각자 일관. outcome만 실패 → REPAIR.",
+  "evidence": "……別に。"
+ },
+ {
+  "file": "dialogue-vocab-08.js",
+  "id": "v082",
+  "title": "월말 영업팀 — 숫자와 마감",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "role: 1년차/선배/부장 고정. goal/obstacle: 19시 퇴근과 미도착 청구서·월말 마감이 충돌. info gap: 부장이 청구서를 이미 상쇄한 것을 지후가 모름. outcome: '이번 달은 우리가 뒤집어쓴다'는 책임 결정이 남음. register: 지후·사토·부장 경어 일관. 5개 통과 → KEEP.",
+  "evidence": "その請求書なら、もう打ち消しにしてあります。"
+ },
+ {
+  "file": "dialogue-vocab-08.js",
+  "id": "v083",
+  "title": "연말 파티 준비 — 단골 가게에서",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "role: 친구 셋 고정. goal/obstacle: 송년회 준비와 바람·접시·회비가 부딪힘. info gap: 하나가 지후 회비를 지후 이름으로 대신 낸 것을 지후가 모름. outcome: 지후가 설거지를 맡고 귀가엔 相乗り하기로 결정. register: 전원 반말. 5개 통과 → KEEP.",
+  "evidence": "払ってある。ユウキの名前で。"
+ },
+ {
+  "file": "dialogue-vocab-09.js",
+  "id": "v091",
+  "title": "인수인계 첫날 — 작은 실수",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "role: 야간 알바/선배/점장 고정. goal/obstacle: 인수인계를 끝내려는데 낡은 안내서와 빠진 합의가 방해. info gap: 점장이 자기 글씨로 남긴 취소 건을 지후가 자기 실수로 오해. outcome: 점장이 책임지고 지후에게 이름을 쓰게 함. register: 지후 경어, 점장·켄 반말 일관. 5개 통과 → KEEP.",
+  "evidence": "お前の字じゃない。俺のだ。"
+ },
+ {
+  "file": "dialogue-vocab-09.js",
+  "id": "v092",
+  "title": "연락이 뜸한 밤 — 괜한 의심",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "role: 연인 고정. goal/obstacle: 지후가 하나의 거리감과 사진의 정체를 캐묻고 하나가 돌려 말하는 것이 방해. info gap: 사진이 4월 강둑이고 하나가 혼자 다녀온 사실이 드러남. outcome: 지후가 내일 일정 하나를 빼고 오겠다고 결정. register: 둘 다 반말. 5개 통과 → KEEP.",
+  "evidence": "……四月の土手だ。"
+ },
+ {
+  "file": "dialogue-vocab-09.js",
+  "id": "v093",
+  "title": "이사 첫날 — 햇빛과 이웃",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "role: 이사 온 사람/짐 나르는 친구 고정. goal/obstacle: 입주 정리 중 전 세입자 표찰·계량기·반입 규칙이 작은 방해로 걸림. info gap: 표찰 밑 메모가 옆집이 고양이 물을 갈아 준다는 사실을 드러내 두 사람이 모르던 것을 알게 됨. outcome: '挨拶は明日にしよう'로 인사를 미룸. register: 둘 다 반말. 5개 통과 → KEEP.",
+  "evidence": "『猫の水は、隣の人が替えてます。』"
+ },
+ {
+  "file": "dialogue-vocab-10.js",
+  "id": "v101",
+  "title": "조별 발표 준비 — 역할을 나누는 밤",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "role: 동기 셋 고정. goal/obstacle: 자료를 끝내려는데 하나가 상의 없이 순서를 바꾼 것이 방해. info gap: 하나가 교수에게 이미 말한 사실을 지후가 모름. outcome: 순서 변경 갈등은 추궁만 하고 아침 준비 제안은 거절된 채 자료 농담으로 끝나 결정이 없음. register: 전원 반말. outcome만 실패 → REPAIR.",
+  "evidence": "朝は無理。物覚えが良いんだから、今夜覚えて。"
+ },
+ {
+  "file": "dialogue-vocab-10.js",
+  "id": "v102",
+  "title": "편의점 야간 근무 — 새치기와 시급",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "role: 점장/알바 고정. goal/obstacle: 40분 무급 연수와 동결된 시급을 따지려는데 점장의 예산 핑계가 방해. info gap: 점장이 지후를 신점 연수 명단에 올린 것을 지후가 모름. outcome: 점장이 다음 달 신점에서 지급하겠다 하고 지후가 현금 지급을 요구. register: 지후 경어, 점장 반말 일관. 5개 통과 → KEEP.",
+  "evidence": "…俺が出した。新店の研修だ。"
+ },
+ {
+  "file": "dialogue-vocab-10.js",
+  "id": "v103",
+  "title": "새 자취방 — 아직은 임시변통",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "role: 커플/친구 고정. goal/obstacle: 6만 엔 방을 결정하려는데 옆 쓰레기장 냄새와 3만 엔 부족이 방해. info gap: 지후가 3만 엔 모자란 사실을 하나가 모름. outcome: 지후가 계약을 결정하고 내년 동반 이사를 제안. register: 둘 다 반말. 5개 통과 → KEEP.",
+  "evidence": "引っ越しで三万足りない。"
+ },
+ {
+  "file": "dialogue-vocab-11.js",
+  "id": "v111",
+  "title": "조별과제 마감 전날 — 역할은 돌아가며",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "role: 동기 셋 고정. goal/obstacle: 내일 발표 자료가 절반인데 하나의 사진 마감과 켄의 가게 인력 부족이 방해. info gap: 당번표가 지워져 하나 이름이 적힌 것과 교수指名을 지후가 모름. outcome: 지후가 마지막 칸에 자기 이름을 써 역할을 맡음. register: 전원 반말. 5개 통과 → KEEP.",
+  "evidence": "私になってる。歩み寄り、ってことで。"
+ },
+ {
+  "file": "dialogue-vocab-11.js",
+  "id": "v112",
+  "title": "신입의 첫 기획 — 당겨진 납기와 줄어드는 예산",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "role: 신입/상사 고정. goal/obstacle: 첫 기획을 1주 앞당기고 예산 20% 삭감이라는 방해. info gap: 상사도 신입 때 30% 삭감을 겪었고 '検討します'는 윗사람이 처음 쓴 말이라는 사실을 지후가 모름. outcome: 지후가 보고서 문구를 물으며 삭감된 기획을 맡는 수락이 남음. register: 지후 경어, 상사 반말 일관. 5개 통과 → KEEP.",
+  "evidence": "……今回は、何と書けばいいですか。"
+ },
+ {
+  "file": "dialogue-vocab-11.js",
+  "id": "v113",
+  "title": "동아리 무대 준비 — 빠진 사람과 남은 사람",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "role: 후배 둘/선배 고정. goal/obstacle: 내일 무대를 4명이 6명 분으로 준비해야 하는 것이 목표/방해. info gap: 유카가 매일 밤 영상을 보내고 하나의 게시물이 4명이라고 쓴 것을 지후가 앎. outcome: 하나가 5명으로 다시 올리겠다 하고 지후는 6명, 아키는 '私は立たへん'으로 거절. register: 지후 경어, 하나 반말, 아키 간사이체 일관. 5개 통과 → KEEP.",
+  "evidence": "……置き去りにしたのは、僕らです。"
+ },
+ {
+  "file": "dialogue-vocab-12.js",
+  "id": "v121",
+  "title": "조별 발표 전날 — 준비를 앞당기자",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "role: 동기 셋 고정. goal/obstacle: 내일 1교시 발표 자료를 8시 인쇄실 마감 전에 끝내야 하는 목표와 9시 종료·하나의 옛 그래프가 방해. info gap: 켄이 지난주 기획 데이터를 남긴 것을 둘이 모름. outcome: 지후가 인쇄를 맡고 하나가 켄에게 사과. register: 전원 반말. 5개 통과 → KEEP.",
+  "evidence": "……捨てるのが惜しくて、データだけ残した。"
+ },
+ {
+  "file": "dialogue-vocab-12.js",
+  "id": "v122",
+  "title": "가게 건물 퇴거 통지 — 마지막 영업 준비",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "role: 아키=가게 마감을 맡은 사람, 사토=새 가게와 견적을 병행하는 사람으로 발언이 일관. goal/obstacle: 다음 달 퇴거까지 가게를 비우려는데 인력 부족·환불 6건·견적 중복이 방해. info gap: 퇴거 통지서의 買い戻し 금지와 늙은 주인장이 편지를 나눠 주는 사실이 드러남. outcome: 아키가 사토의 새 가게 자금 사용을 거절하고, 사토가 마지막 사진을 제안. register: 아키 간사이체, 사토 반말 일관. 5개 통과 → KEEP.",
+  "evidence": "新店の金、使たらあかん。"
+ },
+ {
+  "file": "dialogue-vocab-12.js",
+  "id": "v123",
+  "title": "콘서트 다음 날 — 여운과 잔소리",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "role: 친구/연인 고정. goal/obstacle: 8시 알바 전 10분 안에 콘서트 얘기를 들어야 하는 목표와 시간·돈이 방해. info gap: 하나가 지후 이름으로 사인 색지를 받은 것을 지후가 모름. outcome: 지후가 '다음엔 두 장 다 쓰겠다'고 결정. register: 둘 다 반말. 5개 통과 → KEEP.",
+  "evidence": "二枚の内、一枚は余ったけど。"
+ },
+ {
+  "file": "dialogue-yoji-01.js",
+  "id": "y011",
+  "title": "축제 예산 회의 — 어중간하게는 못 가",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "기준 4·5 — 회의의 핵심 질문이 '책임자 칸을 누가 쓰는가'인데 유우키와 켄이 둘 다 쓰겠다고 나선 뒤 하나가 '決まり'만 말해 누가 맡는지 남지 않는다(기준 4). 유우키도 '刷ります·決めてください' 경어와 '削る·別に' 반말을 한 회의 안에서 오간다(기준 5). 역할·목표/방해(예산 마감·빈 책임자 칸)·정보 비대칭(켄이 반려 이유를 알고 유우키는 모름)은 살아 있으므로, 책임자 지정 한 줄과 유우키 말투를 통일하면 된다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "決まり。中途半端にやるくらいなら、最初からやらない。"
+ },
+ {
+  "file": "dialogue-yoji-01.js",
+  "id": "y012",
+  "title": "신입 기획 미팅 — 단도직입적으로 말할게",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(다나카=회의 진행, 아키=개점 제안자, 하나=예산·전단 담당), 목표(개점 기획 결정)와 방해(20년 간판의 허위·예산), 정보 비대칭(하나가 사토 선례를 알고 아키는 모름), 결과(20년 삭제·이름 유지 결정, 다나카 수락), 말투 일관성(아키 간사이체·다나카 경어·하나 반말)이 모두 살아 있어 대화로 읽힌다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "……それでいいです。看板は残してください。数字は消してください。"
+ },
+ {
+  "file": "dialogue-yoji-01.js",
+  "id": "y013",
+  "title": "밤샘 게임 대회 — 절체절명의 한 수",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "기준 5 — 유우키가 '絶体絶命だな' 반말 뒤에 'あります' 경어와 '撃つ' 반말을 한 줄에 섞고, 이후 '出てくださいよ' 경어로 돌아가 말투가 고정되지 않는다. 역할·목표(결승 출전)·정보 비대칭(켄의 지워진 이름)·결과(켄의 출전 수락)는 살아 있으므로 말투만 고치면 된다. yoji 예외로 아이템 6개는 감점하지 않는다.",
+  "evidence": "あります。僕が囮になって、ケンが後ろから撃つ。"
+ },
+ {
+  "file": "dialogue-yoji-02.js",
+  "id": "y021",
+  "title": "발표 전날 — 전대미문의 실패는 싫어",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(하나=발표 준비 담당, 유우키=발표자, 켄=진행 확인), 목표(발표 완성)와 방해(하나가 몰래 바꾼 순서·약한 결론), 정보 비대칭(하나가 순서를 바꿨고 켄이 지운 이름을 읽어냄, 유우키는 모름), 결과(유우키가 '次は先に言って'로 선을 긋고 결론 수정으로 마무리), 말투 일관성(전원 반말)이 살아 있다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "……次は、先に言って。順番も、撮影も。"
+ },
+ {
+  "file": "dialogue-yoji-02.js",
+  "id": "y022",
+  "title": "카페 아르바이트 — 점장의 한마디",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(아키=점장에게 불린 알바, 하나·켄=동료), 목표(점장이 무슨 말을 했는지 알기)와 방해(아키의 얼버무림·주머니), 정보 비대칭(아키만 승진 제안과 오사카 귀향 계획을 앎), 결과(아키가 답을 보류한 채 열쇠를 쥐고 있음), 말투 일관성(아키 간사이체·하나·켄 반말)이 살아 있다. yoji 예외로 아이템 8개는 감점하지 않는다.",
+  "evidence": "返事は、してへん。鍵、預かったまま。"
+ },
+ {
+  "file": "dialogue-yoji-02.js",
+  "id": "y023",
+  "title": "퇴근길 — 주말에 바다 보러 갈까",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(다나카=떠나는 상사, 아키·유우키=부하), 목표(아키가 다나카를 바다에 데려가려 함)와 방해(다나카의 이사·퇴사), 정보 비대칭(유우키는 지난달에 알았고 아키는 모름), 결과(다나카가 일요일 바다에 가겠다고 수락), 말투 일관성(다나카 평서·유우키 경어·아키 간사이체)이 살아 있다. yoji 예외로 아이템 8개는 감점하지 않는다.",
+  "evidence": "月曜に返す。最後の仕事だ。……日曜、海、行こう。"
+ },
+ {
+  "file": "dialogue-yoji-03.js",
+  "id": "y031",
+  "title": "학원제 준비 — 삼위일체로 달려 보자",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(하나=준비 리더, 유우키·켄=후배), 목표(10시까지 간판과 책임자 칸 완성)와 방해(사라진 위원장·빈 책임자 칸·모자란 종이), 정보 비대칭(하나가 위원장의 행방을 알고 켄의 작년 중도 포기를 짚음), 결과(이름은 마지막에 함께 쓰기로 결정), 말투 일관성(전원 반말)이 살아 있다. yoji 예외로 아이템 6개는 감점하지 않는다.",
+  "evidence": "名前は最後。三人が同じ方を見たら、一気に書こう。"
+ },
+ {
+  "file": "dialogue-yoji-03.js",
+  "id": "y032",
+  "title": "첫 기획 발표 — 큰 관점에서 보면",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(다나카=상사, 유우키=발표자), 목표(발표 승인)와 방해(다나카의 혹평·약한 결말), 정보 비대칭(다나카만 9장째 빈칸과 내년 질문을 앎), 결과(유우키가 '直します'로 수용), 말투 일관성(다나카 평서·유우키 경어)이 살아 있다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "直します。"
+ },
+ {
+  "file": "dialogue-yoji-03.js",
+  "id": "y033",
+  "title": "시골 가을 축제 — 발밑부터 조심",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "기준 2 — 하나가 연말까지 사진을 내야 한다는 목표는 있지만 이를 실제로 막는 것이 없고, 유일한 방해인 젖은 돌계단도 '脚下照顧' 한마디로 지나간다. 역할·정보 비대칭(하나만 마을 사정을 앎)·결과(얼굴은 찍지 않고 손만 찍기로 결정)·말투는 살아 있으므로, 사진 마감을 막는 구체적 사건 하나만 넣으면 된다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "脚下照顧。滑るよ。"
+ },
+ {
+  "file": "dialogue-yoji-04.js",
+  "id": "y041",
+  "title": "결혼식 전날 — 화양절충으로 가자",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(하나=신부 친구·촬영, 유우키=짐꾼 친구, 아키=케이크를 가져온 점장), 목표(예식 준비)와 방해(10시 정각 규칙·녹는 케이크·좌석표 혼선), 정보 비대칭(하나의 이름이 촬영 칸에만 있고 유우키는 신부 이름을 잊음), 결과(유우키가 하나를 찍겠다고 선언), 말투 일관성(하나·유우키 반말, 아키 간사이체)이 살아 있다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "別に。明日、僕も撮る。君を撮る方。"
+ },
+ {
+  "file": "dialogue-yoji-04.js",
+  "id": "y042",
+  "title": "첫 기획 회의 — 만장일치로 통과된 날",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(다나카=편집장, 유우키=인턴 기자, 아키=취재 협력 점장), 목표(유우키의 기획 게재)와 방해(다나카가 9장 중 8장을 고침·광고 순서), 정보 비대칭(다나카만 편집 사실을 앎), 결과(다나카가 이름 칸을 채우라는 책임을 남김), 말투 일관성(다나카·유우키 경어, 아키 간사이체)이 살아 있다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "満場一致は、名前を書く前の話です。"
+ },
+ {
+  "file": "dialogue-yoji-04.js",
+  "id": "y043",
+  "title": "팝업 카페 전날 — 밑바닥부터 시작",
+  "lv": "4",
+  "verdict": "REPAIR",
+  "reason": "기준 4 — 장면을 연 문제는 내일까지 선반이 오지 않는 것인데, 유우키가 '見てきます'라고 말한 뒤 결과가 보고되지 않고 마지막은 간판 색 결정으로 끝난다. 역할·목표/방해(개점 준비 vs 선반 미도착)·정보 비대칭(사토만 발주처를 앎)·말투는 살아 있으므로, 선반 도착 여부를 마지막에 회수하면 된다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "書くわ。黒で。1枚で十分。"
+ },
+ {
+  "file": "dialogue-yoji-05.js",
+  "id": "y051",
+  "title": "첫 면접 전날 — 후회 없이 던지자",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(켄=삼수 선배, 유우키=면접 초보), 목표(면접 준비)와 방해(유우키의 말문 막힘·경험 부족), 정보 비대칭(켄의 삼수 경험과 빈 지원동기), 결과(유우키가 파부침선으로 가겠다고 결심), 말투 일관성(켄 반말·유우키 경어)이 살아 있다. yoji 예외로 아이템 8개는 감점하지 않는다.",
+  "evidence": "じゃあ、今日は破釜沈船で行きます。帰る道は考えません。"
+ },
+ {
+  "file": "dialogue-yoji-05.js",
+  "id": "y052",
+  "title": "오사카 2박 3일 — 두 번 다시 없는 밤",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "기준 2 — 오사카 여행은 먹고 사진 찍는 에피소드의 연속이고, 3,000엔 예산도 간판도 봉투도 목표를 실제로 막지 않는다. 역할·정보 비대칭(아키만 봉투 내용을 앎)·말투는 살아 있지만, 여행의 목표와 방해가 없어 에피소드 나열로 읽힌다. 기념품이나 사진 마감 같은 구체적 목표를 세우고 예산·시간이 그것을 막게 하면 된다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "判子と、写真。店は返せへんけど、写真は返す。"
+ },
+ {
+  "file": "dialogue-yoji-05.js",
+  "id": "y053",
+  "title": "발표 3일 전 — 향하는 하늘은 하나",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(다나카=상사, 유우키=발표자, 하나=자료 담당), 목표(5분·9장 발표 완성)와 방해(8장만 가져옴·9장째 백지), 정보 비대칭(다나카가 9장째 백지를 갖고 있음), 결과(유우키가 9장째를 자기 이름으로 쓰겠다고 결정), 말투 일관성(다나카 평서·유우키·하나 경어)이 살아 있다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "九枚目、僕の名前で書きます。"
+ },
+ {
+  "file": "dialogue-yoji-06.js",
+  "id": "y061",
+  "title": "첫 기획 회의 — 화기애애한 척",
+  "lv": "4",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(다나카=팀장, 아키=선배, 유우키=신입 인턴), 목표(유우키가 회의에서 뭘 가져갈지)와 방해(다나카의 압박·표지 빈칸), 정보 비대칭(유우키만 표지 이름을 아직 쓰지 않았고 다나카·아키가 그 빈칸을 짚음), 결과(다나카가 다음 주까지 이름을 채우라고 책임을 지움), 말투 일관성(다나카 평서·유우키 경어·아키 간사이체)이 살아 있다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "来週までに埋めろ。埋めるのは君だ。"
+ },
+ {
+  "file": "dialogue-yoji-06.js",
+  "id": "y062",
+  "title": "이사하는 날 — 대안길일에 시작",
+  "lv": "3",
+  "verdict": "REPAIR",
+  "reason": "기준 4 — 30분 안에 이사해야 하는 목표는 있지만 마지막은 트럭에 남은 상자의 발신인이 어머니였다는 발견으로 끝나 결정·거절·수락·책임이 없다. 역할·목표/방해(삼인·계단·육상자)·정보 비대칭(하나만 발신지를 앎)·말투는 살아 있으므로, 상자를 열지/어머니에게 전화할지 결정 한 줄을 남기면 된다. yoji 예외로 아이템 6개는 감점하지 않는다.",
+  "evidence": "……母さんだ。"
+ },
+ {
+  "file": "dialogue-yoji-06.js",
+  "id": "y063",
+  "title": "온천 여행 — 준비는 용의주도하게",
+  "lv": "3",
+  "verdict": "KEEP",
+  "reason": "기준 1~5 통과 — 역할 고정(아키=계획 담당, 하나=온천 마니아, 유우키=초보), 목표(온천 여행)와 방해(3,000엔 예산·혼잡·미끄러운 돌), 정보 비대칭(하나가 유우키 표와 장부 이름을 먼저 처리), 결과(유우키가 다음엔 직접 쓰겠다고 결정), 말투 일관성(아키 간사이체·하나·유우키 반말)이 살아 있다. yoji 예외로 아이템 7개는 감점하지 않는다.",
+  "evidence": "次は自分で書くよ。"
  }
 ]

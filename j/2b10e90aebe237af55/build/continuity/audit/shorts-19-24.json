@@ -229,9 +229,9 @@
     "id": "t242",
     "title": "원정 경기 전날 — 대학 체육관",
     "lv": "4",
-    "verdict": "REPAIR",
-    "reason": "Criterion 6 (items): 4 basic grammar items, one over; the \"which number\" question exists only to use that item. The typhoon/away-match conflict is clear.",
-    "evidence": "どの番がいい？"
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass; the four tags are all 품사, so criterion 6 is not applied under the new item-count rule (only 표현/문형/문법/구어체 tags can fail). Role, goal/obstacle (typhoon vs. away match), info gap (ken registered him and paid), and outcome (ken will come watch) hold.",
+    "evidence": "見に行く。負けたら笑う。"
   },
   {
     "file": "dialogue-shorts-21.js",

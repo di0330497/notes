@@ -1,0 +1,137 @@
+[
+  {
+    "file": "dialogue-ko-01.js",
+    "id": "u011",
+    "title": "마감 뒤 백룸 — '검토'는 거절",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass (item count exempt for dialogue-ko textbook scenes). Roles fixed (Aki=senior, Jihu=junior part-timer); Jihu wants Saturday off, blocked by the already-filled shift; he misreads 検討 as a positive answer while Aki knows it is a refusal; he accepts the Sunday shift; Jihu polite / Aki casual.",
+    "evidence": "月曜日に。検討すると言われました。"
+  },
+  {
+    "file": "dialogue-ko-02.js",
+    "id": "u021",
+    "title": "가전 매장 이어폰 코너 — 割引과 値引き",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass (item count exempt). The 3,000-yen earphone purchase is the goal, the budget and Jihu's fear of haggling are the obstacles, he thinks 値引き must be requested while Hana knows the tag says at the register, and the 2,700-yen total resolves it; both casual.",
+    "evidence": "……値引きって、店員さんに自分で言うやつだよね。"
+  },
+  {
+    "file": "dialogue-ko-03.js",
+    "id": "u031",
+    "title": "개점 준비 — 手가 붙어도 손이 아닌 말",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass (item count exempt). Aki is the owner opening on the 3rd, Jihu the helper; the old address on the order form is a real obstacle (with the staffing worry), Jihu spots what Aki forgot, and they decide to call tomorrow morning; Aki's Kansai casual and Jihu's casual are consistent.",
+    "evidence": "前の店の住所になってる。"
+  },
+  {
+    "file": "dialogue-ko-04.js",
+    "id": "u041",
+    "title": "이삿날 — 手狭한 방과 建前",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass (item count exempt). The moving-day scene has a real problem in the cleaning-fee clause; Jihu misreads 建前 and Ken reveals 本音, the handwritten 特約 is a genuine gap, and they decide to call now; all three friends speak casual consistently.",
+    "evidence": "建前って建物の前でしょ。玄関、もう洗っておいたよ。"
+  },
+  {
+    "file": "dialogue-ko-05.js",
+    "id": "u051",
+    "title": "학원제 사흘 전 — 마음가짐과 타협점",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass (item count exempt). The festival prep has a real conflict: 40 copies and 40 name tags vs 20 attendees, and the 7:00 delivery permit hidden on the back of the 心得; the 6:30 arrival and 10 name tags settle it; all students casual.",
+    "evidence": "じゃ、折り合い。六時半に来て。名札は十枚で足りる。"
+  },
+  {
+    "file": "dialogue-ko-06.js",
+    "id": "u061",
+    "title": "축제 예산 회의 — 어긋난 연락, 남은 납득",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass (item count exempt). The budget meeting has a real goal (finish by 9), obstacles (fees half, late flyers, supply costs), a gap (the draft says one carry-over, the handout two), and a decision (30,000 yen to fees); Jihu's polite register and Hana/Ken's casual register are consistent per speaker.",
+    "evidence": "…あの、この下書きです。繰越が一回なのに、配った資料は二回です。"
+  },
+  {
+    "file": "dialogue-ko-07.js",
+    "id": "u071",
+    "title": "대학 앞 카페 — 서른 명짜리 명단",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass (item count exempt). The 30-name list vs Aki's 12 is a real conflict; the 水増し accusation and Jihu's empty-chair reason are the gap; writing 予備18 settles it; Aki's Kansai casual and Jihu's casual are consistent.",
+    "evidence": "それ、水増しや。名簿で数を足したらあかん。"
+  },
+  {
+    "file": "dialogue-ko-08.js",
+    "id": "u081",
+    "title": "새벽 빵집 — 좋아하는 대로",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Criteria 1–5 pass (item count exempt). The 6:00 opening is blocked by Jihu baking only his favorite flavor; Aki's regulars buy only salt bread and the sign was a customer's request, which is the gap; he goes to apologize and bake again; Jihu/Sato polite and Aki casual are consistent.",
+    "evidence": "六時に来る顔なじみの人、塩しか買わへんの。"
+  },
+  {
+    "file": "dialogue-daily.js",
+    "id": "d368",
+    "title": "SNS DM — 주말 카페 약속",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Daily chat exception: the plan is settled — 11:00 at the station, with details to follow tomorrow. Roles fixed (friends), Hana introduces the new cafe, both casual, and the agreement is the outcome.",
+    "evidence": "十一時に駅の前で待ち合わせでいい？"
+  },
+  {
+    "file": "dialogue-daily.js",
+    "id": "d369",
+    "title": "고백 — 친구에서 연인으로",
+    "lv": "3",
+    "verdict": "KEEP",
+    "reason": "Daily chat exception: the plan is settled — Sunday at the aquarium. Hana's confession is the goal, fear of rejection is the beat, Jihu's mutual feelings are the gap, both casual.",
+    "evidence": "実は、前からユウキのことが好きみたいだ。"
+  },
+  {
+    "file": "dialogue-daily.js",
+    "id": "d370",
+    "title": "택배 재배달 — 배송 조회와 부재",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Daily chat exception: the plan is settled — redelivery tonight after 8:30. Roles fixed (customer/courier), the locker and missed notice are the gap, both polite.",
+    "evidence": "あー、宅配ボックスに入ってますね。暗証番号は通知に書いてありますよ。"
+  },
+  {
+    "file": "dialogue-daily.js",
+    "id": "d371",
+    "title": "구청 전입신고 — 서류와 창구",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Daily chat exception: the next action is settled — finish the move-in filing, then the insurance counter, about 10 minutes. Roles fixed (resident/clerk), the clerk knows the sequence, both polite.",
+    "evidence": "先に転入の手続きを済ませてから、隣の窓口でお願いします。"
+  },
+  {
+    "file": "dialogue-daily.js",
+    "id": "d372",
+    "title": "수강신청 — 인기 강의와 시간표",
+    "lv": "4",
+    "verdict": "KEEP",
+    "reason": "Daily chat exception: the next action is settled — decide tonight while checking the timetable. Hana knows the course is a lottery, Jihu doesn't; both casual.",
+    "evidence": "それ、人気だから抽選になるそうだよ。"
+  },
+  {
+    "file": "dialogue-daily.js",
+    "id": "d373",
+    "title": "시프트 교대 부탁 — 알바 단톡",
+    "lv": "4",
+    "verdict": "REPAIR",
+    "reason": "Daily chat exception: the plan is settled (Hana covers Friday; Jihu tells the manager tonight), but criterion 3 fails: Hana asks 試験？, Jihu reveals the birthday party, and her closing line still says テスト, so the reveal does not land. The swap itself is agreed; one line fixes it.",
+    "evidence": "オッケー。テスト、頑張ってね！"
+  },
+  {
+    "file": "dialogue-extra-01.js",
+    "id": "x001",
+    "title": "시험 공부 — 남은 문제와 수상한 과외",
+    "lv": "3",
+    "verdict": "REBUILD",
+    "reason": "Criteria 2 (goal/obstacle) and 6 (item count) fail: six 品詞 items (第・目・番, 小数・分数, 悩む, 騙す, 似る, 頬) exceed 2–3, and the exam goal (half of statistics left, library closing in an hour) is abandoned when the tutoring ad appears; the ad thread has no obstacle and the scene ends on a new plan. The scratched-face gap is promising but needs its own scene.",
+    "evidence": "分数を小数に直すと、違う数になる。"
+  }
+]

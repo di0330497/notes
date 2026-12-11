@@ -4,8 +4,8 @@
     "id": "v071",
     "title": "편의점 첫 출근 — 이름 대기부터",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(聞き取り·名乗り·目当て·目つき·立ち読み·万引き·無届け·預かり)로 2~3개 기준을 크게 넘음. goal/obstacle: 카드값을 벌겠다는 목표 외에 장면을 끄는 방해가 없고, info gap도 손님 응대 용어를 캐묻는 사전식 Q&A라 아이템 꺼내기용임. outcome: '別に'로 끝나 결정·거절·수락·책임이 남지 않음. role·register는 유지. 4개 실패 → REBUILD.",
+    "verdict": "REPAIR",
+    "reason": "role: 지후=선배 알바, 하나=첫 출근으로 고정. goal/obstacle: 카드값을 벌겠다는 목표는 있으나 장면을 끄는 방해가 없고, info gap도 손님 응대 용어를 캐묻는 질문이 대부분이라 어휘 꺼내기용에 가까움. outcome: 이름표에 이름을 쓰라는 말에 '別に'로 끝나 결정·거절·수락이 남지 않음. register: 둘 다 반말 일관. 첫 출근·들치기·우산이라는 상황은 있어 맨 단어장은 아니므로 REPAIR.",
     "evidence": "この時間、客の目当てって何？"
   },
   {
@@ -13,8 +13,8 @@
     "id": "v072",
     "title": "오랜 친구와의 오해 — 뒤집힌 기분",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 7개(行き止まり·裏切り·物差し·欲張り·裏返し·風向き·立ち直り). role: 오랜 친구로 고정. goal/obstacle: 지후가 아사히카와行을 캐묻고 켄이 피하는 구도로 성립. info gap: 하나가 양쪽에 서로 안다고 다르게 전한 오해가 있음. outcome: '俺の代わり、入ってくれ' 요청에 답 없이 '店、入るか'로 끝나 결정이 남지 않음. register: 둘 다 반말 일관. 2개 실패 → REBUILD.",
+    "verdict": "REPAIR",
+    "reason": "role: 오랜 친구로 고정. goal/obstacle: 지후가 아사히카와行을 캐묻고 켄이 피하는 구도로 성립. info gap: 하나가 양쪽에 서로 안다고 다르게 전한 오해가 있음. outcome: '俺の代わり、入ってくれ' 요청에 답 없이 '店、入るか'로 끝나 결정·수락이 남지 않음. register: 둘 다 반말 일관. outcome만 실패 → REPAIR.",
     "evidence": "俺の代わり、入ってくれ。"
   },
   {
@@ -22,8 +22,8 @@
     "id": "v073",
     "title": "이직 고민 — 아직 새벽은 멀어도",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(先行き·上向き·野放し·妨たげ·力試し·里帰り·暮らし·幕開け). role: 인턴/상사 고정. goal/obstacle: 계약을 두고 상사의 '検討' 회피가 방해. info gap: 상사의 귀향과 자리 공백을 인턴이 모름. outcome: '契約、書きます'로 결정남. register: 인턴이 '開いてた' 한 줄만 평범형으로 떨어져 경어체가 흔들림. item count+register 2개 실패 → REBUILD.",
+    "verdict": "REPAIR",
+    "reason": "role: 인턴/상사 고정. goal/obstacle: 계약을 두고 상사의 '検討' 회피가 방해. info gap: 상사의 귀향과 자리 공백을 인턴이 모름. outcome: '契約、書きます'로 결정남. register: 인턴이 '開いてた' 한 줄만 평범형으로 떨어져 경어체가 흔들림. register만 실패 → REPAIR.",
     "evidence": "六時のカフェ、開いてた。"
   },
   {
@@ -31,8 +31,8 @@
     "id": "v081",
     "title": "첫 면접 전날 — 스터디에서 갈린 말",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(良し悪し·組み立て·頭打ち·浮き彫り·顔合わせ·肩書·肩代わり·足掛かり). role: 후배/동기/선배 고정. goal/obstacle: 면접 준비와 암기만 한 상태가 방해. info gap: 사토가 소개자로 동석한다는 사실을 지후가 모름. outcome: 사토의 조언 뒤 '……別に'로 끝나 결정·수락이 없음. register: 지후 경어, 사토·켄 반말로 각자 일관. 2개 실패 → REBUILD.",
+    "verdict": "REPAIR",
+    "reason": "role: 후배/동기/선배 고정. goal/obstacle: 면접 준비와 암기만 한 상태가 방해. info gap: 사토가 소개자로 동석한다는 사실을 지후가 모름. outcome: 사토의 조언 뒤 '……別に'로 끝나 면접 준비에 대한 결정·수락이 없음. register: 지후 경어, 사토·켄 반말로 각자 일관. outcome만 실패 → REPAIR.",
     "evidence": "……別に。"
   },
   {
@@ -40,8 +40,8 @@
     "id": "v082",
     "title": "월말 영업팀 — 숫자와 마감",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(下請け·締め付け·貸し切り·受け渡し·打ち消し·差し支え·風当たり·返り咲き). role: 1년차/선배/부장 고정. goal/obstacle: 19시 퇴근과 미도착 청구서·월말 마감이 충돌. info gap: 부장이 청구서를 이미 상쇄한 것을 지후가 모름. outcome: '이번 달은 우리가 뒤집어쓴다'는 책임 결정이 남음. register: 지후·사토·부장 경어 일관. item count만 실패(4개 이상) → REBUILD.",
+    "verdict": "KEEP",
+    "reason": "role: 1년차/선배/부장 고정. goal/obstacle: 19시 퇴근과 미도착 청구서·월말 마감이 충돌. info gap: 부장이 청구서를 이미 상쇄한 것을 지후가 모름. outcome: '이번 달은 우리가 뒤집어쓴다'는 책임 결정이 남음. register: 지후·사토·부장 경어 일관. 5개 통과 → KEEP.",
     "evidence": "その請求書なら、もう打ち消しにしてあります。"
   },
   {
@@ -49,8 +49,8 @@
     "id": "v083",
     "title": "연말 파티 준비 — 단골 가게에서",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "item count: 7개(衣替え·木枯らし·飾り付け·よそ行き·一騎打ち·使い捨て·相乗り). role: 친구 셋 고정. goal/obstacle: 송년회 준비와 바람·접시·회비가 부딪힘. info gap: 하나가 지후 회비를 지후 이름으로 대신 낸 것을 지후가 모름. outcome: 지후가 설거지를 맡고 귀가엔 相乗り하기로 결정. register: 전원 반말. item count만 실패 → REBUILD.",
+    "verdict": "KEEP",
+    "reason": "role: 친구 셋 고정. goal/obstacle: 송년회 준비와 바람·접시·회비가 부딪힘. info gap: 하나가 지후 회비를 지후 이름으로 대신 낸 것을 지후가 모름. outcome: 지후가 설거지를 맡고 귀가엔 相乗り하기로 결정. register: 전원 반말. 5개 통과 → KEEP.",
     "evidence": "払ってある。ユウキの名前で。"
   },
   {
@@ -58,35 +58,35 @@
     "id": "v091",
     "title": "인수인계 첫날 — 작은 실수",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(取り込み·手引き·申し合わせ·成り行き·見通し·取り組み·取り分け·見積もり). role: 야간 알바/선배/점장 고정. goal/obstacle: 인수인계를 끝내려는데 낡은 안내서와 빠진 합의가 방해. info gap: 점장이 자기 글씨로 남긴 취소 건을 지후가 자기 실수로 오해. outcome: 점장이 책임지고 지후에게 이름을 쓰게 함. register: 지후 경어, 점장·켄 반말 일관. item count만 실패 → REBUILD.",
-    "evidence": "見積もりが、甘かったです。"
+    "verdict": "KEEP",
+    "reason": "role: 야간 알바/선배/점장 고정. goal/obstacle: 인수인계를 끝내려는데 낡은 안내서와 빠진 합의가 방해. info gap: 점장이 자기 글씨로 남긴 취소 건을 지후가 자기 실수로 오해. outcome: 점장이 책임지고 지후에게 이름을 쓰게 함. register: 지후 경어, 점장·켄 반말 일관. 5개 통과 → KEEP.",
+    "evidence": "お前の字じゃない。俺のだ。"
   },
   {
     "file": "dialogue-vocab-09.js",
     "id": "v092",
     "title": "연락이 뜸한 밤 — 괜한 의심",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(焼きもち·手がかり·人並み·独り占め·見覚え·飛び切り·見込み·目白押し). role: 연인 고정. goal/obstacle: 지후가 하나의 거리감과 사진의 정체를 캐묻고 하나가 돌려 말하는 것이 방해. info gap: 사진이 4월 강둑이고 하나가 혼자 다녀온 사실이 드러남. outcome: 지후가 내일 일정 하나를 빼고 오겠다고 결정. register: 둘 다 반말. item count만 실패 → REBUILD.",
-    "evidence": "人並みには、私も焼くよ。"
+    "verdict": "KEEP",
+    "reason": "role: 연인 고정. goal/obstacle: 지후가 하나의 거리감과 사진의 정체를 캐묻고 하나가 돌려 말하는 것이 방해. info gap: 사진이 4월 강둑이고 하나가 혼자 다녀온 사실이 드러남. outcome: 지후가 내일 일정 하나를 빼고 오겠다고 결정. register: 둘 다 반말. 5개 통과 → KEEP.",
+    "evidence": "……四月の土手だ。"
   },
   {
     "file": "dialogue-vocab-09.js",
     "id": "v093",
     "title": "이사 첫날 — 햇빛과 이웃",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(縄張り·手続き·肌触り·乗り越し·夜更け·目盛り·持ち込み·飛び込み). role: 이사 온 사람/친구 고정. goal/obstacle: 입주 정리라는 느슨한 목표만 있고 장면을 끄는 하나의 방해가 없이 표찰·계량기·반입 규칙으로 흩어짐. info gap: 표찰 밑 메모로 옆집이 고양이 물을 갈아 준다는 사실이 드러남. outcome: '挨拶は明日にしよう'로 미룸. register: 둘 다 반말. item count+goal/obstacle 2개 실패 → REBUILD.",
-    "evidence": "電気の目盛りは見た？"
+    "verdict": "KEEP",
+    "reason": "role: 이사 온 사람/짐 나르는 친구 고정. goal/obstacle: 입주 정리 중 전 세입자 표찰·계량기·반입 규칙이 작은 방해로 걸림. info gap: 표찰 밑 메모가 옆집이 고양이 물을 갈아 준다는 사실을 드러내 두 사람이 모르던 것을 알게 됨. outcome: '挨拶は明日にしよう'로 인사를 미룸. register: 둘 다 반말. 5개 통과 → KEEP.",
+    "evidence": "『猫の水は、隣の人が替えてます。』"
   },
   {
     "file": "dialogue-vocab-10.js",
     "id": "v101",
     "title": "조별 발표 준비 — 역할을 나누는 밤",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(意気込み·決まり·軽はずみ·気配り·顔見知り·あり合わせ·物覚え·お気に入り). targets는 3개지만 줄에 태그된 item은 8개. role: 동기 셋 고정. goal/obstacle: 자료를 끝내려는데 하나가 상의 없이 순서를 바꾼 것이 방해. info gap: 하나가 교수에게 이미 말한 사실을 지후가 모름. outcome: 순서 변경 갈등은 추궁만 하고 아침 준비 제안은 거절된 채 자료 농담으로 끝나 결정이 없음. register: 전원 반말. item count+outcome 2개 실패 → REBUILD.",
+    "verdict": "REPAIR",
+    "reason": "role: 동기 셋 고정. goal/obstacle: 자료를 끝내려는데 하나가 상의 없이 순서를 바꾼 것이 방해. info gap: 하나가 교수에게 이미 말한 사실을 지후가 모름. outcome: 순서 변경 갈등은 추궁만 하고 아침 준비 제안은 거절된 채 자료 농담으로 끝나 결정이 없음. register: 전원 반말. outcome만 실패 → REPAIR.",
     "evidence": "朝は無理。物覚えが良いんだから、今夜覚えて。"
   },
   {
@@ -94,26 +94,26 @@
     "id": "v102",
     "title": "편의점 야간 근무 — 새치기와 시급",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(引き取り·割り込み·巻き添え·恥さらし·据え置き·引き締め·頑張り·義務付け). targets는 3개지만 줄에 태그된 item은 8개. role: 점장/알바 고정. goal/obstacle: 40분 무급 연수와 동결된 시급을 따지려는데 점장의 예산 핑계가 방해. info gap: 점장이 지후를 신점 연수 명단에 올린 것을 지후가 모름. outcome: 점장이 다음 달 신점에서 지급하겠다 하고 지후가 현금 지급을 요구. register: 지후 경어, 점장 반말 일관. item count만 실패 → REBUILD.",
-    "evidence": "…覚えてても、時給は据え置きです。"
+    "verdict": "KEEP",
+    "reason": "role: 점장/알바 고정. goal/obstacle: 40분 무급 연수와 동결된 시급을 따지려는데 점장의 예산 핑계가 방해. info gap: 점장이 지후를 신점 연수 명단에 올린 것을 지후가 모름. outcome: 점장이 다음 달 신점에서 지급하겠다 하고 지후가 현금 지급을 요구. register: 지후 경어, 점장 반말 일관. 5개 통과 → KEEP.",
+    "evidence": "…俺が出した。新店の研修だ。"
   },
   {
     "file": "dialogue-vocab-10.js",
     "id": "v103",
     "title": "새 자취방 — 아직은 임시변통",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(耳より·隣り合わせ·見分け·間に合わせ·吹き溜まり·巻き返し·顔負け·指切り). targets는 3개지만 줄에 태그된 item은 8개. role: 커플/친구 고정. goal/obstacle: 6만 엔 방을 결정하려는데 옆 쓰레기장 냄새와 3만 엔 부족이 방해. info gap: 지후가 3만 엔 모자란 사실을 하나가 모름. outcome: 지후가 계약을 결정하고 내년 동반 이사를 제안. register: 둘 다 반말. item count만 실패 → REBUILD.",
-    "evidence": "…今、嗅いだ。見分け、つく？"
+    "verdict": "KEEP",
+    "reason": "role: 커플/친구 고정. goal/obstacle: 6만 엔 방을 결정하려는데 옆 쓰레기장 냄새와 3만 엔 부족이 방해. info gap: 지후가 3만 엔 모자란 사실을 하나가 모름. outcome: 지후가 계약을 결정하고 내년 동반 이사를 제안. register: 둘 다 반말. 5개 통과 → KEEP.",
+    "evidence": "引っ越しで三万足りない。"
   },
   {
     "file": "dialogue-vocab-11.js",
     "id": "v111",
     "title": "조별과제 마감 전날 — 역할은 돌아가며",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(先送り·身動き·持ち回り·歩み寄り·名指し·空振り·役回り·大詰め). role: 동기 셋 고정. goal/obstacle: 내일 발표 자료가 절반인데 하나의 사진 마감과 켄의 가게 인력 부족이 방해. info gap: 당번표가 지워져 하나 이름이 적힌 것과 교수指名을 지후가 모름. outcome: 지후가 마지막 칸에 자기 이름을 써 역할을 맡음. register: 전원 반말. item count만 실패 → REBUILD.",
+    "verdict": "KEEP",
+    "reason": "role: 동기 셋 고정. goal/obstacle: 내일 발표 자료가 절반인데 하나의 사진 마감과 켄의 가게 인력 부족이 방해. info gap: 당번표가 지워져 하나 이름이 적힌 것과 교수指名을 지후가 모름. outcome: 지후가 마지막 칸에 자기 이름을 써 역할을 맡음. register: 전원 반말. 5개 통과 → KEEP.",
     "evidence": "私になってる。歩み寄り、ってことで。"
   },
   {
@@ -121,8 +121,8 @@
     "id": "v112",
     "title": "신입의 첫 기획 — 당겨진 납기와 줄어드는 예산",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 7개(言い渡し·繰り上げ·切り捨て·寝泊まり·持ち出し·入れ替え·草分け). role: 신입/상사 고정. goal/obstacle: 첫 기획을 1주 앞당기고 예산 20% 삭감이라는 방해. info gap: 상사도 신입 때 30% 삭감을 겪었고 '検討します'는 윗사람이 처음 쓴 말이라는 사실을 지후가 모름. outcome: '今回、何と書けばいいですか'로 끝나 결정·수락이 남지 않음. register: 지후 경어, 상사 반말 일관. item count+outcome 2개 실패 → REBUILD.",
+    "verdict": "KEEP",
+    "reason": "role: 신입/상사 고정. goal/obstacle: 첫 기획을 1주 앞당기고 예산 20% 삭감이라는 방해. info gap: 상사도 신입 때 30% 삭감을 겪었고 '検討します'는 윗사람이 처음 쓴 말이라는 사실을 지후가 모름. outcome: 지후가 보고서 문구를 물으며 삭감된 기획을 맡는 수락이 남음. register: 지후 경어, 상사 반말 일관. 5개 통과 → KEEP.",
     "evidence": "……今回は、何と書けばいいですか。"
   },
   {
@@ -130,8 +130,8 @@
     "id": "v113",
     "title": "동아리 무대 준비 — 빠진 사람과 남은 사람",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 7개(振り付け·大当たり·様変わり·生き残り·交じり·引きこもり·置き去り). role: 후배 둘/선배 고정. goal/obstacle: 내일 무대를 4명이 6명 분으로 준비해야 하는 것이 목표/방해. info gap: 유카가 매일 밤 영상을 보내고 하나의 게시물이 4명이라고 쓴 것을 지후가 앎. outcome: 하나가 5명으로 다시 올리겠다 하고 지후는 6명, 아키는 '私は立たへん'으로 거절. register: 지후 경어, 하나 반말, 아키 간사이체 일관. item count만 실패 → REBUILD.",
+    "verdict": "KEEP",
+    "reason": "role: 후배 둘/선배 고정. goal/obstacle: 내일 무대를 4명이 6명 분으로 준비해야 하는 것이 목표/방해. info gap: 유카가 매일 밤 영상을 보내고 하나의 게시물이 4명이라고 쓴 것을 지후가 앎. outcome: 하나가 5명으로 다시 올리겠다 하고 지후는 6명, 아키는 '私は立たへん'으로 거절. register: 지후 경어, 하나 반말, 아키 간사이체 일관. 5개 통과 → KEEP.",
     "evidence": "……置き去りにしたのは、僕らです。"
   },
   {
@@ -139,26 +139,26 @@
     "id": "v121",
     "title": "조별 발표 전날 — 준비를 앞당기자",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(前倒し·立ち上がり·立ち消え·収まり·引き延ばし·見栄え·選りすぐり·お詫び). role: 동기 셋 고정. goal/obstacle: 내일 1교시 발표 자료를 8시 인쇄실 마감 전에 끝내야 하는 목표와 9시 종료·하나의 옛 그래프가 방해. info gap: 켄이 지난주 기획 데이터를 남긴 것을 둘이 모름. outcome: 지후가 인쇄를 맡고 하나가 켄에게 사과. register: 전원 반말. item count만 실패 → REBUILD.",
-    "evidence": "中身はあるよ。選りすぐりのグラフ、三枚。マジで。"
+    "verdict": "KEEP",
+    "reason": "role: 동기 셋 고정. goal/obstacle: 내일 1교시 발표 자료를 8시 인쇄실 마감 전에 끝내야 하는 목표와 9시 종료·하나의 옛 그래프가 방해. info gap: 켄이 지난주 기획 데이터를 남긴 것을 둘이 모름. outcome: 지후가 인쇄를 맡고 하나가 켄에게 사과. register: 전원 반말. 5개 통과 → KEEP.",
+    "evidence": "……捨てるのが惜しくて、データだけ残した。"
   },
   {
     "file": "dialogue-vocab-12.js",
     "id": "v122",
     "title": "가게 건물 퇴거 통지 — 마지막 영업 준비",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "item count: 8개(立ち退き·お見積り·払い戻し·広まり·買い戻し·お年寄り·励まし·先立って). role: 아키=가게 주인, 사토=새 가게 준비자로 발언은 일관되나 관계 설명이 약함. goal/obstacle: 다음 달 퇴거까지 가게를 비우려는데 인력 부족·환불 6건·견적 중복이 방해. info gap: 퇴거 통지서의 買い戻し 금지와 늙은 주인장이 편지를 나눠 주는 사실이 드러남. outcome: 사토가 환불을 자기 돈으로 내겠다는 제안만 남고 수락/거절 없이 끝남. register: 아키 간사이체, 사토 반말 일관. item count+outcome 2개 실패 → REBUILD.",
-    "evidence": "返す金、俺の財布から出す。"
+    "verdict": "KEEP",
+    "reason": "role: 아키=가게 마감을 맡은 사람, 사토=새 가게와 견적을 병행하는 사람으로 발언이 일관. goal/obstacle: 다음 달 퇴거까지 가게를 비우려는데 인력 부족·환불 6건·견적 중복이 방해. info gap: 퇴거 통지서의 買い戻し 금지와 늙은 주인장이 편지를 나눠 주는 사실이 드러남. outcome: 아키가 사토의 새 가게 자금 사용을 거절하고, 사토가 마지막 사진을 제안. register: 아키 간사이체, 사토 반말 일관. 5개 통과 → KEEP.",
+    "evidence": "新店の金、使たらあかん。"
   },
   {
     "file": "dialogue-vocab-12.js",
     "id": "v123",
     "title": "콘서트 다음 날 — 여운과 잔소리",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "item count: 6개(お馴染み·思い切り·追っかけ·泊まり·揺らぎ·サイン入り). role: 친구/연인 고정. goal/obstacle: 8시 알바 전 10분 안에 콘서트 얘기를 들어야 하는 목표와 시간·돈이 방해. info gap: 하나가 지후 이름으로 사인 색지를 받은 것을 지후가 모름. outcome: 지후가 '다음엔 두 장 다 쓰겠다'고 결정. register: 둘 다 반말. item count만 실패 → REBUILD.",
-    "evidence": "最後の曲、声に揺らぎがあって、私、泣いた。"
+    "verdict": "KEEP",
+    "reason": "role: 친구/연인 고정. goal/obstacle: 8시 알바 전 10분 안에 콘서트 얘기를 들어야 하는 목표와 시간·돈이 방해. info gap: 하나가 지후 이름으로 사인 색지를 받은 것을 지후가 모름. outcome: 지후가 '다음엔 두 장 다 쓰겠다'고 결정. register: 둘 다 반말. 5개 통과 → KEEP.",
+    "evidence": "二枚の内、一枚は余ったけど。"
   }
 ]

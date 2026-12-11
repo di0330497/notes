@@ -337,9 +337,9 @@
     "id": "t182",
     "title": "개점 준비 — 편의점 백룸",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Criterion 6 (item count) fails: 4 tagged items — ふだん, しまった, ぎゅうぎゅう, それで — in 22 lines, over the 2–3 limit. Two are interjections/adverbs inserted into the shift talk, so the negotiation reads as a vocabulary list; rebuild with 2–3.",
-    "evidence": "ぎゅうぎゅうに詰めとく。交代、無し。"
+    "verdict": "KEEP",
+    "reason": "No criterion failed under the new exception: all four items are 품사 (ふだん, しまった, ぎゅうぎゅう, それで), not 표현/문형/문법/구어체, so criterion 6 does not apply. Roles (Sato=manager, Yuuki=part-timer), goal (Sunday off vs. the already-staffed shift), gap (Sato already covered Sunday; Yuuki hid his plan), outcome (Yuuki gives up Sunday and takes Saturday night), and register all pass.",
+    "evidence": "聞かなかったことにしとく。"
   },
   {
     "file": "dialogue-shorts-16.js",

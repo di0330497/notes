@@ -1,6 +1,6 @@
 # 전체 감사 집계
 
-files=24 scenes=965 KEEP=628 REPAIR=251 REBUILD=86
+files=29 scenes=1105 KEEP=753 REPAIR=269 REBUILD=83
 
 dialogue-d01.js  K10 R2 B0
 dialogue-d02.js  K11 R1 B0
@@ -32,6 +32,16 @@ dialogue-d27.js  K6 R4 B2
 dialogue-d28.js  K4 R4 B4
 dialogue-d29.js  K4 R5 B3
 dialogue-d30.js  K5 R1 B0
+dialogue-daily.js  K5 R1 B0
+dialogue-extra-01.js  K0 R0 B1
+dialogue-ko-01.js  K1 R0 B0
+dialogue-ko-02.js  K1 R0 B0
+dialogue-ko-03.js  K1 R0 B0
+dialogue-ko-04.js  K1 R0 B0
+dialogue-ko-05.js  K1 R0 B0
+dialogue-ko-06.js  K1 R0 B0
+dialogue-ko-07.js  K1 R0 B0
+dialogue-ko-08.js  K1 R0 B0
 dialogue-lessons-01.js  K11 R1 B0
 dialogue-lessons-02.js  K12 R0 B0
 dialogue-lessons-03.js  K5 R6 B1
@@ -58,36 +68,60 @@ dialogue-lessons-23.js  K12 R0 B0
 dialogue-lessons-24.js  K12 R0 B0
 dialogue-lessons-25.js  K3 R8 B1
 dialogue-lessons-26.js  K2 R3 B0
-dialogue-shorts-01.js  K0 R5 B7
-dialogue-shorts-02.js  K8 R3 B1
+dialogue-shorts-01.js  K7 R5 B0
+dialogue-shorts-02.js  K8 R4 B0
 dialogue-shorts-03.js  K7 R4 B1
 dialogue-shorts-04.js  K10 R2 B0
 dialogue-shorts-05.js  K10 R0 B2
 dialogue-shorts-06.js  K7 R5 B0
 dialogue-shorts-07.js  K10 R2 B0
-dialogue-shorts-08.js  K4 R7 B1
-dialogue-shorts-09.js  K7 R5 B0
-dialogue-shorts-10.js  K8 R4 B0
+dialogue-shorts-08.js  K11 R0 B1
+dialogue-shorts-09.js  K10 R2 B0
+dialogue-shorts-10.js  K12 R0 B0
 dialogue-shorts-11.js  K12 R0 B0
 dialogue-shorts-12.js  K11 R0 B1
 dialogue-shorts-13.js  K11 R0 B1
-dialogue-shorts-14.js  K11 R1 B0
+dialogue-shorts-14.js  K10 R2 B0
 dialogue-shorts-15.js  K11 R0 B1
-dialogue-shorts-16.js  K5 R3 B4
+dialogue-shorts-16.js  K6 R3 B3
 dialogue-shorts-17.js  K11 R0 B1
 dialogue-shorts-18.js  K10 R0 B2
 dialogue-shorts-19.js  K8 R4 B0
 dialogue-shorts-20.js  K9 R3 B0
-dialogue-shorts-21.js  K9 R2 B1
+dialogue-shorts-21.js  K10 R1 B1
 dialogue-shorts-22.js  K11 R1 B0
 dialogue-shorts-23.js  K10 R1 B1
 dialogue-shorts-24.js  K7 R4 B1
-dialogue-vocab-01.js  K0 R0 B3
-dialogue-vocab-02.js  K0 R0 B3
-dialogue-vocab-03.js  K0 R0 B3
-dialogue-vocab-04.js  K0 R0 B3
-dialogue-vocab-05.js  K0 R0 B3
-dialogue-vocab-06.js  K0 R0 B3
+dialogue-shorts-25.js  K8 R0 B4
+dialogue-shorts-26.js  K11 R1 B0
+dialogue-shorts-27.js  K4 R1 B7
+dialogue-shorts-28.js  K10 R1 B1
+dialogue-shorts-29.js  K6 R1 B5
+dialogue-shorts-30.js  K3 R2 B6
+dialogue-slang-01.js  K1 R2 B0
+dialogue-slang-02.js  K2 R1 B0
+dialogue-slang-03.js  K0 R3 B0
+dialogue-slang-04.js  K2 R1 B0
+dialogue-slang-05.js  K2 R1 B0
+dialogue-slang-06.js  K1 R2 B0
+dialogue-vocab-01.js  K2 R1 B0
+dialogue-vocab-02.js  K3 R0 B0
+dialogue-vocab-03.js  K3 R0 B0
+dialogue-vocab-04.js  K3 R0 B0
+dialogue-vocab-05.js  K2 R1 B0
+dialogue-vocab-06.js  K2 R1 B0
+dialogue-vocab-07.js  K0 R3 B0
+dialogue-vocab-08.js  K2 R1 B0
+dialogue-vocab-09.js  K3 R0 B0
+dialogue-vocab-10.js  K2 R1 B0
+dialogue-vocab-11.js  K3 R0 B0
+dialogue-vocab-12.js  K3 R0 B0
+dialogue-yoji-01.js  K1 R2 B0
+dialogue-yoji-02.js  K3 R0 B0
+dialogue-yoji-03.js  K2 R1 B0
+dialogue-yoji-04.js  K2 R1 B0
+dialogue-yoji-05.js  K2 R1 B0
+dialogue-yoji-06.js  K2 R1 B0
 
 ## REBUILD
 dialogue-d05.js d58  기준 3과 기준 5 위반 — 손님이 없는 강가에서 'ごゆっくりどうぞ'·'遠慮なくどうぞ'를 접객 말투 그대로 주고받아 아이템이 인용놀이가 되고, 하나·유우키가 갑자기 접객 경어로 전환한다. 사진·간판·전시 스레드는 기준 1·2·4를 충족하므로 그 카드만 살려 대화를 다시 써야 한다.
@@ -120,6 +154,7 @@ dialogue-d28.js d421  기준 2·3이 무너진다. '時間がなければ？→�
 dialogue-d29.js d424  기준 3·4가 무너진다. '暑いの過去は？'로 시작하는 활용 확인이 장면 절반이고, 시험 불안은 풀리지 않은 채 '少し休みましょう'로 끝난다.
 dialogue-d29.js d428  기준 2·3이 무너진다. 료칸 종업원과 손님의 서비스 장면으로 목표와 방해가 없고, 지명 상식(松阪牛·讃岐うどん)만 확인한다.
 dialogue-d29.js d433  기준 2·3이 무너진다. 첫날 인수인계가 업무 목록 나열이라 막는 것도 모르는 것도 없고, '頑張ります' 외에 결정이 남지 않는다.
+dialogue-extra-01.js x001  Criteria 2 (goal/obstacle) and 6 (item count) fail: six 品詞 items (第・目・番, 小数・分数, 悩む, 騙す, 似る, 頬) exceed 2–3, and the exam goal (half of statistics left, library closing in an hour) is abandoned when the tutoring ad appears; the ad thread has no obstacle and the scene ends on a new plan. The scratched-face gap is promising but needs its own scene.
 dialogue-lessons-03.js e027  아이템이 4개(まだ·ちょうど·ありがとうございます·～のに)로 2~3개 규칙을 넘고, 환불·인화 결제·영수증 이름 확인이 한 장면에 겹쳐 대화가 문형 목록처럼 된다. 장면 카드부터 다시 써야 한다(아이템).
 dialogue-lessons-04.js e037  아키가 관서벤 반말을 쓰다가 '並んでください'와 '書きましょう'로 이유 없이 경어로 튄다. 아이템도 4개(そうですか·～が·～ましょう·～まで)로 2~3개를 넘어 두 기준을 어긋난다.
 dialogue-lessons-11.js e124  [items] Four tagged items (はい, ～に比べて, ～というのは, わかります) exceed the 2–3 limit. [register] Tanaka speaks plain throughout but switches to polite in '……わかります。' and mixes '私です。二十年、一度も言わなかった。'; the 41st-voice reveal, goal/obstacle, and outcome pass.
@@ -133,49 +168,45 @@ dialogue-lessons-20.js e234  기준 5·6 위반 — 지후가 사장에게 「�
 dialogue-lessons-20.js e236  기준 5·6 위반 — 지후가 상사에게 「枚数は増えて、読む人は減った」로 반말을 하고, 아이템도 4개(～ようがない·～かける·～のに·～向き／～向け)다. 회의 자료의 근거 싸움과 「終わらせます」 결과는 살아 있지만 두 기준이 어긋난다.
 dialogue-lessons-22.js e254  기준 2(목표와 방해)·4(결과) 위반 — 하나의 궁금증이 지갑 속 간판 사진→가족 사진→봉투로 이어질 뿐, 누구의 목표를 막는 방해가 없다. 마지막도 '返事を書けないから'라는 고백으로 끝나 결정·거절·수락·책임이 남지 않는다. 역할(아키=사장, 하나=사진가, 유우키=알바)·정보 비대칭(간판의 유래, 봉투)·말투·아이템 3은 정상이므로 장면 카드부터 다시 써야 한다.
 dialogue-lessons-25.js e292  Info gap fails: Sato says the order slip's addressee is his own name, then Yuuki says "you need someone to receive it" and volunteers, so the receiver/addressee logic is inverted (the scene card has Yuuki as the addressee). Goal/obstacle also fails: the return is finished in the first two lines and the rest is sign exposition with no resistance. Register fails when Sato drops to plain "...借りてない。" in an otherwise polite scene. Role, outcome (acceptance), and item count 3 pass.
-dialogue-shorts-01.js t001  결과·아이템 7. 배신 공개와 '3년 전 내가 찍은 달' 정보는 좋지만, 마지막이 기후 농담('気候のせいにしていい?')으로 끝나 관계에 대한 결정이 없다. 風/天/空/月/望/日/候 7개 태그라 단어장 구조.
-dialogue-shorts-01.js t002  아이템 7·정보 비대칭. 22줄에 7개(春/節/雰/雲/雨/雪/雷)를 넣었고, 중반 雲行き→雨→雪→雷가 정보 교환이 아니라 아이템 확인용 농담 Q&A다. 임금 스레드와 별개로 단어장 비트가 붙어 재작성.
-dialogue-shorts-01.js t004  정보 비대칭·아이템 7. '何人/十九人/二ページ/三番' 질문이 숫자 아이템을 꺼내는 용도라 회비 미납 미스터리가 숫자 드릴이 된다. 태그 7개.
-dialogue-shorts-01.js t005  결과·아이템 7. 9인실·보증인 문제를 '九人ならな' 조건문으로 남기고 끝난다. 유우키가 수락도 거절도 하지 않고, 숫자 태그 7개가 줄을 끌고 간다.
-dialogue-shorts-01.js t006  결과·아이템 7. 두 알바·수면 부족이 켄의 '別に'로 끝나 결정이 없고, 八時/六時/七時/四時 숫자 태그가 대화를 대신한다.
-dialogue-shorts-01.js t007  결과·아이템 7. AI 표절 발각이 선생님 주식 농담으로 끝나고 학생들은 아무 결정도 하지 않는다. 百/千/白/先/早/男/音 태그.
-dialogue-shorts-01.js t008  정보 비대칭·아이템 7. 중반이 '左は?'로 竹/王/玉을 꺼내는 선반 투어라 갈등이 아니라 단어장이다.
-dialogue-shorts-02.js t013  결과·아이템 4. 25만 엔 문제를 켄의 '後じゃ遅い' 핀잔으로 남기고 끝난다. 유우키가 돌려줄지 결정하지 않는다.
 dialogue-shorts-03.js t030  결과·아이템 4. 켄의 결과가 안 왔다는 것만 밝히고 'その別に、強くないです'로 끝나 결정이 없다.
 dialogue-shorts-05.js t053  결과·아이템 4. 3일 만에 그만둔 이력만 깔리고 '5日、持つか?'에 '別に'로 끝나 결정이 없다.
 dialogue-shorts-05.js t059  목표/방해·결과. 복권은 막는 욕망이 없는 활동이고, 마지막도 부적 주인을 '内緒'로 숨겨 결정이 없다.
-dialogue-shorts-08.js t090  item count + info gap: 아이템이 4개(一目置く·馬が合う·お時間よろしいですか·招き)인데, ‘一目置きますね’→‘置かれるんですか’, ‘馬が合いますね’→‘馬ではありません’처럼 뜻풀이 문답이 연달아 나온다. 질문이 정보 비대칭이 아니라 아이템 꺼내기용이고, 목표/방해도 다나카의 초대 하나뿐이라 막는 것이 없다. 장면 카드부터 다시 써야 한다.
-dialogue-shorts-12.js t140  item count + info gap: 아이템이 4개(オフ会·ガチ恋·コスパ·フレネミー)인데 ‘オフ会？’→‘フォロワーの集まり’, ‘ガチ恋の子もいる’, ‘コスパ、最高じゃん’처럼 뜻풀이 문답이 이어진다. 질문이 인물의 정보 비대칭이 아니라 단어 꺼내기용이고, 표 거래도 정의 설명에 밀린다. 장면 카드부터 다시 써야 한다.
+dialogue-shorts-08.js t090  item count + info gap: 표현 아이템이 4개(一目置く·馬が合う·お時間よろしいですか·招き)인데, ‘一目置きますね’→‘置かれるんですか’, ‘馬が合いますね’→‘馬ではありません’처럼 뜻풀이 문답이 연달아 나온다. 질문이 정보 비대칭이 아니라 아이템 꺼내기용이고, 목표/방해도 다나카의 초대 하나뿐이라 막는 것이 없다. 장면 카드부터 다시 써야 한다.
+dialogue-shorts-12.js t140  item count + info gap: 표현 아이템이 4개(オフ会·ガチ恋·コスパ·フレネミー)인데 ‘オフ会？’→‘フォロワーの集まり’, ‘ガチ恋の子もいる’, ‘コスパ、最高じゃん’처럼 뜻풀이 문답이 이어진다. 질문이 인물의 정보 비대칭이 아니라 단어 꺼내기용이고, 표 거래도 정의 설명에 밀린다. 장면 카드부터 다시 써야 한다.
 dialogue-shorts-13.js t152  Criterion 6 (item count) fails: 4 tagged items — 仕組み, ～だけに, ネットカフェ難民, ～に基づいて — in 21 lines, over the 2–3 limit. The resume thread and the address gap are sound, but the fourth target turns the scene into a vocabulary list; rebuild with 2–3 items and move the rest.
 dialogue-shorts-15.js t178  Criterion 6 (item count) fails: 4 tagged items — ～っぱなし, ～てく, 〜軒, 音を上げる — in 22 lines, over the 2–3 limit. The AC line and the two-job line exist to carry targets (the ～てく tag is even attached to "行く。一緒に来？"), so the handover reads as a drill; rebuild.
-dialogue-shorts-16.js t182  Criterion 6 (item count) fails: 4 tagged items — ふだん, しまった, ぎゅうぎゅう, それで — in 22 lines, over the 2–3 limit. Two are interjections/adverbs inserted into the shift talk, so the negotiation reads as a vocabulary list; rebuild with 2–3.
 dialogue-shorts-16.js t186  Criterion 6 (item count) fails: 4 SNS terms — 入り込み, 近づき, リア垢, 垢バレ — in 22 lines, over the 2–3 limit, with two near-synonyms explained back to back; the teardown turns into a glossary. Rebuild with 2–3 items.
 dialogue-shorts-16.js t187  Criterion 6 (item count) fails: 4 reaction items — まいっか, たしかに, しゃーない, すごい — in 22 lines, over the 2–3 limit; the dinner has no thread beyond cueing these responses, so it reads as a phrase list. Rebuild.
-dialogue-shorts-16.js t188  Criteria 6 and 3 fail: 4 idioms — 土砂降り, 泣きっ面に蜂, 山紫水明, 汽車 — in 21 lines, and each is answered by a literal gloss ("蜂は出ません", "山も水も見えてます"), so the rain date is a dictionary drill with no real information gap. Rebuild.
+dialogue-shorts-16.js t188  Criterion 6 (item count) and criterion 3 (info gap) fail: 4 idioms — 土砂降り, 泣きっ面に蜂, 山紫水明, 汽車 — in 21 lines, and each is answered by a literal gloss ("蜂は出ません", "山も水も見えてます"), so the rain date is a dictionary drill with no real information gap. Rebuild.
 dialogue-shorts-17.js t197  Criterion 6 (item count) fails: 4 targets — ときに, へ, ～ために, 身に染みる — in 22 lines, over the 2–3 limit; the grammar points are dropped into a bus call, so the scene reads as a drill. Rebuild.
 dialogue-shorts-18.js t206  Criterion 6 (item count) fails: 4 business items — そのつもりです, さる, 腰が低い, 釘を刺す — in 22 lines, over the 2–3 limit; the last three pile into one beat, so the call reads as a phrase lesson around the reveal. Rebuild with 2–3 items.
 dialogue-shorts-18.js t212  Criterion 6 (item count) fails: 4 targets — および, ぶっちゃけ, いわば, お任せします — in 22 lines, over the 2–3 limit; contract terms and a casual idiom are packed into one hotel exposition, so the reveal is buried in a phrase list. Rebuild.
 dialogue-shorts-21.js t248  Criterion 6 (items): 4 tagged items, three of them rain onomatopoeia in consecutive lines, so the scene reads as a rain-word drill. Per the brief, a vocabulary-list scene with 4+ items is a REBUILD; the camping conflict alone does not carry it.
 dialogue-shorts-23.js t266  Criteria 5 and 6 fail: jihu switches from plain forms to polite forms with the same boss (register), and the scene carries 4 tagged items, one over. Two failures, so REBUILD.
 dialogue-shorts-24.js t282  Criteria 4 and 6 fail: 4 tagged items, one over, and the scene ends on disappointment plus an idiom correction, with no decision, refusal, acceptance, or responsibility. Two failures, so REBUILD.
-dialogue-vocab-01.js v011  Item count (criterion 6) fails: 8 tagged expressions in 18 lines turn the group-project crisis into a word list, and the final 一休み is tacked onto the closing beat. Role, goal/obstacle (submit before the 4:30 box), info gap (jihu already printed every copy), outcome (they decide to run), and register all pass. With 4+ items this is REBUILD, not a trim.
-dialogue-vocab-01.js v012  Item count (criterion 6) fails: 8 business idioms in 18 lines, with 恩返し and 安売り dropped in as closing prompts, so the meeting reads as an idiom list. Role (sato senior, ken new hire), goal/obstacle (ken learns his proposal was reassigned), info gap (sato knows the outcome), outcome (ten more minutes), and register (casual vs polite) pass. 4+ items, so REBUILD.
-dialogue-vocab-01.js v013  Goal/obstacle (criterion 2) and outcome (criterion 4) fail alongside item count: the first-arrival spat dissolves into rain, shelf depth, a leak, cherry blossoms, and a seedling, so no single obstacle drives the scene, and it ends on a thank-you rather than a decision. Criterion 6 fails with 8 items. Role, info gap, and register pass. Three failures, so REBUILD.
-dialogue-vocab-02.js v021  Item count (criterion 6) fails: 8 body/sleep idioms in 17 lines, including 金縛り and 肩こり inserted into a neck ache, so the scene functions as a word list. Role (classmates), goal/obstacle (photo for the presentation cover vs jihu's sleepiness), info gap (hana already took the photo), outcome (jihu uses it), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-02.js v022  Item count (criterion 6) fails: 8 shift/work idioms in 17 lines, with two tagged words in one line (区切り and 繰り延べ), so the shift conflict is a vocabulary frame. Role (sato senior, jihu part-timer), goal/obstacle (jihu wants shifts vs slots already filled), info gap (sato left his own slot open), outcome (jihu takes responsibility), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-02.js v023  Goal/obstacle (criterion 2) fails alongside item count: the move-in has no single obstacle, and the scene tours layout, view, rent, furniture, wall patches, parcels, and an umbrella. Criterion 6 fails with 8 items. Role (aki neighbor, jihu new tenant), info gap (aki knows the previous tenant's umbrella), outcome (jihu offers to repay the fee), and register (Kansai casual vs polite) pass. Two failures, so REBUILD.
-dialogue-vocab-03.js v031  Item count (criterion 6) fails: 8 presentation/work idioms in 18 lines, with 思いやり dropped in only as an accusation, so the strong order-change conflict is still a word list. Role (classmates), goal/obstacle (finish three slides vs hana's unannounced order change), info gap (jihu already told the professor he would go third), outcome (they clean up together), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-03.js v032  Item count (criterion 6) fails: 8 business idioms in 18 lines, including the 骨抜き/骨 retort, so the hushed meeting is an idiom drill. Role (jihu intern, tanaka senior), goal/obstacle (is the presentation shelved vs tanaka's cryptic warnings), info gap (tanaka is leaving), outcome (jihu is handed the facilitation), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-03.js v033  Item count (criterion 6) fails: 8 speech/relationship idioms in 18 lines, and 戸締まり is tacked onto the reconciliation ending, so the date conversation is a word list. Role (couple), goal/obstacle (hana wants an explanation vs jihu's deflection), info gap (why he was cold on the phone), outcome (he will speak first next time), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-04.js v041  Item count (criterion 6) fails: 8 手-compound idioms in 17 lines, starting with 手始め on the first task, so the first-day card is a vocabulary series. Role (aki owner, hana new hire), goal/obstacle (survive the opening vs the old machine and spilled beans), info gap (aki knows the machine and his own first-day spill), outcome (he reassures her), and register (Kansai casual vs polite) pass. 4+ items, so REBUILD.
-dialogue-vocab-04.js v042  Item count (criterion 6) fails: 8 心/耳/歯 idioms in 18 lines, so the interview-result conversation is a word list. Role (two friends), goal/obstacle (wait for the result vs ken's anxiety and notification off), info gap (ken has not opened the result), outcome (he passed, placement Hokkaido), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-04.js v043  Item count (criterion 6) fails: 8 身/手 idioms in 18 lines, and 身代わり pulls the talk into a detour, so the outside-visit prep is a word list. Role (jihu intern, tanaka team leader), goal/obstacle (prepare for the client visit vs shirt and name-card problems), info gap (the client wants jihu's one line), outcome (jihu accepts the instructions), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-05.js v051  Outcome (criterion 4) fails alongside item count: hana asks whether jihu will come to the exhibition, he answers 別に, and the scene ends on that deflection with no decision, refusal, acceptance, or responsibility. Criterion 6 fails with 7 items. Role, goal/obstacle (finish the slides by 22:00), info gap (the 札幌 memo), and register pass. Two failures, so REBUILD.
-dialogue-vocab-05.js v052  Item count (criterion 6) fails: 8 work idioms in 18 lines, with 前借り, 足止め, and 早引け stacked as excuses, so the timesheet confrontation is a word list. Role (sato senior, jihu part-timer), goal/obstacle (explain the two extra hours vs sato's evidence), info gap (the notice came in jihu's name), outcome (sato fixes it quietly and adds a Saturday shift), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-05.js v053  Item count (criterion 6) fails: 6 relationship idioms in 18 lines is still double the 2-3 limit, and 遅咲き is tacked onto the emotional climax. Role (couple), goal/obstacle (reconcile vs a week of silence), info gap (jihu came to the exhibition), outcome (he will go), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-06.js v061  Outcome (criterion 4) fails alongside item count: the stated goal is to set the date, but after 18 lines the date is still unsettled and the scene ends on jihu's 別に、気にしてない. Criterion 6 fails with 8 items. Role (film club), goal/obstacle (room only Saturday vs ken's job deadline), info gap (hana's secret double feature), and register pass. Two failures, so REBUILD.
-dialogue-vocab-06.js v062  Item count (criterion 6) fails: 8 presentation idioms in 18 lines, from 追い込み to 胴上げ, so the deadline meeting is a word list. Role (tanaka boss, jihu junior, sato sales), goal/obstacle (finish the deck vs the bento order and late number changes), info gap (upper management prefers clean numbers), outcome (jihu is assigned the opening), and register pass. 4+ items, so REBUILD.
-dialogue-vocab-06.js v063  Outcome (criterion 4) fails alongside item count: the trip is discussed but never decided, and the scene ends on a joke about next year's somersault. Criterion 6 fails with 7 items. Role (friends; aki works at the cafe), goal/obstacle (day trip vs November cold and road closures), info gap (aki checked the roads), and register pass. Two failures, so REBUILD.
+dialogue-shorts-25.js t289  기준 6. 아이템이 4개(一番·例えば·気を引く·オフ会)로 상한 2~3을 넘고, 특히 オフ会는 간판 장면에 필요 없는 화제라 마지막 두 줄이 어휘 확인용으로 붙는다. 역할·목표·결과는 살아 있으나 4개는 재작성 대상.
+dialogue-shorts-25.js t293  기준 6과 4가 어긋난다. 아이템 4개(テンション上がる·追っかけ·大胆不敵·パねぇ)에, 댄스 연습→벌→신청서→마지막 무대로 흐름이 끊겨 마지막이 결정이 아닌 뒤늦은 고백으로 끝난다.
+dialogue-shorts-25.js t294  기준 6. 아이템 4개(又は·折り返しご連絡します·意思表示·リモートワーク)로, 전단 교정 장면이 어휘 확인으로 바뀌고 마지막 재택 신청도 아이템을 꺼내기 위한 대화로 흐른다.
+dialogue-shorts-25.js t295  기준 6과 2가 어긋난다. 아이템 4개(どんな·ガングロ·腐女子·ネト充)이고, 옷→갸루 사진→친구→배터리→손 사진으로 목표 없이 화제만 옮겨 다닌다.
+dialogue-shorts-27.js t314  기준 6. 아이템 4개(腕によりをかける·そりゃそうだ·～によると·～かいもなく)로, 장보기 장면이 문형 확인 네 번으로 끊긴다. 지갑을 두고 왔다는 사건도 마지막에 아이템을 붙이기 위해 쓰인다.
+dialogue-shorts-27.js t316  기준 6. 아이템 4개(自業自得·～も～ば·～に限る·うざい)이고, 월급·반값·두부 이야기가 각각 문형을 하나씩 달고 나열된다. 마지막 재개발 전단도 화제만 얹는다.
+dialogue-shorts-27.js t317  기준 6. 아이템 4개(本気で·～ながらも·～一方で·かもね)이고, 취업 상담이 중반부터 문형 확인으로 바뀐다. 'かもね'는 대화 기능 없이 붙어 있다.
+dialogue-shorts-27.js t318  기준 6. 아이템 4개(～ぐらい·な형용사＋です·天衣無縫·うっとり)로, 초등학생 체험 수업이 문법 확인과 어휘 나열로 끝난다. 'この人、真面目ですから'는 문형을 꺼내기 위한 줄이다.
+dialogue-shorts-27.js t319  기준 6. 아이템 4개(自業自得·ぐっすり·軽佻浮薄·～つつも)가 후반에 몰려 있고, 쓰레기·수면 이야기가 어휘 확인으로 끊긴다.
+dialogue-shorts-27.js t320  기준 6. 아이템 4개(心細い·～としたら·～かたわら·～べく). AI 리포트라는 갈등은 좋지만, 후반 질문이 문형을 하나씩 꺼내는 순서가 된다.
+dialogue-shorts-27.js t322  기준 6. 아이템 4개(百鬼夜行·パリピ·コスプレ·夜の踊り子)가 연속 네 줄에 붙어, 공방 마지막 날 이야기가 할로윈 어휘 목록으로 멈춘다.
+dialogue-shorts-28.js t328  기준 6. 아이템 4개(～によって·～模様だ·～べく·～得る). 계약서를 둘러싼 회견 장면은 좋지만, 후반 대사가 문형을 하나씩 확인하는 순서로 짜여 있다.
+dialogue-shorts-29.js t337  기준 6. 아이템 4개(とても·あの·顔が利く·お馴染み)인데 とても·あの는 어휘 목표가 아니라 filler다. 사진 허가라는 목표는 있지만 후반이 '顔が利く' 확인으로 흐른다.
+dialogue-shorts-29.js t338  기준 6. 아이템 4개(予め·腕が鳴る·世話を焼く·そうそう)이고, 밭일 장면이 'そうそう、その返事'처럼 어휘를 받아 주는 대사로 끊긴다.
+dialogue-shorts-29.js t341  기준 6. 아이템 4개(立ち退き·腰が低い·腰掛け·おしゃれ)로, 腰 두 개가 연속으로 붙고 'おしゃれ'는 방 묘사에 끼어든다. 방을 구하는 목표와 사토의 정보 제공은 살아 있다.
+dialogue-shorts-29.js t342  기준 6. 아이템 4개(口がうまい·ぶっちゃけ·見栄を張る·太鼓判を押す)이고, 전단 홍보 장면이 사토의 변명을 어휘로 받아치는 대화로 변한다.
+dialogue-shorts-29.js t343  기준 6. 아이템 4개(白羽の矢·大人気·よく·静かな退職)인데 大人気·よく는 filler다. 본사 발표라는 목표는 좋지만 후반이 어휘 확인과 설명으로 늘어진다.
+dialogue-shorts-30.js t351  기준 6. 아이템 4개(～に対して·～ともなると·白紙に戻す·春夏秋冬)로, 어머니의 계약 백지화 이야기 사이에 문형이 하나씩 끼어든다.
+dialogue-shorts-30.js t353  기준 6. 아이템 4개(銀杏·手堅い·～にかまけて·気に入る)인데 銀杏는 배경 사물이고, 장보기 장면이 어휘 확인 네 번으로 끊긴다.
+dialogue-shorts-30.js t354  기준 6. 아이템 4개(～のではないだろうか·～に基づいて·～得る·紹介する)이고, 인턴 첫날 장면 후반이 문형 확인으로 바뀐다.
+dialogue-shorts-30.js t355  기준 6. 아이템 4개(ゲゲゲの〜·～ばそれまでだ·～を抜きにして·喜ぶ)인데 喜ぶ는 filler다. AI 인용이라는 갈등은 좋지만 어휘가 후반을 차지한다.
+dialogue-shorts-30.js t356  기준 6. 아이템 4개(および·〜人·メイド喫茶·～ともなると)인데 〜人는 조수사 확인이다. 전단 배포 장면이 유세 흉내와 어휘 확인으로 늘어진다.
+dialogue-shorts-30.js t357  기준 6. 아이템 4개(い형용사～かったです·春夏秋冬·気に入る·～ばそれまでだ)로, 서점 반품 장면이 문법 확인과 어휘 나열로 끝난다.
 
 ## REPAIR
 dialogue-d01.js d08  [items] 4 item lines — 確認いたします, お時間よろしいですか, 考えておきます, お忙しいところすみません — exceed the 2–3 limit; the desk/extension gap and the '今日中に返事' outcome are otherwise sound.
@@ -289,6 +320,7 @@ dialogue-d29.js d427  기준 3만 어긋난다. '많이 사도 괜찮아?'→'�
 dialogue-d29.js d430  짐을 나눠 드는 목표와 방해는 좋지만, 지호가 '何て書いてある？'·'読めるね'·'向こうに川がある'로 반말에 떨어진다(기준 5).
 dialogue-d29.js d431  더치페이 결정은 남지만, 지호가 '僕も烏龍茶。明日が早いので。' 한 줄에서만 반말로 내려간다(기준 5). 나머지 다섯 기준은 충족한다.
 dialogue-d30.js d439  기준 3만 어긋난다. '時雨？'라고 이미 그 말을 꺼낸 하나에게 '冬の、短い雨'라고 뜻풀이를 붙인다. 사전식 설명이 장면의 유일한 정보 교환이 된다.
+dialogue-daily.js d373  Daily chat exception: the plan is settled (Hana covers Friday; Jihu tells the manager tonight), but criterion 3 fails: Hana asks 試験？, Jihu reveals the birthday party, and her closing line still says テスト, so the reveal does not land. The swap itself is agreed; one line fixes it.
 dialogue-lessons-01.js e004  사토의 지갑이 자전거 안에 있다는데 유우키가 '3,000엔밖에 없다'고 말한다. 유우키가 알 수 없는 정보라 화자/POV를 고쳐야 한다(정보 비대칭). 나머지 5개는 통과, 아이템 3.
 dialogue-lessons-03.js e025  흰 셔츠를 사려는 목표와 시착까지는 가는데, 마지막에 구매/거절/수락 결정이 없이 '예전 티셔츠를 안 입었다'는 농담으로 끝난다. 결과 한 줄을 보강해야 한다(결과). 나머지는 통과, 아이템 3.
 dialogue-lessons-03.js e026  유우키가 장면 내내 반말인데 마지막 '……そうですね'만 경어로 바뀐다. 이유가 없으므로 'そうだね'로 고치거나 장면 전체를 경어로 통일해야 한다(말투). 나머지는 통과, 아이템 3.
@@ -373,11 +405,12 @@ dialogue-lessons-25.js e300  Outcome fails: the scene ends on Hana's consolation
 dialogue-lessons-26.js e302  Register fails: Yuuki is polite throughout but line 18 ends "...聞けばきりがない。" in plain form. Role (Sato=owner, Yuuki=former employee now customer), goal/obstacle (100 flyers vs. Yuuki's refusal as a customer), info gap (Yuuki counted four times; the 20-year claim comes from the old sign), outcome (Yuuki distributes in exchange for dropping the claim; Sato asks for a contract date), and item count 3 pass.
 dialogue-lessons-26.js e303  Register fails: Yuuki speaks polite to Ken throughout except "落ちたら落ちたで。" Role (Ken=senior, Yuuki=junior), goal/obstacle (Yuuki wants to submit without reading; Ken refuses to accept it), info gap (Ken knows the book is nonexistent and why he stopped summarizing), outcome (Ken orders Yuuki to read the text, leaving him responsible), and item count 3 pass.
 dialogue-lessons-26.js e305  Register fails: Sato's conversational lines are plain, but line 5 switches to polite "客として長く通いましたから。" Role (both longtime customers; Sato self-appoints himself speaker), goal/obstacle (Sato wants to give the closing speech; Yuuki challenges his standing and length), info gap (Sato's history and Yuuki's customer view), outcome (Yuuki agrees to deliver the last word), and item count 3 pass.
-dialogue-shorts-01.js t003  결과. 청첩장·축사 정보 비대칭과 켄의 '別に' 스톤월링은 좋지만, 마지막이 폭풍 농담('別に、で死ぬよ')이라 전 애인 인사에 대한 결정이 없다. 나머지 5개 통과, 아이템 3.
-dialogue-shorts-01.js t009  아이템 1. 태그된 아이템이 糸 하나뿐이라 2~3개 기준에 못 미친다. 역할·얇은 벽 정보·서로 사과하는 결과는 통과.
-dialogue-shorts-01.js t010  아이템 7. 前/同/国/会/自/行/後를 22줄에 태그했다. '検討します' 정보 비대칭과 귀국 결정은 좋아서 태그만 3개로 줄이면 된다.
-dialogue-shorts-01.js t011  아이템 7. 今/内/東/間/場/合/回 태그. 계정 발각과 '今回だけ' 결정은 살아 있어 태그만 줄이면 된다.
-dialogue-shorts-01.js t012  아이템 7. 京/家/外/理/当/公/通 태그. 허세/들통 스레드와 '引っ越す' 결정은 살아 있어 태그만 줄이면 된다.
+dialogue-shorts-01.js t001  결과. 태그가 전부 한자라 기준 6은 예외(한자 교재). 역할·목표/방해·정보 비대칭·말투는 통과하지만, 마지막이 기후 농담('気候のせいにしていい?')으로 끝나 관계에 대한 결정이 없다.
+dialogue-shorts-01.js t003  결과. 청첩장·축사 정보 비대칭과 켄의 '別に' 스톤월링은 좋지만, 마지막이 폭풍 농담('別に、で死ぬよ')이라 전 애인 인사에 대한 결정이 없다. 나머지 기준 통과, 태그 3개.
+dialogue-shorts-01.js t005  결과. 태그 7개는 전부 한자라 기준 6 예외. 9인실·보증인 정보 비대칭은 좋지만, 마지막이 '九人ならな' 조건문이라 유우키가 수락도 거절도 하지 않는다.
+dialogue-shorts-01.js t006  결과. 태그 7개는 전부 한자라 기준 6 예외. 두 알바·수면 부족의 목표/방해는 있지만, 켄의 '別に'로 끝나 결정이 없다.
+dialogue-shorts-01.js t007  결과. 태그 7개는 전부 한자라 기준 6 예외. AI 표절 발각의 정보 비대칭은 좋지만, 선생님 주식 농담으로 끝나 학생들의 결정이 없다.
+dialogue-shorts-02.js t013  결과. 품사 태그 4개는 기준 6 예외(표현/문형/문법/구어체 아님). 25만 엔 문제를 켄의 '後じゃ遅い' 핀잔으로 남기고 끝나 유우키가 돌려줄지 결정하지 않는다.
 dialogue-shorts-02.js t017  아이템 4. 上に/見つける/もっとも/困る. 선배-후배 교과서 거래와 밥 결과는 통과라 하나만 빼면 된다.
 dialogue-shorts-02.js t023  결과. 퇴사설·어머니 스레드는 좋지만 마지막이 전철 기적 농담('鳴らないな')이라 사토의 결정이 없다. 아이템 2.
 dialogue-shorts-02.js t024  아이템 4. 漢語数詞/お疲れ様です/〜軒/息子. 면접 3명 프레임과 아침 지원은 통과라 하나만 빼면 된다.
@@ -392,24 +425,11 @@ dialogue-shorts-06.js t063  결과. 신곡 요청과 도쿄 가사 거짓말은 
 dialogue-shorts-06.js t064  목표/방해. 온천 재회가 잡담뿐이라 다나카가 원하는 것도 막는 것도 없다. '検討' 정보와 마지막 부탁은 통과. 아이템 3.
 dialogue-shorts-06.js t066  아이템 4. 紹介する/鼻が高い/オフ会/親しい. 축제 차출과 '来年も' 수락은 통과.
 dialogue-shorts-06.js t072  아이템 4. ときに/そのつもりです/喜ぶ/といえば. '남을 거야?' 질문과 '残らない' 결정은 통과, 경어 전환도 이유가 있다.
-dialogue-shorts-07.js t078  item count: 아이템이 4개(ムカつく·仲間入り·過小評価·針小棒大)로 2~3개를 넘고, 마지막에 관용구 두 개가 연달아 붙는다. 역할·목표/방해(하나가 8인 방을 나갔다)·정보 비대칭(유우키가 그 사실을 모름)·결과(하나가 ‘8명이 좋았다’고 거절)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-07.js t083  item count: 아이템이 4개(過小評価·打ち消し·べきだ·毀誉褒貶)로 2~3개를 넘는다. 역할·목표/방해(영어 자료에서 사토 이름이 빠짐)·정보 비대칭(다나카가 ‘Sugar’ 오타를 앎)·결과(내일 고침)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-08.js t085  item count: 아이템이 4개(お疲れ様です·〜部·承知しました·顔色をうかがう)로 첫 7줄에 몰려 있다. 역할·목표/방해(첫 출근, 전 재고를 닷새 안에 세기)·정보 비대칭(다나카의 ‘検討’라는 말을 유우키가 가져다 씀)·결과(닷새를 받음)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-08.js t086  item count: 아이템이 4개(手直し·目を通す·やめる·これから)로 2~3개를 넘는다. 역할·목표/방해(기획이 전부 반려됨, 제목만 AI가 씀)·정보 비대칭(하나가 AI 사용을 모름)·결과(유우키가 한 줄만 쓰고 하나가 인정함)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-08.js t087  item count: 아이템이 4개(〜室·筋書き·取引·鶴の一声)로 2~3개를 넘는다. 역할·목표/방해(오늘 거래를 정하려는데 윗사람의 한마디가 남음)·정보 비대칭(다나카는 결정권이 위에 있음을 앎)·결과(‘検討します’가 답이 됨)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-08.js t088  item count: 아이템이 4개(〜時·やべー·腕が鳴る·腹を決める)로 2~3개를 넘는다. 역할·목표/방해(9시 발표, 30분 남음, 손이 떨림, 1억 엔은 AI가 만든 숫자)·정보 비대칭(하나가 숫자의 출처를 모름)·결과(유우키가 1억은 말하지 않기로 결정)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-08.js t089  item count: 아이템이 4개(主人·사역형·世話を焼く·油を売る)로 2~3개를 넘는다. 역할·목표/방해(회식 계산을 누가 하느냐, 사토가 ‘주인’을 자처하고 다나카가 상사로 맞섬)·정보 비대칭(다나카가 상사이자 계산 담당임을 유우키가 앎)·결과(다나카가 계산하고 유우키가 다음을 약속함)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-08.js t091  item count: 아이템이 4개(てきぱき·〜年間·マジっすか·お疲れ)로 2~3개를 넘는다. 역할·목표/방해(야간 창고 일, 유우키가 피곤해 손이 느림)·정보 비대칭(켄이 면접에 붙은 걸 유우키가 떨어진 줄 앎)·결과(켄이 한턱 내겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-08.js t096  item count: 아이템이 4개(腰掛け·表向き·たぶん·やめる)로 2~3개를 넘는다. 역할·목표/방해(유우키가 답장을 묻고 사토가 ‘検討’로 피함)·정보 비대칭(사토가 이직을 준비하는 걸 유우키가 모름)·결과(사토가 다음 달 점장을 그만두겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-09.js t099  item count: 아이템이 4개(筋書き·てきぱき·うきうき·やばい)로 2~3개를 넘는다. 역할·목표/방해(내일 9시 발표, 자정, 선배의 줄거리를 빌림, 막차 끊김)·정보 비대칭(하나가 줄거리 차용을 모름)·결과(유우키가 뛰자고 하고 하나가 거부)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-09.js t101  item count: 아이템이 4개(顔が利く·口がうまい·お任せします·さる)로 2~3개를 넘는다. 역할·목표/방해(사토가 3시 면접을 숨기려는데 다나카가 이미 알고 있음)·정보 비대칭(다나카만 면접을 앎)·결과(다나카가 ‘3시 힘내라’고 하고 사토가 무서워함)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-09.js t104  outcome: 노트북을 사기로 한 뒤 OS 설치비를 두고 다투다가 켄의 이력서가 나오고, ‘返して’와 ‘縁かな’로 끝나 결정·거절·수락·책임이 남지 않는다. 역할·목표/방해(3천 엔 노트북, 발표 일주일 전)·정보 비대칭(켄이 자기 노트북을 팔았고 이력서가 남아 있음)·말투·아이템 3은 통과.
-dialogue-shorts-09.js t105  item count: 아이템이 4개(あの·ドタキャン·どきどき·だろうね)로 2~3개를 넘는다. 역할·목표/방해(사토가 두 시간을 기다렸지만 상대가 안 와 표가 두 장 남음)·정보 비대칭(사토의 데이트 파토를 유우키가 모름)·결과(유우키가 두 장을 받고 한 장을 남겨 둠)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-09.js t106  outcome: 켄의 면접이 어제였다는 반전 뒤 ‘ヘコむ’까지는 좋지만 마지막이 ‘別に’와 농담으로 끝나 결정·거절·수락·책임이 남지 않는다. 역할·목표/방해(인명사고로 멈춘 전철, 유우키의 10시 알바)·정보 비대칭(켄의 면접이 어제였다는 걸 유우키가 모름)·말투·아이템 3은 통과.
-dialogue-shorts-10.js t109  item count: 아이템이 4개(びしょびしょ·梅雨入り·ザーザー·あら)로 2~3개를 넘는다. 역할·목표/방해(비 오는 밤 우산을 빌리려는데 가게 비품이라 안 되고 우산은 하나뿐)·정보 비대칭(내일이 아키의 휴일인 걸 유우키가 모름)·결과(아키가 역까지 데려다줌)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-10.js t110  item count: 아이템이 4개(たぶん·今にも·まさか·でしょうね)로 2~3개를 넘는다. 역할·목표/방해(자막 없이 영화를 보려는데 유우키가 졸리고 막차가 끊김)·정보 비대칭(하나가 영화를 다섯 번 봐 결말을 앎)·결과(하나가 바닥에서 자겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-10.js t112  item count: 아이템이 4개(漢語数詞·もし·～んだって·そのうえ)로 2~3개를 넘는다. 역할·목표/방해(5분 뒤 우체국 마감, 부재자 통지서와 수령증을 집에 둠)·정보 비대칭(켄의 소포가 제2신졸 이력서라는 걸 유우키가 모름)·결과(내일 다시 오기로 하고 켄이 도와주겠다고 함)·말투는 통과. 넷 중 하나만 덜어내면 된다.
-dialogue-shorts-10.js t113  item count: 아이템이 4개(〜畳·お邪魔します·片づける·仕方ない)로 2~3개를 넘는다. 역할·목표/방해(6조 방에 상자 세 개, 업자비 1만 엔, 유우키는 3천 엔)·정보 비대칭(상자 하나에 유우키의 이름이 적혀 있음)·결과(유우키가 상자를 받아들임)·말투는 통과. 넷 중 하나만 덜어내면 된다.
+dialogue-shorts-07.js t078  item count: 표현 아이템이 4개(ムカつく·仲間入り·過小評価·針小棒大)로 2~3개를 넘고, 마지막에 관용구 두 개가 연달아 붙는다. 역할·목표/방해(하나가 8인 방을 나갔다)·정보 비대칭(유우키가 그 사실을 모름)·결과(하나가 ‘8명이 좋았다’고 거절)·말투는 통과. 넷 중 하나만 덜어내면 된다.
+dialogue-shorts-07.js t083  item count: 표현/문형 아이템이 4개(過小評価·打ち消し·べきだ·毀誉褒貶)로 2~3개를 넘는다. 역할·목표/방해(영어 자료에서 사토 이름이 빠짐)·정보 비대칭(다나카가 ‘Sugar’ 오타를 앎)·결과(내일 고침)·말투는 통과. 넷 중 하나만 덜어내면 된다.
+dialogue-shorts-09.js t104  outcome: 노트북을 사기로 한 뒤 OS 설치비를 두고 다투다가 켄의 이력서가 나오고, 마지막이 ‘縁かな’라는 질문과 ‘別に’ 농담으로 끝나 거래의 결과가 결정·거절·수락·책임으로 닫히지 않는다. 역할·목표/방해(3천 엔 노트북, 발표 일주일 전)·정보 비대칭(켄이 자기 노트북을 팔았고 이력서가 남아 있음)·말투·아이템 3은 통과.
+dialogue-shorts-09.js t106  outcome: 켄의 면접이 어제였다는 반전과 ‘ヘコむ’까지는 좋지만, 마지막이 ‘別に’와 농담으로 끝나 장면의 결과가 결정·거절·수락·책임으로 닫히지 않는다. 역할·목표/방해(인명사고로 멈춘 전철, 유우키의 10시 알바)·정보 비대칭(켄의 면접이 어제였다는 걸 유우키가 모름)·말투·아이템 3은 통과.
+dialogue-shorts-14.js t157  Criterion 5 (register) fails: Yuuki speaks polite to Aki throughout but drops to plain in "倍働いて、倍使っちゃうんで。" and "なんで。" Roles, goal (more July shifts), gap (the person who asked Aki to watch him), outcome (Aki covers the third), and 3 items pass; fix the two lines.
 dialogue-shorts-14.js t161  Criterion 5 (register) fails: Yuuki speaks polite to Hana throughout but drops to plain in "麺、食べたかった。" with no reason. Roles, goal (Friday concert), gap (Hana already bought two tickets), outcome (he agrees to go), and 3 items pass; fix the line.
 dialogue-shorts-16.js t181  Criterion 4 (outcome) fails: Hana buys two tickets and declares she will photograph him at the sea, but Yuuki never accepts or refuses; the scene ends on her unilateral plan. Roles, goal (Enoshima trip), gap (tickets bought before asking), register, and 3 items pass.
 dialogue-shorts-16.js t183  Criterion 5 (register) fails: Yuuki is polite to Hana but drops to plain in "駅まで、あと五分。" and "何が。" Roles, goal (one post photo by today), gap (the livestreamer recognizes the clip), outcome (post postponed), and 3 items pass.
@@ -421,11 +441,40 @@ dialogue-shorts-19.js t226  Criterion 6 (items): 4 tagged items, one over. The d
 dialogue-shorts-20.js t230  Criterion 6 (items): 4 tagged items, one over; the "invitation" question is an item-pull that does not follow the "stopgap job" offer. The job-offer conflict and outcome work.
 dialogue-shorts-20.js t233  Criterion 6 (items): 4 tagged items, one over; the "room" tag is a bare noun. The rehearsal critique and the Sato reveal are strong.
 dialogue-shorts-20.js t240  Criterion 6 (items): 4 tagged items, one over. The evaluation reveal and the April job offer are strong.
-dialogue-shorts-21.js t242  Criterion 6 (items): 4 basic grammar items, one over; the "which number" question exists only to use that item. The typhoon/away-match conflict is clear.
 dialogue-shorts-21.js t245  Criterion 6 (items): 4 tagged items, one over; the "suddenly" line is a bare adverb tag. The blackout/missed-ending conflict and outcome work.
 dialogue-shorts-22.js t254  Criterion 6 (items): 4 tagged items, one over; the counter tag is a meta grammar note and the "three things" line is a counting drill. The umbrella/title conflict and outcome hold.
-dialogue-shorts-23.js t276  Criterion 6 (items): 4 tagged items, one over. The guarantor negotiation and tanaka May reveal are strong.
+dialogue-shorts-23.js t276  Criterion 6 (items): 4 tagged items, one over. The guarantor negotiation and tanaka's May reveal are strong.
 dialogue-shorts-24.js t278  Criterion 6 (items): 4 tagged items, one over; the formal conjunction is odd in a casual scene. The booking conflict and outcome hold.
 dialogue-shorts-24.js t279  Criterion 6 (items): 4 tagged items, one over. The key/photo conflict and the one-photo trade are strong.
 dialogue-shorts-24.js t280  Criterion 6 (items): 4 tagged items, one over; the "master" tag is a bare noun. The signboard/inheritance conflict and outcome hold.
-dialogue-shorts-24.js t288  Criterion 4 (outcome): the scene ends on hana question about his "nothing" with no decision, refusal, acceptance, or responsibility from jihu. Role, goal, info gap, register, and 3 items hold.
+dialogue-shorts-24.js t288  Criterion 4 (outcome): the scene ends on hana's question about his "nothing" with no decision, refusal, acceptance, or responsibility from jihu. Role, goal, info gap, register, and 3 items hold.
+dialogue-shorts-26.js t302  기준 5만 어긋난다. 유우키가 하나에게 'です·ます'로 말하다가 'あ、僕の住所、親の家になってる。'·'3,000円ある。2,700円になるけど。'에서 완전한 반말로 내려간다. 주민세·부모 주소·표면상 이야기라는 카드와 아이템 2는 유지된다.
+dialogue-shorts-27.js t313  기준 2만 어긋난다. 노트를 돌려받으려는 목표는 '棚の上'에서 즉시 해결되고, 아키가 한 장을 주문서로 쓴 일은 방해가 아니라 뒷담화다. 역할·정보 격차·결과·말투·아이템 3은 유지된다.
+dialogue-shorts-28.js t335  기준 4만 어긋난다. 3만 엔 부족이라는 목표/방해가 어머니의 전화로 장면 밖에서 해소되고, 마지막은 결정이 아니라 어머니의 꿈을 해설하는 회고로 끝난다. 역할·정보 격차·말투·아이템 3은 유지된다.
+dialogue-shorts-29.js t347  기준 5만 어긋난다. 유우키가 하나에게 'です·ます'로 말하다가 '夕方、荷物を運んだんで。'·'言うと、撮るでしょ。'에서 반말로 내려간다. 창고 촬영 목표·예약 방해·열쇠 정보·5분 촬영 결과는 유지된다.
+dialogue-shorts-30.js t358  기준 5만 어긋난다. 유우키가 'です·ます'로 말하다가 '順番、待ってたのに。' 한 줄에서 반말로 내려간다. 6인 모임의 역할, 계약서 정보 격차, 'そのつもりです' 결과는 유지된다.
+dialogue-shorts-30.js t359  기준 5만 어긋난다. 유우키가 '走って来ました'·'嫌です'로 경어를 쓰다가 '返そうと思って。'·'返さないと、写真の題名が嘘になると思って。'에서 반말로 내려간다. 우산 반환 목표·3개월 지연·사진 제목 정보·'返さないで' 결과는 유지된다.
+dialogue-slang-01.js s011  Goal/obstacle and outcome fail: the packing conflict is dropped after three lines, and ken's closing request to keep the box until spring is left unanswered — no decision, refusal or acceptance. Role, info gap (jihu evades where he is moving) and register pass.
+dialogue-slang-01.js s012  Goal/obstacle and outcome fail: the warehouse deadline is stated but nothing blocks the magazine tour, and the scene ends on the joke deferral 検討します rather than a decision. Role, info gap (the generational 2008 memories) and register pass.
+dialogue-slang-02.js s022  Goal/obstacle and outcome fail: ken's mock impatience is denied immediately, so there is no obstacle, and the scene ends on …今度はね。 with nothing decided. The erased student-council credit is a real info gap; role and register pass.
+dialogue-slang-03.js s031  Goal/obstacle, info gap and outcome fail: the two only browse a found phone's photos, both discover the izakaya connection together, and 写真だけ返してやれ is met with 別に、急いでないです。 — a deferral, not a decision. Role and register pass.
+dialogue-slang-03.js s032  Outcome fails: the umbrella and the deleted name are set up, but the scene ends on 偶然ね。 with no apology, return or decision. Goal/obstacle (hana pushes the cleanup while jihu evades), info gap (the umbrella post), role and register pass.
+dialogue-slang-03.js s033  Outcome fails: hana's unspoken umbrella is met with 写真より、口の方が早い。 — advice, not a decision, and the scene ends before she acts. Goal/obstacle (she cannot ask for it back), info gap (ken did not know), role and register pass.
+dialogue-slang-04.js s042  Goal/obstacle and outcome fail: the exhibition-photo search has no obstacle — aki only asks and hana answers — and 次の時は、名前、書いとき。 is an instruction, not a decision. The withheld 他一名 is a real info gap; role and register pass.
+dialogue-slang-05.js s052  Goal/obstacle, info gap and outcome fail: the promised 契約の話 is never raised, the food-price talk is a lecture rather than a gap, and the closer is the running gag 検討します, so no contract decision lands. Role and register pass.
+dialogue-slang-06.js s061  Goal/obstacle and info gap fail: the contract talk jihu fled is never resolved, and the goods (ボンドロ, スマホ農場, パキパキスクイーズ) are shown rather than withheld. The nameplate decision 今月で外す。 does land; role and register pass.
+dialogue-slang-06.js s062  Goal/obstacle, info gap and outcome fail: the invitation thread is dropped, the scene is a quiz (はい、色恋。次の質問。) with questions used to surface items, and 別に、行く日を決めてないだけだ。 leaves nothing decided. Role and register pass.
+dialogue-vocab-01.js v013  Outcome (criterion 4) fails: the scene ends on hana's thank-you for the seedling, while the first-arrival claim and the move-in problems are left unresolved, so no decision, refusal, acceptance, or responsibility about the scene's goal remains. Role, goal/obstacle, info gap, and register pass; it still reads as a dialogue, so this is a REPAIR, not a rebuild.
+dialogue-vocab-05.js v051  Outcome (criterion 4) fails: hana asks whether jihu will come to the exhibition, he answers '別に,' and the scene ends on that non-answer, leaving no decision, refusal, acceptance, or responsibility. Role, goal/obstacle (finish the slides by 22:00), info gap (the 札幌 memo), and register pass; it is still a dialogue, so REPAIR.
+dialogue-vocab-06.js v061  Outcome (criterion 4) fails: the stated goal is to set the screening date, but after the double-feature reveal the date is still unsettled and the scene ends on jihu's '別に、気にしてない.' Role, goal/obstacle (the room is only free on Saturdays), info gap (hana's secret double feature), and register pass; it still reads as a dialogue, so REPAIR.
+dialogue-vocab-07.js v071  role: 지후=선배 알바, 하나=첫 출근으로 고정. goal/obstacle: 카드값을 벌겠다는 목표는 있으나 장면을 끄는 방해가 없고, info gap도 손님 응대 용어를 캐묻는 질문이 대부분이라 어휘 꺼내기용에 가까움. outcome: 이름표에 이름을 쓰라는 말에 '別に'로 끝나 결정·거절·수락이 남지 않음. register: 둘 다 반말 일관. 첫 출근·들치기·우산이라는 상황은 있어 맨 단어장은 아니므로 REPAIR.
+dialogue-vocab-07.js v072  role: 오랜 친구로 고정. goal/obstacle: 지후가 아사히카와行을 캐묻고 켄이 피하는 구도로 성립. info gap: 하나가 양쪽에 서로 안다고 다르게 전한 오해가 있음. outcome: '俺の代わり、入ってくれ' 요청에 답 없이 '店、入るか'로 끝나 결정·수락이 남지 않음. register: 둘 다 반말 일관. outcome만 실패 → REPAIR.
+dialogue-vocab-07.js v073  role: 인턴/상사 고정. goal/obstacle: 계약을 두고 상사의 '検討' 회피가 방해. info gap: 상사의 귀향과 자리 공백을 인턴이 모름. outcome: '契約、書きます'로 결정남. register: 인턴이 '開いてた' 한 줄만 평범형으로 떨어져 경어체가 흔들림. register만 실패 → REPAIR.
+dialogue-vocab-08.js v081  role: 후배/동기/선배 고정. goal/obstacle: 면접 준비와 암기만 한 상태가 방해. info gap: 사토가 소개자로 동석한다는 사실을 지후가 모름. outcome: 사토의 조언 뒤 '……別に'로 끝나 면접 준비에 대한 결정·수락이 없음. register: 지후 경어, 사토·켄 반말로 각자 일관. outcome만 실패 → REPAIR.
+dialogue-vocab-10.js v101  role: 동기 셋 고정. goal/obstacle: 자료를 끝내려는데 하나가 상의 없이 순서를 바꾼 것이 방해. info gap: 하나가 교수에게 이미 말한 사실을 지후가 모름. outcome: 순서 변경 갈등은 추궁만 하고 아침 준비 제안은 거절된 채 자료 농담으로 끝나 결정이 없음. register: 전원 반말. outcome만 실패 → REPAIR.
+dialogue-yoji-01.js y011  기준 4·5 — 회의의 핵심 질문이 '책임자 칸을 누가 쓰는가'인데 유우키와 켄이 둘 다 쓰겠다고 나선 뒤 하나가 '決まり'만 말해 누가 맡는지 남지 않는다(기준 4). 유우키도 '刷ります·決めてください' 경어와 '削る·別に' 반말을 한 회의 안에서 오간다(기준 5). 역할·목표/방해(예산 마감·빈 책임자 칸)·정보 비대칭(켄이 반려 이유를 알고 유우키는 모름)은 살아 있으므로, 책임자 지정 한 줄과 유우키 말투를 통일하면 된다. yoji 예외로 아이템 7개는 감점하지 않는다.
+dialogue-yoji-01.js y013  기준 5 — 유우키가 '絶体絶命だな' 반말 뒤에 'あります' 경어와 '撃つ' 반말을 한 줄에 섞고, 이후 '出てくださいよ' 경어로 돌아가 말투가 고정되지 않는다. 역할·목표(결승 출전)·정보 비대칭(켄의 지워진 이름)·결과(켄의 출전 수락)는 살아 있으므로 말투만 고치면 된다. yoji 예외로 아이템 6개는 감점하지 않는다.
+dialogue-yoji-03.js y033  기준 2 — 하나가 연말까지 사진을 내야 한다는 목표는 있지만 이를 실제로 막는 것이 없고, 유일한 방해인 젖은 돌계단도 '脚下照顧' 한마디로 지나간다. 역할·정보 비대칭(하나만 마을 사정을 앎)·결과(얼굴은 찍지 않고 손만 찍기로 결정)·말투는 살아 있으므로, 사진 마감을 막는 구체적 사건 하나만 넣으면 된다. yoji 예외로 아이템 7개는 감점하지 않는다.
+dialogue-yoji-04.js y043  기준 4 — 장면을 연 문제는 내일까지 선반이 오지 않는 것인데, 유우키가 '見てきます'라고 말한 뒤 결과가 보고되지 않고 마지막은 간판 색 결정으로 끝난다. 역할·목표/방해(개점 준비 vs 선반 미도착)·정보 비대칭(사토만 발주처를 앎)·말투는 살아 있으므로, 선반 도착 여부를 마지막에 회수하면 된다. yoji 예외로 아이템 7개는 감점하지 않는다.
+dialogue-yoji-05.js y052  기준 2 — 오사카 여행은 먹고 사진 찍는 에피소드의 연속이고, 3,000엔 예산도 간판도 봉투도 목표를 실제로 막지 않는다. 역할·정보 비대칭(아키만 봉투 내용을 앎)·말투는 살아 있지만, 여행의 목표와 방해가 없어 에피소드 나열로 읽힌다. 기념품이나 사진 마감 같은 구체적 목표를 세우고 예산·시간이 그것을 막게 하면 된다. yoji 예외로 아이템 7개는 감점하지 않는다.
+dialogue-yoji-06.js y062  기준 4 — 30분 안에 이사해야 하는 목표는 있지만 마지막은 트럭에 남은 상자의 발신인이 어머니였다는 발견으로 끝나 결정·거절·수락·책임이 없다. 역할·목표/방해(삼인·계단·육상자)·정보 비대칭(하나만 발신지를 앎)·말투는 살아 있으므로, 상자를 열지/어머니에게 전화할지 결정 한 줄을 남기면 된다. yoji 예외로 아이템 6개는 감점하지 않는다.

@@ -4,161 +4,161 @@
     "id": "s011",
     "title": "옛 뉴스 아카이브 — 2000년대 초 유행어",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 3, 4 and 6 fail: six tagged terms turn the packing scene into a term quiz (jihu asks なんですか、それ。 and ken answers 忘れろ。), so questions only surface items; the move-out goal is dropped after three lines, leaving nothing to block the middle; and the ending is ken's unrelated box request met with 検討中です, which is a deferral rather than a decision. Role and register pass.",
-    "evidence": "おっはー。…なんだこれ。"
+    "verdict": "REPAIR",
+    "reason": "Goal/obstacle and outcome fail: the packing conflict is dropped after three lines, and ken's closing request to keep the box until spring is left unanswered — no decision, refusal or acceptance. Role, info gap (jihu evades where he is moving) and register pass.",
+    "evidence": "その言い方、やめろ。…春まで、この箱、預かってくれ。"
   },
   {
     "file": "dialogue-slang-01.js",
     "id": "s012",
     "title": "창고에서 나온 2008년 잡지 — 일하는 말들",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 3, 4 and 6 fail: seven tagged terms in 18 lines; the warehouse deadline and the document disposal compete but neither blocks anything; the 2008 magazine becomes a term roll-call with no opposing side; and the scene ends on the joke deferral 検討します, not a decision. Role and register pass.",
-    "evidence": "この雑誌、ブラック企業って見出しだらけですね。"
+    "verdict": "REPAIR",
+    "reason": "Goal/obstacle and outcome fail: the warehouse deadline is stated but nothing blocks the magazine tour, and the scene ends on the joke deferral 検討します rather than a decision. Role, info gap (the generational 2008 memories) and register pass.",
+    "evidence": "検討します。"
   },
   {
     "file": "dialogue-slang-01.js",
     "id": "s013",
     "title": "앨범 정리 — 2000년대 학교와 놀이 문화",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 3 and 6 fail: seven tagged terms in 17 lines; the exhibition-photo goal vanishes for ten turns while the album becomes a term roll-call (プリクラ→ルーズソックス→ガングロ→ヤマンバ→パラパラ→コスプレ→オタク), and the questions are definition checks rather than an information gap. The final まだ。名前だけ、書いておく。 does land a decision; role and register pass.",
-    "evidence": "ルーズソックスって、本当に履いてたんですか。"
+    "verdict": "KEEP",
+    "reason": "Passes 1-5: hana's exhibition selection is the goal, her hesitation over the childhood photo is the obstacle, jihu's discovery that the album is hers is the info gap, and まだ。名前だけ、書いておく。 is a decision. Role and register hold; the album terms are lesson content.",
+    "evidence": "…まだ。名前だけ、書いておく。"
   },
   {
     "file": "dialogue-slang-02.js",
     "id": "s021",
     "title": "옛 신문 스크랩 — 2000년대 사회 유행어",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 3, 4 and 6 fail: six tagged terms in 18 lines; tanaka lectures the scrapbook history while jihu and sato ask item-extraction questions (並んでたんですか / 戻ってきたんですか); the truck deadline never pressures anyone; and the nameplate reveal is left hanging — the 鍵 has no antecedent and jihu makes no decision. Role and register pass.",
-    "evidence": "二千六年の記事だ。ワーキングプアって見出しが、毎朝ここに貼ってあった。"
+    "verdict": "KEEP",
+    "reason": "Passes 1-5: tanaka's drawer cleanup before the 1 p.m. truck is the goal, the scrapbook detour is the obstacle, the nameplate with jihu's name is the info gap, and あとは本人で。 leaves the responsibility with jihu. Role and register hold; the scrapbook terms are lesson content.",
+    "evidence": "空けてあるんですね。…鍵、ここに置きます。あとは本人で。"
   },
   {
     "file": "dialogue-slang-02.js",
     "id": "s022",
     "title": "옛 영상 클립 — 2010년대 TV 유행어",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 4 and 6 fail: six tagged terms delivered as a clip-by-clip roll-call (これ、朝ドラ。→その次は…→これは…), so the scene is a list rather than a conflict; there is no goal or obstacle once ken's mock impatience is denied, and the ending …今度はね。 leaves nothing decided. The erased student-council credit is a real info gap (criterion 3); role and register pass.",
-    "evidence": "これ、朝ドラ。ゲゲゲの〜、って家族で真似した。"
+    "verdict": "REPAIR",
+    "reason": "Goal/obstacle and outcome fail: ken's mock impatience is denied immediately, so there is no obstacle, and the scene ends on …今度はね。 with nothing decided. The erased student-council credit is a real info gap; role and register pass.",
+    "evidence": "…今度はね。"
   },
   {
     "file": "dialogue-slang-02.js",
     "id": "s023",
     "title": "옛 게시판 스크린샷 — 2000년대 인터넷 말투",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Only criterion 6 fails: six tagged terms (乙, w, ガチ, キモい, ウザい, マジ) turn the board into a glossary. Goal (fill the blank line before the 6 p.m. delivery), info gap (the old posts describe jihu), outcome (この通りで働きたい) and register are sound; 4+ items still forces REBUILD.",
-    "evidence": "乙ばっかり。返事が全部これ。"
+    "verdict": "KEEP",
+    "reason": "Passes 1-5: hana needs the blank line filled before the 6 p.m. delivery, the clock and jihu's reluctance are the obstacle, the old posts describing jihu are the info gap, and この通りで働きたい。それで書く。 is a decision. Role and register hold.",
+    "evidence": "…この通りで働きたい。それで書く。"
   },
   {
     "file": "dialogue-slang-03.js",
     "id": "s031",
     "title": "옛 사진첩 — 2015~2019년 유행어",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 3, 4 and 6 fail: six tagged terms in 18 lines; the two merely browse a found phone's photos, with no goal or obstacle; both discover the izakaya connection together, so there is no information gap; and 写真だけ返してやれ is met with 別に、急いでないです。 — a deferral, not a decision. Role and register pass.",
-    "evidence": "あ、マイナンバーの通知の写真。机の上で撮ってます。"
+    "verdict": "REPAIR",
+    "reason": "Goal/obstacle, info gap and outcome fail: the two only browse a found phone's photos, both discover the izakaya connection together, and 写真だけ返してやれ is met with 別に、急いでないです。 — a deferral, not a decision. Role and register pass.",
+    "evidence": "別に、急いでないです。"
   },
   {
     "file": "dialogue-slang-03.js",
     "id": "s032",
     "title": "옛 계정 정리 — 2010년대 SNS 문화",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Criteria 4 and 6 fail: seven tagged terms in 18 lines; the umbrella and the deleted name are set up, but the scene ends on 偶然ね。 with no apology, return or decision. Role, goal/obstacle (hana pushes the move/cleanup while jihu evades), info gap (the umbrella post) and register pass.",
-    "evidence": "2019年のサブ垢が出てきた。"
+    "verdict": "REPAIR",
+    "reason": "Outcome fails: the umbrella and the deleted name are set up, but the scene ends on 偶然ね。 with no apology, return or decision. Goal/obstacle (hana pushes the cleanup while jihu evades), info gap (the umbrella post), role and register pass.",
+    "evidence": "偶然ね。"
   },
   {
     "file": "dialogue-slang-03.js",
     "id": "s033",
     "title": "타피오카와 오시활 — 2010년대 추억",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 4 and 6 fail: six tagged terms in 18 lines; the reunion has no goal beyond reminiscence and nothing blocks it; and 写真より、口の方が早い。 is advice, not a decision. The unreturned umbrella is a late info gap; role and register pass.",
-    "evidence": "毎日飲んでた。遠征先でも。"
+    "verdict": "REPAIR",
+    "reason": "Outcome fails: hana's unspoken umbrella is met with 写真より、口の方が早い。 — advice, not a decision, and the scene ends before she acts. Goal/obstacle (she cannot ask for it back), info gap (ken did not know), role and register pass.",
+    "evidence": "写真より、口の方が早い。"
   },
   {
     "file": "dialogue-slang-04.js",
     "id": "s041",
     "title": "옛날 유행어 — 가라케 시절 이야기",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Only criterion 6 fails: six tagged terms (写メ, メル友, リアル, ネトゲ, パケ死, ありえねー) make the middle a garake glossary. Goal (clear the box before tomorrow's photo), obstacle (jihu cannot let go), the mother's phone reveal and the 充電器、借ります。 decision hold; register passes. 4+ items still forces REBUILD.",
-    "evidence": "メル友と会った日のも。"
+    "verdict": "KEEP",
+    "reason": "Passes 1-5: ken's demand to clear the box before tomorrow's photo is the goal, jihu's inability to let go is the obstacle, the mother's garake and its draft are the info gap, and 充電器、借ります。 is a decision. Role and register hold.",
+    "evidence": "充電器、借ります。"
   },
   {
     "file": "dialogue-slang-04.js",
     "id": "s042",
     "title": "2010년대 오타활 추억",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 4 and 6 fail: six tagged terms in 18 lines; the exhibition-photo search has no obstacle — aki only asks and hana answers; and 次の時は、名前、書いとき。 is an instruction, not a decision. The withheld 他一名 is a working info gap; role and register pass.",
-    "evidence": "神席、当たった日の投稿。同じ年だよね。"
+    "verdict": "REPAIR",
+    "reason": "Goal/obstacle and outcome fail: the exhibition-photo search has no obstacle — aki only asks and hana answers — and 次の時は、名前、書いとき。 is an instruction, not a decision. The withheld 他一名 is a real info gap; role and register pass.",
+    "evidence": "次の時は、名前、書いとき。"
   },
   {
     "file": "dialogue-slang-04.js",
     "id": "s043",
     "title": "옛 SNS 말투 — 그때 우리",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Criteria 3 and 6 fail: six tagged terms recited as 次は、X、です。; sato narrates each word openly, so there is no information gap, and the 30-flyer count set up at the start is never used again. Goal/obstacle (jihu's feigned disinterest), outcome (消すのは、止めます。), role and register pass.",
-    "evidence": "だるい、ばかりですね。"
+    "verdict": "KEEP",
+    "reason": "Passes 1-5: sato wants someone to see his account before deleting it, jihu's feigned disinterest is the obstacle, sato's old posts are the info gap, and 消すのは、止めます。 is a decision. Role and register hold.",
+    "evidence": "消すのは、止めます。今日は、そのために来ました。"
   },
   {
     "file": "dialogue-slang-05.js",
     "id": "s051",
     "title": "옛 유행어 퀴즈 — 2010년대와 코로나 초기",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Only criterion 6 fails, badly: eight tagged terms in 17 lines (ウケる, ドン引き, 引くわ, しんどみ, つらみ, 三密, 密です, 自粛警察). Goal (show the account before deleting), info gap (the cropped Mina photo), outcome (…消さない。名前だけは、消したくないし。) and register pass; 4+ items forces REBUILD.",
-    "evidence": "「ウケる」って書いてある。これ、小学校の頃の言葉だろ。"
+    "verdict": "KEEP",
+    "reason": "Passes 1-5: hana wants jihu to see the account before deleting it, his skepticism is the obstacle, the cropped Mina photo and the name are the info gap, and 消さない。名前だけは、消したくないし。 is a decision. Role and register hold.",
+    "evidence": "…消さない。名前だけは、消したくないし。"
   },
   {
     "file": "dialogue-slang-05.js",
     "id": "s052",
     "title": "회사 점심 — 재택과 물가",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 3, 4 and 6 fail: six tagged terms in 17 lines; the promised 契約の話 is never raised — food prices and COVID words displace it; there is no information gap; and the closer is the running gag 検討します, so no contract decision lands. Role and register pass.",
-    "evidence": "物価高のせいですか。"
+    "verdict": "REPAIR",
+    "reason": "Goal/obstacle, info gap and outcome fail: the promised 契約の話 is never raised, the food-price talk is a lecture rather than a gap, and the closer is the running gag 検討します, so no contract decision lands. Role and register pass.",
+    "evidence": "検討します。"
   },
   {
     "file": "dialogue-slang-05.js",
     "id": "s053",
     "title": "대학 점심 — 뉴스와 AI 이야기",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Only criterion 6 fails: seven tagged terms, including a three-term AI cluster (生成AI, ChatGPT, プロンプト). Goal (fix the 15-second script), info gap (ken spots the AI line), outcome (…十分要る。 accepts the 大谷ルール) and register pass; 4+ items forces REBUILD.",
-    "evidence": "ChatGPTと三分話しただけ。"
+    "verdict": "KEEP",
+    "reason": "Passes 1-5: hana wants feedback on the 15-second script, ken's AI critique is the obstacle, the AI-written last line and ken's own AI interview are the info gap, and …十分要る。 accepts the 大谷ルール. Role and register hold.",
+    "evidence": "…十分要る。"
   },
   {
     "file": "dialogue-slang-06.js",
     "id": "s061",
     "title": "점심시간 — 연수입 벽과 절약",
     "lv": "3",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 3 and 6 fail: seven tagged terms in 18 lines; the contract talk that jihu fled is never resolved, and the new terms (ボンドロ, スマホ農場, パキパキスクイーズ) are shown rather than withheld, so there is no information gap. The nameplate decision (今月で外す。) does land; role and register pass.",
-    "evidence": "だけ弁当って名前が付いてました。名前だけ一人前です。"
+    "verdict": "REPAIR",
+    "reason": "Goal/obstacle and info gap fail: the contract talk jihu fled is never resolved, and the goods (ボンドロ, スマホ農場, パキパキスクイーズ) are shown rather than withheld. The nameplate decision 今月で外す。 does land; role and register pass.",
+    "evidence": "二十年前だ。今月で外す。……検討は、終わった。"
   },
   {
     "file": "dialogue-slang-06.js",
     "id": "s062",
     "title": "이자카야 — 연애 이야기",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Criteria 2, 3, 4 and 6 fail: seven tagged terms in 18 lines; the scene is literally a quiz (はい、色恋。次の質問。) with questions used to surface items; the invitation thread is dropped; and 別に、行く日を決めてないだけだ。 leaves nothing decided. Role and register pass.",
-    "evidence": "次はドラマ。最終回、マジでメロい。泣いた。"
+    "verdict": "REPAIR",
+    "reason": "Goal/obstacle, info gap and outcome fail: the invitation thread is dropped, the scene is a quiz (はい、色恋。次の質問。) with questions used to surface items, and 別に、行く日を決めてないだけだ。 leaves nothing decided. Role and register pass.",
+    "evidence": "……友達。はい、色恋。次の質問。"
   },
   {
     "file": "dialogue-slang-06.js",
     "id": "s063",
     "title": "친구 집 — SNS와 취미 계정",
     "lv": "4",
-    "verdict": "REBUILD",
-    "reason": "Only criterion 6 fails: seven tagged terms (きちゃー plus ホビ垢, 界隈, 冷笑系, 〇〇で滅, セットログ, チャッピー). The account thread has a goal (ken wants to delete before moving), an info gap (aki learns ken was a two-year regular) and a decision (消さない。), and register passes; 4+ items still forces REBUILD.",
-    "evidence": "界隈の人が見てる。引っ越しで終わりにする。"
+    "verdict": "KEEP",
+    "reason": "Passes 1-5: aki's box pickup frames ken's account deletion, aki's curiosity is the obstacle, the two-year regular reveal is the info gap, and 消さない。…引っ越すまで、セットログだけ続ける。 is a decision. Role and register hold.",
+    "evidence": "消さない。……引っ越すまで、セットログだけ続ける。"
   }
 ]
