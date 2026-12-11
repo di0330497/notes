@@ -16,11 +16,13 @@ function load(files, tail) {
   vm.runInContext(files.map(f => fs.readFileSync(path.join(DATA, f), 'utf8')).join('\n') + '\n' + tail, ctx, { timeout: 30000 });
   return ctx;
 }
-const dctx = load(
-  fs.readdirSync(DATA).filter(f => /^dialogue-[0-9]+\.js$/.test(f)).sort((a, b) => (+a.match(/\d+/)[0]) - (+b.match(/\d+/)[0]))
-    .concat(['dialogue-daily.js', 'daily-overrides.js', 'scene-reskin.js', 'context-rewrite.js', 'rewrite-20.js', 'rewrite-40.js', 'rewrite-60.js', 'rewrite-80.js', 'rewrite-final.js', 'rewrite-n1.js']),
-  'globalThis.D=DIALOGS;'
-);
+/* 현재 index.html 이 실제로 싣는 대화 파일만 순서대로 읽는다.
+   레거시 rewrite-*.js / daily-overrides.js / scene-reskin.js 는 싣지 않으므로 제외. */
+const HTML = path.join(ROOT, 'j', '2b10e90aebe237af55', 'index.html');
+const html = fs.readFileSync(HTML, 'utf8');
+const dlgFiles = [...html.matchAll(/<script src="(data\/dialogue-[^"]+)"/g)]
+  .map(m => m[1].split('?')[0].replace(/^data\//, ''));
+const dctx = load(dlgFiles, 'globalThis.D=DIALOGS;');
 const D = dctx.D;
 const ctx = load(
   ['kanji-list.js', 'kanji-cards.js', 'grammar.js', 'patterns.js', 'expressions.js', 'conjugation.js',

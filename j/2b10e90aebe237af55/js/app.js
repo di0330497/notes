@@ -1992,14 +1992,15 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   set("cntStudy",kanji);set("cntPat",pats);set("cntGram",gram);
   set("cntConj",conj);set("cntPos",pos+WORDS.length);set("cntSpoken",spoken);set("cntExpr",expr);
   /* 상단 탭 스트립에도 같은 개수를 둔다 */
-  const COPY={talk:(talkShort||talk),study:kanji,pat:pats,gram:gram,conj:conj,
+  const COPY={talk:talkDialog,study:kanji,pat:pats,gram:gram,conj:conj,
               pos:pos+WORDS.length,spoken:spoken,expr:expr};
   $$("#modebar .mc").forEach(function(el){
     const v=el.dataset.for;
     if(COPY[v]!=null){el.textContent=num(COPY[v]);el.style.display="";}
   });
-  set("cntTalk",talk);
-  set("stnTalk",talk);set("stnStudy",kanji);set("stnPat",pats);set("stnGram",gram);
+  /* LESSONS 는 DIALOGS 안 장면을 가리키는 목차라, 더하면 두 번 센다 */
+  set("cntTalk",talkDialog);
+  set("stnTalk",talkDialog);set("stnStudy",kanji);set("stnPat",pats);set("stnGram",gram);
   set("stnConj",conj);set("stnPos",pos+WORDS.length);set("stnSpoken",spoken);set("stnExpr",expr);
   const conjRows=hasCONJ?CONJ.reduce((a,c)=>a+c.rows.length,0):0;
   const posRows=hasPOS?POS.reduce((a,x)=>a+x.rows.length,0):0;
