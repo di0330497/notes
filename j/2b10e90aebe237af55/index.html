@@ -143,6 +143,11 @@
             </div>
             <div class="talkCtrlRow">
               <select id="talkScene" aria-label="장면 선택"><option value="all">장면: 전체</option></select>
+              <select id="talkWho" aria-label="화자 선택"><option value="all">화자: 전체</option></select>
+              <span class="chips viewChips" id="talkView" role="group" aria-label="보기 전환">
+                <button class="chip on" data-vw="list">목록</button>
+                <button class="chip" data-vw="card">카드</button>
+              </span>
               <button class="furi" data-furi>ふりがな ON</button>
               <button class="furi" id="talkKo" data-ko aria-pressed="true">한국어 ON</button>
               <button class="furi off" id="talkCloze">빈칸 암기 OFF</button>
@@ -545,7 +550,7 @@
 <script src="data/expr-ko.js?v=20261207-ko1"></script>
 <script src="data/conjugation.js?v=20261018-o"></script>
 <script src="data/cast-patch.js?v=20261130-cast7"></script>
-<script src="js/app.js?v=20261212-final7"></script>
+<script src="js/app.js?v=20261212-final8"></script>
 <script src="js/ui.js?v=20261114-fix3"></script>
 </body>
 </html>
