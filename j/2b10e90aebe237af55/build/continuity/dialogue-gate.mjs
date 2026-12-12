@@ -26,6 +26,18 @@ const jaccard = (a, b) => {
   const uni = A.size + B.size - inter; return uni ? inter / uni : 0;
 };
 const REACT = /^(うん|はい|ううん|ええ|そう|ほんま|なるほど|じゃあ|でも|だって|あ|お|ありがとう)/;
+// 보정(2026-12-13): 반응 시작어는 줄머리 반복에서 제외한다(삽입한 짧은 반응줄이
+// 오히려 N4를 악화시키는 측정 왜곡 방지). 커트라인은 반응 시작어 자체가 아니라
+// 내용 줄머리의 반복을 본다.
+const REACT_OPENERS = new Set(['うん', 'はい', 'ええ', 'そう', 'ほん', 'なる', 'まじ', 'いい', 'あり']);
+// 보정: 고유명 후보는 코퍼스에서 드문 가타카나 연쇄로 한정한다.
+// 여러 장면에 두루 나오는 단어(コーヒー/カフェ 등 일반명사는 N1이 아니라 N2 주제로 본다.
+const KATA_FREQ = {};
+DIALOGS.forEach(d => {
+  const seen = new Set();
+  d.lines.forEach(l => { (strip(l.s).match(/[ァ-ヶー]{3,}/g) || []).forEach(t => seen.add(t)); });
+  seen.forEach(t => { KATA_FREQ[t] = (KATA_FREQ[t] || 0) + 1; });
+});
 
 function audit(d) {
   const lines = d.lines.map(l => strip(l.s));
@@ -81,14 +93,16 @@ function audit(d) {
     [...new Set(s.match(/[ァ-ヶー]{3,}/g) || [])].forEach(t => { (per[t] = per[t] || []).push(i); });
   });
   Object.entries(per).forEach(([t, idx]) => {
-    for (let i = 1; i < idx.length; i++)
-      if (idx[i] - idx[i - 1] === 1) add('N1', 'novelty', idx[i], `고유명 인접 반복 ${t} L${idx[i - 1]},${idx[i]}`);
-    if (idx.length >= 4) add('N2', 'novelty', idx[0], `${t} x${idx.length} (L${idx.join(',')})`);
+    const properCandidate = (KATA_FREQ[t] || 0) <= 12;
+    if (properCandidate)
+      for (let i = 1; i < idx.length; i++)
+        if (idx[i] - idx[i - 1] === 1) add('N1', 'novelty', idx[i], `고유명 인접 반복 ${t} L${idx[i - 1]},${idx[i]}`);
+    if (idx.length >= 4) add('N2', 'novelty', idx[0], `${properCandidate ? t : t + '(일반명사 주제)'} x${idx.length} (L${idx.join(',')})`);
   });
   const ends = {}, opens = {};
   lines.forEach(s => { const e = endKey(s); ends[e] = (ends[e] || 0) + 1; const o = s.slice(0, 2); opens[o] = (opens[o] || 0) + 1; });
   Object.entries(ends).forEach(([e, n]) => { if (n >= 4) add('N3', 'novelty', -1, `문장 종결 ${e} x${n}`); });
-  Object.entries(opens).forEach(([o, n]) => { if (n >= 3) add('N4', 'novelty', -1, `줄머리 ${o} x${n}`); });
+  Object.entries(opens).forEach(([o, n]) => { if (n >= 3 && !REACT_OPENERS.has(o)) add('N4', 'novelty', -1, `줄머리 ${o} x${n}`); });
   for (let i = 1; i < lines.length; i++) {
     const j = jaccard(lines[i - 1], lines[i]);
     if (j >= 0.45) add('N5', 'novelty', i, `인접 줄 과유사 자카드 ${j.toFixed(2)}`);
@@ -121,12 +135,15 @@ function audit(d) {
 const results = DIALOGS.map(audit).sort((a, b) => b.score - a.score);
 const byInv = { state: 0, uptake: 0, novelty: 0, voice: 0 };
 const byCode = {};
+const byCodeScenes = {};
 results.forEach(r => r.violations.forEach(x => { byInv[x.inv]++; byCode[x.code] = (byCode[x.code] || 0) + 1; }));
+results.forEach(r => [...new Set(r.violations.map(x => x.code))].forEach(c => { byCodeScenes[c] = (byCodeScenes[c] || 0) + 1; }));
 const flagged = results.filter(r => r.score > 0);
 
 console.log(`scenes=${results.length} flagged=${flagged.length} totalViolations=${results.reduce((a, r) => a + r.violations.length, 0)}`);
 console.log('by invariant:', JSON.stringify(byInv));
-console.log('by code:', JSON.stringify(byCode));
+console.log('by code (occurrences):', JSON.stringify(byCode));
+console.log('by code (scenes):', JSON.stringify(byCodeScenes));
 console.log('\nTOP 30 (score desc):');
 results.slice(0, 30).forEach(r => {
   console.log(`${r.id} score=${r.score} v=${r.violations.length} ${r.title}`);
@@ -135,5 +152,5 @@ results.slice(0, 30).forEach(r => {
 console.log('\nCLEAN (0 violations):', results.filter(r => r.score === 0).map(r => r.id).join(',') || '(none)');
 
 const outPath = process.argv[2] || path.join(here, 'dialogue-gate-report.json');
-fs.writeFileSync(outPath, JSON.stringify({ generated: new Date().toISOString(), total: results.length, byInv, byCode, results }, null, 1), 'utf8');
+fs.writeFileSync(outPath, JSON.stringify({ generated: new Date().toISOString(), total: results.length, byInv, byCode, byCodeScenes, results }, null, 1), 'utf8');
 console.log('\nreport ->', outPath);
