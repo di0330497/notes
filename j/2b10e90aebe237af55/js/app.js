@@ -886,7 +886,9 @@ function whoList(){
      '<span class="who"><span class="wd" style="background:'+c.color+'"></span>'
     +'<b>'+esc(c.name)+'</b><span>'+esc(c.role)+'</span></span>').join("");
 }
-function isStudyDlg(d){return /^[vysu]\d+$/i.test(String(d&&d.id||""));}
+function isStudyDlg(d){return /^[vsu]\d+$/i.test(String(d&&d.id||""));}
+function isYojiDlg(d){return /^y\d+$/i.test(String(d&&d.id||""));}
+function dlgKind(d){return isYojiDlg(d)?"yoji":isStudyDlg(d)?"study":"story";}
 function sceneList(){
   const sel=$("#talkScene");
   if(!sel)return;
@@ -901,7 +903,7 @@ function sceneList(){
     }
     return;
   }
-  const ok=d=>tkKind==="all"||(tkKind==="story"?!isStudyDlg(d):isStudyDlg(d));
+  const ok=d=>tkKind==="all"||dlgKind(d)===tkKind;
   const seen=[];DIALOGS.forEach(d=>{if(ok(d)&&d.scene&&seen.indexOf(d.scene)<0)seen.push(d.scene);});
   if(sel.tagName==="SELECT"){
     sel.innerHTML='<option value="all">장면: 전체 ('+seen.length+'장면)</option>'
@@ -922,8 +924,7 @@ function talkMatch(d){
   if(tkSrc!=="all"){const s=DLG_SRC.get(d.id);if(!s||!s.has(tkSrc))return false;}
   if(tkScene!=="all"&&d.scene!==tkScene)return false;
   if(tkWho!=="all"&&(d.chars||[]).indexOf(tkWho)<0)return false;
-  if(tkKind==="story"&&isStudyDlg(d))return false;
-  if(tkKind==="study"&&!isStudyDlg(d))return false;
+  if(tkKind!=="all"&&dlgKind(d)!==tkKind)return false;
 
   return true;
 }
@@ -1123,8 +1124,8 @@ function renderTalk(){
         +'</div>'});
     });
   });
-  if(tkKind==="study"){
-    blk.unshift({t:"h",lv:0,html:'<div class="note"><b>어휘·표현 학습 장면</b> — 단어가 설명이 아니라 대사 속에서 어떻게 쓰이는지 확인하며 보세요.</div>'});
+  if(tkKind==="study"||tkKind==="yoji"){
+    blk.unshift({t:"h",lv:0,html:'<div class="note"><b>'+(tkKind==="yoji"?"사자성어 장면":"어휘·표현 학습 장면")+'</b> — 단어가 설명이 아니라 대사 속에서 어떻게 쓰이는지 확인하며 보세요.</div>'});
   }
   PGFN.talk=()=>renderTalk();
   PGPER.talk=tkView==="list"?24:3;
@@ -1342,14 +1343,15 @@ function talkLegend(){
   const lv={};DIALOGS.forEach(d=>{const k='N'+(d.lv||'?');lv[k]=(lv[k]||0)+1;});
   const lvOrder=['N5','N4','N3','N2','N1','N0'].filter(k=>lv[k]);
   const study=DIALOGS.filter(isStudyDlg).length;
-  const story=DIALOGS.length-study;
+  const yoji=DIALOGS.filter(isYojiDlg).length;
+  const story=DIALOGS.length-study-yoji;
   const lineTot=Object.values(SRC_LINE).reduce((a,b)=>a+b,0);
   const row=(k,inner)=>'<div class="tlgRow"><span class="tlgK">'+k+'</span><span class="tlgI">'+inner+'</span></div>';
   const srcs=SRC_ORDER.filter(k=>SRC_DLG[k]).map(k=>'<span class="tlgChip">'+esc(k)+' <b>'+SRC_DLG[k]+'</b></span>').join("");
   const lvs=lvOrder.map(k=>'<span class="tlgChip">'+k+' <b>'+lv[k]+'</b></span>').join("");
   const lines=SRC_ORDER.filter(k=>SRC_LINE[k]).map(k=>esc(k)+' <b>'+num(SRC_LINE[k])+'</b>').join(" · ");
   el.innerHTML=
-    row('구성','이야기 대화 <b>'+story+'</b>편 · 어휘·표현 학습 <b>'+study+'</b>편 = <b>'+DIALOGS.length+'</b>편 · <b>'+num(lineTot)+'</b>줄')
+    row('구성','이야기 대화 <b>'+story+'</b>편 · 어휘·표현 학습 <b>'+study+'</b>편 · 사자성어 <b>'+yoji+'</b>편 = <b>'+DIALOGS.length+'</b>편 · <b>'+num(lineTot)+'</b>줄')
     +row('출처',srcs+' <span class="tlgNote">(한 편이 여러 탭을 겸하면 중복 집계)</span>')
     +row('N레벨',lvs)
     +row('줄 구성',lines);
@@ -1374,11 +1376,13 @@ function talkDeftDlg(){
 function talkKindChips(){
   const el=$("#talkKind");if(!el)return;
   const study=DIALOGS.filter(isStudyDlg).length;
-  const story=DIALOGS.length-study;
+  const yoji=DIALOGS.filter(isYojiDlg).length;
+  const story=DIALOGS.length-study-yoji;
   const chip=(k,label)=>'<button class="chip'+(tkKind===k?' on':'')+'" data-k="'+k+'">'+label+'</button>';
   el.innerHTML=chip("all","전체 "+num(DIALOGS.length))
     +chip("story","이야기 대화 "+num(story))
-    +chip("study","어휘·표현 학습 "+num(study));
+    +chip("study","어휘·표현 학습 "+num(study))
+    +chip("yoji","사자성어 "+num(yoji));
   el.classList.remove("single");
 }
 if(hasTALK){sceneList();whoList();srcChips();talkLegend();talkDeft();talkKindChips();applyKo();applyCloze();}
