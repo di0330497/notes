@@ -96,9 +96,9 @@ const PORDER=Object.keys(PNAME);
 
 /* 학습 모드 이름 — 탭·개수 줄·빈 화면·통합 검색이 같은 말을 쓴다 */
 const QSEL={study:"#qStudy",pat:"#qPat",gram:"#qGram",conj:"#qConj",
-  pos:"#qPos",spoken:"#qSpoken",expr:"#qExpr",bible:"#qBible",talk:"#qTalk"};
+  pos:"#qPos",spoken:"#qSpoken",expr:"#qExpr",bible:"#qBible",talk:"#qTalk",btalk:"#qBtalk"};
 const MODE={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블",talk:"쇼츠"};
+            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블",talk:"쇼츠",btalk:"바이블 대화"};
 
 /* ══════════ 대화 ↔ 전체 사전·한자 역색인 (Single Source of Truth) ══════════
    모든 카드(학습 카드·문형·문법·활용표·품사·구어체·표현)의 예문이
@@ -918,7 +918,7 @@ function sceneList(){
     }
     return;
   }
-  const ok=d=>tkKind==="all"||dlgKind(d)===tkKind;
+  const ok=d=>!isBibleDlg(d)&&(tkKind==="all"||dlgKind(d)===tkKind);
   const seen=[];DIALOGS.forEach(d=>{if(ok(d)&&d.scene&&seen.indexOf(d.scene)<0)seen.push(d.scene);});
   if(sel.tagName==="SELECT"){
     sel.innerHTML='<option value="all">장면: 전체 ('+seen.length+'장면)</option>'
@@ -935,6 +935,8 @@ function sceneList(){
    연습 대화는 id 가 p 로 시작하고 scene 이 「연습 · 」으로 시작한다. */
 const isPractice = d => /^p\d+$/.test(String(d.id || '')) || /^연습[ ·]/.test(String(d.scene || ''));
 function talkMatch(d){
+  /* 바이블 대화(b001~)는 대화 메뉴에 넣지 않는다 — 전용 메뉴(btalk)에서만 보인다 */
+  if(isBibleDlg(d))return false;
   if(tkLv!=="all"&&d.lv!==tkLv)return false;
   if(tkSrc!=="all"){const s=DLG_SRC.get(d.id);if(!s||!s.has(tkSrc))return false;}
   if(tkScene!=="all"&&d.scene!==tkScene)return false;
@@ -1016,8 +1018,8 @@ function setTalkModeUI(course){
   const tr=$("#talkTrack");if(tr)tr.style.display=course?"":"none";
 }
 function setTalkCount(){
-  /* 쇼츠는 대화 목록으로 합쳤다 — 세는 것도 대화 하나만 */
-  const n=((typeof DIALOGS!=="undefined")?DIALOGS.length:0);
+  /* 쇼츠는 대화 목록으로 합쳤다 — 세는 것도 대화 하나만 (바이블 대화는 btalk 메뉴 몫) */
+  const n=((typeof DIALOGS!=="undefined")?DIALOGS.filter(d=>!isBibleDlg(d)).length:0);
   const a=$("#cntTalk");if(a)a.textContent=num(n);
 }
 function renderCourse(){
@@ -1139,8 +1141,8 @@ function renderTalk(){
         +'</div>'});
     });
   });
-  if(tkKind==="study"||tkKind==="yoji"||tkKind==="pos"||tkKind==="bible"){
-    blk.unshift({t:"h",lv:0,html:'<div class="note"><b>'+(tkKind==="yoji"?"사자성어 장면":tkKind==="pos"?"품사 장면":tkKind==="bible"?"바이블 대화":"어휘·표현 학습 장면")+'</b> — 단어가 설명이 아니라 대사 속에서 어떻게 쓰이는지 확인하며 보세요.</div>'});
+  if(tkKind==="study"||tkKind==="yoji"||tkKind==="pos"){
+    blk.unshift({t:"h",lv:0,html:'<div class="note"><b>'+(tkKind==="yoji"?"사자성어 장면":tkKind==="pos"?"품사 장면":"어휘·표현 학습 장면")+'</b> — 단어가 설명이 아니라 대사 속에서 어떻게 쓰이는지 확인하며 보세요.</div>'});
   }
   PGFN.talk=()=>renderTalk();
   PGPER.talk=tkView==="list"?24:3;
@@ -1148,6 +1150,72 @@ function renderTalk(){
   setCount("대화 "+num(keep.length)+"편",num(lines)+"줄");
   bindTalk();
   applyKo();
+}
+
+/* ══════════ 바이블 대화 — 대화 메뉴와 따로 두는 전용 메뉴 ══════════
+   바이블 대화(b001~120)는 옛 대화 아카이브의 한 종류 칩이 아니다.
+   생활 바이블에서 확인한 지명·상호·가격·영업시간으로만 짠 장면이라
+   대화(talk)에서는 아예 빼고, 이 메뉴에서만 보인다. */
+let btScene="all", btWho="all", btLv="all", btView="list";
+function btalkList(){
+  const selC=$("#btalkScene"), selW=$("#btalkWho");
+  const pool=DIALOGS.filter(isBibleDlg);
+  const scenes=[];pool.forEach(d=>{if(d.scene&&scenes.indexOf(d.scene)<0)scenes.push(d.scene);});
+  if(selC)selC.innerHTML='<option value="all">장면: 전체 ('+scenes.length+'장면)</option>'
+    +scenes.map(s=>{const n=pool.filter(d=>d.scene===s).length;
+      return '<option value="'+esc(s)+'">'+esc(s)+' ('+n+'편)</option>';}).join("");
+  const used={};pool.forEach(d=>(d.chars||[]).forEach(w=>used[w]=1));
+  const list=CHARS.filter(c=>used[c.id]);
+  if(selW)selW.innerHTML='<option value="all">화자: 전체 ('+list.length+'명)</option>'
+    +list.map(c=>'<option value="'+esc(c.id)+'">'+esc(c.name)+' — '+esc(c.role)+'</option>').join("");
+}
+function renderBtalk(){
+  const view=$("#view-btalk");
+  if(!view)return;
+  if(!hasTALK){view.innerHTML=emptyNote("btalk");setCount("바이블 대화 — 데이터 없음");return;}
+  const pool=DIALOGS.filter(isBibleDlg);
+  const el=$("#btalkDeft");
+  if(el)el.innerHTML='바이블 대화 <b>'+num(pool.length)+'</b>편 · <b>'+num(pool.reduce((a,d)=>a+(d.lines||[]).length,0))+'</b>줄 — 생활 바이블에서 확인한 지명·상호·가격·영업시간으로만 짠 장면입니다. 대화 메뉴에는 넣지 않습니다.';
+  const q=($("#qBtalk")?$("#qBtalk").value:"").trim().toLowerCase();
+  const keep=pool.filter(d=>{
+    if(btLv!=="all"&&d.lv!==btLv)return false;
+    if(btScene!=="all"&&d.scene!==btScene)return false;
+    if(btWho!=="all"&&(d.chars||[]).indexOf(btWho)<0)return false;
+    if(!q)return true;
+    return hay(d.title,d.scene,d.place,(d.lines||[]).map(l=>[l.s,l.ko]),
+               (d.points||[]).map(p=>[p.t,p.d]),(d.tags||[]).map(t=>[t[0],t[1]])).includes(q);
+  });
+  dlgNav=keep.map(d=>d.id);
+  let lines=0;
+  keep.forEach(d=>{(d.lines||[]).forEach(()=>lines++);});
+  const order=[];pool.forEach(d=>{if(keep.indexOf(d)>=0&&order.indexOf(d.scene)<0)order.push(d.scene);});
+  const blk=[{t:"c",k:"__btalkNote",html:'<div class="note"><b>바이블 대화</b> — 지명·상호·가격·영업시간은 생활 바이블에서 확인한 것만 대사에 넣었습니다.</div>'}];
+  order.forEach(sc=>{
+    const ds=keep.filter(d=>d.scene===sc);
+    blk.push({t:"h",lv:0,html:secHd(String(order.indexOf(sc)+1).padStart(2,"0"),sc,ds.length+"대화 · "+ds.reduce((a,d)=>a+(d.lines||[]).length,0)+"줄")});
+    ds.forEach(d=>{
+      if(btView==="list"){ blk.push({t:"c",k:d.id,html:dlgRowHTML(d)}); return; }
+      const n=(d.lines||[]).length;
+      const dayLabel=DLG_DAY[d.id]?'Day '+DLG_DAY[d.id]:'';
+      blk.push({t:"c",k:d.id,html:'<div class="uCard dlg" id="dlg-'+esc(d.id)+'">'
+        +'<div class="dlgHead">'+lvBadge(d.lv)+'<span class="dlgScene">'+esc(d.id||"")+(dayLabel?' · '+dayLabel:'')+'</span>'
+        +'<span class="dlgTitle">'+fmt(d.title)+'</span>'
+        +'<span class="dlgMeta">'+esc(d.place||"")+' · '+n+'줄 '
+        +'</span></div>'
+        +targetsHTML(d)
+        +'<div class="dlgLines">'+d.lines.map((l,j)=>lineHTML(d,l,j)).join("")+'</div>'
+        +pointsHTML(d.points)
+        +tagsHTML(d.tags)
+        +'</div>'});
+    });
+  });
+  PGFN.btalk=()=>renderBtalk();
+  PGPER.btalk=btView==="list"?24:3;
+  pgFlush("btalk",pgSig(btScene,btWho,btLv,q,btView),blk,"#view-btalk","btalk");
+  setCount("바이블 대화 "+num(keep.length)+"편",num(lines)+"줄");
+  bindTalk();
+  applyKo();
+  applyCloze();
 }
 
 /* ── 읽기 화면 — 한 편만 크게, 12줄씩 끊어서 ── */
@@ -1226,12 +1294,14 @@ function saveView(){
 }
 function applyCloze(){
   document.body.classList.toggle("clozeOn",tkCloze);
-  const b=$("#talkCloze");
-  if(b){
-    b.classList.toggle("off",!tkCloze);
-    b.textContent=tkCloze?"빈칸 암기 ON":"빈칸 암기 OFF";
-    b.setAttribute("aria-pressed",String(tkCloze));
-  }
+  ["#talkCloze","#btalkCloze"].forEach(function(sel){
+    const b=$(sel);
+    if(b){
+      b.classList.toggle("off",!tkCloze);
+      b.textContent=tkCloze?"빈칸 암기 ON":"빈칸 암기 OFF";
+      b.setAttribute("aria-pressed",String(tkCloze));
+    }
+  });
 }
 
 function bindTalk(){
@@ -1301,27 +1371,46 @@ function bindTalk(){
   /* 목록 행 → 읽기 화면 */
   $$("#view-talk [data-open-dlg]").forEach(b=>b.onclick=()=>openDlg(b.dataset.openDlg));
   $$("#view-talk [data-open-lesson]").forEach(b=>b.onclick=()=>openLesson(b.dataset.openLesson));
+  /* 바이블 대화도 같은 카드·읽기 화면을 쓴다 — 붙이는 곳만 전용 뷰이다 */
+  $$("#view-btalk .dlgTag").forEach(t=>t.onclick=()=>{
+    runTagQuery(t.dataset.go,t.dataset.q);
+    scrollTop();
+  });
+  $$("#view-btalk [data-open-dlg]").forEach(b=>b.onclick=()=>openDlg(b.dataset.openDlg));
 }
 
 /* ── 카드↔대화 양방향 점프 ── */
 function gotoDlgLine(dlgId,lineIdx){
-  tkScene="all";tkWho="all";tkLv="all";tkSrc="all";
-  tkKind="all";
-  /* 대화 아카이브로 전환해야 그 편이 화면에 있다 */
-  tkCourse=false;
-  tkView="card";
-  const md=$('#talkMode .chip[data-md="dialog"]');if(md)setChips("#talkMode",md);
-  if($("#qTalk"))$("#qTalk").value="";
-  if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";
-  if($("#talkWho")&&$("#talkWho").tagName==="SELECT")$("#talkWho").value="all";
-  const kc=$('#talkKind .chip[data-k="'+tkKind+'"]');if(kc)setChips("#talkKind",kc);
-  chipAll("#talkLv","l");chipAll("#talkSrc","s");
-  switchView("talk");
-  pgGoto("talk",dlgId);   /* 대상 대화가 다른 페이지에 있으면 그 페이지로 옮겨 논다 */
+  /* 바이블 대화는 전용 메뉴(btalk)에만 있다 — 그쪽으로 보낸다 */
+  const target=DIALOGS.filter(x=>x.id===dlgId)[0];
+  const isB=isBibleDlg(target);
+  const viewKey=isB?"btalk":"talk", mount=isB?"#view-btalk":"#view-talk";
+  if(isB){
+    btScene="all";btWho="all";btLv="all";btView="card";
+    if($("#qBtalk"))$("#qBtalk").value="";
+    if($("#btalkScene"))$("#btalkScene").value="all";
+    if($("#btalkWho"))$("#btalkWho").value="all";
+    chipAll("#btalkLv","l");
+    const bv=$('#btalkView .chip[data-vw="card"]');if(bv)setChips("#btalkView",bv);
+  }else{
+    tkScene="all";tkWho="all";tkLv="all";tkSrc="all";
+    tkKind="all";
+    /* 대화 아카이브로 전환해야 그 편이 화면에 있다 */
+    tkCourse=false;
+    tkView="card";
+    const md=$('#talkMode .chip[data-md="dialog"]');if(md)setChips("#talkMode",md);
+    if($("#qTalk"))$("#qTalk").value="";
+    if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";
+    if($("#talkWho")&&$("#talkWho").tagName==="SELECT")$("#talkWho").value="all";
+    const kc=$('#talkKind .chip[data-k="'+tkKind+'"]');if(kc)setChips("#talkKind",kc);
+    chipAll("#talkLv","l");chipAll("#talkSrc","s");
+  }
+  switchView(viewKey);
+  pgGoto(viewKey,dlgId);   /* 대상 대화가 다른 페이지에 있으면 그 페이지로 옮겨 논다 */
   const ln=$("#dlg-"+dlgId+"-"+lineIdx)||$("#dlg-"+dlgId);
   const card=$("#dlg-"+dlgId);
-  $$("#view-talk .uCard").forEach(x=>x.classList.remove("hl"));
-  $$("#view-talk .line").forEach(x=>x.classList.remove("hlLine"));
+  $$(mount+" .uCard").forEach(x=>x.classList.remove("hl"));
+  $$(mount+" .line").forEach(x=>x.classList.remove("hlLine"));
   if(card)card.classList.add("hl");
   if(ln){
     if(ln.classList.contains("line"))ln.classList.add("hlLine");
@@ -1355,20 +1444,20 @@ function srcChips(){
 /* 대화 분포 — 271편이 어느 탭에서 왔고 어느 N레벨이며 줄이 어떻게 짜였는지 한눈에 */
 function talkLegend(){
   const el=$("#talkLegend");if(!el)return;
-  const lv={};DIALOGS.forEach(d=>{const k='N'+(d.lv||'?');lv[k]=(lv[k]||0)+1;});
+  const pool=DIALOGS.filter(d=>!isBibleDlg(d));
+  const lv={};pool.forEach(d=>{const k='N'+(d.lv||'?');lv[k]=(lv[k]||0)+1;});
   const lvOrder=['N5','N4','N3','N2','N1','N0'].filter(k=>lv[k]);
-  const study=DIALOGS.filter(isStudyDlg).length;
-  const yoji=DIALOGS.filter(isYojiDlg).length;
-  const pos=DIALOGS.filter(isPosDlg).length;
-  const bible=DIALOGS.filter(isBibleDlg).length;
-  const story=DIALOGS.length-study-yoji-pos-bible;
-  const lineTot=Object.values(SRC_LINE).reduce((a,b)=>a+b,0);
+  const study=pool.filter(isStudyDlg).length;
+  const yoji=pool.filter(isYojiDlg).length;
+  const pos=pool.filter(isPosDlg).length;
+  const story=pool.length-study-yoji-pos;
+  const lineTot=pool.reduce((a,d)=>a+(d.lines||[]).length,0);
   const row=(k,inner)=>'<div class="tlgRow"><span class="tlgK">'+k+'</span><span class="tlgI">'+inner+'</span></div>';
   const srcs=SRC_ORDER.filter(k=>SRC_DLG[k]).map(k=>'<span class="tlgChip">'+esc(k)+' <b>'+SRC_DLG[k]+'</b></span>').join("");
   const lvs=lvOrder.map(k=>'<span class="tlgChip">'+k+' <b>'+lv[k]+'</b></span>').join("");
   const lines=SRC_ORDER.filter(k=>SRC_LINE[k]).map(k=>esc(k)+' <b>'+num(SRC_LINE[k])+'</b>').join(" · ");
   el.innerHTML=
-    row('구성','이야기 대화 <b>'+story+'</b>편 · 어휘·표현 학습 <b>'+study+'</b>편 · 사자성어 <b>'+yoji+'</b>편 · 품사 <b>'+pos+'</b>편 · 바이블 대화 <b>'+bible+'</b>편 = <b>'+DIALOGS.length+'</b>편 · <b>'+num(lineTot)+'</b>줄')
+    row('구성','이야기 대화 <b>'+story+'</b>편 · 어휘·표현 학습 <b>'+study+'</b>편 · 사자성어 <b>'+yoji+'</b>편 · 품사 <b>'+pos+'</b>편 = <b>'+pool.length+'</b>편 · <b>'+num(lineTot)+'</b>줄 (바이블 대화는 전용 메뉴)')
     +row('출처',srcs+' <span class="tlgNote">(한 편이 여러 탭을 겸하면 중복 집계)</span>')
     +row('N레벨',lvs)
     +row('줄 구성',lines);
@@ -1386,27 +1475,27 @@ function talkDeft(){
 function talkDeftDlg(){
   const el=$("#talkDeft");if(!el)return;
   if(typeof DIALOGS==="undefined"||!DIALOGS.length){el.textContent="";return;}
-  const lines=DIALOGS.reduce((a,d)=>a+(d.lines||[]).length,0);
-  el.innerHTML='대화 <b>'+num(DIALOGS.length)+'</b>편 · <b>'+num(lines)+'</b>줄 — 장면별 실전 대화. 난이도·장면·화자로 걸러 봅니다.';
+  const pool=DIALOGS.filter(d=>!isBibleDlg(d));
+  const lines=pool.reduce((a,d)=>a+(d.lines||[]).length,0);
+  el.innerHTML='대화 <b>'+num(pool.length)+'</b>편 · <b>'+num(lines)+'</b>줄 — 장면별 실전 대화. 난이도·장면·화자로 걸러 봅니다. 바이블 대화는 전용 메뉴에 있습니다.';
 }
 /* 대화 보기 칩 — 연습 뱅크가 비면 서사 칩 하나만 남긴다 */
 function talkKindChips(){
   const el=$("#talkKind");if(!el)return;
-  const study=DIALOGS.filter(isStudyDlg).length;
-  const yoji=DIALOGS.filter(isYojiDlg).length;
-  const pos=DIALOGS.filter(isPosDlg).length;
-  const bible=DIALOGS.filter(isBibleDlg).length;
-  const story=DIALOGS.length-study-yoji-pos-bible;
+  const pool=DIALOGS.filter(d=>!isBibleDlg(d));
+  const study=pool.filter(isStudyDlg).length;
+  const yoji=pool.filter(isYojiDlg).length;
+  const pos=pool.filter(isPosDlg).length;
+  const story=pool.length-study-yoji-pos;
   const chip=(k,label)=>'<button class="chip'+(tkKind===k?' on':'')+'" data-k="'+k+'">'+label+'</button>';
-  el.innerHTML=chip("all","전체 "+num(DIALOGS.length))
+  el.innerHTML=chip("all","전체 "+num(pool.length))
     +chip("story","이야기 대화 "+num(story))
     +chip("study","어휘·표현 학습 "+num(study))
     +chip("yoji","사자성어 "+num(yoji))
-    +chip("pos","품사 "+num(pos))
-    +chip("bible","바이블 대화 "+num(bible));
+    +chip("pos","품사 "+num(pos));
   el.classList.remove("single");
 }
-if(hasTALK){sceneList();whoList();srcChips();talkLegend();talkDeft();talkKindChips();applyKo();applyCloze();}
+if(hasTALK){sceneList();whoList();btalkList();srcChips();talkLegend();talkDeft();talkKindChips();applyKo();applyCloze();}
 if($("#talkSrc"))$("#talkSrc").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   tkSrc=c.dataset.s;setChips("#talkSrc",c);
   /* 옛 대화 아카이브의 출처 필터 */
@@ -1451,6 +1540,17 @@ if($("#talkLv"))$("#talkLv").addEventListener("click",e=>{const c=e.target.close
   tkLv=c.dataset.l;setChips("#talkLv",c);renderTalk();});
 if($("#talkKo"))$("#talkKo").setAttribute("aria-label","한국어 뜻 켜기/끄기");
 if($("#talkCloze"))$("#talkCloze").onclick=()=>{tkCloze=!tkCloze;applyCloze();
+  toast(tkCloze?"빈칸 암기 모드 ON — 밑줄 표현에 마우스를 올리거나 눌러 확인하세요":"빈칸 암기 모드 OFF");};
+/* 바이블 대화 배선 */
+if($("#qBtalk")){let _btTimer;$("#qBtalk").addEventListener("input",()=>{clearTimeout(_btTimer);_btTimer=setTimeout(renderBtalk,120);});}
+if($("#btalkScene"))$("#btalkScene").addEventListener("change",e=>{btScene=e.target.value;renderBtalk();});
+if($("#btalkWho"))$("#btalkWho").addEventListener("change",e=>{btWho=e.target.value;renderBtalk();});
+if($("#btalkLv"))$("#btalkLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  btLv=c.dataset.l;setChips("#btalkLv",c);renderBtalk();});
+if($("#btalkView"))$("#btalkView").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  btView=c.dataset.vw;setChips("#btalkView",c);renderBtalk();});
+if($("#btalkKo"))$("#btalkKo").setAttribute("aria-label","한국어 뜻 켜기/끄기");
+if($("#btalkCloze"))$("#btalkCloze").onclick=()=>{tkCloze=!tkCloze;applyCloze();
   toast(tkCloze?"빈칸 암기 모드 ON — 밑줄 표현에 마우스를 올리거나 눌러 확인하세요":"빈칸 암기 모드 OFF");};
 /* ══════════ 구어체 ══════════ */
 let spSec="all",spLv="all";
@@ -1660,7 +1760,7 @@ if($("#bibleChips"))$("#bibleChips").addEventListener("click",e=>{const c=e.targ
 if($("#qBible"))$("#qBible").addEventListener("input",debounce(()=>renderBible(),150));
 
 /* ══════════ 통합 검색 — 일곱 모드를 한 번에 훑는다 ══════════ */
-const GS_ORDER=["talk","study","pat","gram","conj","pos","spoken","expr","bible"];
+const GS_ORDER=["talk","btalk","study","pat","gram","conj","pos","spoken","expr","bible"];
 let GS_INDEX=null,GS_FLAT=[],gsCursor=-1;
 function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)setChips(sel,c);}
 /* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,454자의 예문까지 실으므로
@@ -1669,6 +1769,17 @@ function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)set
 function buildGsIndex(){
   const I=[];
   if(typeof DIALOGS!=="undefined")DIALOGS.forEach(d=>{
+    if(isBibleDlg(d)){
+      I.push({k:"btalk",label:d.title,sub:(d.scene||"")+" · "+(d.place||""),
+        hay:hay(d.title,d.scene,d.place,(d.lines||[]).map(l=>[l.s,l.ko]),
+                (d.points||[]).map(p=>[p.t,p.d]),(d.tags||[]).map(t=>[t[0],t[1]])),
+        go:()=>{switchView("btalk");$("#qBtalk").value="";btScene="all";btWho="all";btLv="all";
+          if($("#btalkScene"))$("#btalkScene").value="all";if($("#btalkWho"))$("#btalkWho").value="all";
+          chipAll("#btalkLv","l");renderBtalk();
+          pgGoto("btalk",d.id);
+          const card=$("#dlg-"+d.id);if(card)card.scrollIntoView({block:"start"});}});
+      return;
+    }
     I.push({k:"talk",label:d.title,sub:(d.scene||"")+" · "+(d.place||""),
       hay:hay(d.title,d.scene,d.place,(d.lines||[]).map(l=>[l.s,l.ko]),
               (d.points||[]).map(p=>[p.t,p.d]),(d.tags||[]).map(t=>[t[0],t[1]])),
@@ -1763,6 +1874,9 @@ function gsRender(){
 const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv="all";tkKind="all";tkSrc="all";
     if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";else chipAll("#talkScene","sc");
     chipAll("#talkLv","l");renderTalk();}],
+  btalk:["#qBtalk",()=>{btScene="all";btWho="all";btLv="all";
+    if($("#btalkScene"))$("#btalkScene").value="all";if($("#btalkWho"))$("#btalkWho").value="all";
+    chipAll("#btalkLv","l");renderBtalk();}],
   study:["#qStudy",()=>{fLv="all";chipAll("#lvChips","l");fJoyo="all";chipAll("#joyoChips","j");renderStudy();}],
   pat:["#qPat",()=>{pLv="all";chipAll("#patLv","l");$("#patCat").value="all";renderPat();}],
   gram:["#qGram",()=>{gCh="all";gLv="all";chipAll("#gramCh","c");chipAll("#gramLv","l");renderGrammar();}],
@@ -1847,10 +1961,10 @@ function gsMove(d){
 })();
 /* ══════════ 탭/툴바 ══════════ */
 const VIEWS=GS_ORDER;
-const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",expr:"tbExpr",bible:"tbBible"};
-const NOTEID={talk:"noteTalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",expr:"noteExpr",bible:"noteBible"};
+const TBID={talk:"tbTalk",btalk:"tbBtalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",expr:"tbExpr",bible:"tbBible"};
+const NOTEID={talk:"noteTalk",btalk:"noteBtalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",expr:"noteExpr",bible:"noteBible"};
 const RENDER={study:renderStudy,pat:renderPat,gram:renderGrammar,conj:renderConj,
-              pos:renderPos,spoken:renderSpoken,expr:renderExpr,talk:renderTalk,bible:renderBible};
+              pos:renderPos,spoken:renderSpoken,expr:renderExpr,talk:renderTalk,btalk:renderBtalk,bible:renderBible};
 /* 스크롤 컨테이너 — 셸이 .scroll 을 엔진으로 쓰므로 창이 아니라 그쪽을 되감는다 */
 const SCROLL=function(){return document.getElementById("main")||document.scrollingElement;};
 function scrollTop(){const s=SCROLL();if(s&&s.scrollTo)s.scrollTo({top:0});else window.scrollTo({top:0});}
@@ -1877,6 +1991,7 @@ function showCover(){
   var ICON={
     cover:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><path d=\"M9 22V12h6v10\"/></svg>",
     talk:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"/></svg>",
+    btalk:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"/></svg>",
     study:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/></svg>",
     pat:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01\"/></svg>",
     gram:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m16 18 6-6-6-6M8 6l-6 6 6 6\"/></svg>",
@@ -1886,7 +2001,7 @@ function showCover(){
     expr:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/><path d=\"M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/></svg>",
     bible:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>"
   };
-  var LABEL={talk:"대화",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
+  var LABEL={talk:"대화",btalk:"바이블 대화",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블"};
   var items=[{v:"cover",t:"표지",ic:ICON.cover}].concat(
     (typeof VIEWS!=="undefined"?VIEWS:[]).map(function(v){
@@ -1932,7 +2047,7 @@ function switchView(v){
 function setCrumb(v){
   const el=$("#crumb");if(!el)return;
   const FULL={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블",talk:"대화",cover:""};
+              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블",talk:"대화",btalk:"바이블 대화",cover:""};
   const label=FULL[v]||"";
   el.innerHTML="<b>빈도순 일본어</b>"+(label?" · "+label:"");
   document.title=(label?label+" · ":"")+"빈도순 일본어";
@@ -2031,14 +2146,18 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
         expr=(typeof EXPR!=="undefined")?EXPR.length:0,
         conj=hasCONJ?CONJ.length:0, spoken=hasSPOKEN?SPOKEN.length:0,
         pos=hasPOS?POS.length:0;
-  const talkDialog=(typeof DIALOGS!=="undefined")?DIALOGS.length:0;
-  const talkLines=(typeof DIALOGS!=="undefined")?DIALOGS.reduce((a,d)=>a+(d.lines||[]).length,0):0;
+  const allDialogs=(typeof DIALOGS!=="undefined")?DIALOGS:[];
+  const talkDialog=allDialogs.filter(d=>!isBibleDlg(d)).length;
+  const talkLines=allDialogs.filter(d=>!isBibleDlg(d)).reduce((a,d)=>a+(d.lines||[]).length,0);
+  const btalkDialog=allDialogs.filter(isBibleDlg).length;
+  const btalkLines=allDialogs.filter(isBibleDlg).reduce((a,d)=>a+(d.lines||[]).length,0);
   const set=(id,v)=>{const el=$("#"+id);if(el)el.textContent=num(v);};
   set("cntStudy",kanji);set("cntPat",pats);set("cntGram",gram);
   set("cntConj",conj);set("cntPos",pos+WORDS.length);set("cntSpoken",spoken);set("cntExpr",expr);
   set("cntBible",(typeof BIBLE!=="undefined"?BIBLE.length:0));
+  set("cntBtalk",btalkDialog);
   /* 상단 탭 스트립에도 같은 개수를 둔다 */
-  const COPY={talk:talkDialog,study:kanji,pat:pats,gram:gram,conj:conj,
+  const COPY={talk:talkDialog,btalk:btalkDialog,study:kanji,pat:pats,gram:gram,conj:conj,
               pos:pos+WORDS.length,spoken:spoken,expr:expr,bible:(typeof BIBLE!=="undefined"?BIBLE.length:0)};
   $$("#modebar .mc").forEach(function(el){
     const v=el.dataset.for;
@@ -2046,7 +2165,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   });
   /* LESSONS 는 DIALOGS 안 장면을 가리키는 목차라, 더하면 두 번 센다 */
   set("cntTalk",talkDialog);
-  set("stnTalk",talkDialog);set("stnStudy",kanji);set("stnPat",pats);set("stnGram",gram);
+  set("stnTalk",talkDialog);set("stnBtalk",btalkDialog);set("stnStudy",kanji);set("stnPat",pats);set("stnGram",gram);
   set("stnConj",conj);set("stnPos",pos+WORDS.length);set("stnSpoken",spoken);set("stnExpr",expr);
   set("stnBible",(typeof BIBLE!=="undefined"?BIBLE.length:0));
   const conjRows=hasCONJ?CONJ.reduce((a,c)=>a+c.rows.length,0):0;
@@ -2056,6 +2175,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   const exprCat=(typeof EXPR!=="undefined")?new Set(EXPR.map(x=>x.cat)).size:0;
   const props=[
     ["대화",num(talkDialog)+"편",num(talkLines)+"줄"],
+    ["바이블 대화",num(btalkDialog)+"편",num(btalkLines)+"줄"],
     ["한자 사전",num(kanji)+"자","상용 2,136 · 상용 외 464 · 식재료 47"],
     ["문형 사전",num(pats)+"개","N5~N1 · 의미 분류 "+new Set(PATS.map(p=>p.cat)).size+"갈래"],
     ["문법",num(gram)+"항목",gramCh+"장"],

@@ -649,10 +649,12 @@ html.narrow .stats-bar{padding:10px 20px}
 /* JLPT 레벨 색 · 모드 레일 — 셸 팔레트에 맞춰 다시 정의 */
 :root{
   --n5:#16a34a; --n4:#3b82f6; --n3:#b54708; --n2:#d29922; --n1:#d92d20; --n0:#667085;
-  --c-talk:#16a34a; --c-study:#16a34a; --c-pat:#16a34a; --c-gram:#16a34a;
-  --c-conj:#16a34a; --c-pos:#16a34a; --c-spoken:#16a34a; --c-expr:#16a34a;
+  --c-talk:#16a34a; --c-btalk:#16a34a; --c-study:#16a34a; --c-pat:#16a34a; --c-gram:#16a34a;
+  --c-conj:#16a34a; --c-pos:#16a34a; --c-spoken:#16a34a; --c-expr:#16a34a; --c-bible:#16a34a;
 }
 .tab[data-v="talk"]{--rail:var(--c-talk)}
+.tab[data-v="btalk"]{--rail:var(--c-btalk)}
+.tab[data-v="bible"]{--rail:var(--c-bible)}
 .tab[data-v="study"]{--rail:var(--c-study)}
 .tab[data-v="pat"]{--rail:var(--c-pat)}
 .tab[data-v="gram"]{--rail:var(--c-gram)}

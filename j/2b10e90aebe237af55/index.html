@@ -13,7 +13,7 @@
 <title>빈도순 일본어 — 한자 · 문형 · 문법 · 활용 · 품사 · 구어체</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=20261212-final15">
+<link rel="stylesheet" href="css/styles.css?v=20261213-final24">
 <script>
 /* 화면 배율을 그리기 전에 먼저 건다. 여기서 안 걸면 100% 로 한 번 그렸다가 튄다. */
 /* /it 셸은 150% 브라우저 확대를 CSS zoom 대신 16px 기준 글자로 흡수했다.
@@ -51,6 +51,7 @@
       <div class="nav-stage" id="navStage">
         <div class="nav-stage-t">코스 · 사전</div>
         <button class="nav-item tab" data-v="talk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>대화 <span class="mc" id="cntTalk">—</span></button>
+        <button class="nav-item tab" data-v="btalk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>바이블 대화 <span class="mc" id="cntBtalk">—</span></button>
         <div class="nav-group">문자</div>
         <button class="nav-item tab on" data-v="study"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>한자 사전 <span class="mc" id="cntStudy">—</span></button>
         <div class="nav-group">어휘</div>
@@ -103,6 +104,7 @@
               <a class="st-card" href="#spoken" data-v="spoken"><span class="sn">07</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></svg>구어체</b><em>축약 · 종조사 · 반말 · 방언 · 비속어</em></span><span class="st-n" id="stnSpoken">—</span></a>
               <a class="st-card" href="#expr" data-v="expr"><span class="sn">08</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/><path d="M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/></svg>표현·관용구</b><em>아이즈치 · 상용구 · 구어 표현 · 관용구</em></span><span class="st-n" id="stnExpr">—</span></a>
               <a class="st-card" href="#bible" data-v="bible"><span class="sn">09</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>생활 바이블</b><em>2026 도쿄·가나가와 20대 생활 고증 — 역·동네·맛집·가격</em></span><span class="st-n" id="stnBible">—</span></a>
+              <a class="st-card" href="#btalk" data-v="btalk"><span class="sn">10</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>바이블 대화</b><em>생활 바이블 고증으로만 짠 장면 대화 — 지명·상호·가격·영업시간</em></span><span class="st-n" id="stnBtalk">—</span></a>
             </div>
 
             <details class="fold info">
@@ -159,6 +161,46 @@
 
           <div class="count"></div>
           <div id="view-talk"></div>
+        </div>
+      </section>
+
+      <!-- ══ 바이블 대화 ═══════════════════════════════════ -->
+      <section class="page" id="page-btalk">
+        <div class="wrap wide">
+          <header class="phead">
+            <div class="crumb"><span class="pn">01B</span> 바이블 대화 <span class="pid">고증 장면 120편</span></div>
+            <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>바이블 대화</h2>
+            <p class="deft" id="btalkDeft">생활 바이블에서 확인한 지명·상호·가격·영업시간으로만 짠 장면 대화. 대화 메뉴와는 따로 둡니다.</p>
+          </header>
+
+          <div class="toolbar" id="tbBtalk">
+            <div class="search">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input id="qBtalk" type="search" placeholder="바이블 대화 제목 · 장면 · 대사 · 한국어 검색  ( / )" autocomplete="off">
+            </div>
+            <div class="chips lvchips" id="btalkLv">
+              <button class="chip on" data-l="all">N 전체</button>
+              <button class="chip lv5" data-l="5">N5</button>
+              <button class="chip lv4" data-l="4">N4</button>
+              <button class="chip lv3" data-l="3">N3</button>
+              <button class="chip lv2" data-l="2">N2</button>
+              <button class="chip lv1" data-l="1">N1</button>
+            </div>
+            <div class="talkCtrlRow">
+              <select id="btalkScene" aria-label="장면 선택"><option value="all">장면: 전체</option></select>
+              <select id="btalkWho" aria-label="화자 선택"><option value="all">화자: 전체</option></select>
+              <span class="chips viewChips" id="btalkView" role="group" aria-label="보기 전환">
+                <button class="chip on" data-vw="list">목록</button>
+                <button class="chip" data-vw="card">카드</button>
+              </span>
+              <button class="furi" data-furi>ふりがな ON</button>
+              <button class="furi" id="btalkKo" data-ko aria-pressed="true">한국어 ON</button>
+              <button class="furi off" id="btalkCloze">빈칸 암기 OFF</button>
+            </div>
+          </div>
+
+          <div class="count"></div>
+          <div id="view-btalk"></div>
         </div>
       </section>
 
@@ -586,8 +628,8 @@
 <script src="data/dialogue-bible-04.js?v=20261213-final23"></script>
 <script src="data/dialogue-bible-05.js?v=20261213-final23"></script>
 <script src="data/dialogue-bible-06.js?v=20261213-final23"></script>
-<script src="data/dialogue-bible-07.js?v=20261213-final23"></script>
-<script src="data/dialogue-bible-08.js?v=20261213-final23"></script>
+<script src="data/dialogue-bible-07.js?v=20261213-final24"></script>
+<script src="data/dialogue-bible-08.js?v=20261213-final24"></script>
 <script src="data/dialogue-bible-09.js?v=20261213-final23"></script>
 <script src="data/dialogue-bible-10.js?v=20261213-final23"></script>
 <script src="data/tracks.js?v=20261114-fix3"></script>
@@ -620,7 +662,7 @@
 <script src="data/conjugation-ex.js?v=20261212-final10"></script>
 <script src="data/cast-patch.js?v=20261130-cast7"></script>
 <script src="data/bible-data.js?v=20261212-final15"></script>
-<script src="js/app.js?v=20261213-final23"></script>
-<script src="js/ui.js?v=20261114-fix3"></script>
+<script src="js/app.js?v=20261213-final24"></script>
+<script src="js/ui.js?v=20261213-final24"></script>
 </body>
 </html>
