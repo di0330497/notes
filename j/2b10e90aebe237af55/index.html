@@ -13,7 +13,7 @@
 <title>빈도순 일본어 — 한자 · 문형 · 문법 · 활용 · 품사 · 구어체</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=20261212-final11">
+<link rel="stylesheet" href="css/styles.css?v=20261212-final15">
 <script>
 /* 화면 배율을 그리기 전에 먼저 건다. 여기서 안 걸면 100% 로 한 번 그렸다가 튄다. */
 /* /it 셸은 150% 브라우저 확대를 CSS zoom 대신 16px 기준 글자로 흡수했다.
@@ -62,6 +62,8 @@
         <div class="nav-group">표현·운용</div>
         <button class="nav-item tab" data-v="spoken"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></svg>구어체 <span class="mc" id="cntSpoken">—</span></button>
         <button class="nav-item tab" data-v="expr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/><path d="M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/></svg>표현·관용구 <span class="mc" id="cntExpr">—</span></button>
+        <div class="nav-group">가이드</div>
+        <button class="nav-item tab" data-v="bible"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>생활 바이블 <span class="mc" id="cntBible">—</span></button>
       </div>
     </nav>
   </aside>
@@ -100,6 +102,7 @@
               <a class="st-card" href="#pos" data-v="pos"><span class="sn">06</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/></svg>품사 사전</b><em>묶음 보기 · 낱말 보기 두 층</em></span><span class="st-n" id="stnPos">—</span></a>
               <a class="st-card" href="#spoken" data-v="spoken"><span class="sn">07</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></svg>구어체</b><em>축약 · 종조사 · 반말 · 방언 · 비속어</em></span><span class="st-n" id="stnSpoken">—</span></a>
               <a class="st-card" href="#expr" data-v="expr"><span class="sn">08</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/><path d="M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/></svg>표현·관용구</b><em>아이즈치 · 상용구 · 구어 표현 · 관용구</em></span><span class="st-n" id="stnExpr">—</span></a>
+              <a class="st-card" href="#bible" data-v="bible"><span class="sn">09</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>생활 바이블</b><em>2026 도쿄·가나가와 20대 생활 고증 — 역·동네·맛집·가격</em></span><span class="st-n" id="stnBible">—</span></a>
             </div>
 
             <details class="fold info">
@@ -390,6 +393,29 @@
         </div>
       </section>
 
+      <!-- ══ 생활 바이블 ═════════════════════════════════ -->
+      <section class="page" id="page-bible">
+        <div class="wrap wide">
+          <header class="phead">
+            <div class="crumb"><span class="pn">09</span> 생활 바이블 <span class="pid">2026 도쿄·가나가와</span></div>
+            <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>생활 바이블</h2>
+            <p class="deft">2026년 도쿄·가나가와 20대의 실제 생활 기준입니다. 역·동네·맛집·공원·패션·음식·가격·결제 습관을 출처와 함께 정리했습니다. 대화에 나오는 점명·가격·장소는 여기서 확인한 것만 씁니다.</p>
+          </header>
+
+          <div class="toolbar hidden" id="tbBible">
+            <div class="search">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input id="qBible" type="search" placeholder="역·동네·음식·가격 검색  ( / )" autocomplete="off">
+            </div>
+            <div class="chips" id="bibleChips"></div>
+          </div>
+
+          <div class="note hidden" id="noteBible">출처가 붙은 항목만 대화에 씁니다. [단일출처]는 범위로만 인용합니다.</div>
+          <div class="count"></div>
+          <div id="view-bible" class="hidden"></div>
+        </div>
+      </section>
+
     </div>
   </div>
 </div>
@@ -583,7 +609,8 @@
 <script src="data/conjugation.js?v=20261018-o"></script>
 <script src="data/conjugation-ex.js?v=20261212-final10"></script>
 <script src="data/cast-patch.js?v=20261130-cast7"></script>
-<script src="js/app.js?v=20261212-final14"></script>
+<script src="data/bible-data.js?v=20261212-final15"></script>
+<script src="js/app.js?v=20261212-final15"></script>
 <script src="js/ui.js?v=20261114-fix3"></script>
 </body>
 </html>

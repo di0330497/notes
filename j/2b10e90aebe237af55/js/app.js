@@ -96,9 +96,9 @@ const PORDER=Object.keys(PNAME);
 
 /* 학습 모드 이름 — 탭·개수 줄·빈 화면·통합 검색이 같은 말을 쓴다 */
 const QSEL={study:"#qStudy",pat:"#qPat",gram:"#qGram",conj:"#qConj",
-  pos:"#qPos",spoken:"#qSpoken",expr:"#qExpr",talk:"#qTalk"};
+  pos:"#qPos",spoken:"#qSpoken",expr:"#qExpr",bible:"#qBible",talk:"#qTalk"};
 const MODE={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠"};
+            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블",talk:"쇼츠"};
 
 /* ══════════ 대화 ↔ 전체 사전·한자 역색인 (Single Source of Truth) ══════════
    모든 카드(학습 카드·문형·문법·활용표·품사·구어체·표현)의 예문이
@@ -1634,8 +1634,29 @@ $("#exprCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(
   exCat=c.dataset.c;setChips("#exprCat",c);renderExpr();});
 $("#qExpr").addEventListener("input",debounce(()=>renderExpr(),150));
 
+/* ══════════ 생활 바이블 — 2026 도쿄·가나가와 고증 사전 ══════════ */
+let bibleSec="all";
+(function(){
+  const el=$("#bibleChips");
+  if(!el||typeof BIBLE==="undefined")return;
+  let h='<button class="chip on" data-b="all">전체</button>';
+  BIBLE.forEach(s=>{h+='<button class="chip" data-b="'+esc(s.id)+'">'+esc(s.title)+'</button>';});
+  el.innerHTML=h;
+})();
+function renderBible(){
+  const view=$("#view-bible");if(!view)return;
+  if(typeof BIBLE==="undefined"){view.innerHTML=loadFail("bible");return;}
+  const q=($("#qBible")?$("#qBible").value:"").trim().toLowerCase();
+  const keep=BIBLE.filter(s=>(bibleSec==="all"||s.id===bibleSec)&&(!q||s.search.includes(q)||s.title.toLowerCase().includes(q)));
+  view.innerHTML=keep.length?keep.map(s=>'<div class="uCard bibleSec"><h3 class="bibleTitle">'+fmt(s.title)+'</h3><div class="bibleBody">'+s.html+'</div></div>').join(""):emptyNote("bible");
+  setCount(MODE.bible+" "+num(keep.length)+"섹션","전체 "+num(BIBLE.length)+"섹션");
+}
+if($("#bibleChips"))$("#bibleChips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  bibleSec=c.dataset.b;setChips("#bibleChips",c);renderBible();});
+if($("#qBible"))$("#qBible").addEventListener("input",debounce(()=>renderBible(),150));
+
 /* ══════════ 통합 검색 — 일곱 모드를 한 번에 훑는다 ══════════ */
-const GS_ORDER=["talk","study","pat","gram","conj","pos","spoken","expr"];
+const GS_ORDER=["talk","study","pat","gram","conj","pos","spoken","expr","bible"];
 let GS_INDEX=null,GS_FLAT=[],gsCursor=-1;
 function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)setChips(sel,c);}
 /* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,454자의 예문까지 실으므로
@@ -1688,6 +1709,9 @@ function buildGsIndex(){
   if(typeof EXPR!=="undefined")EXPR.forEach(x=>I.push({k:"expr",label:x.expr,sub:(EXPR_CATNAME[x.cat]||x.cat)+" · "+x.mean,
     hay:hay(x.expr,x.reading,x.mean,x.ex.map(e=>[e.s,e.ko])),
     go:()=>{switchView("expr");exCat="all";chipAll("#exprCat","c");$("#qExpr").value=x.expr;renderExpr();}}));
+  if(typeof BIBLE!=="undefined")BIBLE.forEach(s=>I.push({k:"bible",label:s.title,sub:"생활 바이블",
+    hay:hay(s.title,s.search),
+    go:()=>{switchView("bible");bibleSec="all";chipAll("#bibleChips","b");$("#qBible").value="";renderBible();}}));
   return I;
 }
 /* 표제어 안에서 맞은 글자만 밑줄로 표시한다. 루비 마크업이 있으면 건드리지 않는다 */
@@ -1741,7 +1765,8 @@ const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv=
   conj:["#qConj",()=>{cjG="all";chipAll("#conjG","g");renderConj();}],
   pos:["#qPos",()=>{posP="all";chipAll("#posP","p");chipAll("#posView","m");posMode="group";renderPos();}],
   spoken:["#qSpoken",()=>{spSec="all";spLv="all";chipAll("#spokenSec","s");chipAll("#spokenLv","l");renderSpoken();}],
-  expr:["#qExpr",()=>{exCat="all";chipAll("#exprCat","c");renderExpr();}]};
+  expr:["#qExpr",()=>{exCat="all";chipAll("#exprCat","c");renderExpr();}],
+  bible:["#qBible",()=>{bibleSec="all";chipAll("#bibleChips","b");renderBible();}]};
 function gsToTab(k,q){const t=GS_TAB[k];if(!t)return;gsClose();$("#qAll").blur();switchView(k);$(t[0]).value=q;t[1]();}
 function gsClose(){const p=$("#gsPanel");if(p){p.hidden=true;}gsCursor=-1;}
 function gsPick(i){const it=GS_FLAT[i];if(!it)return;gsClose();$("#qAll").blur();it.go();}
@@ -1818,10 +1843,10 @@ function gsMove(d){
 })();
 /* ══════════ 탭/툴바 ══════════ */
 const VIEWS=GS_ORDER;
-const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",expr:"tbExpr"};
-const NOTEID={talk:"noteTalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",expr:"noteExpr"};
+const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",expr:"tbExpr",bible:"tbBible"};
+const NOTEID={talk:"noteTalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",expr:"noteExpr",bible:"noteBible"};
 const RENDER={study:renderStudy,pat:renderPat,gram:renderGrammar,conj:renderConj,
-              pos:renderPos,spoken:renderSpoken,expr:renderExpr,talk:renderTalk};
+              pos:renderPos,spoken:renderSpoken,expr:renderExpr,talk:renderTalk,bible:renderBible};
 /* 스크롤 컨테이너 — 셸이 .scroll 을 엔진으로 쓰므로 창이 아니라 그쪽을 되감는다 */
 const SCROLL=function(){return document.getElementById("main")||document.scrollingElement;};
 function scrollTop(){const s=SCROLL();if(s&&s.scrollTo)s.scrollTo({top:0});else window.scrollTo({top:0});}
@@ -1854,10 +1879,11 @@ function showCover(){
     conj:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18M3 15h18M12 3v18\"/></svg>",
     pos:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/></svg>",
     spoken:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z\"/><path d=\"M19 10v1a7 7 0 0 1-14 0v-1\"/><path d=\"M12 18v4\"/></svg>",
-    expr:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/><path d=\"M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/></svg>"
+    expr:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/><path d=\"M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/></svg>",
+    bible:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>"
   };
   var LABEL={talk:"대화",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-             pos:"품사 사전",spoken:"구어체",expr:"표현·관용구"};
+             pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블"};
   var items=[{v:"cover",t:"표지",ic:ICON.cover}].concat(
     (typeof VIEWS!=="undefined"?VIEWS:[]).map(function(v){
       return {v:v,t:LABEL[v]||v,ic:ICON[v]||""};
@@ -1902,7 +1928,7 @@ function switchView(v){
 function setCrumb(v){
   const el=$("#crumb");if(!el)return;
   const FULL={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"대화",cover:""};
+              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블",talk:"대화",cover:""};
   const label=FULL[v]||"";
   el.innerHTML="<b>빈도순 일본어</b>"+(label?" · "+label:"");
   document.title=(label?label+" · ":"")+"빈도순 일본어";
@@ -2006,9 +2032,10 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   const set=(id,v)=>{const el=$("#"+id);if(el)el.textContent=num(v);};
   set("cntStudy",kanji);set("cntPat",pats);set("cntGram",gram);
   set("cntConj",conj);set("cntPos",pos+WORDS.length);set("cntSpoken",spoken);set("cntExpr",expr);
+  set("cntBible",(typeof BIBLE!=="undefined"?BIBLE.length:0));
   /* 상단 탭 스트립에도 같은 개수를 둔다 */
   const COPY={talk:talkDialog,study:kanji,pat:pats,gram:gram,conj:conj,
-              pos:pos+WORDS.length,spoken:spoken,expr:expr};
+              pos:pos+WORDS.length,spoken:spoken,expr:expr,bible:(typeof BIBLE!=="undefined"?BIBLE.length:0)};
   $$("#modebar .mc").forEach(function(el){
     const v=el.dataset.for;
     if(COPY[v]!=null){el.textContent=num(COPY[v]);el.style.display="";}
@@ -2017,6 +2044,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   set("cntTalk",talkDialog);
   set("stnTalk",talkDialog);set("stnStudy",kanji);set("stnPat",pats);set("stnGram",gram);
   set("stnConj",conj);set("stnPos",pos+WORDS.length);set("stnSpoken",spoken);set("stnExpr",expr);
+  set("stnBible",(typeof BIBLE!=="undefined"?BIBLE.length:0));
   const conjRows=hasCONJ?CONJ.reduce((a,c)=>a+c.rows.length,0):0;
   const posRows=hasPOS?POS.reduce((a,x)=>a+x.rows.length,0):0;
   const spRows=hasSPOKEN?SPOKEN.reduce((a,x)=>a+x.forms.length,0):0;
@@ -2030,7 +2058,8 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
     ["활용표",num(conj)+"표","표 "+num(conjRows)+"행"],
     ["품사 사전",num(pos+WORDS.length)+"항목","묶음 "+num(pos)+" · 표 "+num(posRows)+"행 · 낱말 "+num(WORDS.length)],
     ["구어체",num(spoken)+"항목","변환 "+num(spRows)+"쌍"],
-    ["표현·관용구",num(expr)+"개",exprCat+"분류"]
+    ["표현·관용구",num(expr)+"개",exprCat+"분류"],
+    ["생활 바이블",num((typeof BIBLE!=="undefined"?BIBLE.length:0))+"섹션","2026 도쿄·가나가와 생활 고증"]
   ];
   const el=$("#props");
   if(el)el.innerHTML=props.map(p=>'<div class="prop"><span class="prop-k">'+p[0]+'</span>'

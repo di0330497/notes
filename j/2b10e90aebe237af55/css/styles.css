@@ -521,6 +521,17 @@ td:first-child{color:var(--fg-dim);font-weight:600;white-space:nowrap}
 .cellEx{display:block;margin-top:4px;font-family:var(--jp);font-size:11.5px;line-height:1.5;
   color:var(--fg-dim);border-top:1px dashed var(--line);padding-top:3px}
 .cellEx .ceKo{display:block;font-family:inherit;font-size:11px;color:var(--muted)}
+/* ── 생활 바이블 본문 ── */
+.bibleTitle{margin:4px 0 10px}
+.bibleBody{font-size:13.5px;line-height:1.8;color:var(--fg-dim)}
+.bibleBody h3,.bibleBody h4,.bibleBody h5,.bibleBody h6{color:var(--fg);margin:18px 0 8px;line-height:1.5}
+.bibleBody ul,.bibleBody ol{margin:8px 0;padding-left:22px}
+.bibleBody li{margin:3px 0}
+.bibleBody p{margin:8px 0}
+.bibleBody blockquote{border-left:3px solid var(--line);margin:10px 0;padding:4px 12px;color:var(--muted)}
+.bibleBody table{font-size:12.5px}
+.bibleBody a{color:var(--blue)}
+.bibleBody code{font-family:var(--mono);font-size:12px}
 .uCard th{position:static}
 
 /* ── 레벨 배지 ── */
