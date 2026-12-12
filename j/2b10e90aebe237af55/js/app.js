@@ -1982,12 +1982,8 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
         expr=(typeof EXPR!=="undefined")?EXPR.length:0,
         conj=hasCONJ?CONJ.length:0, spoken=hasSPOKEN?SPOKEN.length:0,
         pos=hasPOS?POS.length:0;
-  const talkShort=(typeof LESSONS!=="undefined"&&LESSONS.length)?LESSONS.length:0;
   const talkDialog=(typeof DIALOGS!=="undefined")?DIALOGS.length:0;
-  const talk=talkShort+talkDialog;
-  const talkLines=(typeof LESSONS!=="undefined"&&LESSONS.length)
-    ?LESSONS.reduce((a,d)=>a+(d.lines||[]).length,0)
-    :((typeof DIALOGS!=="undefined")?DIALOGS.reduce((a,d)=>a+(d.lines||[]).length,0):0);
+  const talkLines=(typeof DIALOGS!=="undefined")?DIALOGS.reduce((a,d)=>a+(d.lines||[]).length,0):0;
   const set=(id,v)=>{const el=$("#"+id);if(el)el.textContent=num(v);};
   set("cntStudy",kanji);set("cntPat",pats);set("cntGram",gram);
   set("cntConj",conj);set("cntPos",pos+WORDS.length);set("cntSpoken",spoken);set("cntExpr",expr);
@@ -2008,7 +2004,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   const gramCh=(typeof GRAMMAR!=="undefined")?new Set(GRAMMAR.map(g=>g.ch)).size:0;
   const exprCat=(typeof EXPR!=="undefined")?new Set(EXPR.map(x=>x.cat)).size:0;
   const props=[
-    ["쇼츠",num(talkShort||talk)+"편","장면 "+num(new Set(LESSONS.map(d=>d.scene)).size)+" · "+num(talkLines)+"줄"],
+    ["대화",num(talkDialog)+"편",num(talkLines)+"줄"],
     ["한자 사전",num(kanji)+"자","상용 2,136 · 상용 외 464 · 식재료 47"],
     ["문형 사전",num(pats)+"개","N5~N1 · 의미 분류 "+new Set(PATS.map(p=>p.cat)).size+"갈래"],
     ["문법",num(gram)+"항목",gramCh+"장"],
