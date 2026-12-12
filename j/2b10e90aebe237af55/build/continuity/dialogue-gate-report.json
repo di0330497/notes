@@ -1,38 +1,38 @@
 {
- "generated": "2026-12-12T18:38:28.261Z",
- "total": 120,
+ "generated": "2026-12-12T18:52:49.550Z",
+ "total": 156,
  "byInv": {
-  "state": 13,
-  "uptake": 688,
-  "novelty": 164,
-  "voice": 73
+  "state": 17,
+  "uptake": 766,
+  "novelty": 194,
+  "voice": 76
  },
  "byCode": {
-  "S3": 10,
-  "U2": 105,
-  "U3": 568,
-  "N1": 61,
-  "N2": 28,
-  "N3": 62,
-  "D2": 39,
-  "D3": 31,
-  "S1": 3,
-  "U1": 15,
-  "N4": 13,
+  "S3": 13,
+  "U2": 137,
+  "U3": 612,
+  "N1": 68,
+  "N2": 32,
+  "N3": 76,
+  "D2": 40,
+  "D3": 33,
+  "S1": 4,
+  "U1": 17,
+  "N4": 18,
   "D1": 3
  },
  "byCodeScenes": {
-  "S3": 10,
-  "U2": 105,
-  "U3": 111,
-  "N1": 36,
-  "N2": 25,
-  "N3": 55,
-  "D2": 39,
-  "D3": 26,
-  "S1": 3,
-  "U1": 12,
-  "N4": 12,
+  "S3": 13,
+  "U2": 137,
+  "U3": 131,
+  "N1": 40,
+  "N2": 29,
+  "N3": 69,
+  "D2": 40,
+  "D3": 28,
+  "S1": 4,
+  "U1": 14,
+  "N4": 17,
   "D1": 3
  },
  "results": [
@@ -1845,6 +1845,64 @@
      "inv": "voice",
      "line": -1,
      "msg": "화자 반복 어휘 aki:リボン x4"
+    }
+   ]
+  },
+  {
+   "id": "b131",
+   "title": "빈티지 바지 가격대를 확인하는 오후 — 고엔지",
+   "lines": 15,
+   "score": 8,
+   "codes": [
+    "U2",
+    "U3",
+    "N1",
+    "N2",
+    "N3",
+    "D3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 2,
+     "msg": "고유명 인접 반복 ズボン L1,2"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 13,
+     "msg": "고유명 인접 반복 ズボン L12,13"
+    },
+    {
+     "code": "N2",
+     "inv": "novelty",
+     "line": 1,
+     "msg": "ズボン x6 (L1,2,5,7,12,13)"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 な x5"
+    },
+    {
+     "code": "D3",
+     "inv": "voice",
+     "line": -1,
+     "msg": "화자 반복 어휘 hana:ズボン x4"
     }
    ]
   },
@@ -4444,6 +4502,205 @@
    ]
   },
   {
+   "id": "b128",
+   "title": "공원구에서 갈라져 돌아가는 밤 — 키치조지",
+   "lines": 14,
+   "score": 6,
+   "codes": [
+    "S1",
+    "U2",
+    "N4"
+   ],
+   "violations": [
+    {
+     "code": "S1",
+     "inv": "state",
+     "line": 10,
+     "msg": "주문·제공 전 섭취 가정 패턴"
+    },
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 4회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 じゃ x3"
+    }
+   ]
+  },
+  {
+   "id": "b129",
+   "title": "북구 아치 앞에서 동선을 정하는 날 — 고엔지",
+   "lines": 15,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "N1",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 10,
+     "msg": "고유명 인접 반복 レコード L9,10"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 か x4"
+    }
+   ]
+  },
+  {
+   "id": "b135",
+   "title": "109에서 예산을 정하고 보는 소품 — 도겐자카",
+   "lines": 15,
+   "score": 6,
+   "codes": [
+    "U1",
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U1",
+     "inv": "uptake",
+     "line": 2,
+     "msg": "질문 연속 — 답 없는 질문"
+    },
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "b138",
+   "title": "점심값을 보고 바꾼 가게 — 다이칸야마",
+   "lines": 15,
+   "score": 6,
+   "codes": [
+    "S3",
+    "U2",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "S3",
+     "inv": "state",
+     "line": 0,
+     "msg": "구매 결정(L0)이 가격·예산 확인(L1)보다 앞"
+    },
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 6회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 な x4"
+    }
+   ]
+  },
+  {
+   "id": "b146",
+   "title": "수업 사이 점심을 고르는 대화 — 오차노미즈·간다·진보초",
+   "lines": 14,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "N2",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 5회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N2",
+     "inv": "novelty",
+     "line": 2,
+     "msg": "カレー x4 (L2,6,9,13)"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 です x4"
+    }
+   ]
+  },
+  {
    "id": "b001",
    "title": "동구에서 만나 동선을 정하는 날 — 시모키타자와 빈티지 거리",
    "lines": 13,
@@ -5944,6 +6201,314 @@
    ]
   },
   {
+   "id": "b122",
+   "title": "점심을 먼저 먹고 단 것을 뒤로 두는 오후 — 신주쿠",
+   "lines": 15,
+   "score": 5,
+   "codes": [
+    "S3",
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "S3",
+     "inv": "state",
+     "line": 2,
+     "msg": "구매 결정(L2)이 가격·예산 확인(L3)보다 앞"
+    },
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 5회 (인접 유사도 <0.06)"
+    }
+   ]
+  },
+  {
+   "id": "b137",
+   "title": "급행을 놓치고 각역정차로 오는 날 — 다이칸야마",
+   "lines": 14,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ね x6"
+    }
+   ]
+  },
+  {
+   "id": "b139",
+   "title": "사루가쿠초 작은 가게를 보는 날 — 다이칸야마",
+   "lines": 15,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 な x4"
+    }
+   ]
+  },
+  {
+   "id": "b142",
+   "title": "라멘과 디저트 사이 고르는 점심 — 메구로",
+   "lines": 15,
+   "score": 5,
+   "codes": [
+    "U2",
+    "N2",
+    "N4",
+    "D3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N2",
+     "inv": "novelty",
+     "line": 1,
+     "msg": "プリン x4 (L1,5,7,10)"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 じゃ x3"
+    },
+    {
+     "code": "D3",
+     "inv": "voice",
+     "line": -1,
+     "msg": "화자 반복 어휘 aki:プリン x3"
+    }
+   ]
+  },
+  {
+   "id": "b144",
+   "title": "곤노스케자카를 내려 강 쪽으로 돌아가는 밤 — 메구로",
+   "lines": 15,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N4"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 私は x3"
+    }
+   ]
+  },
+  {
+   "id": "b148",
+   "title": "고서 거리에서 갈라지는 밤 — 오차노미즈·간다·진보초",
+   "lines": 15,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 4회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ね x5"
+    }
+   ]
+  },
+  {
+   "id": "b149",
+   "title": "남구에서 만나 산책을 정하는 날 — 마루노우치·유라쿠초·히비야",
+   "lines": 14,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ます x4"
+    }
+   ]
+  },
+  {
+   "id": "b151",
+   "title": "나카도오리에서 맞춰 보는 옷 — 마루노우치·유라쿠초·히비야",
+   "lines": 15,
+   "score": 5,
+   "codes": [
+    "S3",
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "S3",
+     "inv": "state",
+     "line": 10,
+     "msg": "구매 결정(L10)이 가격·예산 확인(L11)보다 앞"
+    },
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 5회 (인접 유사도 <0.06)"
+    }
+   ]
+  },
+  {
+   "id": "b155",
+   "title": "카운터에 맞는 칼을 고르는 날 — 쓰키지",
+   "lines": 15,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 6회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 わ x4"
+    }
+   ]
+  },
+  {
    "id": "b013",
    "title": "다케시타구치 앞의 합류",
    "lines": 14,
@@ -7064,6 +7629,301 @@
    ]
   },
   {
+   "id": "b123",
+   "title": "명일 전시용 가방을 고르는 오후 — 신주쿠",
+   "lines": 14,
+   "score": 4,
+   "codes": [
+    "U1",
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "U1",
+     "inv": "uptake",
+     "line": 2,
+     "msg": "질문 연속 — 답 없는 질문"
+    },
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 6회 (인접 유사도 <0.06)"
+    }
+   ]
+  },
+  {
+   "id": "b124",
+   "title": "개찰 앞에서 갈라지는 밤 — 신주쿠",
+   "lines": 14,
+   "score": 4,
+   "codes": [
+    "U3",
+    "N3",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ます x4"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "b133",
+   "title": "109 앞에서 갈라지는 길에서 다시 만나는 날 — 도겐자카",
+   "lines": 15,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "b140",
+   "title": "겨울에 일찍 닫는 집을 뒤로 하고 돌아가는 날 — 다이칸야마",
+   "lines": 15,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 9회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "b143",
+   "title": "아트레에서 전시 사진을 위한 소품을 고르는 날 — 메구로",
+   "lines": 15,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "b147",
+   "title": "닫기 전에 고르는 악기 — 오차노미즈·간다·진보초",
+   "lines": 15,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "b153",
+   "title": "아침 시장 앞에서 다시 만나는 날 — 쓰키지",
+   "lines": 15,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 4회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "b154",
+   "title": "가게 앞에서 먹는 계란말이 — 쓰키지",
+   "lines": 15,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 5회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "b156",
+   "title": "점심 뒤 정원으로 걷는 날 — 쓰키지",
+   "lines": 15,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
    "id": "b116",
    "title": "돌아가는 길의 확인",
    "lines": 15,
@@ -7214,6 +8074,199 @@
    ]
   },
   {
+   "id": "b121",
+   "title": "동구에서 다시 만나는 오후 — 신주쿠",
+   "lines": 14,
+   "score": 3,
+   "codes": [
+    "U2",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 6회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ね x4"
+    }
+   ]
+  },
+  {
+   "id": "b125",
+   "title": "북구에서 만나 공원 입구까지 걷는 날 — 키치조지",
+   "lines": 15,
+   "score": 3,
+   "codes": [
+    "U2",
+    "N4"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 私は x3"
+    }
+   ]
+  },
+  {
+   "id": "b126",
+   "title": "베이글과 음료로 정하는 점심 — 키치조지",
+   "lines": 15,
+   "score": 3,
+   "codes": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 7,
+     "msg": "고유명 인접 반복 ベーグル L6,7"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 8,
+     "msg": "고유명 인접 반복 ベーグル L7,8"
+    },
+    {
+     "code": "N2",
+     "inv": "novelty",
+     "line": 2,
+     "msg": "ベーグル x4 (L2,6,7,8)"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 か x4"
+    }
+   ]
+  },
+  {
+   "id": "b130",
+   "title": "중화소바 가격을 확인하고 먹는 점심 — 고엔지",
+   "lines": 15,
+   "score": 3,
+   "codes": [
+    "U2",
+    "N1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 5회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 1,
+     "msg": "고유명 인접 반복 ラーメン L0,1"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 2,
+     "msg": "고유명 인접 반복 ラーメン L1,2"
+    }
+   ]
+  },
+  {
+   "id": "b132",
+   "title": "닫는 시간 전에 레코드 한 장을 고르는 밤 — 고엔지",
+   "lines": 15,
+   "score": 3,
+   "codes": [
+    "U2",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 5회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ますよ x4"
+    }
+   ]
+  },
+  {
+   "id": "b150",
+   "title": "면접 뒤 점심을 고르는 오후 — 마루노우치·유라쿠초·히비야",
+   "lines": 15,
+   "score": 3,
+   "codes": [
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 です x5"
+    }
+   ]
+  },
+  {
+   "id": "b152",
+   "title": "영화 뒤에 근처에서 쉬는 밤 — 마루노우치·유라쿠초·히비야",
+   "lines": 15,
+   "score": 3,
+   "codes": [
+    "U3",
+    "N4"
+   ],
+   "violations": [
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 僕は x3"
+    }
+   ]
+  },
+  {
    "id": "b011",
    "title": "캣스트리트에서 맞춰 보는 옷 — 진구마에·오모테산도",
    "lines": 14,
@@ -7298,6 +8351,91 @@
      "inv": "novelty",
      "line": 2,
      "msg": "フリーパス x4 (L2,4,5,6)"
+    }
+   ]
+  },
+  {
+   "id": "b127",
+   "title": "선로드에서 모자를 맞춰 보는 오후 — 키치조지",
+   "lines": 14,
+   "score": 2,
+   "codes": [
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 6회 (인접 유사도 <0.06)"
+    }
+   ]
+  },
+  {
+   "id": "b134",
+   "title": "수요일에 닫힌 라멘집을 피해 고르는 점심 — 도겐자카",
+   "lines": 15,
+   "score": 2,
+   "codes": [
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    }
+   ]
+  },
+  {
+   "id": "b136",
+   "title": "같은 방향으로 언덕을 오르다 헤어지는 길 — 도겐자카",
+   "lines": 15,
+   "score": 2,
+   "codes": [
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    }
+   ]
+  },
+  {
+   "id": "b141",
+   "title": "동구와 서구를 바꿔 다시 만나는 날 — 메구로",
+   "lines": 15,
+   "score": 2,
+   "codes": [
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 6회 (인접 유사도 <0.06)"
+    }
+   ]
+  },
+  {
+   "id": "b145",
+   "title": "악기점 거리에서 다시 걷는 날 — 오차노미즈·간다·진보초",
+   "lines": 15,
+   "score": 2,
+   "codes": [
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
     }
    ]
   }
