@@ -33,6 +33,8 @@ function audit(d) {
   const add = (code, inv, line, msg) => v.push({ code, inv, line, msg });
 
   // S: 상태 합법성 (키워드 순서 휴리스틱 — 후보 검출, 확정은 콜드 리드)
+  // 베이스라인 측정(2026-12-13): S1/S3 후보 17건 전수 콜드 리드 결과 확정 위반 0건
+  // (미래 계획·제안·마감 시각을 완료 사건으로 오탐). 후보는 확정으로 간주하지 않는다.
   lines.forEach((s, i) => {
     if (/(飲むと|食べると|飲んだら|食べたら)/.test(s)) {
       const before = lines.slice(0, i).join(' ');
