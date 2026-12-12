@@ -9,8 +9,10 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..'); // j/2b10e90aebe237af55
 globalThis.DIALOGS = [];
-for (let i = 1; i <= 10; i++) {
-  const f = path.join(root, 'data', `dialogue-bible-${String(i).padStart(2, '0')}.js`);
+const bibleFiles = fs.readdirSync(path.join(root, 'data'))
+  .filter(f => /^dialogue-bible-\d+\.js$/.test(f)).sort();
+for (const name of bibleFiles) {
+  const f = path.join(root, 'data', name);
   vm.runInThisContext(fs.readFileSync(f, 'utf8'), { filename: f });
 }
 const strip = s => (s || '').replace(/\[([^\]|]+)\|[^\]]*\]/g, '$1').replace(/[{}]/g, '');
