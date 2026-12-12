@@ -774,11 +774,17 @@ let cjG="all";
   seen.forEach(g=>{h+='<button class="chip" data-g="'+g+'">'+esc(name[g])+'</button>';});
   const el=$("#conjG");if(el)el.innerHTML=h;
 })();
-function tableHTML(head,rows){
+function cellExHTML(ex){
+  if(!ex)return "";
+  const arr=Array.isArray(ex)?ex:[ex];
+  return arr.filter(x=>x&&x.s).map(x=>'<span class="cellEx"><span class="ceS">'+fmt(x.s)+'</span>'
+    +(x.ko?'<span class="ceKo">'+esc(x.ko)+'</span>':"")+'</span>').join("");
+}
+function tableHTML(head,rows,exCells){
   return '<div class="tableWrap"><table><thead><tr>'
     +head.map(x=>'<th>'+fmt(x)+'</th>').join("")
     +'</tr></thead><tbody>'
-    +rows.map(r=>'<tr>'+r.map(c=>'<td class="cellJP">'+fmt(c)+'</td>').join("")+'</tr>').join("")
+    +rows.map((r,ri)=>'<tr>'+r.map((c,ci)=>'<td class="cellJP">'+fmt(c)+cellExHTML(exCells&&exCells[ri]?exCells[ri][ci]:null)+'</td>').join("")+'</tr>').join("")
     +'</tbody></table></div>';
 }
 function renderConj(hlId){
@@ -786,7 +792,12 @@ function renderConj(hlId){
   const q=$("#qConj").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=CONJ.filter(c=>{
     if(cjG!=="all"&&c.g!==cjG)return false;
-    return !q||hay(c.t,c.desc,c.tip,c.head,c.rows,c.ex.map(x=>[x.s,x.ko])).includes(q);
+    if(!q)return true;
+    const cellTexts=[];(c.exCells||[]).forEach(row=>(row||[]).forEach(x=>{
+      if(Array.isArray(x))x.forEach(y=>{if(y)cellTexts.push(y.s,y.ko);});
+      else if(x)cellTexts.push(x.s,x.ko);
+    }));
+    return hay(c.t,c.desc,c.tip,c.head,c.rows,c.ex.map(x=>[x.s,x.ko]),cellTexts).includes(q);
   });
   const perG={};keep.forEach(c=>{perG[c.g]=(perG[c.g]||0)+1;});
   const blk=[];let curG="",rows=0;
@@ -796,7 +807,7 @@ function renderConj(hlId){
     blk.push({t:"c",k:c.id,html:'<div class="uCard'+(hlId===c.id?" hl":"")+'" id="cj-'+esc(c.id)+'">'
       +uTop(lvBadge(c.lv),fmt(c.t),c.id)
       +'<div class="uDesc">'+fmt(c.desc)+'</div>'
-      +tableHTML(c.head,c.rows)
+      +tableHTML(c.head,c.rows,c.exCells)
       +(c.tip?tipBox(fmt(c.tip)):"")
       +exList(c.ex,{itemKind:"활용표",itemKey:c.t})
       +'</div>'});
