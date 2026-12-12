@@ -828,7 +828,7 @@ body.clozeOn .sent em.g:hover rt,body.clozeOn .sent em.g.peek rt{visibility:visi
 .covNote{margin:6px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
 
 /* 일상 코스에서는 쓰지 않는 축·통계·출연진을 접어 목록을 위로 올린다 */
-#talkDay,#talkWhoRow,#talkLegend{display:none}
+#talkDay,#talkWhoRow,#talkLegend,#talkMode{display:none}
 
 /* 목록 보기 — 카드 대신 한 줄. 누르면 읽기 화면 */
 .viewChips{display:flex;gap:6px}

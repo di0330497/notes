@@ -886,6 +886,7 @@ function whoList(){
      '<span class="who"><span class="wd" style="background:'+c.color+'"></span>'
     +'<b>'+esc(c.name)+'</b><span>'+esc(c.role)+'</span></span>').join("");
 }
+function isStudyDlg(d){return /^[vysu]\d+$/i.test(String(d&&d.id||""));}
 function sceneList(){
   const sel=$("#talkScene");
   if(!sel)return;
@@ -900,8 +901,7 @@ function sceneList(){
     }
     return;
   }
-  const tr=id=>(typeof DLG_TRACK!=="undefined"&&DLG_TRACK[id])||"life";
-  const ok=d=>tkKind==="all"||(tkKind==="daily"?(tr(d.id)!=="work"&&tr(d.id)!=="coverage"&&tr(d.id)!=="n1"):tkKind==="n1"?tr(d.id)==="n1":(tr(d.id)==="work"||tr(d.id)==="coverage"));
+  const ok=d=>tkKind==="all"||(tkKind==="story"?!isStudyDlg(d):isStudyDlg(d));
   const seen=[];DIALOGS.forEach(d=>{if(ok(d)&&d.scene&&seen.indexOf(d.scene)<0)seen.push(d.scene);});
   if(sel.tagName==="SELECT"){
     sel.innerHTML='<option value="all">장면: 전체 ('+seen.length+'장면)</option>'
@@ -922,11 +922,8 @@ function talkMatch(d){
   if(tkSrc!=="all"){const s=DLG_SRC.get(d.id);if(!s||!s.has(tkSrc))return false;}
   if(tkScene!=="all"&&d.scene!==tkScene)return false;
   if(tkWho!=="all"&&(d.chars||[]).indexOf(tkWho)<0)return false;
-  /* 대화 모드 = 옛 327편 아카이브. 새 코스는 쇼츠 트랙에서 본다. */
-  const tr=(typeof DLG_TRACK!=="undefined"&&DLG_TRACK[d.id])||"life";
-  if(tkKind==="daily"&&(tr==="work"||tr==="coverage"||tr==="n1"))return false;
-  if(tkKind==="extra"&&tr!=="work"&&tr!=="coverage")return false;
-  if(tkKind==="n1"&&tr!=="n1")return false;
+  if(tkKind==="story"&&isStudyDlg(d))return false;
+  if(tkKind==="study"&&!isStudyDlg(d))return false;
 
   return true;
 }
@@ -1126,11 +1123,8 @@ function renderTalk(){
         +'</div>'});
     });
   });
-  if(tkKind==="extra"){
-    blk.unshift({t:"h",lv:0,html:'<div class="note"><b>옛 직장·문법 아카이브</b> — 새 코스의 문법 트랙과 별개인 옛 대화입니다. 새 쇼츠는 <b>쇼츠</b> 모드에서 보세요.</div>'});
-  }
-  if(tkKind==="n1"){
-    blk.unshift({t:"h",lv:0,html:'<div class="note"><b>옛 N1 아카이브</b> — 새 N1 트랙은 쇼츠 모드의 <b>N1</b> 칩에 있습니다. 이 목록은 옛 대화입니다.</div>'});
+  if(tkKind==="study"){
+    blk.unshift({t:"h",lv:0,html:'<div class="note"><b>어휘·표현 학습 장면</b> — 단어가 설명이 아니라 대사 속에서 어떻게 쓰이는지 확인하며 보세요.</div>'});
   }
   PGFN.talk=()=>renderTalk();
   PGPER.talk=tkView==="list"?24:3;
@@ -1337,16 +1331,15 @@ function talkLegend(){
   const el=$("#talkLegend");if(!el)return;
   const lv={};DIALOGS.forEach(d=>{const k='N'+(d.lv||'?');lv[k]=(lv[k]||0)+1;});
   const lvOrder=['N5','N4','N3','N2','N1','N0'].filter(k=>lv[k]);
-  const tr=id=>(typeof DLG_TRACK!=="undefined"&&DLG_TRACK[id])||"life";
-  const daily=DIALOGS.filter(d=>{const t=tr(d.id);return t!=="work"&&t!=="coverage"&&t!=="n1";}).length;
-  const extra=DIALOGS.length-daily;
+  const study=DIALOGS.filter(isStudyDlg).length;
+  const story=DIALOGS.length-study;
   const lineTot=Object.values(SRC_LINE).reduce((a,b)=>a+b,0);
   const row=(k,inner)=>'<div class="tlgRow"><span class="tlgK">'+k+'</span><span class="tlgI">'+inner+'</span></div>';
   const srcs=SRC_ORDER.filter(k=>SRC_DLG[k]).map(k=>'<span class="tlgChip">'+esc(k)+' <b>'+SRC_DLG[k]+'</b></span>').join("");
   const lvs=lvOrder.map(k=>'<span class="tlgChip">'+k+' <b>'+lv[k]+'</b></span>').join("");
   const lines=SRC_ORDER.filter(k=>SRC_LINE[k]).map(k=>esc(k)+' <b>'+num(SRC_LINE[k])+'</b>').join(" · ");
   el.innerHTML=
-    row('구성','옛 일상 <b>'+daily+'</b>편 · 옛 보강 <b>'+extra+'</b>편 = <b>'+DIALOGS.length+'</b>편 · <b>'+num(lineTot)+'</b>줄')
+    row('구성','이야기 대화 <b>'+story+'</b>편 · 어휘·표현 학습 <b>'+study+'</b>편 = <b>'+DIALOGS.length+'</b>편 · <b>'+num(lineTot)+'</b>줄')
     +row('출처',srcs+' <span class="tlgNote">(한 편이 여러 탭을 겸하면 중복 집계)</span>')
     +row('N레벨',lvs)
     +row('줄 구성',lines);
@@ -1370,15 +1363,12 @@ function talkDeftDlg(){
 /* 대화 보기 칩 — 연습 뱅크가 비면 서사 칩 하나만 남긴다 */
 function talkKindChips(){
   const el=$("#talkKind");if(!el)return;
-  const tr=id=>(typeof DLG_TRACK!=="undefined"&&DLG_TRACK[id])||"life";
-  const daily=DIALOGS.filter(d=>{const t=tr(d.id);return t!=="work"&&t!=="coverage"&&t!=="n1";}).length;
-  const n1=DIALOGS.filter(d=>tr(d.id)==="n1").length;
-  const extra=DIALOGS.filter(d=>{const t=tr(d.id);return t==="work"||t==="coverage";}).length;
+  const study=DIALOGS.filter(isStudyDlg).length;
+  const story=DIALOGS.length-study;
   const chip=(k,label)=>'<button class="chip'+(tkKind===k?' on':'')+'" data-k="'+k+'">'+label+'</button>';
   el.innerHTML=chip("all","전체 "+num(DIALOGS.length))
-    +chip("daily","일상 "+num(daily))
-    +chip("n1","N1 "+num(n1))
-    +chip("extra","직장·문법 "+num(extra));
+    +chip("story","이야기 대화 "+num(story))
+    +chip("study","어휘·표현 학습 "+num(study));
   el.classList.remove("single");
 }
 if(hasTALK){sceneList();whoList();srcChips();talkLegend();talkDeft();talkKindChips();applyKo();applyCloze();}
@@ -1388,11 +1378,6 @@ if($("#talkSrc"))$("#talkSrc").addEventListener("click",e=>{const c=e.target.clo
   renderTalk();});
 if($("#talkKind"))$("#talkKind").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   tkKind=c.dataset.k;setChips("#talkKind",c);
-  /* N1·보강은 코스에 없으므로 대화 목록으로 자동 전환한다 */
-  if(tkKind==="n1"||tkKind==="extra"){
-    tkCourse=false;
-    const md=$('#talkMode .chip[data-md="dialog"]');if(md)setChips("#talkMode",md);
-  }
   /* 트랙을 고르면 장면 목록도 그 트랙 것만 보여 준다 */
   tkScene="all";if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";
   sceneList();
