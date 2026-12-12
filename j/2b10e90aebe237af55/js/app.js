@@ -74,6 +74,8 @@ function josa(w,withFinal,withoutFinal){
   return (c-0xac00)%28?withFinal:withoutFinal;
 }
 
+/* 검색 입력 디바운스 — 사전 화면은 입력마다 전체 필터링+렌더를 하므로 짧은 지연으로 합친다 */
+const debounce=(fn,ms)=>{let t=null;return function(){const a=arguments,c=this;clearTimeout(t);t=setTimeout(()=>fn.apply(c,a),ms||150);};};
 const PATMAP={};PATS.forEach(p=>{if(!PATMAP[p.pat])PATMAP[p.pat]=p});
 const hasCONJ=typeof CONJ!=="undefined", hasSPOKEN=typeof SPOKEN!=="undefined";
 /* 품사 사전 — 파일이 다섯으로 나뉘어 있어 여기서 한 배열로 합친다 */
@@ -381,7 +383,7 @@ function basicCardHTML(r,rank,rankLabel){
     +'<div class="basicMean"><span class="en">'+esc(r[5]||"")+'</span></div>'
     +'<div class="basicMeta">'+gradeBadge(r[4])+'</div>'+extraDlg+'</div></div>';
 }
-let studyItems=[],studyPage=0;const PAGE=6;
+let studyItems=[],studyPage=0;const PAGE=4;
 /* 카드 HTML 은 지금 보이는 페이지 분량만 만든다.
    예전에는 2,454장을 통째로 문자열로 만들어 둔 뒤 100장만 붙였다 —
    탭을 누를 때마다 1초 넘게 걸리던 주된 원인.
@@ -509,7 +511,7 @@ function focusCard(sel){
    검색·필터를 바꾸면 서명(sig)이 달라지고, 달라진 때에만 첫 페이지로 돌아간다. */
 /* 한 페이지 = 대략 4~5화면. 카드 한 장이 1,000px 를 넘는 화면(대화·품사)은
    장수를 확 줄여야 스크롤이 짧아진다. 목록 위 페이저는 스크롤에 붙어 있다. */
-const PGPER={talk:3,pat:14,gram:10,conj:5,pos:4,posW:6,expr:14,spoken:5};
+const PGPER={talk:3,pat:10,gram:10,conj:3,pos:4,posW:8,expr:10,spoken:6};
 const PG={},PGFN={};
 function pgSig(){let s="";for(let i=0;i<arguments.length;i++)s+=String(arguments[i])+"\u0001";return s;}
 function pgFlush(key,sig,blocks,mount,emptyMode){
@@ -762,7 +764,7 @@ $("#gramCh").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!
   gCh=c.dataset.c;setChips("#gramCh",c);renderGrammar();});
 $("#gramLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   gLv=c.dataset.l;setChips("#gramLv",c);renderGrammar();});
-$("#qGram").addEventListener("input",()=>renderGrammar());
+$("#qGram").addEventListener("input",debounce(()=>renderGrammar(),150));
 
 /* ══════════ 활용표 ══════════ */
 let cjG="all";
@@ -825,7 +827,7 @@ function gotoConj(id){
 }
 if($("#conjG"))$("#conjG").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   cjG=c.dataset.g;setChips("#conjG",c);renderConj();});
-if($("#qConj"))$("#qConj").addEventListener("input",()=>renderConj());
+if($("#qConj"))$("#qConj").addEventListener("input",debounce(()=>renderConj(),150));
 
 /* ══════════════════════════════════════════════════════════
    대화 모드 — "교과서"가 아니라 "장면에 들어가는" 화면
@@ -1447,7 +1449,7 @@ if($("#talkKo"))$("#talkKo").setAttribute("aria-label","한국어 뜻 켜기/끄
 if($("#talkCloze"))$("#talkCloze").onclick=()=>{tkCloze=!tkCloze;applyCloze();
   toast(tkCloze?"빈칸 암기 모드 ON — 밑줄 표현에 마우스를 올리거나 눌러 확인하세요":"빈칸 암기 모드 OFF");};
 /* ══════════ 구어체 ══════════ */
-let spSec="all";
+let spSec="all",spLv="all";
 /* 묶음 기준은 sec 가 아니라 sn 이다.
    dialect.js 는 sec 하나("dialect")에 関東·関西·語尾·音変化·語彙 다섯 묶음을
    sn 으로 갈라 넣었다. sec 로 묶으면 48개가 「関東弁 — 語尾」 하나에 통째로 사라진다.
@@ -1470,6 +1472,7 @@ function renderSpoken(){
   const q=$("#qSpoken").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=SPOKEN.filter(x=>{
     if(spSec!=="all"&&SPKEY(x)!==spSec)return false;
+    if(spLv!=="all"&&String(x.lv)!==spLv)return false;
     return !q||hay(x.t,x.rule,x.warn,x.forms,x.ex.map(e=>[e.s,e.ko])).includes(q);
   });
   const perSec={};keep.forEach(x=>{const k=SPKEY(x);perSec[k]=(perSec[k]||0)+1;});
@@ -1494,13 +1497,15 @@ function renderSpoken(){
       +'</div>'});
   });
   PGFN.spoken=()=>renderSpoken();
-  pgFlush("spoken",pgSig(spSec,q),blk,"#view-spoken","spoken");
+  pgFlush("spoken",pgSig(spSec,spLv,q),blk,"#view-spoken","spoken");
   setCount(MODE.spoken+" "+num(keep.length)+"항목","변환 "+num(pairs)+"쌍");
   bindJumps("#view-spoken");
 }
 if($("#spokenSec"))$("#spokenSec").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   spSec=c.dataset.s;setChips("#spokenSec",c);renderSpoken();});
-if($("#qSpoken"))$("#qSpoken").addEventListener("input",()=>renderSpoken());
+if($("#spokenLv"))$("#spokenLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  spLv=c.dataset.l;setChips("#spokenLv",c);renderSpoken();});
+if($("#qSpoken"))$("#qSpoken").addEventListener("input",debounce(()=>renderSpoken(),150));
 
 /* ══════════ 품사 사전 — 묶음 표 + 낱말, 두 층 ══════════ */
 let posP="all",posMode="group";
@@ -1546,7 +1551,7 @@ function renderPosGroup(hlId){
   });
   PGFN.pos=()=>renderPosGroup(hlId);
   pgFlush("pos",pgSig(posP,posMode,q),blk,"#view-pos","pos");
-  setCount(MODE.pos+" "+num(keep.length)+"항목","표 "+num(rows)+"행");
+  setCount(MODE.pos+" 묶음 "+num(keep.length)+"항목","표 "+num(rows)+"행 · 낱말 "+num(WORDS.length)+"개");
   if(hlId){pgGoto("pos",hlId);focusCard("#ps-"+hlId);}
 }
 /* 낱말 보기 — 낱말 하나에 카드 하나. 다른 화면과 같은 예문 블록을 쓴다 */
@@ -1598,7 +1603,7 @@ if($("#posP"))$("#posP").addEventListener("click",e=>{const c=e.target.closest("
   posP=c.dataset.p;setChips("#posP",c);renderPos();});
 if($("#posView"))$("#posView").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   posMode=c.dataset.m;setChips("#posView",c);renderPos();window.scrollTo({top:0});});
-if($("#qPos"))$("#qPos").addEventListener("input",()=>renderPos());
+if($("#qPos"))$("#qPos").addEventListener("input",debounce(()=>renderPos(),150));
 
 /* ══════════ 표현·관용구 ══════════ */
 const EXPR_CATNAME={"aizuchi":"아이즈치(相槌)","kimari":"상용구·정형구(決まり文句)","spoken":"구어 표현(口語表現)","kanyou":"관용구·숙어(慣用句)"};
@@ -1627,7 +1632,7 @@ function renderExpr(){
 }
 $("#exprCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   exCat=c.dataset.c;setChips("#exprCat",c);renderExpr();});
-$("#qExpr").addEventListener("input",()=>renderExpr());
+$("#qExpr").addEventListener("input",debounce(()=>renderExpr(),150));
 
 /* ══════════ 통합 검색 — 일곱 모드를 한 번에 훑는다 ══════════ */
 const GS_ORDER=["talk","study","pat","gram","conj","pos","spoken","expr"];
@@ -1735,7 +1740,7 @@ const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv=
   gram:["#qGram",()=>{gCh="all";gLv="all";chipAll("#gramCh","c");chipAll("#gramLv","l");renderGrammar();}],
   conj:["#qConj",()=>{cjG="all";chipAll("#conjG","g");renderConj();}],
   pos:["#qPos",()=>{posP="all";chipAll("#posP","p");chipAll("#posView","m");posMode="group";renderPos();}],
-  spoken:["#qSpoken",()=>{spSec="all";chipAll("#spokenSec","s");renderSpoken();}],
+  spoken:["#qSpoken",()=>{spSec="all";spLv="all";chipAll("#spokenSec","s");chipAll("#spokenLv","l");renderSpoken();}],
   expr:["#qExpr",()=>{exCat="all";chipAll("#exprCat","c");renderExpr();}]};
 function gsToTab(k,q){const t=GS_TAB[k];if(!t)return;gsClose();$("#qAll").blur();switchView(k);$(t[0]).value=q;t[1]();}
 function gsClose(){const p=$("#gsPanel");if(p){p.hidden=true;}gsCursor=-1;}
@@ -1921,8 +1926,8 @@ if($("#joyoChips"))$("#joyoChips").addEventListener("click",e=>{const c=e.target
   fJoyo=c.dataset.j;setChips("#joyoChips",c);renderStudy();});
 $("#patLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   pLv=c.dataset.l;setChips("#patLv",c);renderPat();});
-$("#qStudy").addEventListener("input",()=>renderStudy());
-$("#qPat").addEventListener("input",()=>renderPat());
+$("#qStudy").addEventListener("input",debounce(()=>renderStudy(),150));
+$("#qPat").addEventListener("input",debounce(()=>renderPat(),150));
 $("#patCat").addEventListener("change",()=>renderPat());
 
 (function(){

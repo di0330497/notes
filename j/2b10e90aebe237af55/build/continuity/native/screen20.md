@@ -1,0 +1,172 @@
+# 자동 스크리닝 결과 (화자 나이 인지)
+
+총 장면 1322, 플래그 장면 174, 플래그 줄 247
+태그 과밀(7개+) 장면 26
+
+## 패턴별 (젊은 화자=청년 고정인물 jihu/aki/ken/hana)
+
+- long:55자초과: 35장면 43건 (젊은화자 43)
+- formal:まじ: 34장면 35건 (젊은화자 33)
+- formal:ものだ: 12장면 13건 (젊은화자 12)
+- formal:である: 5장면 5건 (젊은화자 5)
+- meta:教科書: 5장면 8건 (젊은화자 8)
+- formal:あろう: 4장면 4건 (젊은화자 3)
+- formal:ものの: 4장면 4건 (젊은화자 3)
+- formal:に関して: 3장면 3건 (젊은화자 2)
+- formal:に関しては: 3장면 3건 (젊은화자 2)
+- formal:余儀なく: 3장면 3건 (젊은화자 3)
+- formal:をもって: 3장면 4건 (젊은화자 1)
+- formal:ものではない: 3장면 3건 (젊은화자 2)
+- formal:に先立って: 3장면 3건 (젊은화자 1)
+- meta:意味は: 3장면 3건 (젊은화자 2)
+- formal:ものなら: 3장면 4건 (젊은화자 3)
+- meta:という言葉: 3장면 3건 (젊은화자 0)
+- formal:に至って: 3장면 3건 (젊은화자 3)
+- formal:反面: 3장면 4건 (젊은화자 4)
+- formal:たところが: 3장면 3건 (젊은화자 2)
+- formal:につき: 3장면 3건 (젊은화자 2)
+- formal:ばかりか: 2장면 2건 (젊은화자 1)
+- formal:はもとより: 2장면 2건 (젊은화자 1)
+- formal:にあたって: 2장면 2건 (젊은화자 0)
+- formal:にかかわらず: 2장면 4건 (젊은화자 1)
+- formal:に値する: 2장면 2건 (젊은화자 2)
+- formal:をものともせず: 2장면 2건 (젊은화자 2)
+- formal:をよそに: 2장면 2건 (젊은화자 2)
+- formal:を踏まえて: 2장면 2건 (젊은화자 2)
+- formal:に即して: 2장면 3건 (젊은화자 3)
+- formal:あながち: 2장면 2건 (젊은화자 2)
+- formal:到底: 2장면 2건 (젊은화자 2)
+- formal:満更: 2장면 2건 (젊은화자 2)
+- formal:もはや: 2장면 2건 (젊은화자 1)
+- formal:一向に: 2장면 2건 (젊은화자 2)
+- formal:さぞ: 2장면 2건 (젊은화자 2)
+- formal:なまじ: 2장면 2건 (젊은화자 2)
+- formal:一方だ: 2장면 2건 (젊은화자 2)
+- old:ルーズソックス: 2장면 2건 (젊은화자 2)
+- formal:こととて: 2장면 2건 (젊은화자 1)
+- formal:とあって: 2장면 2건 (젊은화자 1)
+- formal:たりとも: 2장면 2건 (젊은화자 2)
+- formal:を限りに: 2장면 3건 (젊은화자 3)
+- formal:にかまけて: 2장면 2건 (젊은화자 1)
+- formal:にかこつけて: 2장면 2건 (젊은화자 2)
+- formal:べからず: 2장면 2건 (젊은화자 2)
+- formal:いかにも: 2장면 2건 (젊은화자 1)
+- formal:模様だ: 2장면 2건 (젊은화자 2)
+- formal:において: 2장면 2건 (젊은화자 2)
+- formal:を通じて: 2장면 2건 (젊은화자 2)
+- formal:ざるを得ない: 1장면 1건 (젊은화자 1)
+
+## 태그 과밀 장면 상위
+
+- p055 (dialogue-pos-05.js) 태그 12/14줄
+- p052 (dialogue-pos-05.js) 태그 11/14줄
+- p053 (dialogue-pos-05.js) 태그 11/14줄
+- p054 (dialogue-pos-05.js) 태그 11/14줄
+- p058 (dialogue-pos-05.js) 태그 11/14줄
+- p060 (dialogue-pos-05.js) 태그 11/14줄
+- p051 (dialogue-pos-05.js) 태그 9/14줄
+- p057 (dialogue-pos-05.js) 태그 9/14줄
+- p062 (dialogue-pos-06.js) 태그 8/14줄
+- p067 (dialogue-pos-06.js) 태그 8/13줄
+- p072 (dialogue-pos-06.js) 태그 8/13줄
+- s012 (dialogue-slang-01.js) 태그 7/22줄
+- s013 (dialogue-slang-01.js) 태그 7/23줄
+- t001 (dialogue-shorts-01.js) 태그 7/14줄
+- t002 (dialogue-shorts-01.js) 태그 7/14줄
+- t004 (dialogue-shorts-01.js) 태그 7/14줄
+- t005 (dialogue-shorts-01.js) 태그 7/14줄
+- t006 (dialogue-shorts-01.js) 태그 7/16줄
+- t007 (dialogue-shorts-01.js) 태그 7/14줄
+- t008 (dialogue-shorts-01.js) 태그 7/13줄
+- t010 (dialogue-shorts-01.js) 태그 7/13줄
+- t011 (dialogue-shorts-01.js) 태그 7/15줄
+- t012 (dialogue-shorts-01.js) 태그 7/13줄
+- p056 (dialogue-pos-05.js) 태그 7/14줄
+- p059 (dialogue-pos-05.js) 태그 7/12줄
+- p071 (dialogue-pos-06.js) 태그 7/13줄
+
+## 플래그 장면 목록 (file별)
+
+- lessons.js: 19 x001,n007,n013,n015,n020,n021,n022,n023,n024,n026,n027,n032,n034,n035,n036 …
+- dialogue-d07.js: 6 d75,d76,d79,d81,d82,d84
+- dialogue-d08.js: 6 d225,d85,d86,d87,d88,d93
+- dialogue-lessons-11.js: 6 e122,e123,e124,e127,e128,e131
+- dialogue-lessons-25.js: 6 e291,e292,e293,e294,e295,e298
+- dialogue-shorts-11.js: 5 t124,t126,t128,t129,t130
+- dialogue-d06.js: 4 d62,d64,d65,d71
+- dialogue-d20.js: 4 d241,d245,d247,d257
+- dialogue-shorts-13.js: 4 t145,t146,t148,t149
+- dialogue-lessons-22.js: 4 e253,e257,e258,e264
+- dialogue-lessons-23.js: 4 e269,e271,e273,e275
+- dialogue-d19.js: 3 d236,d237,d240
+- dialogue-d21.js: 3 d258,d269,d273
+- dialogue-shorts-02.js: 3 t017,t022,t024
+- dialogue-shorts-04.js: 3 t040,t043,t044
+- dialogue-shorts-09.js: 3 t101,t102,t105
+- dialogue-shorts-12.js: 3 t134,t139,t143
+- dialogue-shorts-24.js: 3 t281,t285,t286
+- dialogue-lessons-24.js: 3 e284,e286,e288
+- dialogue-pos-01.js: 3 p001,p005,p007
+- dialogue-pos-10.js: 3 p113,p115,p119
+- dialogue-d18.js: 2 d201,d205
+- dialogue-d23.js: 2 d297,d299
+- dialogue-d24.js: 2 d316,d318
+- dialogue-slang-06.js: 2 s062,s063
+- dialogue-shorts-07.js: 2 t073,t074
+- dialogue-shorts-15.js: 2 t172,t176
+- dialogue-shorts-25.js: 2 t293,t298
+- dialogue-lessons-10.js: 2 e114,e115
+- dialogue-lessons-12.js: 2 e133,e138
+- dialogue-lessons-14.js: 2 e159,e164
+- dialogue-new-05.js: 2 n049,n050
+- dialogue-new-07.js: 2 m003,m014
+- dialogue-pos-06.js: 2 p062,p069
+- dialogue-pos-12.js: 2 p133,p134
+- dialogue-d03.js: 1 d29
+- dialogue-d04.js: 1 d43
+- dialogue-d05.js: 1 d55
+- dialogue-d09.js: 1 d103
+- dialogue-d16.js: 1 d186
+- dialogue-d17.js: 1 d192
+- dialogue-d22.js: 1 d274
+- dialogue-d26.js: 1 d347
+- dialogue-d27.js: 1 d401
+- dialogue-d28.js: 1 d410
+- dialogue-d29.js: 1 d431
+- dialogue-d30.js: 1 d439
+- dialogue-vocab-02.js: 1 v023
+- dialogue-vocab-03.js: 1 v031
+- dialogue-vocab-12.js: 1 v122
+- dialogue-yoji-01.js: 1 y011
+- dialogue-slang-01.js: 1 s013
+- dialogue-slang-02.js: 1 s021
+- dialogue-slang-04.js: 1 s041
+- dialogue-shorts-03.js: 1 t036
+- dialogue-shorts-05.js: 1 t050
+- dialogue-shorts-06.js: 1 t062
+- dialogue-shorts-14.js: 1 t161
+- dialogue-shorts-16.js: 1 t190
+- dialogue-shorts-18.js: 1 t211
+- dialogue-shorts-19.js: 1 t221
+- dialogue-shorts-20.js: 1 t229
+- dialogue-shorts-23.js: 1 t273
+- dialogue-shorts-28.js: 1 t331
+- dialogue-shorts-30.js: 1 t355
+- dialogue-ko-01.js: 1 u011
+- dialogue-ko-03.js: 1 u031
+- dialogue-ko-07.js: 1 u071
+- dialogue-ko-08.js: 1 u081
+- dialogue-lessons-04.js: 1 e040
+- dialogue-lessons-05.js: 1 e057
+- dialogue-lessons-08.js: 1 e085
+- dialogue-lessons-13.js: 1 e155
+- dialogue-lessons-17.js: 1 e198
+- dialogue-lessons-19.js: 1 e220
+- dialogue-lessons-21.js: 1 e246
+- dialogue-lessons-26.js: 1 e302
+- dialogue-daily.js: 1 d373
+- dialogue-new-06.js: 1 n067
+- dialogue-pos-03.js: 1 p033
+- dialogue-pos-04.js: 1 p039
+- dialogue-pos-07.js: 1 p077
+- dialogue-pos-09.js: 1 p098

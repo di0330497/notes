@@ -931,6 +931,8 @@ html.narrow .dlgMeta{margin-left:0;width:100%}
 .modebar button .mc{font-family:var(--mono);font-size:10.5px;color:var(--faint)}
 .modebar button.on .mc{color:var(--primary)}
 html.narrow .modebar{padding:0 14px}
+/* 넓은 화면에서는 사이드바가 탐색을 맡고, 상단 모드바는 중복이라 숨긴다 */
+html:not(.narrow) .modebar{display:none}
 @media(max-width:1150px){
   .modebar{padding:0 10px;gap:0}
   .modebar button{padding:8px 6px;font-size:12px;gap:4px}
