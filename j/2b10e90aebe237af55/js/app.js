@@ -1135,20 +1135,24 @@ function renderTalk(){
 }
 
 /* ── 읽기 화면 — 한 편만 크게, 12줄씩 끊어서 ── */
-let dlgNav=[], dlgCur=null, dlgPart=0;
+let dlgNav=[], dlgCur=null, dlgPart=0, dlgReturnFocus=null;
 function openDlg(id){
   const d=DIALOGS.filter(x=>x.id===id)[0]; if(!d)return;
-  dlgCur=d; dlgPart=0;
   const el=$("#dlgReader"); if(!el)return;
+  if(!el.contains(document.activeElement))dlgReturnFocus=document.activeElement;
+  dlgCur=d; dlgPart=0;
   el.classList.add("on"); el.setAttribute("aria-hidden","false");
   document.body.classList.add("readerOn");
   paintDlg();
+  const cl=$("#rdClose"); if(cl)cl.focus({preventScroll:true});
 }
 function closeDlg(){
   const el=$("#dlgReader"); if(!el)return;
   el.classList.remove("on"); el.setAttribute("aria-hidden","true");
   document.body.classList.remove("readerOn");
   dlgCur=null;lessonCur=null;
+  if(dlgReturnFocus&&dlgReturnFocus.isConnected)dlgReturnFocus.focus({preventScroll:true});
+  dlgReturnFocus=null;
 }
 function paintDlg(){
   const d=dlgCur; if(!d)return;
@@ -1180,7 +1184,13 @@ function paintDlg(){
   const pv=$("#rdPrev"); if(pv)pv.onclick=()=>{if(idx>0)openDlg(dlgNav[idx-1]);};
   const nx=$("#rdNext"); if(nx)nx.onclick=()=>{if(idx>=0&&idx<dlgNav.length-1)openDlg(dlgNav[idx+1]);};
 }
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&(dlgCur||lessonCur))closeDlg();});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"&&(dlgCur||lessonCur)){closeDlg();return;}
+  if(!dlgCur||/INPUT|TEXTAREA|SELECT/.test(e.target?.tagName||""))return;
+  const idx=dlgNav.indexOf(dlgCur.id);
+  if(e.key==="ArrowRight"&&idx>=0&&idx<dlgNav.length-1){e.preventDefault();openDlg(dlgNav[idx+1]);}
+  else if(e.key==="ArrowLeft"&&idx>0){e.preventDefault();openDlg(dlgNav[idx-1]);}
+});
 document.addEventListener("click",e=>{if(e.target&&e.target.id==="dlgReader")closeDlg();});
 
 /* ── 한국어 숨김/보임 · 빈칸 암기 모드 ── */
@@ -1395,7 +1405,7 @@ if($("#talkMode"))$("#talkMode").addEventListener("click",e=>{const c=e.target.c
   /* 모드를 오가도 종류 필터는 그대로 둔다 — 코스는 종류와 무관하다 */
   tkScene="all";if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";
   sceneList();renderTalk();});
-if($("#qTalk"))$("#qTalk").addEventListener("input",()=>renderTalk());
+if($("#qTalk")){let _talkSearchTimer;$("#qTalk").addEventListener("input",()=>{clearTimeout(_talkSearchTimer);_talkSearchTimer=setTimeout(renderTalk,120);});}
 if($("#talkScene")){
   if($("#talkScene").tagName==="SELECT"){
     $("#talkScene").addEventListener("change",e=>{tkScene=e.target.value;renderTalk();});
