@@ -767,15 +767,8 @@ $("#gramLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!
 $("#qGram").addEventListener("input",debounce(()=>renderGrammar(),150));
 
 /* ══════════ 활용표 ══════════ */
-let cjG="all";
-(function(){
-  if(!hasCONJ)return;
-  const seen=[],name={};
-  CONJ.forEach(c=>{if(!name[c.g]){name[c.g]=c.gn;seen.push(c.g);}});
-  let h='<button class="chip on" data-g="all">전체</button>';
-  seen.forEach(g=>{h+='<button class="chip" data-g="'+g+'">'+esc(name[g])+'</button>';});
-  const el=$("#conjG");if(el)el.innerHTML=h;
-})();
+/* 분류 칩은 문형 탭처럼 JLPT 레벨(N5~N1)로 둔다. 묶음(g/gn) 머리글은 카드 섹션으로 남긴다 */
+let cjLv="all";
 function cellExHTML(ex){
   if(!ex)return "";
   const arr=Array.isArray(ex)?ex:[ex];
@@ -793,7 +786,7 @@ function renderConj(hlId){
   if(!hasCONJ){$("#view-conj").innerHTML=loadFail("conj");return;}
   const q=$("#qConj").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=CONJ.filter(c=>{
-    if(cjG!=="all"&&c.g!==cjG)return false;
+    if(cjLv!=="all"&&String(c.lv)!==cjLv)return false;
     if(!q)return true;
     const cellTexts=[];(c.exCells||[]).forEach(row=>(row||[]).forEach(x=>{
       if(Array.isArray(x))x.forEach(y=>{if(y)cellTexts.push(y.s,y.ko);});
@@ -815,18 +808,18 @@ function renderConj(hlId){
       +'</div>'});
   });
   PGFN.conj=()=>renderConj(hlId);
-  pgFlush("conj",pgSig(cjG,q),blk,"#view-conj","conj");
+  pgFlush("conj",pgSig(cjLv,q),blk,"#view-conj","conj");
   setCount(MODE.conj+" "+num(keep.length)+"표","표 "+num(rows)+"행");
   if(hlId){pgGoto("conj",hlId);focusCard("#cj-"+hlId);}
 }
 function gotoConj(id){
   switchView("conj");
-  $("#qConj").value="";cjG="all";
-  chipAll("#conjG","g");
+  $("#qConj").value="";cjLv="all";
+  chipAll("#conjLv","l");
   renderConj(id);
 }
-if($("#conjG"))$("#conjG").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  cjG=c.dataset.g;setChips("#conjG",c);renderConj();});
+if($("#conjLv"))$("#conjLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  cjLv=c.dataset.l;setChips("#conjLv",c);renderConj();});
 if($("#qConj"))$("#qConj").addEventListener("input",debounce(()=>renderConj(),150));
 
 /* ══════════════════════════════════════════════════════════
@@ -1553,7 +1546,7 @@ if($("#btalkKo"))$("#btalkKo").setAttribute("aria-label","한국어 뜻 켜기/�
 if($("#btalkCloze"))$("#btalkCloze").onclick=()=>{tkCloze=!tkCloze;applyCloze();
   toast(tkCloze?"빈칸 암기 모드 ON — 밑줄 표현에 마우스를 올리거나 눌러 확인하세요":"빈칸 암기 모드 OFF");};
 /* ══════════ 구어체 ══════════ */
-let spSec="all",spLv="all";
+let spLv="all";
 /* 묶음 기준은 sec 가 아니라 sn 이다.
    dialect.js 는 sec 하나("dialect")에 関東·関西·語尾·音変化·語彙 다섯 묶음을
    sn 으로 갈라 넣었다. sec 로 묶으면 48개가 「関東弁 — 語尾」 하나에 통째로 사라진다.
@@ -1563,19 +1556,11 @@ if(hasSPOKEN){(function(){
   const order=[];SPOKEN.forEach(x=>{const k=SPKEY(x);if(order.indexOf(k)<0)order.push(k);});
   SPOKEN.sort((a,b)=>order.indexOf(SPKEY(a))-order.indexOf(SPKEY(b)));
 })();}
-(function(){
-  if(!hasSPOKEN)return;
-  const seen=[],name={};
-  SPOKEN.forEach(x=>{const k=SPKEY(x);if(!name[k]){name[k]=k;seen.push(k);}});
-  let h='<button class="chip on" data-s="all">전체</button>';
-  seen.forEach(s=>{h+='<button class="chip" data-s="'+esc(s)+'">'+esc(s)+'</button>';});
-  const el=$("#spokenSec");if(el)el.innerHTML=h;
-})();
+/* 분류 칩은 JLPT 레벨만 둔다. 묶음(sn) 머리글은 카드 섹션으로 남긴다 */
 function renderSpoken(){
   if(!hasSPOKEN){$("#view-spoken").innerHTML=loadFail("spoken");return;}
   const q=$("#qSpoken").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=SPOKEN.filter(x=>{
-    if(spSec!=="all"&&SPKEY(x)!==spSec)return false;
     if(spLv!=="all"&&String(x.lv)!==spLv)return false;
     return !q||hay(x.t,x.rule,x.warn,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
@@ -1601,12 +1586,10 @@ function renderSpoken(){
       +'</div>'});
   });
   PGFN.spoken=()=>renderSpoken();
-  pgFlush("spoken",pgSig(spSec,spLv,q),blk,"#view-spoken","spoken");
+  pgFlush("spoken",pgSig(spLv,q),blk,"#view-spoken","spoken");
   setCount(MODE.spoken+" "+num(keep.length)+"항목","변환 "+num(pairs)+"쌍");
   bindJumps("#view-spoken");
 }
-if($("#spokenSec"))$("#spokenSec").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  spSec=c.dataset.s;setChips("#spokenSec",c);renderSpoken();});
 if($("#spokenLv"))$("#spokenLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   spLv=c.dataset.l;setChips("#spokenLv",c);renderSpoken();});
 if($("#qSpoken"))$("#qSpoken").addEventListener("input",debounce(()=>renderSpoken(),150));
@@ -1710,12 +1693,38 @@ if($("#qPos"))$("#qPos").addEventListener("input",debounce(()=>renderPos(),150))
 
 /* ══════════ 표현·관용구 ══════════ */
 const EXPR_CATNAME={"aizuchi":"아이즈치(相槌)","kimari":"상용구·정형구(決まり文句)","spoken":"구어 표현(口語表現)","kanyou":"관용구·숙어(慣用句)"};
-let exCat="all";
+let exLv="all";
+/* 표현 항목에는 레벨이 없다. 대화에서 "표현 · …"로 태그된 가장 쉬운 자리의 레벨을 빌린다.
+   태그가 없는 두어 개는 분류 기본값으로 보정한다 */
+let EXPR_LV=null;
+function exprLvOf(x){
+  if(!EXPR_LV){
+    EXPR_LV={};
+    (typeof DIALOGS!=="undefined"?DIALOGS:[]).forEach(d=>{
+      const lv=String(d.lv||"");
+      if(!/^[1-5]$/.test(lv))return;
+      const put=raw=>{
+        if(!raw)return;
+        const key=stripM(String(raw)).replace(/\s+/g,"");
+        if(!key)return;
+        const p=EXPR_LV[key];
+        if(p===undefined||+lv>+p)EXPR_LV[key]=lv;
+      };
+      (d.lines||[]).forEach(l=>{
+        if(l.item&&l.item.indexOf("표현")===0){const i=l.item.indexOf("·");put(i>=0?l.item.slice(i+1):l.item);}
+      });
+      (d.tags||[]).forEach(t=>{if(t&&t[0]==="표현")put(t[1]);});
+    });
+  }
+  const hit=EXPR_LV[String(x.expr).replace(/\s+/g,"")];
+  if(hit)return hit;
+  return {aizuchi:"5",kimari:"5",spoken:"4",kanyou:"3"}[x.cat]||"3";
+}
 function renderExpr(){
   if(typeof EXPR==="undefined"){$("#view-expr").innerHTML=loadFail("expr");return;}
   const q=$("#qExpr").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=EXPR.filter(x=>{
-    if(exCat!=="all"&&x.cat!==exCat)return false;
+    if(exLv!=="all"&&exprLvOf(x)!==exLv)return false;
     return !q||hay(x.expr,x.reading,x.mean,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
   const perCat={};keep.forEach(x=>{perCat[x.cat]=(perCat[x.cat]||0)+1;});
@@ -1724,17 +1733,17 @@ function renderExpr(){
     if(x.cat!==curCat){curCat=x.cat;
       blk.push({t:"h",lv:0,html:secHd(x.cat,EXPR_CATNAME[x.cat]||x.cat,perCat[x.cat]+"개")});}
     blk.push({t:"c",k:x.expr,html:'<div class="uCard" data-c="'+esc(x.cat)+'">'
-      +uTop("",fmt(x.expr),x.reading||"",true)
+      +uTop(lvBadge(exprLvOf(x)),fmt(x.expr),x.reading||"",true)
       +meanBox(x.mean)
       +exList(x.ex,{itemKind:"표현",itemKey:x.expr})
       +'</div>'});
   });
   PGFN.expr=()=>renderExpr();
-  pgFlush("expr",pgSig(exCat,q),blk,"#view-expr","expr");
+  pgFlush("expr",pgSig(exLv,q),blk,"#view-expr","expr");
   setCount(MODE.expr+" "+num(keep.length)+"개",Object.keys(perCat).length+"분류");
 }
-$("#exprCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  exCat=c.dataset.c;setChips("#exprCat",c);renderExpr();});
+$("#exprLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  exLv=c.dataset.l;setChips("#exprLv",c);renderExpr();});
 $("#qExpr").addEventListener("input",debounce(()=>renderExpr(),150));
 
 /* ══════════ 생활 바이블 — 2026 도쿄·가나가와 고증 사전 ══════════ */
@@ -1819,10 +1828,10 @@ function buildGsIndex(){
       $("#qPos").value=stripM(x.w);renderPos();}}));
   if(hasSPOKEN)SPOKEN.forEach(x=>I.push({k:"spoken",label:x.t,sub:x.sn,
     hay:hay(x.t,x.rule,x.warn,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])),
-    go:()=>{switchView("spoken");spSec="all";chipAll("#spokenSec","s");$("#qSpoken").value=stripM(x.t);renderSpoken();}}));
+    go:()=>{switchView("spoken");spLv="all";chipAll("#spokenLv","l");$("#qSpoken").value=stripM(x.t);renderSpoken();}}));
   if(typeof EXPR!=="undefined")EXPR.forEach(x=>I.push({k:"expr",label:x.expr,sub:(EXPR_CATNAME[x.cat]||x.cat)+" · "+x.mean,
     hay:hay(x.expr,x.reading,x.mean,(x.ex||[]).map(e=>[e.s,e.ko])),
-    go:()=>{switchView("expr");exCat="all";chipAll("#exprCat","c");$("#qExpr").value=x.expr;renderExpr();}}));
+    go:()=>{switchView("expr");exLv="all";chipAll("#exprLv","l");$("#qExpr").value=x.expr;renderExpr();}}));
   if(typeof BIBLE!=="undefined")BIBLE.forEach(s=>I.push({k:"bible",label:s.title,sub:"생활 바이블",
     hay:hay(s.title,s.search),
     go:()=>{switchView("bible");bibleSec="all";chipAll("#bibleChips","b");$("#qBible").value="";renderBible();}}));
@@ -1879,10 +1888,10 @@ const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv=
   study:["#qStudy",()=>{fLv="all";chipAll("#lvChips","l");fJoyo="all";chipAll("#joyoChips","j");renderStudy();}],
   pat:["#qPat",()=>{pLv="all";chipAll("#patLv","l");$("#patCat").value="all";renderPat();}],
   gram:["#qGram",()=>{gCh="all";gLv="all";chipAll("#gramCh","c");chipAll("#gramLv","l");renderGrammar();}],
-  conj:["#qConj",()=>{cjG="all";chipAll("#conjG","g");renderConj();}],
+  conj:["#qConj",()=>{cjLv="all";chipAll("#conjLv","l");renderConj();}],
   pos:["#qPos",()=>{posP="all";chipAll("#posP","l");chipAll("#posView","m");posMode="group";renderPos();}],
-  spoken:["#qSpoken",()=>{spSec="all";spLv="all";chipAll("#spokenSec","s");chipAll("#spokenLv","l");renderSpoken();}],
-  expr:["#qExpr",()=>{exCat="all";chipAll("#exprCat","c");renderExpr();}],
+  spoken:["#qSpoken",()=>{spLv="all";chipAll("#spokenLv","l");renderSpoken();}],
+  expr:["#qExpr",()=>{exLv="all";chipAll("#exprLv","l");renderExpr();}],
   bible:["#qBible",()=>{bibleSec="all";chipAll("#bibleChips","b");renderBible();}]};
 function gsToTab(k,q){const t=GS_TAB[k];if(!t)return;gsClose();$("#qAll").blur();switchView(k);$(t[0]).value=q;t[1]();}
 function gsClose(){const p=$("#gsPanel");if(p){p.hidden=true;}gsCursor=-1;}
@@ -2194,8 +2203,8 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   var tl=$(".tabs"); if(tl){tl.setAttribute("role","group");tl.setAttribute("aria-label","보기 전환");}
   $$(".tab").forEach(function(t){t.setAttribute("aria-pressed",t.classList.contains("on"));});
   var glab={lvChips:"JLPT 레벨 필터",patLv:"JLPT 레벨 필터",gramLv:"JLPT 레벨 필터",gramCh:"문법 장 필터",
-            conjG:"활용표 묶음 필터",posP:"JLPT 레벨 필터",posView:"품사 사전 보기 전환",
-            spokenSec:"구어체 분류 필터",exprCat:"표현 분류 필터"};
+            conjLv:"JLPT 레벨 필터",posP:"JLPT 레벨 필터",posView:"품사 사전 보기 전환",
+            spokenLv:"JLPT 레벨 필터",exprLv:"JLPT 레벨 필터"};
   Object.keys(glab).forEach(function(id){var el=$("#"+id);if(el){el.setAttribute("role","group");el.setAttribute("aria-label",glab[id]);}});
   $$(".chip").forEach(function(c){c.setAttribute("aria-pressed",c.classList.contains("on"));});
   [["qStudy","한자·뜻·읽기·예문 검색"],["qPat","문형·의미 검색"],["qGram","문법 검색"],

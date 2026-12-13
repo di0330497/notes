@@ -335,7 +335,14 @@
               <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
               <input id="qConj" type="search" placeholder="활용형·규칙  ( / )" autocomplete="off">
             </div>
-            <div class="chips" id="conjG"></div>
+            <div class="chips lvchips" id="conjLv">
+              <button class="chip on" data-l="all">N 전체</button>
+              <button class="chip lv5" data-l="5">N5</button>
+              <button class="chip lv4" data-l="4">N4</button>
+              <button class="chip lv3" data-l="3">N3</button>
+              <button class="chip lv2" data-l="2">N2</button>
+              <button class="chip lv1" data-l="1">N1</button>
+            </div>
             <button class="furi" data-furi>ふりがな ON</button>
           </div>
 
@@ -394,7 +401,6 @@
               <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
               <input id="qSpoken" type="search" placeholder="축약·종조사·유행어  ( / )" autocomplete="off">
             </div>
-            <div class="chips" id="spokenSec"></div>
             <div class="chips lvchips" id="spokenLv">
               <button class="chip on" data-l="all">N 전체</button>
               <button class="chip lv5" data-l="5">N5</button>
@@ -426,12 +432,13 @@
               <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
               <input id="qExpr" type="search" placeholder="표현·뜻  ( / )" autocomplete="off">
             </div>
-            <div class="chips" id="exprCat">
-              <button class="chip on" data-c="all">전체</button>
-              <button class="chip" data-c="aizuchi">아이즈치</button>
-              <button class="chip" data-c="kimari">상용구·정형구</button>
-              <button class="chip" data-c="spoken">구어 표현</button>
-              <button class="chip" data-c="kanyou">관용구·숙어</button>
+            <div class="chips lvchips" id="exprLv">
+              <button class="chip on" data-l="all">N 전체</button>
+              <button class="chip lv5" data-l="5">N5</button>
+              <button class="chip lv4" data-l="4">N4</button>
+              <button class="chip lv3" data-l="3">N3</button>
+              <button class="chip lv2" data-l="2">N2</button>
+              <button class="chip lv1" data-l="1">N1</button>
             </div>
             <button class="furi" data-furi>ふりがな ON</button>
           </div>
@@ -692,7 +699,7 @@
 <script src="data/conjugation-ex.js?v=20261212-final10"></script>
 <script src="data/cast-patch.js?v=20261130-cast7"></script>
 <script src="data/bible-data.js?v=20261212-final15"></script>
-<script src="js/app.js?v=20261213-final36"></script>
+<script src="js/app.js?v=20261213-final37"></script>
 <script src="js/ui.js?v=20261213-final24"></script>
 </body>
 </html>
