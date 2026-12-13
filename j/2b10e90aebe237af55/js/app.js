@@ -603,14 +603,13 @@ document.addEventListener("keydown",e=>{
 /* ══════════ 문형 사전 — 의미 분류 → 클러스터 2단 묶음 ══════════ */
 let pLv="all";
 function renderPat(hlPat){
-  const q=$("#qPat").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,""),cat=$("#patCat").value;
+  const q=$("#qPat").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   /* 원본 순서를 유지하면서 cat → clu 두 단계로 버킷에 담는다.
      정렬하지 않고 "처음 나온 순서"를 쓰므로 레벨 흐름이 흐트러지지 않는다 */
   const order=[],bucket={};
   let n=0;
   PATS.forEach(p=>{
     if(pLv!=="all"&&p.lv!==pLv)return;
-    if(cat!=="all"&&p.cat!==cat)return;
     if(q&&!hay(p.pat,p.mean,p.clu,p.ex.map(x=>[x.s,x.ko])).includes(q))return;
     n++;
     if(!bucket[p.cat]){bucket[p.cat]={order:[],clu:{}};order.push(p.cat);}
@@ -636,7 +635,7 @@ function renderPat(hlPat){
     });
   });
   PGFN.pat=()=>renderPat(hlPat);
-  pgFlush("pat",pgSig(pLv,cat,q),blk,"#view-pat","pat");
+  pgFlush("pat",pgSig(pLv,q),blk,"#view-pat","pat");
   setCount(MODE.pat+" "+num(n)+"개","의미 분류 "+order.length+"갈래");
   if(hlPat){pgGoto("pat",hlPat);focusCard("#view-pat .uCard.hl");}
 }
@@ -644,7 +643,6 @@ function gotoPat(p){
   switchView("pat");
   $("#qPat").value=p;pLv="all";
   chipAll("#patLv","l");
-  $("#patCat").value="all";
   renderPat(p);
 }
 
@@ -1764,7 +1762,7 @@ if($("#bibleChips"))$("#bibleChips").addEventListener("click",e=>{const c=e.targ
 if($("#qBible"))$("#qBible").addEventListener("input",debounce(()=>renderBible(),150));
 
 /* ══════════ 통합 검색 — 일곱 모드를 한 번에 훑는다 ══════════ */
-const GS_ORDER=["talk","btalk","study","pat","gram","conj","pos","spoken","expr","bible"];
+const GS_ORDER=["talk","study","pat","gram","conj","pos","spoken","expr"];
 let GS_INDEX=null,GS_FLAT=[],gsCursor=-1;
 function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)setChips(sel,c);}
 /* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,454자의 예문까지 실으므로
@@ -1878,17 +1876,13 @@ function gsRender(){
 const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv="all";tkKind="all";tkSrc="all";
     if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";else chipAll("#talkScene","sc");
     chipAll("#talkLv","l");renderTalk();}],
-  btalk:["#qBtalk",()=>{btScene="all";btWho="all";btLv="all";
-    if($("#btalkScene"))$("#btalkScene").value="all";if($("#btalkWho"))$("#btalkWho").value="all";
-    chipAll("#btalkLv","l");renderBtalk();}],
   study:["#qStudy",()=>{fLv="all";chipAll("#lvChips","l");fJoyo="all";chipAll("#joyoChips","j");renderStudy();}],
-  pat:["#qPat",()=>{pLv="all";chipAll("#patLv","l");$("#patCat").value="all";renderPat();}],
+  pat:["#qPat",()=>{pLv="all";chipAll("#patLv","l");renderPat();}],
   gram:["#qGram",()=>{gLv="all";chipAll("#gramLv","l");renderGrammar();}],
   conj:["#qConj",()=>{cjLv="all";chipAll("#conjLv","l");renderConj();}],
   pos:["#qPos",()=>{posP="all";chipAll("#posP","l");chipAll("#posView","m");posMode="group";renderPos();}],
   spoken:["#qSpoken",()=>{spLv="all";chipAll("#spokenLv","l");renderSpoken();}],
-  expr:["#qExpr",()=>{exLv="all";chipAll("#exprLv","l");renderExpr();}],
-  bible:["#qBible",()=>{bibleSec="all";chipAll("#bibleChips","b");renderBible();}]};
+  expr:["#qExpr",()=>{exLv="all";chipAll("#exprLv","l");renderExpr();}]};
 function gsToTab(k,q){const t=GS_TAB[k];if(!t)return;gsClose();$("#qAll").blur();switchView(k);$(t[0]).value=q;t[1]();}
 function gsClose(){const p=$("#gsPanel");if(p){p.hidden=true;}gsCursor=-1;}
 function gsPick(i){const it=GS_FLAT[i];if(!it)return;gsClose();$("#qAll").blur();it.go();}
@@ -1965,10 +1959,10 @@ function gsMove(d){
 })();
 /* ══════════ 탭/툴바 ══════════ */
 const VIEWS=GS_ORDER;
-const TBID={talk:"tbTalk",btalk:"tbBtalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",expr:"tbExpr",bible:"tbBible"};
-const NOTEID={talk:"noteTalk",btalk:"noteBtalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",expr:"noteExpr",bible:"noteBible"};
+const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",expr:"tbExpr"};
+const NOTEID={talk:"noteTalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",expr:"noteExpr"};
 const RENDER={study:renderStudy,pat:renderPat,gram:renderGrammar,conj:renderConj,
-              pos:renderPos,spoken:renderSpoken,expr:renderExpr,talk:renderTalk,btalk:renderBtalk,bible:renderBible};
+              pos:renderPos,spoken:renderSpoken,expr:renderExpr,talk:renderTalk};
 /* 스크롤 컨테이너 — 셸이 .scroll 을 엔진으로 쓰므로 창이 아니라 그쪽을 되감는다 */
 const SCROLL=function(){return document.getElementById("main")||document.scrollingElement;};
 function scrollTop(){const s=SCROLL();if(s&&s.scrollTo)s.scrollTo({top:0});else window.scrollTo({top:0});}
@@ -2005,8 +1999,8 @@ function showCover(){
     expr:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/><path d=\"M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/></svg>",
     bible:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>"
   };
-  var LABEL={talk:"대화",btalk:"바이블 대화",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-             pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블"};
+  var LABEL={talk:"대화",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
+             pos:"품사 사전",spoken:"구어체",expr:"표현·관용구"};
   var items=[{v:"cover",t:"표지",ic:ICON.cover}].concat(
     (typeof VIEWS!=="undefined"?VIEWS:[]).map(function(v){
       return {v:v,t:LABEL[v]||v,ic:ICON[v]||""};
@@ -2051,7 +2045,7 @@ function switchView(v){
 function setCrumb(v){
   const el=$("#crumb");if(!el)return;
   const FULL={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",bible:"생활 바이블",talk:"대화",btalk:"바이블 대화",cover:""};
+              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"대화",cover:""};
   const label=FULL[v]||"";
   el.innerHTML="<b>빈도순 일본어</b>"+(label?" · "+label:"");
   document.title=(label?label+" · ":"")+"빈도순 일본어";
@@ -2077,7 +2071,6 @@ $("#patLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c
   pLv=c.dataset.l;setChips("#patLv",c);renderPat();});
 $("#qStudy").addEventListener("input",debounce(()=>renderStudy(),150));
 $("#qPat").addEventListener("input",debounce(()=>renderPat(),150));
-$("#patCat").addEventListener("change",()=>renderPat());
 
 (function(){
   const btn=$("#fltToggle"); if(!btn) return;
@@ -2136,9 +2129,7 @@ document.addEventListener("click",e=>{
   applyKo();
 })();
 
-/* 문형 의미 분류 셀렉트 */
-(function(){const seen=new Set();PATS.forEach(p=>{if(seen.has(p.cat))return;seen.add(p.cat);
-  const o=document.createElement("option");o.value=p.cat;o.textContent=CATNAME[p.cat]||p.cat;$("#patCat").appendChild(o);});})();
+/* 문형 분류 칩은 JLPT 레벨만 둔다. 의미 분류 머리글은 카드 섹션으로 남긴다 */
 
 /* 순위 이동 입력칸의 상한은 실제 한자 수에 맞춘다 */
 $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
@@ -2179,15 +2170,13 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   const exprCat=(typeof EXPR!=="undefined")?new Set(EXPR.map(x=>x.cat)).size:0;
   const props=[
     ["대화",num(talkDialog)+"편",num(talkLines)+"줄"],
-    ["바이블 대화",num(btalkDialog)+"편",num(btalkLines)+"줄"],
     ["한자 사전",num(kanji)+"자","상용 2,136 · 상용 외 464 · 식재료 47"],
-    ["문형 사전",num(pats)+"개","N5~N1 · 의미 분류 "+new Set(PATS.map(p=>p.cat)).size+"갈래"],
+    ["문형 사전",num(pats)+"개","JLPT N5~N1"],
     ["문법",num(gram)+"항목",gramCh+"장"],
     ["활용표",num(conj)+"표","표 "+num(conjRows)+"행"],
     ["품사 사전",num(pos+WORDS.length)+"항목","묶음 "+num(pos)+" · 표 "+num(posRows)+"행 · 낱말 "+num(WORDS.length)],
     ["구어체",num(spoken)+"항목","변환 "+num(spRows)+"쌍"],
-    ["표현·관용구",num(expr)+"개",exprCat+"분류"],
-    ["생활 바이블",num((typeof BIBLE!=="undefined"?BIBLE.length:0))+"섹션","2026 도쿄·가나가와 생활 고증"]
+    ["표현·관용구",num(expr)+"개",exprCat+"분류"]
   ];
   const el=$("#props");
   if(el)el.innerHTML=props.map(p=>'<div class="prop"><span class="prop-k">'+p[0]+'</span>'
@@ -2206,7 +2195,6 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   [["qStudy","한자·뜻·읽기·예문 검색"],["qPat","문형·의미 검색"],["qGram","문법 검색"],
    ["qConj","활용표 검색"],["qPos","품사 사전 검색"],["qSpoken","구어체 검색"],["qExpr","표현·관용구 검색"]].forEach(function(a){
     var el=$("#"+a[0]);if(el)el.setAttribute("aria-label",a[1]);});
-  var pcs=$("#patCat"); if(pcs)pcs.setAttribute("aria-label","문형 의미 분류 필터");
   $$(".pgRank").forEach(function(el){el.setAttribute("aria-label","순위로 이동 (숫자 입력)");});
   var cnt=$("#cnt"); if(cnt){cnt.setAttribute("role","status");cnt.setAttribute("aria-live","polite");}
   var ft=$("#fltToggle"); if(ft){ft.setAttribute("aria-controls","tbStudy");ft.setAttribute("aria-expanded","false");}

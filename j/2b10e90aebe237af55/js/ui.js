@@ -56,8 +56,8 @@
   /* ── 빵부스러기: 지금 보고 있는 학습 모드를 위에 적는다 ── */
   var crumb=document.getElementById('crumb');
   var LABEL={study:'학습 카드',pat:'문형 사전',gram:'문법',conj:'활용표',
-             pos:'품사 사전',spoken:'구어체',expr:'표현·관용구',talk:'대화',btalk:'바이블 대화',bible:'생활 바이블'};
-  var ORDER=['talk','btalk','study','pat','gram','conj','pos','spoken','expr','bible'];
+             pos:'품사 사전',spoken:'구어체',expr:'표현·관용구',talk:'대화'};
+  var ORDER=['talk','study','pat','gram','conj','pos','spoken','expr'];
   function paintCrumb(){
     var on=document.querySelector('.tab.on');
     var cover=document.querySelector('.page.on#page-cover');
