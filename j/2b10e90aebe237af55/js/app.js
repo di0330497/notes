@@ -213,7 +213,7 @@ function uTop(badge,title,meta,jp){
 }
 /* 섹션 헤딩 — 코드 배지 → 이름 → 오른쪽 개수. 레일 색은 화면(#view-*)이 정한다 */
 function secHd(code,name,meta){
-  return '<div class="secHd"><span class="pn">'+esc(code)+'</span>'+esc(name)
+  return '<div class="secHd">'+(code?'<span class="pn">'+esc(code)+'</span>':"")+esc(name)
     +(meta?'<span class="pn2">'+esc(meta)+'</span>':"")+'</div>';
 }
 /* 카드 안에 접개로 넣는 형태 — 카드가 너무 길어지지 않게 */
@@ -640,7 +640,7 @@ function renderPat(hlPat){
   const blk=[];
   order.forEach(c=>{
     const b=bucket[c],cnt=b.order.reduce((a,k)=>a+b.clu[k].length,0);
-    blk.push({t:"h",lv:0,html:secHd(c,CATNAME[c]||c,cnt+"개 · "+b.order.length+"묶음")});
+    blk.push({t:"h",lv:0,html:secHd("",CATNAME[c]||c,cnt+"개 · "+b.order.length+"묶음")});
     b.order.forEach(k=>{
       const list=b.clu[k];
       blk.push({t:"h",lv:1,html:'<div class="cluHd">'+esc(k)+'<em>'+list.length+'</em></div>'});
@@ -766,7 +766,7 @@ function renderGrammar(){
   const perCh={};keep.forEach(g=>{perCh[g.ch]=(perCh[g.ch]||0)+1;});
   const blk=[];let curCh="";
   keep.forEach(g=>{
-    if(g.ch!==curCh){curCh=g.ch;blk.push({t:"h",lv:0,html:secHd(g.ch,g.cn,perCh[g.ch]+"항목")});}
+    if(g.ch!==curCh){curCh=g.ch;blk.push({t:"h",lv:0,html:secHd("",g.cn,perCh[g.ch]+"항목")});}
     const cid=conjLinkFor(g.t), pid=posLinkFor(g.t);
     const foot=[
       cid?'<span class="jumpBadge" data-cj="'+cid+'">'+fmt(CONJBYID[cid].t)+'</span>':"",
@@ -822,7 +822,7 @@ function renderConj(hlId){
   const blk=[];let curG="",rows=0;
   keep.forEach(c=>{
     rows+=c.rows.length;
-    if(c.g!==curG){curG=c.g;blk.push({t:"h",lv:0,html:secHd(c.g,c.gn,perG[c.g]+"표")});}
+    if(c.g!==curG){curG=c.g;blk.push({t:"h",lv:0,html:secHd("",c.gn,perG[c.g]+"표")});}
     blk.push({t:"c",k:c.id,html:'<div class="uCard'+(hlId===c.id?" hl":"")+'" id="cj-'+esc(c.id)+'">'
       +uTop(lvBadge(c.lv),fmt(c.t),c.id)
       +'<div class="uDesc">'+fmt(c.desc)+'</div>'
@@ -1646,7 +1646,7 @@ function renderPosGroup(hlId){
   const blk=[];let curG="",rows=0;
   keep.forEach(x=>{
     rows+=x.rows.length;
-    if(x.gn!==curG){curG=x.gn;blk.push({t:"h",lv:0,html:secHd(x.g,x.gn,perG[x.g]+"항목")});}
+    if(x.gn!==curG){curG=x.gn;blk.push({t:"h",lv:0,html:secHd("",x.gn,perG[x.g]+"항목")});}
     /* 표제어가 있는 항목은 낱말을 앞세우고, 묶음 항목은 제목만 세운다 */
     const title=x.w
       ? '<span class="posW">'+fmt(x.w)+'</span>'+fmt(x.t.replace(/^.*?—\s*/,""))
@@ -1662,7 +1662,7 @@ function renderPosGroup(hlId){
   });
   PGFN.pos=()=>renderPosGroup(hlId);
   pgFlush("pos",pgSig(posP,posMode,q),blk,"#view-pos","pos");
-  setCount(MODE.pos+" 묶음 "+num(keep.length)+"항목","표 "+num(rows)+"행 · 낱말 "+num(WORDS.length)+"개");
+  setCount(MODE.pos+" 묶음 "+num(keep.length)+"항목","표 "+num(rows)+"행");
   if(hlId){pgGoto("pos",hlId);focusCard("#ps-"+hlId);}
 }
 /* 낱말 보기 — 낱말 하나에 카드 하나. 다른 화면과 같은 예문 블록을 쓴다 */
@@ -1692,7 +1692,7 @@ function renderPosWord(){
   const blk=[];
   order.forEach(k=>{
     const [g,c]=k.split("\u0001");
-    blk.push({t:"h",lv:0,html:secHd(c,(PNAME[g]||g)+" · "+(WCAT[c]||c),bucket[k].length+"낱말")});
+    blk.push({t:"h",lv:0,html:secHd("",(PNAME[g]||g)+" · "+(WCAT[c]||c),bucket[k].length+"낱말")});
     bucket[k].forEach(x=>{blk.push({t:"c",k:stripM(x.w),html:wordCard(x)});});
   });
   PGFN.posW=()=>renderPosWord();
@@ -1756,7 +1756,7 @@ function renderExpr(){
   const blk=[];let curCat="";
   keep.forEach(x=>{
     if(x.cat!==curCat){curCat=x.cat;
-      blk.push({t:"h",lv:0,html:secHd(x.cat,EXPR_CATNAME[x.cat]||x.cat,perCat[x.cat]+"개")});}
+      blk.push({t:"h",lv:0,html:secHd("",EXPR_CATNAME[x.cat]||x.cat,perCat[x.cat]+"개")});}
     blk.push({t:"c",k:x.expr,html:'<div class="uCard" data-c="'+esc(x.cat)+'">'
       +uTop(lvBadge(exprLvOf(x)),fmt(x.expr),x.reading||"",true)
       +meanBox(x.mean)
@@ -2179,20 +2179,24 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   const btalkLines=allDialogs.filter(isBibleDlg).reduce((a,d)=>a+(d.lines||[]).length,0);
   const set=(id,v)=>{const el=$("#"+id);if(el)el.textContent=num(v);};
   set("cntStudy",kanji);set("cntPat",pats);set("cntGram",gram);
-  set("cntConj",conj);set("cntPos",pos+WORDS.length);set("cntSpoken",spoken);set("cntExpr",expr);
+  set("cntConj",conj);set("cntSpoken",spoken);set("cntExpr",expr);
+  /* 품사 개수는 합산(1,116) 대신 묶음·낱말 둘을 함께 적는다 — 페이지 칩과 같은 셈 */
+  const posLabel=num(pos)+"·"+num(WORDS.length);
+  const cpEl=$("#cntPos");if(cpEl)cpEl.textContent=posLabel;
   set("cntBible",(typeof BIBLE!=="undefined"?BIBLE.length:0));
   set("cntBtalk",btalkDialog);
   /* 상단 탭 스트립에도 같은 개수를 둔다 */
   const COPY={talk:talkDialog,btalk:btalkDialog,study:kanji,pat:pats,gram:gram,conj:conj,
-              pos:pos+WORDS.length,spoken:spoken,expr:expr,bible:(typeof BIBLE!=="undefined"?BIBLE.length:0)};
+              pos:posLabel,spoken:spoken,expr:expr,bible:(typeof BIBLE!=="undefined"?BIBLE.length:0)};
   $$("#modebar .mc").forEach(function(el){
     const v=el.dataset.for;
-    if(COPY[v]!=null){el.textContent=num(COPY[v]);el.style.display="";}
+    if(COPY[v]!=null){el.textContent=(typeof COPY[v]==="number"?num(COPY[v]):COPY[v]);el.style.display="";}
   });
   /* LESSONS 는 DIALOGS 안 장면을 가리키는 목차라, 더하면 두 번 센다 */
   set("cntTalk",talkDialog);
   set("stnTalk",talkDialog);set("stnBtalk",btalkDialog);set("stnStudy",kanji);set("stnPat",pats);set("stnGram",gram);
-  set("stnConj",conj);set("stnPos",pos+WORDS.length);set("stnSpoken",spoken);set("stnExpr",expr);
+  set("stnConj",conj);set("stnSpoken",spoken);set("stnExpr",expr);
+  const spEl=$("#stnPos");if(spEl)spEl.textContent=posLabel;
   set("stnBible",(typeof BIBLE!=="undefined"?BIBLE.length:0));
   const conjRows=hasCONJ?CONJ.reduce((a,c)=>a+c.rows.length,0):0;
   const posRows=hasPOS?POS.reduce((a,x)=>a+x.rows.length,0):0;
@@ -2205,7 +2209,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
     ["문형 사전",num(pats)+"개","JLPT N5~N1"],
     ["문법",num(gram)+"항목",gramCh+"장"],
     ["활용표",num(conj)+"표","표 "+num(conjRows)+"행"],
-    ["품사 사전",num(pos+WORDS.length)+"항목","묶음 "+num(pos)+" · 표 "+num(posRows)+"행 · 낱말 "+num(WORDS.length)],
+    ["품사 사전",num(pos)+"묶음 · "+num(WORDS.length)+"낱말","표 "+num(posRows)+"행 · 묶음 보기/낱말 보기"],
     ["구어체",num(spoken)+"항목","변환 "+num(spRows)+"쌍"],
     ["표현·관용구",num(expr)+"개",exprCat+"분류"]
   ];
