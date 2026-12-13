@@ -602,6 +602,25 @@ document.addEventListener("keydown",e=>{
 
 /* ══════════ 문형 사전 — 의미 분류 → 클러스터 2단 묶음 ══════════ */
 let pLv="all";
+/* 고급 장(M1~M3)은 문형 사전과 표제가 전부 겹쳐 문형으로 일원화했다.
+   데이터는 그대로 두고(되돌리기용) 문법 화면·통합검색에서만 숨긴다 */
+const GRAM_HIDDEN_CH=["M1","M2","M3"];
+const gramVisible=g=>GRAM_HIDDEN_CH.indexOf(g.ch)<0;
+function normPatKey(s){
+  return stripM(String(s||"")).replace(/[〜~～]/g,"").replace(/[\s・·.,，。!?！？()（）「」『』"']/g,"").toLowerCase();
+}
+let PATGRAM=null;
+function patGramItem(pat){
+  if(!PATGRAM){
+    PATGRAM={};
+    (typeof GRAMMAR!=="undefined"?GRAMMAR:[]).forEach(g=>{
+      if(gramVisible(g))return;
+      const k=normPatKey(g.t);
+      if(k&&!PATGRAM[k])PATGRAM[k]=g;
+    });
+  }
+  return PATGRAM[normPatKey(pat)]||null;
+}
 function renderPat(hlPat){
   const q=$("#qPat").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   /* 원본 순서를 유지하면서 cat → clu 두 단계로 버킷에 담는다.
@@ -626,10 +645,20 @@ function renderPat(hlPat){
       const list=b.clu[k];
       blk.push({t:"h",lv:1,html:'<div class="cluHd">'+esc(k)+'<em>'+list.length+'</em></div>'});
       list.forEach(p=>{
+        /* 숨긴 문법 고급 장과 같은 표제면 그 긴 설명과 링크 배지를 이 카드에 싣는다 */
+        const gi=patGramItem(p.pat);
+        const cid=gi?conjLinkFor(gi.t):"", pid=gi?posLinkFor(gi.t):"";
+        const foot=[
+          cid?'<span class="jumpBadge" data-cj="'+cid+'">'+fmt(CONJBYID[cid].t)+'</span>':"",
+          pid?'<span class="jumpBadge jbPos" data-ps="'+pid+'">'+fmt(POSBYID[pid].t)+'</span>':"",
+          gi?relBadges(gi.rel):""
+        ].filter(Boolean).join(" ");
         blk.push({t:"c",k:p.pat,html:'<div class="uCard'+(hlPat===p.pat?" hl":"")+'" data-p="'+esc(p.pat)+'">'
           +uTop(lvBadge(p.lv),fmt(p.pat),CATNAME[p.cat]||p.cat,true)
+          +(gi?'<div class="uDesc">'+fmt(gi.desc)+'</div>':"")
           +meanBox(p.mean)
           +exList(p.ex,{itemKind:"문형",itemKey:p.pat})
+          +(foot?'<div class="uFoot">'+foot+'</div>':"")
           +'</div>'});
       });
     });
@@ -637,6 +666,7 @@ function renderPat(hlPat){
   PGFN.pat=()=>renderPat(hlPat);
   pgFlush("pat",pgSig(pLv,q),blk,"#view-pat","pat");
   setCount(MODE.pat+" "+num(n)+"개","의미 분류 "+order.length+"갈래");
+  bindJumps("#view-pat");
   if(hlPat){pgGoto("pat",hlPat);focusCard("#view-pat .uCard.hl");}
 }
 function gotoPat(p){
@@ -729,6 +759,7 @@ function renderGrammar(){
   const q=$("#qGram").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   /* 장 헤딩에 그 장의 개수를 적으려면 먼저 걸러 놓고 세어야 한다 */
   const keep=GRAMMAR.filter(g=>{
+    if(!gramVisible(g))return false;
     if(gLv!=="all"&&g.lv!==gLv)return false;
     return !q||hay(g.t,g.desc,g.cn,g.ex.map(x=>[x.s,x.ko])).includes(q);
   });
@@ -1805,7 +1836,7 @@ function buildGsIndex(){
   });
   PATS.forEach(p=>I.push({k:"pat",label:p.pat,sub:"N"+p.lv+" · "+p.mean,
     hay:hay(p.pat,p.mean,p.clu,p.ex.map(x=>[x.s,x.ko])),go:()=>gotoPat(p.pat)}));
-  if(typeof GRAMMAR!=="undefined")GRAMMAR.forEach(g=>I.push({k:"gram",label:g.t,sub:g.cn+(g.lv!=="0"?" · N"+g.lv:""),
+  if(typeof GRAMMAR!=="undefined")GRAMMAR.filter(gramVisible).forEach(g=>I.push({k:"gram",label:g.t,sub:g.cn+(g.lv!=="0"?" · N"+g.lv:""),
     hay:hay(g.t,g.desc,g.cn,g.ex.map(x=>[x.s,x.ko])),
     go:()=>{switchView("gram");gLv="all";chipAll("#gramLv","l");
       $("#qGram").value=stripM(g.t);renderGrammar();}}));
@@ -2137,7 +2168,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
 /* ══════════ 사이드바 개수 · 표지 속성 ══════════ */
 (function(){
   const kanji=ALL.length, pats=PATS.length,
-        gram=(typeof GRAMMAR!=="undefined")?GRAMMAR.length:0,
+        gram=(typeof GRAMMAR!=="undefined")?GRAMMAR.filter(gramVisible).length:0,
         expr=(typeof EXPR!=="undefined")?EXPR.length:0,
         conj=hasCONJ?CONJ.length:0, spoken=hasSPOKEN?SPOKEN.length:0,
         pos=hasPOS?POS.length:0;
@@ -2166,7 +2197,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   const conjRows=hasCONJ?CONJ.reduce((a,c)=>a+c.rows.length,0):0;
   const posRows=hasPOS?POS.reduce((a,x)=>a+x.rows.length,0):0;
   const spRows=hasSPOKEN?SPOKEN.reduce((a,x)=>a+x.forms.length,0):0;
-  const gramCh=(typeof GRAMMAR!=="undefined")?new Set(GRAMMAR.map(g=>g.ch)).size:0;
+  const gramCh=(typeof GRAMMAR!=="undefined")?new Set(GRAMMAR.filter(gramVisible).map(g=>g.ch)).size:0;
   const exprCat=(typeof EXPR!=="undefined")?new Set(EXPR.map(x=>x.cat)).size:0;
   const props=[
     ["대화",num(talkDialog)+"편",num(talkLines)+"줄"],
@@ -2285,6 +2316,6 @@ function toast(msg){
   view.insertBefore(stats,view.firstChild);
   $("#statKanji").textContent=num(ALL.length);
   $("#statPat").textContent=num(typeof PATS!=="undefined"?PATS.length:0);
-  $("#statGram").textContent=num(typeof GRAMMAR!=="undefined"?GRAMMAR.length:0);
+  $("#statGram").textContent=num(typeof GRAMMAR!=="undefined"?GRAMMAR.filter(gramVisible).length:0);
   renderBookmarks();
 })();
