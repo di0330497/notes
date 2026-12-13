@@ -1615,9 +1615,8 @@ if($("#qSpoken"))$("#qSpoken").addEventListener("input",debounce(()=>renderSpoke
 let posP="all",posMode="group";
 (function(){
   if(!hasPOS)return;
-  let h='<button class="chip on" data-p="all">전체</button>';
-  PORDER.forEach(k=>{h+='<button class="chip" data-p="'+k+'">'+esc(PNAME[k])+'</button>';});
-  const el=$("#posP");if(el)el.innerHTML=h;
+  /* 분류 칩은 문형 탭처럼 JLPT 레벨(N5~N1)로 둔다. 품사별 분류는 묶음/낱말
+     두 층의 코드가 달라(낱말 층에 조사·명사 없음) 칩이 0건이 되는 문제가 있었다. */
   const v=$("#posView");
   if(v&&!hasWORDS){v.classList.add("hidden");return;}
   /* 두 보기에 각각 몇 개가 들어 있는지 칩에 적는다.
@@ -1632,7 +1631,7 @@ let posP="all",posMode="group";
 function renderPosGroup(hlId){
   const q=$("#qPos").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=POS.filter(x=>{
-    if(posP!=="all"&&x.p!==posP)return false;
+    if(posP!=="all"&&String(x.lv)!==posP)return false;
     return !q||hay(x.t,x.w,x.mean,x.desc,x.tip,x.head,x.rows,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
   const perG={};keep.forEach(x=>{perG[x.g]=(perG[x.g]||0)+1;});
@@ -1671,7 +1670,7 @@ function wordCard(x){
 function renderPosWord(){
   const q=$("#qPos").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=WORDS.filter(x=>{
-    if(posP!=="all"&&x.g!==posP)return false;
+    if(posP!=="all"&&String(x.lv)!==posP)return false;
     return !q||hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n).includes(q);
   });
   /* 품사 칩 순서 → 분류 첫 등장 순서로 두 단계 묶는다 */
@@ -1700,11 +1699,11 @@ function renderPos(hlId){
 function gotoPos(id){
   switchView("pos");
   $("#qPos").value="";posP="all";posMode="group";
-  chipAll("#posP","p");chipAll("#posView","m");
+  chipAll("#posP","l");chipAll("#posView","m");
   renderPos(id);
 }
 if($("#posP"))$("#posP").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  posP=c.dataset.p;setChips("#posP",c);renderPos();});
+  posP=c.dataset.l;setChips("#posP",c);renderPos();});
 if($("#posView"))$("#posView").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   posMode=c.dataset.m;setChips("#posView",c);renderPos();window.scrollTo({top:0});});
 if($("#qPos"))$("#qPos").addEventListener("input",debounce(()=>renderPos(),150));
@@ -1816,7 +1815,7 @@ function buildGsIndex(){
   WORDS.forEach(x=>I.push({k:"pos",label:x.w,sub:(PNAME[x.g]||x.g)+" · "+(WCAT[x.c]||x.c)+" · "+x.m,
     hay:hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n),
     go:()=>{switchView("pos");posP="all";posMode="word";
-      chipAll("#posP","p");chipAll("#posView","m");
+      chipAll("#posP","l");chipAll("#posView","m");
       $("#qPos").value=stripM(x.w);renderPos();}}));
   if(hasSPOKEN)SPOKEN.forEach(x=>I.push({k:"spoken",label:x.t,sub:x.sn,
     hay:hay(x.t,x.rule,x.warn,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])),
@@ -1881,7 +1880,7 @@ const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv=
   pat:["#qPat",()=>{pLv="all";chipAll("#patLv","l");$("#patCat").value="all";renderPat();}],
   gram:["#qGram",()=>{gCh="all";gLv="all";chipAll("#gramCh","c");chipAll("#gramLv","l");renderGrammar();}],
   conj:["#qConj",()=>{cjG="all";chipAll("#conjG","g");renderConj();}],
-  pos:["#qPos",()=>{posP="all";chipAll("#posP","p");chipAll("#posView","m");posMode="group";renderPos();}],
+  pos:["#qPos",()=>{posP="all";chipAll("#posP","l");chipAll("#posView","m");posMode="group";renderPos();}],
   spoken:["#qSpoken",()=>{spSec="all";spLv="all";chipAll("#spokenSec","s");chipAll("#spokenLv","l");renderSpoken();}],
   expr:["#qExpr",()=>{exCat="all";chipAll("#exprCat","c");renderExpr();}],
   bible:["#qBible",()=>{bibleSec="all";chipAll("#bibleChips","b");renderBible();}]};
@@ -2063,8 +2062,8 @@ $("#lvChips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(
   fLv=c.dataset.l;setChips("#lvChips",c);renderStudy();});
 if($("#joyoChips"))$("#joyoChips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   if(c.dataset.j==="juku"){
-    switchView("pos");posP="suushi";posMode="word";$("#qPos").value="숙자훈";
-    const pc=$('#posP .chip[data-p="suushi"]');if(pc)setChips("#posP",pc);
+    switchView("pos");posP="all";posMode="word";$("#qPos").value="숙자훈";
+    chipAll("#posP","l");
     const mc=$('#posView .chip[data-m="word"]');if(mc)setChips("#posView",mc);
     renderPos();scrollTop();return;
   }
@@ -2195,7 +2194,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   var tl=$(".tabs"); if(tl){tl.setAttribute("role","group");tl.setAttribute("aria-label","보기 전환");}
   $$(".tab").forEach(function(t){t.setAttribute("aria-pressed",t.classList.contains("on"));});
   var glab={lvChips:"JLPT 레벨 필터",patLv:"JLPT 레벨 필터",gramLv:"JLPT 레벨 필터",gramCh:"문법 장 필터",
-            conjG:"활용표 묶음 필터",posP:"품사 필터",posView:"품사 사전 보기 전환",
+            conjG:"활용표 묶음 필터",posP:"JLPT 레벨 필터",posView:"품사 사전 보기 전환",
             spokenSec:"구어체 분류 필터",exprCat:"표현 분류 필터"};
   Object.keys(glab).forEach(function(id){var el=$("#"+id);if(el){el.setAttribute("role","group");el.setAttribute("aria-label",glab[id]);}});
   $$(".chip").forEach(function(c){c.setAttribute("aria-pressed",c.classList.contains("on"));});
