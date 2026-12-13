@@ -715,10 +715,8 @@ function posLinkFor(title){
   for(const [re,id] of GRAM2POS){ if(re.test(title)&&POSBYID[id])return id; }
   return "";
 }
-let gCh="all",gLv="all";
-(function(){var h='<button class="chip on" data-c="all">전체</button>';
-  GRAM_CH.forEach(function(c){h+='<button class="chip" data-c="'+c[0]+'">'+c[1]+'</button>';});
-  var el=$("#gramCh"); if(el)el.innerHTML=h;})();
+/* 분류 칩은 JLPT 레벨만 둔다. 장(ch) 머리글은 카드 섹션으로 남긴다 */
+let gLv="all";
 function grammarMeaningHint(g){
   const desc=(g.desc||"").replace(/\s+/g," ").trim();
   if(!desc)return g.t;
@@ -733,7 +731,6 @@ function renderGrammar(){
   const q=$("#qGram").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   /* 장 헤딩에 그 장의 개수를 적으려면 먼저 걸러 놓고 세어야 한다 */
   const keep=GRAMMAR.filter(g=>{
-    if(gCh!=="all"&&g.ch!==gCh)return false;
     if(gLv!=="all"&&g.lv!==gLv)return false;
     return !q||hay(g.t,g.desc,g.cn,g.ex.map(x=>[x.s,x.ko])).includes(q);
   });
@@ -756,12 +753,10 @@ function renderGrammar(){
       +'</div>'});
   });
   PGFN.gram=()=>renderGrammar();
-  pgFlush("gram",pgSig(gCh,gLv,q),blk,"#view-gram","gram");
+  pgFlush("gram",pgSig(gLv,q),blk,"#view-gram","gram");
   setCount(MODE.gram+" "+num(keep.length)+"항목",Object.keys(perCh).length+"장");
   bindJumps("#view-gram");
 }
-$("#gramCh").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  gCh=c.dataset.c;setChips("#gramCh",c);renderGrammar();});
 $("#gramLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   gLv=c.dataset.l;setChips("#gramLv",c);renderGrammar();});
 $("#qGram").addEventListener("input",debounce(()=>renderGrammar(),150));
@@ -1813,7 +1808,7 @@ function buildGsIndex(){
     hay:hay(p.pat,p.mean,p.clu,p.ex.map(x=>[x.s,x.ko])),go:()=>gotoPat(p.pat)}));
   if(typeof GRAMMAR!=="undefined")GRAMMAR.forEach(g=>I.push({k:"gram",label:g.t,sub:g.cn+(g.lv!=="0"?" · N"+g.lv:""),
     hay:hay(g.t,g.desc,g.cn,g.ex.map(x=>[x.s,x.ko])),
-    go:()=>{switchView("gram");gCh="all";gLv="all";chipAll("#gramCh","c");chipAll("#gramLv","l");
+    go:()=>{switchView("gram");gLv="all";chipAll("#gramLv","l");
       $("#qGram").value=stripM(g.t);renderGrammar();}}));
   if(hasCONJ)CONJ.forEach(c=>I.push({k:"conj",label:c.t,sub:c.gn,
     hay:hay(c.t,c.desc,c.tip,c.head,c.rows,c.ex.map(x=>[x.s,x.ko])),
@@ -1887,7 +1882,7 @@ const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv=
     chipAll("#btalkLv","l");renderBtalk();}],
   study:["#qStudy",()=>{fLv="all";chipAll("#lvChips","l");fJoyo="all";chipAll("#joyoChips","j");renderStudy();}],
   pat:["#qPat",()=>{pLv="all";chipAll("#patLv","l");$("#patCat").value="all";renderPat();}],
-  gram:["#qGram",()=>{gCh="all";gLv="all";chipAll("#gramCh","c");chipAll("#gramLv","l");renderGrammar();}],
+  gram:["#qGram",()=>{gLv="all";chipAll("#gramLv","l");renderGrammar();}],
   conj:["#qConj",()=>{cjLv="all";chipAll("#conjLv","l");renderConj();}],
   pos:["#qPos",()=>{posP="all";chipAll("#posP","l");chipAll("#posView","m");posMode="group";renderPos();}],
   spoken:["#qSpoken",()=>{spLv="all";chipAll("#spokenLv","l");renderSpoken();}],
@@ -2202,7 +2197,7 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
 (function(){
   var tl=$(".tabs"); if(tl){tl.setAttribute("role","group");tl.setAttribute("aria-label","보기 전환");}
   $$(".tab").forEach(function(t){t.setAttribute("aria-pressed",t.classList.contains("on"));});
-  var glab={lvChips:"JLPT 레벨 필터",patLv:"JLPT 레벨 필터",gramLv:"JLPT 레벨 필터",gramCh:"문법 장 필터",
+  var glab={lvChips:"JLPT 레벨 필터",patLv:"JLPT 레벨 필터",gramLv:"JLPT 레벨 필터",
             conjLv:"JLPT 레벨 필터",posP:"JLPT 레벨 필터",posView:"품사 사전 보기 전환",
             spokenLv:"JLPT 레벨 필터",exprLv:"JLPT 레벨 필터"};
   Object.keys(glab).forEach(function(id){var el=$("#"+id);if(el){el.setAttribute("role","group");el.setAttribute("aria-label",glab[id]);}});
