@@ -1608,8 +1608,9 @@ let posP="all",posMode="group";
 /* 묶음 보기 — "함께 외워야 하는 것"을 표로 세운다 */
 function renderPosGroup(hlId){
   const q=$("#qPos").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
+  /* 검색 중에는 레벨 칩을 무시한다. 칩은 둘러보기용이고, 검색은 레벨을 몰라도 찾게 둔다 */
   const keep=POS.filter(x=>{
-    if(posP!=="all"&&String(x.lv)!==posP)return false;
+    if(!q&&posP!=="all"&&String(x.lv)!==posP)return false;
     return !q||hay(x.t,x.w,x.mean,x.desc,x.tip,x.head,x.rows,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
   const perG={};keep.forEach(x=>{perG[x.g]=(perG[x.g]||0)+1;});
@@ -1648,7 +1649,7 @@ function wordCard(x){
 function renderPosWord(){
   const q=$("#qPos").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=WORDS.filter(x=>{
-    if(posP!=="all"&&String(x.lv)!==posP)return false;
+    if(!q&&posP!=="all"&&String(x.lv)!==posP)return false;
     return !q||hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n).includes(q);
   });
   /* 품사 칩 순서 → 분류 첫 등장 순서로 두 단계 묶는다 */
