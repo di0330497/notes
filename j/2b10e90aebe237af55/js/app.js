@@ -239,8 +239,8 @@ function elsewhere(mode,q){
   if(mode==="pos"&&hasWORDS){
     const other=posMode==="group"?"word":"group";
     const hit=other==="word"
-      ? WORDS.filter(x=>hay(x.w,x.r,x.m,x.ex.map(e=>[e.s,e.ko]),x.n).includes(q)).length
-      : POS.filter(x=>hay(x.t,x.w,x.mean,x.desc,x.tip,x.head,x.rows,x.ex.map(e=>[e.s,e.ko])).includes(q)).length;
+      ? WORDS.filter(x=>hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n).includes(q)).length
+      : POS.filter(x=>hay(x.t,x.w,x.mean,x.desc,x.tip,x.head,x.rows,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q)).length;
     if(hit)h+='<button class="elseBtn" data-pos="'+other+'">'
       +(other==="word"?"낱말 보기":"묶음 보기")+'에 '+num(hit)+'건 있어요 →</button>';
   }
@@ -1577,7 +1577,7 @@ function renderSpoken(){
   const keep=SPOKEN.filter(x=>{
     if(spSec!=="all"&&SPKEY(x)!==spSec)return false;
     if(spLv!=="all"&&String(x.lv)!==spLv)return false;
-    return !q||hay(x.t,x.rule,x.warn,x.forms,x.ex.map(e=>[e.s,e.ko])).includes(q);
+    return !q||hay(x.t,x.rule,x.warn,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
   const perSec={};keep.forEach(x=>{const k=SPKEY(x);perSec[k]=(perSec[k]||0)+1;});
   /* 묶음 순서 = 화면에 뜨는 순서. 머리에 붙이는 번호도 이 순서를 따른다 */
@@ -1633,7 +1633,7 @@ function renderPosGroup(hlId){
   const q=$("#qPos").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=POS.filter(x=>{
     if(posP!=="all"&&x.p!==posP)return false;
-    return !q||hay(x.t,x.w,x.mean,x.desc,x.tip,x.head,x.rows,x.ex.map(e=>[e.s,e.ko])).includes(q);
+    return !q||hay(x.t,x.w,x.mean,x.desc,x.tip,x.head,x.rows,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
   const perG={};keep.forEach(x=>{perG[x.g]=(perG[x.g]||0)+1;});
   const blk=[];let curG="",rows=0;
@@ -1672,7 +1672,7 @@ function renderPosWord(){
   const q=$("#qPos").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=WORDS.filter(x=>{
     if(posP!=="all"&&x.g!==posP)return false;
-    return !q||hay(x.w,x.r,x.m,x.ex.map(e=>[e.s,e.ko]),x.n).includes(q);
+    return !q||hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n).includes(q);
   });
   /* 품사 칩 순서 → 분류 첫 등장 순서로 두 단계 묶는다 */
   const order=[],bucket={};
@@ -1717,7 +1717,7 @@ function renderExpr(){
   const q=$("#qExpr").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=EXPR.filter(x=>{
     if(exCat!=="all"&&x.cat!==exCat)return false;
-    return !q||hay(x.expr,x.reading,x.mean,x.ex.map(e=>[e.s,e.ko])).includes(q);
+    return !q||hay(x.expr,x.reading,x.mean,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
   const perCat={};keep.forEach(x=>{perCat[x.cat]=(perCat[x.cat]||0)+1;});
   const blk=[];let curCat="";
@@ -1811,18 +1811,18 @@ function buildGsIndex(){
     hay:hay(c.t,c.desc,c.tip,c.head,c.rows,c.ex.map(x=>[x.s,x.ko])),
     go:()=>gotoConj(c.id)}));
   POS.forEach(x=>I.push({k:"pos",label:x.w||x.t,sub:(x.w?x.t.replace(/^.*?—\s*/,"")+" · ":"")+x.pn+" · "+x.gn,
-    hay:hay(x.t,x.w,x.mean,x.desc,x.tip,x.rows,x.ex.map(e=>[e.s,e.ko])),
+    hay:hay(x.t,x.w,x.mean,x.desc,x.tip,x.rows,(x.ex||[]).map(e=>[e.s,e.ko])),
     go:()=>gotoPos(x.id)}));
   WORDS.forEach(x=>I.push({k:"pos",label:x.w,sub:(PNAME[x.g]||x.g)+" · "+(WCAT[x.c]||x.c)+" · "+x.m,
-    hay:hay(x.w,x.r,x.m,x.ex.map(e=>[e.s,e.ko]),x.n),
+    hay:hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n),
     go:()=>{switchView("pos");posP="all";posMode="word";
       chipAll("#posP","p");chipAll("#posView","m");
       $("#qPos").value=stripM(x.w);renderPos();}}));
   if(hasSPOKEN)SPOKEN.forEach(x=>I.push({k:"spoken",label:x.t,sub:x.sn,
-    hay:hay(x.t,x.rule,x.warn,x.forms,x.ex.map(e=>[e.s,e.ko])),
+    hay:hay(x.t,x.rule,x.warn,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])),
     go:()=>{switchView("spoken");spSec="all";chipAll("#spokenSec","s");$("#qSpoken").value=stripM(x.t);renderSpoken();}}));
   if(typeof EXPR!=="undefined")EXPR.forEach(x=>I.push({k:"expr",label:x.expr,sub:(EXPR_CATNAME[x.cat]||x.cat)+" · "+x.mean,
-    hay:hay(x.expr,x.reading,x.mean,x.ex.map(e=>[e.s,e.ko])),
+    hay:hay(x.expr,x.reading,x.mean,(x.ex||[]).map(e=>[e.s,e.ko])),
     go:()=>{switchView("expr");exCat="all";chipAll("#exprCat","c");$("#qExpr").value=x.expr;renderExpr();}}));
   if(typeof BIBLE!=="undefined")BIBLE.forEach(s=>I.push({k:"bible",label:s.title,sub:"생활 바이블",
     hay:hay(s.title,s.search),
