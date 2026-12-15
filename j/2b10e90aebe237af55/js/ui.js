@@ -57,7 +57,7 @@
   var crumb=document.getElementById('crumb');
   var LABEL={study:'학습 카드',pat:'문형 사전',gram:'문법',conj:'활용표',
              pos:'품사 사전',spoken:'구어체',expr:'표현·관용구',talk:'대화'};
-  var ORDER=['talk','study','pat','gram','conj','pos','spoken','expr'];
+  var ORDER=['study','pos','gram','conj','pat','talk','spoken','expr'];
   function paintCrumb(){
     var on=document.querySelector('.tab.on');
     var cover=document.querySelector('.page.on#page-cover');

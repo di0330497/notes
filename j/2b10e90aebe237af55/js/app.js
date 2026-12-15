@@ -1804,7 +1804,7 @@ if($("#bibleChips"))$("#bibleChips").addEventListener("click",e=>{const c=e.targ
 if($("#qBible"))$("#qBible").addEventListener("input",debounce(()=>renderBible(),150));
 
 /* ══════════ 통합 검색 — 일곱 모드를 한 번에 훑는다 ══════════ */
-const GS_ORDER=["talk","study","pat","gram","conj","pos","spoken","expr"];
+const GS_ORDER=["study","pos","gram","conj","pat","talk","spoken","expr"];
 let GS_INDEX=null,GS_FLAT=[],gsCursor=-1;
 function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)setChips(sel,c);}
 /* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,454자의 예문까지 실으므로
@@ -2221,12 +2221,12 @@ $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
   const gramCh=(typeof GRAMMAR!=="undefined")?new Set(GRAMMAR.filter(gramVisible).map(g=>g.ch)).size:0;
   const exprCat=(typeof EXPR!=="undefined")?new Set(EXPR.map(x=>x.cat)).size:0;
   const props=[
-    ["대화",num(talkDialog)+"편",num(talkLines)+"줄"],
     ["한자 사전",num(kanji)+"자","상용 2,136 · 상용 외 464 · 식재료 47"],
-    ["문형 사전",num(pats)+"개","JLPT N5~N1"],
+    ["품사 사전",num(pos)+"묶음 · "+num(WORDS.length)+"낱말","표 "+num(posRows)+"행 · 묶음 보기/낱말 보기"],
     ["문법",num(gram)+"항목",gramCh+"장"],
     ["활용표",num(conj)+"표","표 "+num(conjRows)+"행"],
-    ["품사 사전",num(pos)+"묶음 · "+num(WORDS.length)+"낱말","표 "+num(posRows)+"행 · 묶음 보기/낱말 보기"],
+    ["문형 사전",num(pats)+"개","JLPT N5~N1"],
+    ["대화",num(talkDialog)+"편",num(talkLines)+"줄"],
     ["구어체",num(spoken)+"항목","변환 "+num(spRows)+"쌍"],
     ["표현·관용구",num(expr)+"개",exprCat+"분류"]
   ];
