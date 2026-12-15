@@ -234,8 +234,16 @@ function emptyNote(mode){
 /* 이 화면엔 없지만 다른 데는 있는 경우를 짚어 준다.
    품사 사전은 한 탭에 묶음 표와 낱말 두 층이 있으므로 그쪽을 먼저 본다 */
 function elsewhere(mode,q){
-  if(!q)return "";
   let h="";
+  if(mode==="pos"&&hasPOS&&posP!=="all"){
+    const pool=posMode==="word"?WORDS:POS;
+    const hitLv=!q?pool.length:pool.filter(x=>(posMode==="word"
+      ?hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n)
+      :hay(x.t,x.w,x.mean,x.desc,x.tip,x.head,x.rows,(x.ex||[]).map(e=>[e.s,e.ko]))).includes(q)).length;
+    if(hitLv)h+='<button class="elseBtn" data-poslv="all">레벨 전체에서 '
+      +(q?num(hitLv)+'건 ':'')+'찾기 →</button>';
+  }
+  if(!q)return h?'<div class="elseWhere">'+h+'</div>':"";
   if(mode==="pos"&&hasWORDS){
     const other=posMode==="group"?"word":"group";
     const hit=other==="word"
@@ -257,6 +265,9 @@ function elsewhere(mode,q){
 /* 버튼은 화면을 다시 그릴 때마다 새로 생기므로 문서 한 곳에서 받는다 */
 document.addEventListener("click",e=>{
   const b=e.target.closest(".elseBtn");if(!b)return;
+  if(b.dataset.poslv){
+    posP="all";chipAll("#posP","l");renderPos();scrollTop();return;
+  }
   if(b.dataset.pos){
     posMode=b.dataset.pos;
     const c=$('#posView .chip[data-m="'+posMode+'"]');
@@ -1637,9 +1648,9 @@ let posP="all",posMode="group";
 /* 묶음 보기 — "함께 외워야 하는 것"을 표로 세운다 */
 function renderPosGroup(hlId){
   const q=$("#qPos").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
-  /* 검색 중에는 레벨 칩을 무시한다. 칩은 둘러보기용이고, 검색은 레벨을 몰라도 찾게 둔다 */
+  /* 검색과 레벨은 함께 적용한다. 레벨 밖에서만 걸리면 빈 화면 안내가 레벨 전체 찾기를 띄운다 */
   const keep=POS.filter(x=>{
-    if(!q&&posP!=="all"&&String(x.lv)!==posP)return false;
+    if(posP!=="all"&&String(x.lv)!==posP)return false;
     return !q||hay(x.t,x.w,x.mean,x.desc,x.tip,x.head,x.rows,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
   const perG={};keep.forEach(x=>{perG[x.g]=(perG[x.g]||0)+1;});
@@ -1678,7 +1689,7 @@ function wordCard(x){
 function renderPosWord(){
   const q=$("#qPos").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const keep=WORDS.filter(x=>{
-    if(!q&&posP!=="all"&&String(x.lv)!==posP)return false;
+    if(posP!=="all"&&String(x.lv)!==posP)return false;
     return !q||hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n).includes(q);
   });
   /* 품사 칩 순서 → 분류 첫 등장 순서로 두 단계 묶는다 */
@@ -2059,6 +2070,12 @@ function showCover(){
 
 function switchView(v){
   if(VIEWS.indexOf(v)<0)v="study";
+  /* 품사 사전은 다른 화면에서 돌아오면 레벨·검색을 초기화한다.
+     묶음은 N1이 0개라, 남겨 둔 필터가 "다 안 나오는" 것처럼 보였다 */
+  if(v==="pos"&&!document.querySelector("#page-pos.on")){
+    posP="all";const pq=$("#qPos");if(pq)pq.value="";
+    chipAll("#posP","l");
+  }
   $$(".tab").forEach(t=>{var on=t.dataset.v===v;t.classList.toggle("on",on);t.setAttribute("aria-pressed",on);});
   showPage("page-"+v);
   VIEWS.forEach(x=>{
