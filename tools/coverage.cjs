@@ -11,8 +11,10 @@
 const fs = require('fs'), path = require('path');
 const D = 'j/2b10e90aebe237af55/data';
 
-const dlgFiles = fs.readdirSync(D).filter(f => /^dialogue-[\w-]*\.js$/.test(f) && f !== 'dialogue-0.js')
-  .sort((a, b) => parseInt(a.match(/\d+/)) - parseInt(b.match(/\d+/)));
+/* 검사 대상 = index.html에 실제 등록된 대화 파일. 미등록 레거시·삭제한 바이블은 제외한다. */
+const html = fs.readFileSync('j/2b10e90aebe237af55/index.html', 'utf8');
+const dlgFiles = [...html.matchAll(/<script\s+src="data\/([^"]+\.js)[^"]*"/g)]
+  .map(m => m[1]).filter(f => /^dialogue-[\w-]+\.js$/.test(f) && f !== 'dialogue-0.js');
 const g = {};
 new Function(['dialogue-0.js', 'characters.js'].concat(dlgFiles)
   .map(f => fs.readFileSync(path.join(D, f), 'utf8')).join('\n;\n') + `

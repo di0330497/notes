@@ -1,6 +1,8 @@
-// dialogue-gate.mjs — 바이블 대화 품질 커트라인 스캐너 (4개 불변량)
+// dialogue-gate.mjs — 대화 품질 커트라인 스캐너 (4개 불변량)
 // 실행: node build/continuity/dialogue-gate.mjs [out.json]
 // 원칙: 커트라인은 거부 장치다. 자동 검사는 후보를 잡고, 최종 판정은 콜드 리드가 한다.
+// 검사 대상은 index.html에 등록된 대화 파일이다. 삭제된 바이블/미등록 레거시 파일은
+// 더 이상 스캔하지 않는다 — 리포트가 실제 사이트의 대화를 가리켜야 한다.
 import fs from 'node:fs';
 import vm from 'node:vm';
 import path from 'node:path';
@@ -9,9 +11,10 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..'); // j/2b10e90aebe237af55
 globalThis.DIALOGS = [];
-const bibleFiles = fs.readdirSync(path.join(root, 'data'))
-  .filter(f => /^dialogue-bible-\d+\.js$/.test(f)).sort();
-for (const name of bibleFiles) {
+const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const dlgFiles = [...html.matchAll(/<script\s+src="data\/([^"]+\.js)[^"]*"/g)]
+  .map(m => m[1]).filter(f => /^dialogue-[\w-]+\.js$/.test(f));
+for (const name of dlgFiles) {
   const f = path.join(root, 'data', name);
   vm.runInThisContext(fs.readFileSync(f, 'utf8'), { filename: f });
 }
