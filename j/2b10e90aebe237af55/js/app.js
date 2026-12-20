@@ -853,6 +853,74 @@ function gotoConj(id){
   chipAll("#conjLv","l");
   renderConj(id);
 }
+/* ══════════ 활용 드릴 ══════════
+   활용표의 각 행(활용형)과 각 열(동사)에서 한 칸을 문제로 낸다.
+   정답은 표에 있는 그 칸이고, 규칙 칸은 틀렸을 때 힌트로 보여 준다. */
+let cjDrillOn=false, cjDrillPool=null, cjDrillCur=null, cjDrillOk=0, cjDrillNo=0;
+function cjDrillBuild(){
+  const pool=[];
+  if(!hasCONJ)return pool;
+  CONJ.forEach(c=>{
+    const head=c.head||[], rows=c.rows||[];
+    if(head.length<3)return;
+    rows.forEach(row=>{
+      for(let ci=2;ci<head.length;ci++){
+        const ansCell=row[ci]; if(!ansCell)continue;
+        const ans=stripM(String(ansCell)).trim(), verb=stripM(String(head[ci]||"")).trim();
+        if(!ans||!verb||ans==="—"||ans==="-"||ans===verb)continue;
+        if(/[·／\/]/.test(ans)||ans.length>10||/→/.test(ans))continue;
+        pool.push({form:String(row[0]||""),verb,answer:ans,rule:String(row[1]||""),card:c.t});
+      }
+    });
+  });
+  return pool;
+}
+function cjDrillNext(){
+  if(!cjDrillPool||!cjDrillPool.length)cjDrillPool=cjDrillBuild();
+  const el=$("#conjDrill"); if(!el)return;
+  if(!cjDrillPool.length){el.innerHTML='<div class="note">드릴에 쓸 표가 없습니다.</div>';return;}
+  cjDrillCur=cjDrillPool[Math.floor(Math.random()*cjDrillPool.length)];
+  el.innerHTML='<div class="uCard drillCard">'
+    +'<div class="uTop"><span class="uT jp">'+fmt(cjDrillCur.verb)+'</span><span class="uMeta">'+esc(cjDrillCur.form)+'</span></div>'
+    +'<div class="drillScore">맞힘 <b>'+num(cjDrillOk)+'</b> · 틀림 <b>'+num(cjDrillNo)+'</b></div>'
+    +'<div class="drillQ">「'+fmt(cjDrillCur.verb)+'」의 '+esc(cjDrillCur.form)+'은?</div>'
+    +'<div class="drillRow"><input id="drillIn" class="drillIn" type="text" autocomplete="off" spellcheck="false" placeholder="정답 입력">'
+    +'<button type="button" class="pgBtn" id="drillCheck">확인</button>'
+    +'<button type="button" class="pgBtn" id="drillShow">정답 보기</button>'
+    +'<button type="button" class="pgBtn" id="drillNext">다음</button></div>'
+    +'<div class="drillFb" id="drillFb"></div></div>';
+  $("#drillCheck").onclick=()=>cjDrillCheck(false);
+  $("#drillShow").onclick=()=>cjDrillCheck(true);
+  $("#drillNext").onclick=()=>cjDrillNext();
+  $("#drillIn").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();cjDrillCheck(false);}});
+  $("#drillIn").focus();
+}
+function cjDrillScore(){
+  const el=document.querySelector("#conjDrill .drillScore");
+  if(el)el.innerHTML='맞힘 <b>'+num(cjDrillOk)+'</b> · 틀림 <b>'+num(cjDrillNo)+'</b>';
+}
+function cjDrillCheck(show){
+  const c=cjDrillCur, fb=$("#drillFb"); if(!c||!fb)return;
+  const val=($("#drillIn")?$("#drillIn").value:"").replace(/\s+/g,"");
+  const norm=s=>String(s||"").replace(/\s+/g,"").replace(/[〜~～]/g,"～");
+  const hint=c.rule?' <span class="drillRule">'+fmt(c.rule)+'</span>':"";
+  if(show){
+    fb.innerHTML='정답: <b class="jp">'+fmt(c.answer)+'</b>'+hint;
+    if(val){ if(norm(val)===norm(c.answer))cjDrillOk++; else cjDrillNo++; cjDrillScore(); }
+    return;
+  }
+  if(!val)return;
+  if(norm(val)===norm(c.answer)){cjDrillOk++;fb.innerHTML='<span class="drillOk">맞았어요!</span>';}
+  else{cjDrillNo++;fb.innerHTML='<span class="drillNo">틀렸어요.</span> 정답: <b class="jp">'+fmt(c.answer)+'</b>'+hint;}
+  cjDrillScore();
+}
+if($("#conjDrillBtn"))$("#conjDrillBtn").addEventListener("click",()=>{
+  cjDrillOn=!cjDrillOn;
+  $("#conjDrillBtn").classList.toggle("off",!cjDrillOn);
+  $("#conjDrill").classList.toggle("hidden",!cjDrillOn);
+  $("#view-conj").classList.toggle("hidden",cjDrillOn);
+  if(cjDrillOn)cjDrillNext();
+});
 if($("#conjLv"))$("#conjLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   cjLv=c.dataset.l;setChips("#conjLv",c);renderConj();});
 if($("#qConj"))$("#qConj").addEventListener("input",debounce(()=>renderConj(),150));
@@ -2182,6 +2250,48 @@ document.addEventListener("click",e=>{
 /* 순위 이동 입력칸의 상한은 실제 한자 수에 맞춘다 */
 $$(".pgRank").forEach(el=>el.setAttribute("max",String(ALL.length)));
 
+/* ══════════ 레벨 코스 ══════════
+   표지에서 N5~N1 하나를 고르면 각 화면의 레벨 필터를 그 레벨로 맞춰 연다. */
+const COURSE_ROWS=[["5","N5"],["4","N4"],["3","N3"],["2","N2"],["1","N1"]];
+function courseCounts(lv){
+  const k=String(lv), ids=new Set();
+  (typeof DIALOGS!=="undefined"?DIALOGS:[]).forEach(d=>{if(String(d.lv)===k)ids.add(d.id);});
+  return [
+    ["talk","대화",ids.size],
+    ["pat","문형",(typeof PATS!=="undefined"?PATS:[]).filter(p=>String(p.lv)===k).length],
+    ["gram","문법",(typeof GRAMMAR!=="undefined"?GRAMMAR:[]).filter(g=>gramVisible(g)&&String(g.lv)===k).length],
+    ["conj","활용",hasCONJ?CONJ.filter(c=>String(c.lv)===k).length:0],
+    ["pos","품사",(hasPOS?POS.filter(x=>String(x.lv)===k).length:0)+(hasWORDS?WORDS.filter(x=>String(x.lv)===k).length:0)],
+    ["spoken","구어체",hasSPOKEN?SPOKEN.filter(x=>String(x.lv)===k).length:0],
+    ["expr","표현",(typeof EXPR!=="undefined")?EXPR.filter(x=>exprLvOf(x)===k).length:0]
+  ];
+}
+function renderCourse(){
+  const el=$("#course"); if(!el)return;
+  el.innerHTML='<div class="courseHd"><span class="courseT">레벨 코스</span>'
+    +'<span class="courseS">N5~N1 하나를 고르면 그 레벨로 모든 화면을 엽니다</span></div>'
+    +COURSE_ROWS.map(([lv,name])=>{
+      const links=courseCounts(lv).map(([v,label,n])=>'<button type="button" class="chip courseChip" data-course="'+v+'" data-lv="'+lv+'"'+(n?'':' disabled')+'>'+esc(label)+' <b>'+num(n)+'</b></button>').join("");
+      return '<div class="courseRow"><span class="courseLv lv'+lv+'">'+name+'</span><span class="courseLinks">'+links+'</span></div>';
+    }).join("");
+}
+function openLevel(view,lv){
+  switchView(view);
+  const pick=(sel,attr)=>{const c=$(sel+' .chip[data-'+attr+'="'+lv+'"]');if(c)setChips(sel,c);};
+  if(view==="talk"){tkLv=lv;pick("#talkLv","l");renderTalk();}
+  else if(view==="pat"){pLv=lv;pick("#patLv","l");renderPat();}
+  else if(view==="gram"){gLv=lv;pick("#gramLv","l");renderGrammar();}
+  else if(view==="conj"){cjLv=lv;pick("#conjLv","l");renderConj();}
+  else if(view==="pos"){posP=lv;pick("#posP","l");renderPos();}
+  else if(view==="spoken"){spLv=lv;pick("#spokenLv","l");renderSpoken();}
+  else if(view==="expr"){exLv=lv;pick("#exprLv","l");renderExpr();}
+  scrollTop();
+}
+if($("#course"))$("#course").addEventListener("click",e=>{
+  const b=e.target.closest("[data-course]"); if(!b||b.disabled)return;
+  openLevel(b.dataset.course,b.dataset.lv);
+});
+
 /* ══════════ 사이드바 개수 · 표지 속성 ══════════ */
 (function(){
   const kanji=ALL.length, pats=PATS.length,
@@ -2340,3 +2450,6 @@ function toast(msg){
   $("#statGram").textContent=num(typeof GRAMMAR!=="undefined"?GRAMMAR.filter(gramVisible).length:0);
   renderBookmarks();
 })();
+
+/* 표지의 레벨 코스는 모든 사전이 로드된 뒤 마지막에 그린다 */
+renderCourse();
