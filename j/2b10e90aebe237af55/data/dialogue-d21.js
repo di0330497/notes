@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d258",
   "title": "도와주러 왔는데",
   "scene": "설거지하러 온 오후",
-  "place": "오사카 · 아키의 카페",
+  "place": "오사카",
   "lv": "3",
   "chars": [
     "hana",
@@ -160,7 +160,7 @@ DIALOGS.push(
   "id": "d259",
   "title": "환영회의 천 엔",
   "scene": "신입생 환영회 전날",
-  "place": "삿포로 · 대학 동아리방",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "ken",
@@ -312,7 +312,7 @@ DIALOGS.push(
   "id": "d260",
   "title": "창고가 된 가게",
   "scene": "아키의 실가",
-  "place": "오사카 · 아키의 집",
+  "place": "오사카",
   "lv": "3",
   "chars": [
     "hana",
@@ -462,7 +462,7 @@ DIALOGS.push(
   "id": "d261",
   "title": "도톤보리에서 기다리기",
   "scene": "도톤보리에서 만나기",
-  "place": "오사카 · 도톤보리",
+  "place": "오사카",
   "lv": "3",
   "chars": [
     "hana",
@@ -602,7 +602,7 @@ DIALOGS.push(
   "id": "d262",
   "title": "노트 두 권",
   "scene": "노트를 빌리는 오후",
-  "place": "도쿄 · 대학 캠퍼스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -739,7 +739,7 @@ DIALOGS.push(
   "id": "d267",
   "title": "첫 손님",
   "scene": "첫 근무와 첫 손님",
-  "place": "오사카 · 아키의 카페",
+  "place": "오사카",
   "lv": "3",
   "chars": [
     "aki",
@@ -876,7 +876,7 @@ DIALOGS.push(
   "id": "d268",
   "title": "로커가 없다",
   "scene": "짐을 맡기지 못한 오후",
-  "place": "교토 · 교토역",
+  "place": "교토",
   "lv": "3",
   "chars": [
     "yuki",
@@ -1018,7 +1018,7 @@ DIALOGS.push(
   "id": "d269",
   "title": "오피스아워",
   "scene": "강의가 끝난 복도",
-  "place": "도쿄 · 대학 강의동",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -1155,7 +1155,7 @@ DIALOGS.push(
   "id": "d270",
   "title": "여섯 번째 상영",
   "scene": "상영이 끝난 카페",
-  "place": "도쿄 · 대학 앞 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1295,7 +1295,7 @@ DIALOGS.push(
   "id": "d271",
   "title": "반값의 시간",
   "scene": "반값 세일 계산대",
-  "place": "오사카 · 동네 슈퍼",
+  "place": "오사카",
   "lv": "3",
   "chars": [
     "hana",
@@ -1440,7 +1440,7 @@ DIALOGS.push(
   "id": "d272",
   "title": "천 개의 좋아요",
   "scene": "사진 한 장의 반응",
-  "place": "도쿄 · 대학 앞 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1580,7 +1580,7 @@ DIALOGS.push(
   "id": "d273",
   "title": "세 명이 온다",
   "scene": "신입생 환영회 준비",
-  "place": "도쿄 · 대학 서클방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",

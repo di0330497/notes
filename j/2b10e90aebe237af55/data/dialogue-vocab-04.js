@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v041",
   "title": "카페 아르바이트 첫날 — 개점 30분 전",
   "scene": "아르바이트·카페",
-  "place": "도쿄 · 시모키타자와 카페 COFFEE",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -155,7 +155,7 @@ DIALOGS.push(
   "id": "v042",
   "title": "면접 끝난 날 — 결과를 기다리며",
   "scene": "취업 준비·친구",
-  "place": "도쿄 · 메이다이마에 대학 앞 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -317,7 +317,7 @@ DIALOGS.push(
   "id": "v043",
   "title": "첫 외근 전날 — 신입의 몸가짐",
   "scene": "직장·사회초년생",
-  "place": "도쿄 · 시나가와 사무실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

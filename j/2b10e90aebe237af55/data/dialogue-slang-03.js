@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "s031",
   "title": "중고 폰의 사진 — 2019년 봄",
   "scene": "술자리·회고",
-  "place": "도쿄 · 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -182,7 +182,7 @@ DIALOGS.push(
   "id": "s032",
   "title": "이사 정리 — 지우기 전 계정",
   "scene": "집·일상",
-  "place": "도쿄 · 유우키의 자취방",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -370,7 +370,7 @@ DIALOGS.push(
   "id": "s033",
   "title": "떠나기 전 — 2019년 팬 사진",
   "scene": "카페·회고",
-  "place": "도쿄 · 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",

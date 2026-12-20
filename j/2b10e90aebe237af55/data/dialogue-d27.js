@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d364",
   "title": "연휴 전날 — 남은 절반",
   "scene": "부장의 책상",
-  "place": "도쿄 · 회사 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -133,7 +133,7 @@ DIALOGS.push(
   "id": "d374",
   "title": "축제 전날 — 사만 엔",
   "scene": "동아리방",
-  "place": "도쿄 · 대학 동아리방",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -275,7 +275,7 @@ DIALOGS.push(
   "id": "d375",
   "title": "축제 다음 날 — 열두 개",
   "scene": "뒤풀이 전",
-  "place": "도쿄 · 대학 동아리방",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -412,7 +412,7 @@ DIALOGS.push(
   "id": "d366",
   "title": "포장 두 개 — 영화 전날",
   "scene": "카페 마감 전",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -552,7 +552,7 @@ DIALOGS.push(
   "id": "d365",
   "title": "늦은 귀가 — 노트 한 권",
   "scene": "현관 앞",
-  "place": "도쿄 · 유우키의 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -672,7 +672,7 @@ DIALOGS.push(
   "id": "d367",
   "title": "재고 전 — 오뎅 두 그릇",
   "scene": "편의점 백룸",
-  "place": "도쿄 · 사토의 편의점 「サンライズ」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -809,7 +809,7 @@ DIALOGS.push(
   "id": "d402",
   "title": "시프트 변경 — 손님 한 명",
   "scene": "백룸과 계산대",
-  "place": "도쿄 · 사토의 편의점 「サンライズ」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -934,7 +934,7 @@ DIALOGS.push(
   "id": "d401",
   "title": "연휴 숙소 — 한 방",
   "scene": "카페 구석",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1059,7 +1059,7 @@ DIALOGS.push(
   "id": "d403",
   "title": "반값 저녁 — 지하 식품관",
   "scene": "백화점 지하",
-  "place": "도쿄 · 백화점",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1184,7 +1184,7 @@ DIALOGS.push(
   "id": "d361",
   "title": "비 오는 날의 만회 — 형식명사",
   "scene": "빌린 우산",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1290,7 +1290,7 @@ DIALOGS.push(
   "id": "d362",
   "title": "가족 이야기 — 안과 밖의 호칭",
   "scene": "가족 사진",
-  "place": "도쿄 · 유우키의 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1407,7 +1407,7 @@ DIALOGS.push(
   "id": "d363",
   "title": "여행 계획 — 사람과 시간의 격자",
   "scene": "예약 사이트",
-  "place": "도쿄 · 대학 캠퍼스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

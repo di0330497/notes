@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "s021",
   "title": "계약서 앞에서 — 2006년 스크랩",
   "scene": "회사·점심",
-  "place": "도쿄 · 사무실 휴게실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -182,7 +182,7 @@ DIALOGS.push(
   "id": "s022",
   "title": "전시 영상 고르기 — 2010년대 클립",
   "scene": "집·휴일",
-  "place": "도쿄 · 하나의 집",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -362,7 +362,7 @@ DIALOGS.push(
   "id": "s023",
   "title": "본명으로 쓴 글 — 옛 게시판",
   "scene": "카페",
-  "place": "도쿄 · 회사 근처 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",

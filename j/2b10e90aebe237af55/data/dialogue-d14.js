@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d164",
   "title": "줄 세 개 — 조수사와 배수",
   "scene": "상점가 대기 줄",
-  "place": "도쿄 · 상점가",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -130,7 +130,7 @@ DIALOGS.push(
   "id": "d212",
   "title": "발주 전화 — 무게와 개수",
   "scene": "이자카야 재료 발주",
-  "place": "도쿄 · 사토의 가게",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -257,7 +257,7 @@ DIALOGS.push(
   "id": "d165",
   "title": "아까 말한 자료 — 시간 부사 1",
   "scene": "회의 시작 전",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -379,7 +379,7 @@ DIALOGS.push(
   "id": "d213",
   "title": "발표자가 늦은 아침 — 시간 부사 1 후편",
   "scene": "회의 시작 직전",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -511,7 +511,7 @@ DIALOGS.push(
   "id": "d166",
   "title": "절반에서 절반으로 — 시간 부사 2",
   "scene": "서버 이전 진행 보고",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -633,7 +633,7 @@ DIALOGS.push(
   "id": "d214",
   "title": "빨간 숫자 — 시간 부사 2 후편",
   "scene": "예산 보고",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -765,7 +765,7 @@ DIALOGS.push(
   "id": "d167",
   "title": "청소하러 온 사람 — 상태 부사 1",
   "scene": "자취방 청소",
-  "place": "도쿄 · 유우키 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -887,7 +887,7 @@ DIALOGS.push(
   "id": "d215",
   "title": "여덟 상자 — 상태 부사 1 후편",
   "scene": "이사 짐 풀기",
-  "place": "도쿄 · 새 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -1017,7 +1017,7 @@ DIALOGS.push(
   "id": "d168",
   "title": "에어컨이 죽은 밤 — 형용사와 부사",
   "scene": "여름밤 자취방",
-  "place": "도쿄 · 유우키 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1132,7 +1132,7 @@ DIALOGS.push(
   "id": "d216",
   "title": "오사카 표 — 부사로 재촉하기",
   "scene": "여행 예약 미루기",
-  "place": "도쿄 · 유우키 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1249,7 +1249,7 @@ DIALOGS.push(
   "id": "d169",
   "title": "버린 계약서 — 부사로 되짚기",
   "scene": "계약서 분실",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -1361,7 +1361,7 @@ DIALOGS.push(
   "id": "d217",
   "title": "열한 시의 사무실 — 피로와 작업 방식",
   "scene": "야근 마무리",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",

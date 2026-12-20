@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "m001",
   "title": "편의점 — 마감 뒤 물 한 잔",
   "scene": "편의점",
-  "place": "도쿄 · 편의점 「サンライズ」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -103,7 +103,7 @@ DIALOGS.push(
   "id": "m002",
   "title": "카페 — 로스팅 불 앞에서 하는 부탁",
   "scene": "카페",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "aki",
@@ -208,7 +208,7 @@ DIALOGS.push(
   "id": "m003",
   "title": "세미나실 — 삼백 장과 내일 아침",
   "scene": "학교·대학",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "ken",
@@ -310,7 +310,7 @@ DIALOGS.push(
   "id": "m004",
   "title": "카페 — 공사 소리와 테라스",
   "scene": "카페",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "aki",
@@ -405,7 +405,7 @@ DIALOGS.push(
   "id": "m005",
   "title": "편의점 — 남의 가게 포스터",
   "scene": "편의점",
-  "place": "도쿄 · 편의점 「サンライズ」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -500,7 +500,7 @@ DIALOGS.push(
   "id": "m006",
   "title": "세미나실 — 접수대에 서는 세 시간",
   "scene": "학교·대학",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -600,7 +600,7 @@ DIALOGS.push(
   "id": "m007",
   "title": "아파트 — 십오 분만 얼굴 내기",
   "scene": "아파트",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "ken",
@@ -700,7 +700,7 @@ DIALOGS.push(
   "id": "m008",
   "title": "카페 — 시급 천이백 엔의 벽",
   "scene": "카페",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -790,7 +790,7 @@ DIALOGS.push(
   "id": "m009",
   "title": "편의점 — 사흘만 맡는 신입 교육",
   "scene": "편의점",
-  "place": "도쿄 · 편의점 「サンライズ」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -870,7 +870,7 @@ DIALOGS.push(
   "id": "m010",
   "title": "대학 복도 — 목요일이었던 마감",
   "scene": "학교·대학",
-  "place": "도쿄 · 대학 복도",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -960,7 +960,7 @@ DIALOGS.push(
   "id": "m011",
   "title": "카페 — 하트인지 돌인지",
   "scene": "카페",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -1055,7 +1055,7 @@ DIALOGS.push(
   "id": "m012",
   "title": "아파트 — 전시까지 삼 주",
   "scene": "아파트",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1140,7 +1140,7 @@ DIALOGS.push(
   "id": "m013",
   "title": "카페 — 전화 중에 울린 미니 밀",
   "scene": "카페",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -1245,7 +1245,7 @@ DIALOGS.push(
   "id": "m014",
   "title": "아파트 — 삼 년 전 상점가 사진",
   "scene": "아파트",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "ken",

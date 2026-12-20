@@ -7,7 +7,7 @@ DIALOGS.push(
   "id": "d108",
   "title": "カレーが薄い夜 — 母の電話",
   "scene": "집·일상",
-  "place": "東京 · ユウキのアパート",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -159,7 +159,7 @@ DIALOGS.push(
   "id": "d109",
   "title": "가을 축제 — 전통 공예와 먹거리",
   "scene": "공항·야외",
-  "place": "교토 · 가을 축제 거리",
+  "place": "교토",
   "lv": "3",
   "chars": [
     "jihu",
@@ -309,7 +309,7 @@ DIALOGS.push(
   "id": "d110",
   "title": "ゼミ発表の代役 — 誰がやる",
   "scene": "학교·어학원",
-  "place": "東京 · 大学の食堂",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -461,7 +461,7 @@ DIALOGS.push(
   "id": "d111",
   "title": "大阪のクリニック — 消した番号",
   "scene": "병원·약국",
-  "place": "大阪 · 旅行先のクリニック",
+  "place": "大阪",
   "lv": "2",
   "chars": [
     "jihu",
@@ -607,7 +607,7 @@ DIALOGS.push(
   "id": "d112",
   "title": "コインランドリー — 千二百円",
   "scene": "집·일상",
-  "place": "東京 · コインランドリーと商店街のマート",
+  "place": "東京",
   "lv": "4",
   "chars": [
     "jihu",
@@ -747,7 +747,7 @@ DIALOGS.push(
   "id": "d113",
   "title": "パンクした自転車 — 二千円で買う",
   "scene": "전철·교통",
-  "place": "東京 · 商店街の自転車屋",
+  "place": "東京",
   "lv": "4",
   "chars": [
     "jihu",
@@ -897,7 +897,7 @@ DIALOGS.push(
   "id": "d114",
   "title": "合宿の予算 — 焼肉をやめる",
   "scene": "학교·어학원",
-  "place": "東京 · 大学の部室",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1034,7 +1034,7 @@ DIALOGS.push(
   "id": "d115",
   "title": "新店キックオフ — 検討します",
   "scene": "직장·사무실",
-  "place": "東京 · 会社の小会議室",
+  "place": "東京",
   "lv": "2",
   "chars": [
     "jihu",
@@ -1181,7 +1181,7 @@ DIALOGS.push(
   "id": "d116",
   "title": "天井のシミ — 閉めない店",
   "scene": "편의점",
-  "place": "東京 · コンビニ「サンライズ」バックルーム",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1331,7 +1331,7 @@ DIALOGS.push(
   "id": "d117",
   "title": "模擬面接 — 「はい」だけ",
   "scene": "학교·어학원",
-  "place": "東京 · 大学キャリアセンターの面接室",
+  "place": "東京",
   "lv": "2",
   "chars": [
     "jihu",
@@ -1476,7 +1476,7 @@ DIALOGS.push(
   "id": "d118",
   "title": "百貨店の返品 — パジャマにする",
   "scene": "쇼핑·가게",
-  "place": "東京 · 新宿の百貨店",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1628,7 +1628,7 @@ DIALOGS.push(
   "id": "d119",
   "title": "주말 수족관 나들이와 해산물 저녁",
   "scene": "공항·야외",
-  "place": "요코하마 · 수족관과 해산물 식당",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "jihu",

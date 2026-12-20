@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d274",
   "title": "목요일 밤",
   "scene": "발표 조율 전화",
-  "place": "도쿄 · 대학 캠퍼스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "d275",
   "title": "물만 마시는 금요일",
   "scene": "물만 마시는 회식",
-  "place": "도쿄 · 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -265,7 +265,7 @@ DIALOGS.push(
   "id": "d281",
   "title": "창밖의 고양이 — が · を · に",
   "scene": "수업 중 창가",
-  "place": "삿포로 · 대학 캠퍼스",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "yuki",
@@ -390,7 +390,7 @@ DIALOGS.push(
   "id": "d282",
   "title": "나무 책상과 쇼핑백 — で · と",
   "scene": "중고 가구점",
-  "place": "도쿄 · 동네 가게",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -510,7 +510,7 @@ DIALOGS.push(
   "id": "d283",
   "title": "도쿄로 가는 전철 — へ · から",
   "scene": "출발 전날",
-  "place": "도쿄 · 전철 안",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "yuki",
@@ -631,7 +631,7 @@ DIALOGS.push(
   "id": "d284",
   "title": "제출은 다섯 시까지 — まで · より",
   "scene": "서류 마감일",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -758,7 +758,7 @@ DIALOGS.push(
   "id": "d285",
   "title": "친구의 다나카 씨 — の · は",
   "scene": "친구 이야기",
-  "place": "삿포로 · 자취방",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "hana",
@@ -878,7 +878,7 @@ DIALOGS.push(
   "id": "d286",
   "title": "물만 마신 날 — も와 한정",
   "scene": "술자리의 물",
-  "place": "도쿄 · 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1010,7 +1010,7 @@ DIALOGS.push(
   "id": "d287",
   "title": "아이도 아는 문제 — 극단과 정도",
   "scene": "시험 답안 확인",
-  "place": "삿포로 · 대학 강의실",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "ken",
@@ -1143,7 +1143,7 @@ DIALOGS.push(
   "id": "d288",
   "title": "이번엔 진다 — 부조사와 て",
   "scene": "게임 대결",
-  "place": "삿포로 · 자취방",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "ken",
@@ -1268,7 +1268,7 @@ DIALOGS.push(
   "id": "d289",
   "title": "길이 막혀서 — 이유와 역접",
   "scene": "지각한 아침",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "yuki",
@@ -1400,7 +1400,7 @@ DIALOGS.push(
   "id": "d290",
   "title": "음악을 들으며 — 동시와 조건",
   "scene": "이어폰 산책",
-  "place": "삿포로 · 대학 캠퍼스",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "hana",

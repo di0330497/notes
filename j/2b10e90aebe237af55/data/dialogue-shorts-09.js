@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t097",
   "title": "심야 인쇄 — 할머니 사진",
   "scene": "알바 응대 · 심야",
-  "place": "가와사키 · 편의점",
+  "place": "가와사키",
   "lv": "3",
   "chars": [
     "jihu",
@@ -140,7 +140,7 @@ DIALOGS.push(
   "id": "t098",
   "title": "베란다의 싹 — 비가 와서",
   "scene": "SNS 촬영 · 베란다",
-  "place": "요코하마 · 사토의 아파트",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "hana",
@@ -265,7 +265,7 @@ DIALOGS.push(
   "id": "t099",
   "title": "발표 전날 — 화려하게 가자",
   "scene": "투핸더 · 발표 전날",
-  "place": "가와사키 · 패밀리레스토랑",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "hana",
@@ -390,7 +390,7 @@ DIALOGS.push(
   "id": "t100",
   "title": "도서관 — 제목만 읽은 선배",
   "scene": "도서관 · 선후배",
-  "place": "요코하마 · 시립 도서관",
+  "place": "요코하마",
   "lv": "4",
   "chars": [
     "ken",
@@ -520,7 +520,7 @@ DIALOGS.push(
   "id": "t101",
   "title": "전시회 — 15시의 회의",
   "scene": "전시회 · 마주침",
-  "place": "요코하마 · 미나토미라이 전시홀",
+  "place": "요코하마",
   "lv": "4",
   "chars": [
     "sato",
@@ -645,7 +645,7 @@ DIALOGS.push(
   "id": "t102",
   "title": "야간 버스 — 히메지까지",
   "scene": "터미널 · 배웅",
-  "place": "가와사키 · 야간 버스 터미널",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "aki",
@@ -765,7 +765,7 @@ DIALOGS.push(
   "id": "t103",
   "title": "축제 전날 — 호객은 누가",
   "scene": "가게 · 축제 전날",
-  "place": "가와사키 · 사토의 가게",
+  "place": "가와사키",
   "lv": "3",
   "chars": [
     "hana",
@@ -885,7 +885,7 @@ DIALOGS.push(
   "id": "t104",
   "title": "노트북 — 예산 3,000엔",
   "scene": "가전 · 예산",
-  "place": "요코하마 · 가전 양판점",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1010,7 +1010,7 @@ DIALOGS.push(
   "id": "t105",
   "title": "영화관 — 가맹점의 영화",
   "scene": "영화관 · 티켓",
-  "place": "요코하마 · 이세자키초 영화관",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "sato",
@@ -1125,7 +1125,7 @@ DIALOGS.push(
   "id": "t106",
   "title": "면접 가는 전철 — 別に",
   "scene": "전철 · 침묵",
-  "place": "요코하마 · 도큐 도요코선 차내",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1250,7 +1250,7 @@ DIALOGS.push(
   "id": "t107",
   "title": "박물관 — 한 장만",
   "scene": "박물관 · 사진",
-  "place": "요코하마 · 역사박물관",
+  "place": "요코하마",
   "lv": "4",
   "chars": [
     "hana",
@@ -1376,7 +1376,7 @@ DIALOGS.push(
   "id": "t108",
   "title": "오산바시 — 선언",
   "scene": "다리 위 · 고백",
-  "place": "요코하마 · 오산바시",
+  "place": "요코하마",
   "lv": "4",
   "chars": [
     "sato",

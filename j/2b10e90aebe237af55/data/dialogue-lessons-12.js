@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e133",
   "title": "바다·수영 — 준비",
   "scene": "바다·수영",
-  "place": "미사키 해변 · 새벽",
+  "place": "미사키 해변",
   "lv": "3",
   "chars": [
     "jihu",
@@ -107,7 +107,7 @@ DIALOGS.push(
   "id": "e134",
   "title": "바다·수영 — 안전",
   "scene": "바다·수영",
-  "place": "미사키 해변 · 입수 금지",
+  "place": "미사키 해변",
   "lv": "2",
   "chars": [
     "jihu",
@@ -221,7 +221,7 @@ DIALOGS.push(
   "id": "e135",
   "title": "바다·수영 — 추억",
   "scene": "바다·수영",
-  "place": "미사키 해변 · 방파제",
+  "place": "미사키 해변",
   "lv": "2",
   "chars": [
     "jihu",
@@ -320,7 +320,7 @@ DIALOGS.push(
   "id": "e136",
   "title": "캠핑 — 장비",
   "scene": "캠핑",
-  "place": "도쿄 · 메이다이마에 역 앞",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -424,7 +424,7 @@ DIALOGS.push(
   "id": "e137",
   "title": "캠핑 — 불",
   "scene": "캠핑",
-  "place": "산 · 캠핑장 · 불",
+  "place": "산",
   "lv": "2",
   "chars": [
     "jihu",
@@ -528,7 +528,7 @@ DIALOGS.push(
   "id": "e138",
   "title": "캠핑 — 요리",
   "scene": "캠핑",
-  "place": "산 · 캠핑장 · 저녁",
+  "place": "산",
   "lv": "3",
   "chars": [
     "jihu",
@@ -627,7 +627,7 @@ DIALOGS.push(
   "id": "e139",
   "title": "시장 — 생선",
   "scene": "시장",
-  "place": "미사키 시장 · 생선 코너",
+  "place": "미사키 시장",
   "lv": "3",
   "chars": [
     "jihu",
@@ -736,7 +736,7 @@ DIALOGS.push(
   "id": "e140",
   "title": "시장 — 채소",
   "scene": "시장",
-  "place": "미사키 시장 · 채소 코너",
+  "place": "미사키 시장",
   "lv": "2",
   "chars": [
     "jihu",
@@ -835,7 +835,7 @@ DIALOGS.push(
   "id": "e141",
   "title": "시장 — 값",
   "scene": "시장",
-  "place": "미사키 시장 · 저녁 노점",
+  "place": "미사키 시장",
   "lv": "4",
   "chars": [
     "jihu",
@@ -934,7 +934,7 @@ DIALOGS.push(
   "id": "e142",
   "title": "생선가게 — 접객",
   "scene": "생선가게",
-  "place": "상점가 · 생선가게 앞",
+  "place": "상점가",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1038,7 +1038,7 @@ DIALOGS.push(
   "id": "e143",
   "title": "생선가게 — 손질",
   "scene": "생선가게",
-  "place": "상점가 · 생선가게 주방",
+  "place": "상점가",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1142,7 +1142,7 @@ DIALOGS.push(
   "id": "e144",
   "title": "생선가게 — 조리",
   "scene": "생선가게",
-  "place": "상점가 · 생선가게 주방 · 마지막 날",
+  "place": "상점가",
   "lv": "4",
   "chars": [
     "jihu",

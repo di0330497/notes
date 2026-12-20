@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d37",
   "title": "본사 오층 — 삼 일을 줄이는 전화",
   "scene": "본사 오층, 납기 삼 일",
-  "place": "도쿄 · 본사 5층 소회의실 앞",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -103,7 +103,7 @@ DIALOGS.push(
   "id": "d38",
   "title": "스크램블 — 빌린 우산, 산 우산",
   "scene": "스크램블, 빌린 우산",
-  "place": "도쿄 · 시부야 스크램블 교차로",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -208,7 +208,7 @@ DIALOGS.push(
   "id": "d39",
   "title": "다이칸야마 — 초 한 개의 생일",
   "scene": "다이칸야마, 초 한 개",
-  "place": "도쿄 · 다이칸야마 파티스리",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -320,7 +320,7 @@ DIALOGS.push(
   "id": "d40",
   "title": "심야 버스 — 이 퍼센트의 사진",
   "scene": "심야 버스, 이 퍼센트",
-  "place": "도쿄 · 심야 귀갓길 시내버스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -435,7 +435,7 @@ DIALOGS.push(
   "id": "d41",
   "title": "삼층 데스크 — 마흔일곱 곳",
   "scene": "삼층 데스크, 마흔일곱",
-  "place": "도쿄 · 본사 3층 사무실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -545,7 +545,7 @@ DIALOGS.push(
   "id": "d42",
   "title": "연구실 — 없는 책",
   "scene": "연구실, 없는 책",
-  "place": "도쿄 · 대학원 연구실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "ken",
@@ -661,7 +661,7 @@ DIALOGS.push(
   "id": "d43",
   "title": "편의점 교육 — 고지서",
   "scene": "편의점 교육, 고지서",
-  "place": "도쿄 · 동네 편의점 카운터",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -771,7 +771,7 @@ DIALOGS.push(
   "id": "d44",
   "title": "대회의실 — 세 개의 좌석",
   "scene": "대회의실, 세 좌석",
-  "place": "도쿄 · 본사 대회의실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -881,7 +881,7 @@ DIALOGS.push(
   "id": "d45",
   "title": "세 개의 빈칸",
   "scene": "세 개의 빈칸",
-  "place": "도쿄 · 다나카의 데스크 앞",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -982,7 +982,7 @@ DIALOGS.push(
   "id": "d46",
   "title": "이자카야 — 마지막 뒷풀이",
   "scene": "이자카야, 마지막 뒷풀이",
-  "place": "도쿄 · 대학가 이자카야 다다미방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -1089,7 +1089,7 @@ DIALOGS.push(
   "id": "d47",
   "title": "메구로강 — 벚꽃 전",
   "scene": "메구로강, 벚꽃 전",
-  "place": "도쿄 · 메구로강 산책로",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1194,7 +1194,7 @@ DIALOGS.push(
   "id": "d48",
   "title": "자막을 끈 저녁",
   "scene": "자막을 끈 저녁",
-  "place": "도쿄 · 하나의 원룸",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",

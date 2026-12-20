@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d422",
   "title": "닫힌 산길 — 사흘 늦은 말",
   "scene": "등산로 입구",
-  "place": "도쿄 · 오쿠타마 산기슭",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -148,7 +148,7 @@ DIALOGS.push(
   "id": "d423",
   "title": "쓰러진 나무 — 삐걱이는 소리",
   "scene": "쓰러진 나무",
-  "place": "도쿄 · 바닷가 산책로",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -293,7 +293,7 @@ DIALOGS.push(
   "id": "d424",
   "title": "색종이 한 장 — 새어 나간 말",
   "scene": "공원 벤치",
-  "place": "도쿄 · 역 앞 공원",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -433,7 +433,7 @@ DIALOGS.push(
   "id": "d425",
   "title": "っす、가 안 빠진다 — 면접 전날",
   "scene": "돌아가는 전철",
-  "place": "도쿄 · 야마노테선 차내",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -583,7 +583,7 @@ DIALOGS.push(
   "id": "d426",
   "title": "두 장의 견적 — 1만 2천 엔",
   "scene": "여행사 카운터",
-  "place": "도쿄 · 여행사 상담 창구",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -703,7 +703,7 @@ DIALOGS.push(
   "id": "d427",
   "title": "800엔의 봉투 — 무 한 개",
   "scene": "팔백 엔의 채소",
-  "place": "도쿄 · 시장 골목",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -833,7 +833,7 @@ DIALOGS.push(
   "id": "d428",
   "title": "료칸 밥상 — 새우 한 접시",
   "scene": "저녁 상",
-  "place": "시즈오카 · 료칸의 식당",
+  "place": "시즈오카",
   "lv": "3",
   "chars": [
     "jihu",
@@ -968,7 +968,7 @@ DIALOGS.push(
   "id": "d429",
   "title": "결과는 다섯 시 — 개울가의 두 시간",
   "scene": "개울가",
-  "place": "도쿄 · 하천 부지",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1113,7 +1113,7 @@ DIALOGS.push(
   "id": "d430",
   "title": "돈이 안 도는 달 — 돌계단",
   "scene": "돌계단",
-  "place": "도쿄 · 오쿠타마 산길",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1238,7 +1238,7 @@ DIALOGS.push(
   "id": "d431",
   "title": "이자카야에서 더치페이 — 오늘은 각자",
   "scene": "계산서 앞에서",
-  "place": "도쿄 · 골목 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1390,7 +1390,7 @@ DIALOGS.push(
   "id": "d432",
   "title": "부엌 정리 — 서랍 속에서 나온 것",
   "scene": "작년의 불꽃",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1530,7 +1530,7 @@ DIALOGS.push(
   "id": "d433",
   "title": "알바 첫날 — 사수와 인수인계",
   "scene": "편의점 사무실",
-  "place": "도쿄 · 편의점 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",

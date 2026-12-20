@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d187",
   "title": "카페 카운터 — 알겠습니다의 온도",
   "scene": "카페",
-  "place": "도쿄 · 카페 카운터",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -125,7 +125,7 @@ DIALOGS.push(
   "id": "d188",
   "title": "회의실 밖 반대 의견 — 문장을 잇는 부사",
   "scene": "직장·사무실",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -230,7 +230,7 @@ DIALOGS.push(
   "id": "d189",
   "title": "이유·원인의 말",
   "scene": "직장·사무실",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -342,7 +342,7 @@ DIALOGS.push(
   "id": "d190",
   "title": "나머지 낱말",
   "scene": "카페",
-  "place": "도쿄 · 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -459,7 +459,7 @@ DIALOGS.push(
   "id": "d191",
   "title": "말을 메우는 표현",
   "scene": "학교·어학원",
-  "place": "도쿄 · 강의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -584,7 +584,7 @@ DIALOGS.push(
   "id": "d192",
   "title": "생활 동작의 말",
   "scene": "집·일상",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -699,7 +699,7 @@ DIALOGS.push(
   "id": "d193",
   "title": "숫자 읽기",
   "scene": "쇼핑·가게",
-  "place": "도쿄 · 가게",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -814,7 +814,7 @@ DIALOGS.push(
   "id": "d194",
   "title": "감정의 말",
   "scene": "집·일상",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -924,7 +924,7 @@ DIALOGS.push(
   "id": "d195",
   "title": "말을 돌리는 표현",
   "scene": "직장·사무실",
-  "place": "도쿄 · 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -1036,7 +1036,7 @@ DIALOGS.push(
   "id": "d196",
   "title": "몸에 관한 관용 표현",
   "scene": "직장·사무실",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1158,7 +1158,7 @@ DIALOGS.push(
   "id": "d197",
   "title": "맛의 말",
   "scene": "식당·이자카야",
-  "place": "도쿄 · 식당",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -1280,7 +1280,7 @@ DIALOGS.push(
   "id": "d198",
   "title": "성격의 말",
   "scene": "학교·어학원",
-  "place": "도쿄 · 동아리방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",

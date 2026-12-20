@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v081",
   "title": "첫 면접 전날 — 스터디에서 갈린 말",
   "scene": "취업 준비",
-  "place": "도쿄 · 대학 앞 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -152,7 +152,7 @@ DIALOGS.push(
   "id": "v082",
   "title": "월말 영업팀 — 숫자와 마감",
   "scene": "사회초년생",
-  "place": "도쿄 · 영업부 사무실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -306,7 +306,7 @@ DIALOGS.push(
   "id": "v083",
   "title": "연말 파티 준비 — 단골 가게에서",
   "scene": "친구·일상",
-  "place": "도쿄 · 동네 가게",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

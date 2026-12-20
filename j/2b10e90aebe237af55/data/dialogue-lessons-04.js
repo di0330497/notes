@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e037",
   "title": "병원 대기실 — 번호표",
   "scene": "아침 대기실",
-  "place": "병원 · 대기실",
+  "place": "병원",
   "lv": "4",
   "chars": [
     "ken",
@@ -123,7 +123,7 @@ DIALOGS.push(
   "id": "e038",
   "title": "진료실 앞 — 소개장",
   "scene": "결과를 들은 뒤",
-  "place": "병원 · 복도",
+  "place": "병원",
   "lv": "5",
   "chars": [
     "ken",
@@ -248,7 +248,7 @@ DIALOGS.push(
   "id": "e039",
   "title": "병원 앞 — 걸어서",
   "scene": "돌아가는 길",
-  "place": "병원 · 정문 앞",
+  "place": "병원",
   "lv": "3",
   "chars": [
     "ken",
@@ -363,7 +363,7 @@ DIALOGS.push(
   "id": "e040",
   "title": "약국 — 처방전 두 장",
   "scene": "처방전",
-  "place": "약국 · 대기석",
+  "place": "약국",
   "lv": "3",
   "chars": [
     "aki",
@@ -478,7 +478,7 @@ DIALOGS.push(
   "id": "e041",
   "title": "약국 — 봉투 나누기",
   "scene": "약 봉투",
-  "place": "약국 · 창구 앞",
+  "place": "약국",
   "lv": "4",
   "chars": [
     "aki",
@@ -593,7 +593,7 @@ DIALOGS.push(
   "id": "e042",
   "title": "약국 — 졸린 오후",
   "scene": "부작용",
-  "place": "약국 · 밖",
+  "place": "약국",
   "lv": "4",
   "chars": [
     "aki",
@@ -708,7 +708,7 @@ DIALOGS.push(
   "id": "e043",
   "title": "시청 — 번호표",
   "scene": "전입신고",
-  "place": "시청 · 2층",
+  "place": "시청",
   "lv": "5",
   "chars": [
     "jihu",
@@ -803,7 +803,7 @@ DIALOGS.push(
   "id": "e044",
   "title": "시청 — 낡은 양식",
   "scene": "서류 발급",
-  "place": "시청 · 민원 창구",
+  "place": "시청",
   "lv": "4",
   "chars": [
     "jihu",
@@ -903,7 +903,7 @@ DIALOGS.push(
   "id": "e045",
   "title": "시청 — 보증인",
   "scene": "상담",
-  "place": "시청 · 상담실",
+  "place": "시청",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1003,7 +1003,7 @@ DIALOGS.push(
   "id": "e046",
   "title": "은행 — 새 가게 계좌",
   "scene": "계좌 개설",
-  "place": "은행 · 대기석",
+  "place": "은행",
   "lv": "3",
   "chars": [
     "sato",
@@ -1113,7 +1113,7 @@ DIALOGS.push(
   "id": "e047",
   "title": "은행 — 삼만 엔",
   "scene": "송금",
-  "place": "은행 · ATM 앞",
+  "place": "은행",
   "lv": "4",
   "chars": [
     "aki",
@@ -1228,7 +1228,7 @@ DIALOGS.push(
   "id": "e048",
   "title": "은행 — 동전",
   "scene": "ATM 문제",
-  "place": "은행 · ATM 코너",
+  "place": "은행",
   "lv": "3",
   "chars": [
     "jihu",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d01",
   "title": "카페 「COFFEE」 — 우산을 돌려주는 방법",
   "scene": "카페",
-  "place": "도쿄 나카메구로 · 로스터리 카페 「COFFEE」",
+  "place": "도쿄 나카메구로",
   "lv": "3",
   "chars": [
     "aki",
@@ -133,7 +133,7 @@ DIALOGS.push(
   "id": "d02",
   "title": "편의점 첫 야간 — 세 개의 열쇠",
   "scene": "편의점",
-  "place": "도쿄 시부야 · 편의점 「サンライズ」 백룸",
+  "place": "도쿄 시부야",
   "lv": "3",
   "chars": [
     "jihu",
@@ -238,7 +238,7 @@ DIALOGS.push(
   "id": "d03",
   "title": "시부야역 승강장 — 십 분이 세 번",
   "scene": "전철·교통",
-  "place": "도쿄 시부야역 · 야마노테선 승강장",
+  "place": "도쿄 시부야역",
   "lv": "3",
   "chars": [
     "jihu",
@@ -348,7 +348,7 @@ DIALOGS.push(
   "id": "d04",
   "title": "첫 세미나 — 간사를 정하는 날",
   "scene": "학교·어학원",
-  "place": "도쿄 사립대 · 3호관 세미나실",
+  "place": "도쿄 사립대",
   "lv": "3",
   "chars": [
     "jihu",
@@ -552,7 +552,7 @@ DIALOGS.push(
   "id": "d06",
   "title": "대형 서점 — 오 층까지",
   "scene": "쇼핑·가게",
-  "place": "시부야 대형 서점 · 3층 어학 코너",
+  "place": "시부야 대형 서점",
   "lv": "3",
   "chars": [
     "jihu",
@@ -647,7 +647,7 @@ DIALOGS.push(
   "id": "d07",
   "title": "이케부쿠로 라멘집 — 다음에 낼 사람",
   "scene": "식당·이자카야",
-  "place": "이케부쿠로역 앞 · 돈코츠 라멘 전문점",
+  "place": "이케부쿠로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -942,7 +942,7 @@ DIALOGS.push(
   "id": "d10",
   "title": "집들이 — 조용한 방",
   "scene": "집·일상",
-  "place": "하나의 새 원룸 · 저녁",
+  "place": "하나의 새 원룸",
   "lv": "3",
   "chars": [
     "hana",

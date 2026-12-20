@@ -6,7 +6,7 @@ DIALOGS.push(
   "id": "t085",
   "title": "인턴 첫날 — 전부 세는 일",
   "scene": "직장·첫날",
-  "place": "진보초 · 사무실",
+  "place": "진보초",
   "lv": "3",
   "chars": [
     "jihu",
@@ -122,7 +122,7 @@ DIALOGS.push(
   "id": "t086",
   "title": "심야 사무실 — AI가 쓴 기획서",
   "scene": "직장·야근",
-  "place": "진보초 · 사무실 (밤)",
+  "place": "진보초",
   "lv": "3",
   "chars": [
     "jihu",
@@ -248,7 +248,7 @@ DIALOGS.push(
   "id": "t087",
   "title": "도요스 미팅 — 완벽한 자료는 통하지 않는다",
   "scene": "미팅·거래처",
-  "place": "도요스 · 회의실",
+  "place": "도요스",
   "lv": "4",
   "chars": [
     "jihu",
@@ -364,7 +364,7 @@ DIALOGS.push(
   "id": "t088",
   "title": "발표 30분 전 — 숫자는 크게",
   "scene": "발표·준비",
-  "place": "도요스 · 공원 벤치",
+  "place": "도요스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -480,7 +480,7 @@ DIALOGS.push(
   "id": "t089",
   "title": "회식 — 상사인지 아버지인지",
   "scene": "회식·이자카야",
-  "place": "진보초 · 이자카야",
+  "place": "진보초",
   "lv": "3",
   "chars": [
     "jihu",
@@ -613,7 +613,7 @@ DIALOGS.push(
   "id": "t090",
   "title": "진보초 서점 — 성(城) 박사",
   "scene": "점심·서점",
-  "place": "진보초 · 서점",
+  "place": "진보초",
   "lv": "3",
   "chars": [
     "jihu",
@@ -739,7 +739,7 @@ DIALOGS.push(
   "id": "t091",
   "title": "도요스 창고 — 고양이 손도 빌리고 싶다",
   "scene": "알바·창고",
-  "place": "도요스 · 창고",
+  "place": "도요스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -865,7 +865,7 @@ DIALOGS.push(
   "id": "t092",
   "title": "상점가 — 사진 먼저",
   "scene": "거리·상점가",
-  "place": "진보초 · 상점가",
+  "place": "진보초",
   "lv": "3",
   "chars": [
     "jihu",
@@ -991,7 +991,7 @@ DIALOGS.push(
   "id": "t093",
   "title": "카페 포장 — 사슴 이야기",
   "scene": "카페·포장",
-  "place": "진보초 · 카페",
+  "place": "진보초",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1117,7 +1117,7 @@ DIALOGS.push(
   "id": "t094",
   "title": "부두 밤 — 곰과 바다",
   "scene": "부두·밤",
-  "place": "도요스 · 부두",
+  "place": "도요스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1233,7 +1233,7 @@ DIALOGS.push(
   "id": "t095",
   "title": "축제 부스 — 50주년과 마이크",
   "scene": "축제·부스",
-  "place": "도요스 · 공원",
+  "place": "도요스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1359,7 +1359,7 @@ DIALOGS.push(
   "id": "t096",
   "title": "세탁방 — 진짜 답장",
   "scene": "세탁방·심야",
-  "place": "도요스 · 코인세탁방",
+  "place": "도요스",
   "lv": "4",
   "chars": [
     "jihu",

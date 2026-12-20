@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d120",
   "title": "주말 근교 전철 여행 — 환승과 동네 산책",
   "scene": "전철·교통",
-  "place": "도쿄·가나가와 · 전철역과 해변 상점가",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -145,7 +145,7 @@ DIALOGS.push(
   "id": "d121",
   "title": "거래처 제안서 검토와 수정 회의",
   "scene": "직장·사무실",
-  "place": "도쿄 · 본사 회의실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -278,7 +278,7 @@ DIALOGS.push(
   "id": "d122",
   "title": "대학원 진학 상담과 연구 테마 정리",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 연구실과 복도",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -394,7 +394,7 @@ DIALOGS.push(
   "id": "d123",
   "title": "에어컨 고장 — 리모컨 배터리 소동",
   "scene": "집·일상",
-  "place": "도쿄 · 유우키 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -520,7 +520,7 @@ DIALOGS.push(
   "id": "d124",
   "title": "대학 축제 부스 운영 — 당일 매진과 해프닝",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 축제 천막 부스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -645,7 +645,7 @@ DIALOGS.push(
   "id": "d125",
   "title": "카페 신메뉴 시식회와 매장 개편 회의",
   "scene": "카페",
-  "place": "도쿄 · 시모키타자와 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "aki",
@@ -767,7 +767,7 @@ DIALOGS.push(
   "id": "d126",
   "title": "카페 마감 후 수다 — 약속과 인간관계",
   "scene": "카페",
-  "place": "도쿄 · 카페 마감 후 홀과 역 앞",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -874,7 +874,7 @@ DIALOGS.push(
   "id": "d127",
   "title": "이사할 동네 탐방 — 부동산과 역 주변 비교",
   "scene": "집·일상",
-  "place": "도쿄 · 부동산 중개업소와 역 주변",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -991,7 +991,7 @@ DIALOGS.push(
   "id": "d128",
   "title": "전통 상점가와 생활용품점 나들이",
   "scene": "쇼핑·가게",
-  "place": "도쿄 · 아사쿠사 상점가와 잡화점",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1103,7 +1103,7 @@ DIALOGS.push(
   "id": "d129",
   "title": "동네 청과물 가게와 저녁 파티 준비",
   "scene": "쇼핑·가게",
-  "place": "도쿄 · 역 앞 상점가와 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1206,7 +1206,7 @@ DIALOGS.push(
   "id": "d130",
   "title": "본사 감사 대비 — 매장 서류 점검",
   "scene": "편의점·감사",
-  "place": "도쿄 · 편의점 サンライズ 백오피스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -1331,7 +1331,7 @@ DIALOGS.push(
   "id": "d131",
   "title": "학술 심포지엄 질의응답과 연구회 토론",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 강당과 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",

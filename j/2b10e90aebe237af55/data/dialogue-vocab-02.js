@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v021",
   "title": "아침 강의 — 졸음과 첫인상",
   "scene": "대학 · 강의실",
-  "place": "도쿄 · 캠퍼스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -159,7 +159,7 @@ DIALOGS.push(
   "id": "v022",
   "title": "야간 아르바이트 — 시프트 대타",
   "scene": "편의점 · 야간 근무",
-  "place": "도쿄 · 편의점",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -316,7 +316,7 @@ DIALOGS.push(
   "id": "v023",
   "title": "새집 첫날 — 이삿짐과 이웃",
   "scene": "집 · 이사",
-  "place": "도쿄 · 신주쿠",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

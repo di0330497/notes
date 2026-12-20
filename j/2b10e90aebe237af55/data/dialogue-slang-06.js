@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "s061",
   "title": "휴게실 점심 — 20시간",
   "scene": "회사",
-  "place": "도쿄 · 사무실 휴게실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -158,7 +158,7 @@ DIALOGS.push(
   "id": "s062",
   "title": "이자카야 — 초대장 한 장",
   "scene": "술자리",
-  "place": "도쿄 · 이자카야",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -308,7 +308,7 @@ DIALOGS.push(
   "id": "s063",
   "title": "새 집 — 취미 계정",
   "scene": "집·SNS",
-  "place": "도쿄 · 켄의 새 아파트",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "aki",

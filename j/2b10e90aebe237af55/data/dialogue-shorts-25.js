@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t289",
   "title": "축제 부스 — 참신한 간판 아이디어",
   "scene": "축제 준비",
-  "place": "삿포로 · 학생회관 주방",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -143,7 +143,7 @@ DIALOGS.push(
   "id": "t290",
   "title": "가을 아침 박물관 — 이슬 내린 날",
   "scene": "역사 박물관",
-  "place": "삿포로 · 역사 박물관 특별전",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -293,7 +293,7 @@ DIALOGS.push(
   "id": "t291",
   "title": "오타루 운하 — 저녁 산책",
   "scene": "여행·산책",
-  "place": "오타루 · 운하 거리",
+  "place": "오타루",
   "lv": "4",
   "chars": [
     "jihu",
@@ -418,7 +418,7 @@ DIALOGS.push(
   "id": "t292",
   "title": "자취방 수리 — 선배가 온 날",
   "scene": "집·수리",
-  "place": "삿포로 · 유우키 자취방",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -573,7 +573,7 @@ DIALOGS.push(
   "id": "t293",
   "title": "댄스 연습 — 체육관의 벌",
   "scene": "동아리 연습",
-  "place": "삿포로 · 대학 체육관",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -713,7 +713,7 @@ DIALOGS.push(
   "id": "t294",
   "title": "가게 사무실 — 배포와 인사",
   "scene": "가게·사무",
-  "place": "삿포로 · 가게 사무실",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "sato",
@@ -863,7 +863,7 @@ DIALOGS.push(
   "id": "t295",
   "title": "체험 농장 — 흙 묻은 무릎",
   "scene": "농장 체험",
-  "place": "홋카이도 · 체험 농장",
+  "place": "홋카이도",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1013,7 +1013,7 @@ DIALOGS.push(
   "id": "t296",
   "title": "골목 라멘집 — 논문 초록",
   "scene": "식사·잡담",
-  "place": "삿포로 · 골목 라멘집",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1163,7 +1163,7 @@ DIALOGS.push(
   "id": "t297",
   "title": "천문대 — 별을 보는 밤",
   "scene": "천문대",
-  "place": "삿포로 · 천문대 전시실",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1288,7 +1288,7 @@ DIALOGS.push(
   "id": "t298",
   "title": "부속 농장 — 부고가 온 날",
   "scene": "농장 실습",
-  "place": "삿포로 · 대학 부속 농장",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1433,7 +1433,7 @@ DIALOGS.push(
   "id": "t299",
   "title": "카페 마감 — 새 메뉴 시험",
   "scene": "카페·마감",
-  "place": "삿포로 · 골목 카페",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1568,7 +1568,7 @@ DIALOGS.push(
   "id": "t300",
   "title": "견직물 공방 — 실 한 가닥",
   "scene": "공방 체험",
-  "place": "삿포로 · 견직물 공방",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "jihu",

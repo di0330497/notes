@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d199",
   "title": "어려움의 말",
   "scene": "학교·강의실",
-  "place": "도쿄 · 강의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "d200",
   "title": "상황의 말",
   "scene": "직장·사무실",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -260,7 +260,7 @@ DIALOGS.push(
   "id": "d201",
   "title": "신입 환영회 안내문 — 한 줄",
   "scene": "마감 당일의 동아리방",
-  "place": "도쿄 · 대학 동아리방",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "hana",
@@ -397,7 +397,7 @@ DIALOGS.push(
   "id": "d202",
   "title": "백과 천 — 탕비실 보고",
   "scene": "온수기 앞 보고",
-  "place": "도쿄 · 회사 탕비실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -537,7 +537,7 @@ DIALOGS.push(
   "id": "d203",
   "title": "시프트와 이사 — 토요일 밤",
   "scene": "다음 달 시프트",
-  "place": "도쿄 · 편의점 사무실",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -687,7 +687,7 @@ DIALOGS.push(
   "id": "d204",
   "title": "회장이 사라진 밤 — 우산과 카레",
   "scene": "젖은 채로 온 밤",
-  "place": "도쿄 · 유우키의 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -827,7 +827,7 @@ DIALOGS.push(
   "id": "d205",
   "title": "현관의 연말 — 4월 서류",
   "scene": "현관에서 만난 연말",
-  "place": "도쿄 · 회사 현관",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "sato",
@@ -974,7 +974,7 @@ DIALOGS.push(
   "id": "d206",
   "title": "금요일 밤 — 15초",
   "scene": "배달 음식과 짧은 영상",
-  "place": "도쿄 · 대학 동아리방",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "ken",
@@ -1131,7 +1131,7 @@ DIALOGS.push(
   "id": "d207",
   "title": "삿포로의 카페 — 연말 전화",
   "scene": "눈 내린 고향 카페",
-  "place": "삿포로 · 카페",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "hana",
@@ -1271,7 +1271,7 @@ DIALOGS.push(
   "id": "d226",
   "title": "밤 11시 — 데운 밥",
   "scene": "야간 아르바이트에서 돌아온 밤",
-  "place": "도쿄 · 유우키의 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1376,7 +1376,7 @@ DIALOGS.push(
   "id": "d227",
   "title": "2년 전 글씨 — 연구실 기록",
   "scene": "기록 오류",
-  "place": "도쿄 · 대학 연구실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -1508,7 +1508,7 @@ DIALOGS.push(
   "id": "d228",
   "title": "예약 명단 — 来栖 씨",
   "scene": "예약 명단의 이름",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",

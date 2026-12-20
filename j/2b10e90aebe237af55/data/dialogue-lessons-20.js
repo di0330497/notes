@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e229",
   "title": "동아리 — 겨울 합숙지",
   "scene": "합숙지 고르기",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -125,7 +125,7 @@ DIALOGS.push(
   "id": "e230",
   "title": "동아리 — 역할 나누기",
   "scene": "역할 분담",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -257,7 +257,7 @@ DIALOGS.push(
   "id": "e231",
   "title": "동아리 — 회비 봉투",
   "scene": "회비 걷는 날",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -389,7 +389,7 @@ DIALOGS.push(
   "id": "e232",
   "title": "편의점 첫 출근",
   "scene": "첫 출근",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -519,7 +519,7 @@ DIALOGS.push(
   "id": "e233",
   "title": "편의점 — 인수인계",
   "scene": "인수인계 노트",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -634,7 +634,7 @@ DIALOGS.push(
   "id": "e234",
   "title": "편의점 — 시프트",
   "scene": "다음 달 시프트",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -744,7 +744,7 @@ DIALOGS.push(
   "id": "e235",
   "title": "회사 인턴 — 현장 보고",
   "scene": "보고서 마지막 한 줄",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -854,7 +854,7 @@ DIALOGS.push(
   "id": "e236",
   "title": "회사 인턴 — 회의 관찰",
   "scene": "회의 중",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -949,7 +949,7 @@ DIALOGS.push(
   "id": "e237",
   "title": "회사 인턴 — 전화 연습",
   "scene": "전화 받기",
-  "place": "도쿄 · 회사 데스크",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -1059,7 +1059,7 @@ DIALOGS.push(
   "id": "e238",
   "title": "자취방 — 청소",
   "scene": "장비 꺼내기 전",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1169,7 +1169,7 @@ DIALOGS.push(
   "id": "e239",
   "title": "자취방 — 카레",
   "scene": "합숙 메뉴",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1269,7 +1269,7 @@ DIALOGS.push(
   "id": "e240",
   "title": "자취방 — 전구",
   "scene": "천장 전구",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

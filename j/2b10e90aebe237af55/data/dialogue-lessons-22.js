@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e253",
   "title": "월요일 밤 — 남은 빵",
   "scene": "월요일 밤",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -125,7 +125,7 @@ DIALOGS.push(
   "id": "e254",
   "title": "카페 — 벽에 거는 세 장",
   "scene": "카페 마감 후",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -237,7 +237,7 @@ DIALOGS.push(
   "id": "e255",
   "title": "저녁 — 손편지",
   "scene": "저녁 식사",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -359,7 +359,7 @@ DIALOGS.push(
   "id": "e256",
   "title": "전시 마지막 날 — 열두 번째",
   "scene": "전시장 앞",
-  "place": "도쿄 · 전시장 입구",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -479,7 +479,7 @@ DIALOGS.push(
   "id": "e257",
   "title": "카페 — 벽의 사진",
   "scene": "카페 마감",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -616,7 +616,7 @@ DIALOGS.push(
   "id": "e258",
   "title": "역 — 오사카행",
   "scene": "역 플랫폼",
-  "place": "도쿄 · 기차역",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -741,7 +741,7 @@ DIALOGS.push(
   "id": "e259",
   "title": "세미나실 — 시험 전날",
   "scene": "시험 전날",
-  "place": "대학 · 세미나실",
+  "place": "대학",
   "lv": "3",
   "chars": [
     "jihu",
@@ -851,7 +851,7 @@ DIALOGS.push(
   "id": "e260",
   "title": "도서관 앞 — 면접 연습",
   "scene": "도서관 앞",
-  "place": "대학 · 도서관 앞",
+  "place": "대학",
   "lv": "4",
   "chars": [
     "jihu",
@@ -971,7 +971,7 @@ DIALOGS.push(
   "id": "e261",
   "title": "복도 — 시험 직후",
   "scene": "시험 직후",
-  "place": "대학 · 복도",
+  "place": "대학",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1076,7 +1076,7 @@ DIALOGS.push(
   "id": "e262",
   "title": "소설 한 줄 — 발음",
   "scene": "발음 연습",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1181,7 +1181,7 @@ DIALOGS.push(
   "id": "e263",
   "title": "녹음 — 악센트",
   "scene": "발음 연습",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1296,7 +1296,7 @@ DIALOGS.push(
   "id": "e264",
   "title": "다섯 분 — 리허설",
   "scene": "발표 연습",
-  "place": "대학 · 빈 강의실",
+  "place": "대학",
   "lv": "4",
   "chars": [
     "jihu",

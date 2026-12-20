@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v111",
   "title": "조별과제 마감 전날 — 역할은 돌아가며",
   "scene": "대학·수업",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -137,7 +137,7 @@ DIALOGS.push(
   "id": "v112",
   "title": "인턴 첫 기획 — 당겨진 납기와 줄어든 예산",
   "scene": "회사·사회초년생",
-  "place": "도쿄 · 회의실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -275,7 +275,7 @@ DIALOGS.push(
   "id": "v113",
   "title": "동아리 무대 준비 — 빠진 사람과 남은 사람",
   "scene": "동아리·친구",
-  "place": "도쿄 · 대학가 연습실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d434",
   "title": "친구 집 초대 — 액자 속 가족",
   "scene": "액자 앞에서",
-  "place": "도쿄 · 친구 집",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -123,7 +123,7 @@ DIALOGS.push(
   "id": "d435",
   "title": "단톡방 — 사진 한 장에 붙은 말들",
   "scene": "사진을 보낸 밤",
-  "place": "도쿄 · 단톡방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -243,7 +243,7 @@ DIALOGS.push(
   "id": "d436",
   "title": "카페 간판 — 珈琲와 河童",
   "scene": "오래된 찻집",
-  "place": "도쿄 · 오래된 찻집",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "aki",
@@ -380,7 +380,7 @@ DIALOGS.push(
   "id": "d437",
   "title": "야근 전 — 준비와 대답",
   "scene": "마감 전 카운터",
-  "place": "도쿄 · 시모키타자와 카페 마감",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -487,7 +487,7 @@ DIALOGS.push(
   "id": "d438",
   "title": "시골행 — 기차 안에서",
   "scene": "할머니께 보내는 편지",
-  "place": "도쿄 · 시골행 열차",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -622,7 +622,7 @@ DIALOGS.push(
   "id": "d439",
   "title": "은행잎 아래 — 12월인가, 1월인가",
   "scene": "늦가을 산책길",
-  "place": "도쿄 · 은행나무 길",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

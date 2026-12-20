@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v121",
   "title": "조별 발표 전날 — 준비를 앞당기자",
   "scene": "대학 · 조별 발표",
-  "place": "도쿄 · 세미나실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -166,7 +166,7 @@ DIALOGS.push(
   "id": "v122",
   "title": "카페 퇴거 통지 — 마지막 달",
   "scene": "가게 · 마지막 영업",
-  "place": "도쿄 · 아키의 카페 COFFEE",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "aki",
@@ -328,7 +328,7 @@ DIALOGS.push(
   "id": "v123",
   "title": "콘서트 다음 날 — 여운과 잔소리",
   "scene": "카페 · 콘서트 다음 날",
-  "place": "도쿄 · 동네 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",

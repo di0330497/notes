@@ -163,7 +163,7 @@ DIALOGS.push(
   "id": "e074",
   "title": "학교 — 과제",
   "scene": "학교",
-  "place": "대학 · 삼 층 복도",
+  "place": "대학",
   "lv": "4",
   "chars": [
     "jihu",
@@ -435,7 +435,7 @@ DIALOGS.push(
   "id": "e076",
   "title": "도서관 — 책 찾기",
   "scene": "도서관",
-  "place": "대학 도서관 · 이층 서가",
+  "place": "대학 도서관",
   "lv": "4",
   "chars": [
     "jihu",
@@ -570,7 +570,7 @@ DIALOGS.push(
   "id": "e077",
   "title": "도서관 — 잃어버린 책",
   "scene": "도서관",
-  "place": "대학 도서관 · 반납대",
+  "place": "대학 도서관",
   "lv": "5",
   "chars": [
     "jihu",
@@ -730,7 +730,7 @@ DIALOGS.push(
   "id": "e078",
   "title": "도서관 — 공부",
   "scene": "도서관",
-  "place": "대학 도서관 · 열람실",
+  "place": "대학 도서관",
   "lv": "3",
   "chars": [
     "jihu",
@@ -860,7 +860,7 @@ DIALOGS.push(
   "id": "e079",
   "title": "동아리 — 합숙 준비",
   "scene": "동아리",
-  "place": "대학 · 동아리방",
+  "place": "대학",
   "lv": "4",
   "chars": [
     "jihu",
@@ -992,7 +992,7 @@ DIALOGS.push(
   "id": "e080",
   "title": "동아리 — 역할 분담",
   "scene": "동아리",
-  "place": "대학 · 동아리방",
+  "place": "대학",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1139,7 +1139,7 @@ DIALOGS.push(
   "id": "e081",
   "title": "동아리 — 회비",
   "scene": "카페",
-  "place": "도쿄 나카메구로 · 카페 「COFFEE」",
+  "place": "도쿄 나카메구로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1276,7 +1276,7 @@ DIALOGS.push(
   "id": "e082",
   "title": "아르바이트 — 신입 교육",
   "scene": "아르바이트",
-  "place": "편의점 「サンライズ」 · 계산대",
+  "place": "편의점 「サンライズ」",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1411,7 +1411,7 @@ DIALOGS.push(
   "id": "e083",
   "title": "아르바이트 — 인수인계",
   "scene": "아르바이트",
-  "place": "편의점 「サンライズ」 · 백룸",
+  "place": "편의점 「サンライズ」",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1546,7 +1546,7 @@ DIALOGS.push(
   "id": "e084",
   "title": "아르바이트 — 시프트",
   "scene": "아르바이트",
-  "place": "편의점 「サンライズ」 · 사무실",
+  "place": "편의점 「サンライズ」",
   "lv": "4",
   "chars": [
     "jihu",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "x001",
   "title": "시험 공부 — 남은 절반과 폐관 시각",
   "scene": "학교·대학",
-  "place": "도쿄 · 대학 도서관",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

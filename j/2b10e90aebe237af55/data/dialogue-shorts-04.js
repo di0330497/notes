@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t037",
   "title": "메구로강의 재촬영 — 거리와 재능",
   "scene": "촬영·강변",
-  "place": "시모키타자와 · 메구로강",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "hana",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "t038",
   "title": "빈티지숍 — 지폐와 분할",
   "scene": "가게·옷",
-  "place": "시모키타자와 · 빈티지숍",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "aki",
@@ -255,7 +255,7 @@ DIALOGS.push(
   "id": "t039",
   "title": "단톡방 — 조회수와 성명",
   "scene": "단톡방·SNS",
-  "place": "시부야 · 단톡방",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -377,7 +377,7 @@ DIALOGS.push(
   "id": "t040",
   "title": "세미나실 — 번호를 세는 밤",
   "scene": "대학·야간",
-  "place": "시부야 · 대학 세미나실",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "ken",
@@ -482,7 +482,7 @@ DIALOGS.push(
   "id": "t041",
   "title": "서점에서 만난 미나 — 사전과 답장",
   "scene": "서점·조우",
-  "place": "시부야 · 대형 서점",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -604,7 +604,7 @@ DIALOGS.push(
   "id": "t042",
   "title": "마감 후 — 수첩과 영수증",
   "scene": "카페·마감",
-  "place": "시모키타자와 · 카페",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "aki",
@@ -724,7 +724,7 @@ DIALOGS.push(
   "id": "t043",
   "title": "구청 창구 — 서류와 3,000엔",
   "scene": "구청·수속",
-  "place": "시부야 · 구청",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "jihu",
@@ -824,7 +824,7 @@ DIALOGS.push(
   "id": "t044",
   "title": "면접실 — 헌법과 급료",
   "scene": "면접·회사",
-  "place": "시부야 · 면접장",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "ken",
@@ -934,7 +934,7 @@ DIALOGS.push(
   "id": "t045",
   "title": "개찰구 — 늦는 이유",
   "scene": "역·약속",
-  "place": "시부야 · 역 개찰구",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -1039,7 +1039,7 @@ DIALOGS.push(
   "id": "t046",
   "title": "제방 산책 — 검약과 사위",
   "scene": "산책·가족",
-  "place": "시모키타자와 · 메구로강 제방",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "hana",
@@ -1149,7 +1149,7 @@ DIALOGS.push(
   "id": "t047",
   "title": "라이브 — 예정과 악플",
   "scene": "카페·라이브",
-  "place": "시부야 · 카페",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -1264,7 +1264,7 @@ DIALOGS.push(
   "id": "t048",
   "title": "공연장 앞 — 엄마와 사진",
   "scene": "공연장·통화",
-  "place": "시부야 · 라이브하우스 앞",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v071",
   "title": "편의점 첫 출근 — 이름 대기부터",
   "scene": "아르바이트",
-  "place": "도쿄 · 편의점",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -143,7 +143,7 @@ DIALOGS.push(
   "id": "v072",
   "title": "오랜 친구와의 오해 — 뒤집힌 기분",
   "scene": "친구·일상",
-  "place": "도쿄 · 이자카야 앞",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -273,7 +273,7 @@ DIALOGS.push(
   "id": "v073",
   "title": "이직 고민 — 아직 새벽은 멀어도",
   "scene": "직장",
-  "place": "도쿄 · 회사 근처 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

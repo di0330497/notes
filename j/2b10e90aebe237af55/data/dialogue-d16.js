@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d179",
   "title": "명사를 꾸미는 말",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 강의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "d221",
   "title": "명사를 꾸미는 말 ②",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 강의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -233,7 +233,7 @@ DIALOGS.push(
   "id": "d180",
   "title": "동작을 나타내는 말",
   "scene": "집·일상",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -365,7 +365,7 @@ DIALOGS.push(
   "id": "d222",
   "title": "동작을 나타내는 말 ②",
   "scene": "집·일상",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -490,7 +490,7 @@ DIALOGS.push(
   "id": "d181",
   "title": "마음의 움직임을 나타내는 말",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -625,7 +625,7 @@ DIALOGS.push(
   "id": "d223",
   "title": "마음의 움직임을 나타내는 말",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -760,7 +760,7 @@ DIALOGS.push(
   "id": "d182",
   "title": "평가를 나타내는 말",
   "scene": "집·일상",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -917,7 +917,7 @@ DIALOGS.push(
   "id": "d224",
   "title": "평가를 나타내는 말",
   "scene": "집·일상",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1074,7 +1074,7 @@ DIALOGS.push(
   "id": "d183",
   "title": "통과된 기획 — 하루에 몰아친 감탄",
   "scene": "직장·사무실",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1229,7 +1229,7 @@ DIALOGS.push(
   "id": "d184",
   "title": "商店街の一日 — 아침부터 밤까지 인사",
   "scene": "쇼핑·가게",
-  "place": "도쿄 · 상점가",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1381,7 +1381,7 @@ DIALOGS.push(
   "id": "d185",
   "title": "회의실 뒷이야기 — 사람 사이의 동작",
   "scene": "직장·사무실",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1531,7 +1531,7 @@ DIALOGS.push(
   "id": "d186",
   "title": "이자카야에서 안내문 다듬기 — 덧붙이는 말",
   "scene": "식당·이자카야",
-  "place": "도쿄 · 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

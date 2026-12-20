@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v101",
   "title": "발표 전날 — 바뀐 순서와 빌린 펜",
   "scene": "대학·수업",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -152,7 +152,7 @@ DIALOGS.push(
   "id": "v102",
   "title": "편의점 야간 근무 — 새치기와 시급",
   "scene": "아르바이트",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -294,7 +294,7 @@ DIALOGS.push(
   "id": "v103",
   "title": "새 자취방 — 아직은 임시변통",
   "scene": "집·일상",
-  "place": "도쿄 · 유우키의 자취방",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",

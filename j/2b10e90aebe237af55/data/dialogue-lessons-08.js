@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e085",
   "title": "인턴 보고 — 한 줄로 설명하기",
   "scene": "직장·보고",
-  "place": "도요스 · 회의실",
+  "place": "도요스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -107,7 +107,7 @@ DIALOGS.push(
   "id": "e086",
   "title": "회의 — 삼 분을 빌리는 법",
   "scene": "직장·회의",
-  "place": "도요스 · 회의실",
+  "place": "도요스",
   "lv": "4",
   "chars": [
     "jihu",
@@ -206,7 +206,7 @@ DIALOGS.push(
   "id": "e087",
   "title": "전화 응대 — 011로 시작하는 번호",
   "scene": "직장·전화",
-  "place": "도요스 · 사무실",
+  "place": "도요스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -305,7 +305,7 @@ DIALOGS.push(
   "id": "e088",
   "title": "청소 — 치우면 거짓말이 된다",
   "scene": "집·청소",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -409,7 +409,7 @@ DIALOGS.push(
   "id": "e089",
   "title": "요리 — 스무 킬로의 양배추",
   "scene": "집·요리",
-  "place": "고엔지 · 부엌",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -513,7 +513,7 @@ DIALOGS.push(
   "id": "e090",
   "title": "수리 — 흔들리는 방",
   "scene": "집·수리",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -617,7 +617,7 @@ DIALOGS.push(
   "id": "e091",
   "title": "이웃 인사 — 이층 열쇠",
   "scene": "이웃·인사",
-  "place": "요코하마 · 간나이초 상점가",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "jihu",
@@ -716,7 +716,7 @@ DIALOGS.push(
   "id": "e092",
   "title": "이웃 소음 — 새벽 두 시의 상자",
   "scene": "이웃·소음",
-  "place": "요코하마 · 간나이초 뒷골목",
+  "place": "요코하마",
   "lv": "4",
   "chars": [
     "jihu",
@@ -815,7 +815,7 @@ DIALOGS.push(
   "id": "e093",
   "title": "이웃 택배 — 한 글자 다른 이름",
   "scene": "이웃·택배",
-  "place": "요코하마 · 간나이초 상점가",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "jihu",
@@ -909,7 +909,7 @@ DIALOGS.push(
   "id": "e094",
   "title": "재배달 — 열 권의 사진집",
   "scene": "택배·재배달",
-  "place": "고엔지 · 현관",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1008,7 +1008,7 @@ DIALOGS.push(
   "id": "e095",
   "title": "부재 — 세 장의 부재표",
   "scene": "택배·부재",
-  "place": "요코하마 · 가게 앞",
+  "place": "요코하마",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1102,7 +1102,7 @@ DIALOGS.push(
   "id": "e096",
   "title": "설치 — 삼 월의 방에 놓을 선반",
   "scene": "택배·설치",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",

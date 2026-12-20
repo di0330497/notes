@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d404",
   "title": "검진 결과 — 회의 전",
   "scene": "부장의 자리",
-  "place": "도쿄 · 회사 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -133,7 +133,7 @@ DIALOGS.push(
   "id": "d405",
   "title": "기념비 일곱 개 — 해 지기 전",
   "scene": "캠퍼스 지도",
-  "place": "도쿄 · 대학 캠퍼스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -258,7 +258,7 @@ DIALOGS.push(
   "id": "d410",
   "title": "면접 전날 — 시계 이야기",
   "scene": "카페 구석",
-  "place": "도쿄 · 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -383,7 +383,7 @@ DIALOGS.push(
   "id": "d417",
   "title": "캡션 열다섯 장 — 도서관",
   "scene": "도서관 창가",
-  "place": "도쿄 · 대학 도서관",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -508,7 +508,7 @@ DIALOGS.push(
   "id": "d409",
   "title": "오사카 전날 — 관서벤 연습",
   "scene": "세미나실",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -638,7 +638,7 @@ DIALOGS.push(
   "id": "d416",
   "title": "전화 연습 — 녹음 한 개",
   "scene": "카페 구석",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -763,7 +763,7 @@ DIALOGS.push(
   "id": "d407",
   "title": "마감 전 — 커피 세 잔",
   "scene": "카페 카운터",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -895,7 +895,7 @@ DIALOGS.push(
   "id": "d406",
   "title": "증조할아버지 — 한 장",
   "scene": "자취방 책상",
-  "place": "도쿄 · 유우키의 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1015,7 +1015,7 @@ DIALOGS.push(
   "id": "d408",
   "title": "출발 두 시간 전 — 삼 킬로",
   "scene": "공항 카운터",
-  "place": "도쿄 · 공항",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1140,7 +1140,7 @@ DIALOGS.push(
   "id": "d420",
   "title": "신문 한 편 — 세 줄",
   "scene": "어학원 교실",
-  "place": "도쿄 · 어학원",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1250,7 +1250,7 @@ DIALOGS.push(
   "id": "d421",
   "title": "오시 전 — 오 분",
   "scene": "어학원 복도",
-  "place": "도쿄 · 어학원",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1370,7 +1370,7 @@ DIALOGS.push(
   "id": "d418",
   "title": "동네 카페에서 — 조사 하나하나 짚기",
   "scene": "숙제 검사",
-  "place": "도쿄 · 동네 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

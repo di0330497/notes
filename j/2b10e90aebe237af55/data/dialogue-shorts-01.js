@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t001",
   "title": "매칭앱 상대가 선배의 애인 — 옥상",
   "scene": "연애·시부야",
-  "place": "시부야 · 빌딩 옥상",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "jihu",
@@ -138,7 +138,7 @@ DIALOGS.push(
   "id": "t002",
   "title": "물가고 — 커피 세 잔의 값",
   "scene": "카페·아르바이트",
-  "place": "시모키타자와 · 아키의 카페",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "aki",
@@ -273,7 +273,7 @@ DIALOGS.push(
   "id": "t003",
   "title": "3년 만의 전 애인 — 안개 산길",
   "scene": "여행·산",
-  "place": "오쿠타마 · 등산로",
+  "place": "오쿠타마",
   "lv": "4",
   "chars": [
     "ken",
@@ -383,7 +383,7 @@ DIALOGS.push(
   "id": "t004",
   "title": "동아리 회비 — 한 명이 안 냈다",
   "scene": "대학·동아리",
-  "place": "다카다노바바 · 동아리방",
+  "place": "다카다노바바",
   "lv": "3",
   "chars": [
     "hana",
@@ -518,7 +518,7 @@ DIALOGS.push(
   "id": "t005",
   "title": "동거 제안 — 9인실이었다",
   "scene": "집·부동산",
-  "place": "나카메구로 · 부동산",
+  "place": "나카메구로",
   "lv": "4",
   "chars": [
     "ken",
@@ -653,7 +653,7 @@ DIALOGS.push(
   "id": "t006",
   "title": "물가고 — 알바 두 개와 헬스장",
   "scene": "운동·알바",
-  "place": "시부야 · 24시간 헬스장",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "ken",
@@ -798,7 +798,7 @@ DIALOGS.push(
   "id": "t007",
   "title": "생성AI 리포트 — 같은 문장",
   "scene": "대학·도서관",
-  "place": "고엔지 · 대학 도서관",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "hana",
@@ -933,7 +933,7 @@ DIALOGS.push(
   "id": "t008",
   "title": "추시 콘서트 — 유카타와 짐꾼",
   "scene": "축제·쇼핑",
-  "place": "시모키타자와 · 유카타 대여점",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "aki",
@@ -1063,7 +1063,7 @@ DIALOGS.push(
   "id": "t009",
   "title": "프레너미 — 벽이 얇은 수선방",
   "scene": "취미·공방",
-  "place": "고엔지 · 아키의 수선방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "aki",
@@ -1153,7 +1153,7 @@ DIALOGS.push(
   "id": "t010",
   "title": "상사의 「検討します」",
   "scene": "일·회사",
-  "place": "시부야 · 회사 회의실",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -1283,7 +1283,7 @@ DIALOGS.push(
   "id": "t011",
   "title": "부계정이 들킴 — 동쪽 출구",
   "scene": "직장·SNS",
-  "place": "시부야 · 역 동쪽 출구",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "sato",
@@ -1423,7 +1423,7 @@ DIALOGS.push(
   "id": "t012",
   "title": "고향 친구의 도쿄 자랑 — 공원 앞",
   "scene": "여행·관광",
-  "place": "다카다노바바 · 공원 앞",
+  "place": "다카다노바바",
   "lv": "4",
   "chars": [
     "aki",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t049",
   "title": "축제 준비 — 역할 나누기",
   "scene": "축제·나카메구로",
-  "place": "나카메구로 · 아키의 카페",
+  "place": "나카메구로",
   "lv": "3",
   "chars": [
     "aki",
@@ -130,7 +130,7 @@ DIALOGS.push(
   "id": "t050",
   "title": "구청 창구 — 적어 넣은 주소",
   "scene": "관공서·나카메구로",
-  "place": "나카메구로 · 구청",
+  "place": "나카메구로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -245,7 +245,7 @@ DIALOGS.push(
   "id": "t051",
   "title": "진찰 뒤 — 만석과 계산",
   "scene": "병원·시부야",
-  "place": "시부야 · 내과 앞 식당",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "aki",
@@ -377,7 +377,7 @@ DIALOGS.push(
   "id": "t052",
   "title": "동아리 회의 — 반대와 절충",
   "scene": "대학·시부야",
-  "place": "시부야 · 대학 세미나실",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "jihu",
@@ -504,7 +504,7 @@ DIALOGS.push(
   "id": "t053",
   "title": "야구 관람 — 3회말의 긴장",
   "scene": "술집·시부야",
-  "place": "시부야 · 스포츠 바",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "sato",
@@ -636,7 +636,7 @@ DIALOGS.push(
   "id": "t054",
   "title": "막차 — 진짜 이야기",
   "scene": "밤길·나카메구로",
-  "place": "나카메구로 · 역 승강장",
+  "place": "나카메구로",
   "lv": "4",
   "chars": [
     "aki",
@@ -768,7 +768,7 @@ DIALOGS.push(
   "id": "t055",
   "title": "우체국 — 소포와 야구 중계",
   "scene": "우체국·나카메구로",
-  "place": "나카메구로 · 우체국",
+  "place": "나카메구로",
   "lv": "3",
   "chars": [
     "aki",
@@ -888,7 +888,7 @@ DIALOGS.push(
   "id": "t056",
   "title": "이사 준비 — 자전거와 택배",
   "scene": "이사·시부야",
-  "place": "시부야 · 미야마스자카",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -1013,7 +1013,7 @@ DIALOGS.push(
   "id": "t057",
   "title": "여행 계획 — 규슈와 병원",
   "scene": "여행·나카메구로",
-  "place": "나카메구로 · 아키의 카페",
+  "place": "나카메구로",
   "lv": "3",
   "chars": [
     "aki",
@@ -1130,7 +1130,7 @@ DIALOGS.push(
   "id": "t058",
   "title": "봄 산책 — 사진과 병원",
   "scene": "산책·나카메구로",
-  "place": "나카메구로 · 메구로강",
+  "place": "나카메구로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1255,7 +1255,7 @@ DIALOGS.push(
   "id": "t059",
   "title": "연휴 마지막 날 — 복권 추첨과 미술관",
   "scene": "축제·나카메구로",
-  "place": "나카메구로 · 상점가",
+  "place": "나카메구로",
   "lv": "3",
   "chars": [
     "aki",
@@ -1372,7 +1372,7 @@ DIALOGS.push(
   "id": "t060",
   "title": "항구 이야기 — 주문과 풍경",
   "scene": "카페·나카메구로",
-  "place": "나카메구로 · 아키의 카페",
+  "place": "나카메구로",
   "lv": "4",
   "chars": [
     "sato",

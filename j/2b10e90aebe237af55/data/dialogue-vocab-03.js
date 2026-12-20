@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v031",
   "title": "발표 전날 — 미뤄 둔 자료",
   "scene": "대학 · 발표 준비",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -165,7 +165,7 @@ DIALOGS.push(
   "id": "v032",
   "title": "발표 보류 — 회의실의 낮은 목소리",
   "scene": "직장 · 인턴",
-  "place": "도쿄 · 회의실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -326,7 +326,7 @@ DIALOGS.push(
   "id": "v033",
   "title": "데이트 후 귀갓길 — 말투가 신경 쓰여",
   "scene": "연인 · 귀갓길",
-  "place": "도쿄 · 동네 골목",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

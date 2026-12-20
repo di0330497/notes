@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t229",
   "title": "一行の説明",
   "scene": "직장·검토",
-  "place": "도쿄 · 진보초 · 사무실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -138,7 +138,7 @@ DIALOGS.push(
   "id": "t230",
   "title": "評価の前の店先",
   "scene": "편의점·조언",
-  "place": "도쿄 · 진보초 · 편의점 앞",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -258,7 +258,7 @@ DIALOGS.push(
   "id": "t231",
   "title": "箱の数だけ",
   "scene": "야간·알바",
-  "place": "도쿄 · 도요스 · 창고",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -378,7 +378,7 @@ DIALOGS.push(
   "id": "t232",
   "title": "手だけの写真",
   "scene": "카페·번역",
-  "place": "도쿄 · 진보초 · 서점 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -483,7 +483,7 @@ DIALOGS.push(
   "id": "t233",
   "title": "数字ずくめの朝",
   "scene": "회의·리허설",
-  "place": "도쿄 · 도요스 · 회의실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -593,7 +593,7 @@ DIALOGS.push(
   "id": "t234",
   "title": "赤ペンと乾燥機",
   "scene": "세탁·야간",
-  "place": "도쿄 · 도요스 · 코인세탁방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -703,7 +703,7 @@ DIALOGS.push(
   "id": "t235",
   "title": "日付のない地図",
   "scene": "부두·대기",
-  "place": "도쿄 · 도요스 · 부두",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -813,7 +813,7 @@ DIALOGS.push(
   "id": "t236",
   "title": "花壇と詐欺電話",
   "scene": "사무소·전화",
-  "place": "도쿄 · 도요스 · 사무소 앞",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -918,7 +918,7 @@ DIALOGS.push(
   "id": "t237",
   "title": "口座の名前",
   "scene": "카페·발주",
-  "place": "도쿄 · 진보초 · 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1028,7 +1028,7 @@ DIALOGS.push(
   "id": "t238",
   "title": "日陰の向日葵",
   "scene": "공원·촬영",
-  "place": "도쿄 · 진보초 · 공원",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1133,7 +1133,7 @@ DIALOGS.push(
   "id": "t239",
   "title": "三隻の船",
   "scene": "시장·제안",
-  "place": "도쿄 · 도요스 · 시장 뒷길",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1238,7 +1238,7 @@ DIALOGS.push(
   "id": "t240",
   "title": "敬語なしの夜",
   "scene": "식당·제안",
-  "place": "도쿄 · 도요스 · 고가 아래",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

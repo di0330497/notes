@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e301",
   "title": "看板の夏",
   "scene": "閉店後の看板",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -118,7 +118,7 @@ DIALOGS.push(
   "id": "e302",
   "title": "百枚",
   "scene": "チラシを配る",
-  "place": "도쿄 · 편의점 「サンライズ」 앞",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -228,7 +228,7 @@ DIALOGS.push(
   "id": "e303",
   "title": "声に出して",
   "scene": "図書館の端の席",
-  "place": "도쿄 · 대학 도서관 열람실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -353,7 +353,7 @@ DIALOGS.push(
   "id": "e304",
   "title": "まだ返してない",
   "scene": "傘と題名",
-  "place": "도쿄 · 고엔지 공원 입구",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "hana",
@@ -473,7 +473,7 @@ DIALOGS.push(
   "id": "e305",
   "title": "三百円",
   "scene": "閉店後のレジ",
-  "place": "도쿄 · 편의점 「サンライズ」 사무실",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "sato",

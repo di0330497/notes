@@ -7,7 +7,7 @@ DIALOGS.push(
   "id": "d96",
   "title": "商店街の夏祭り — 剥がれたポスター",
   "scene": "집·일상",
-  "place": "東京 · 商店街の集会所",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -149,7 +149,7 @@ DIALOGS.push(
   "id": "d97",
   "title": "再検査の夜 — シフトを代わる",
   "scene": "편의점",
-  "place": "東京 · コンビニ「サンライズ」バックルーム",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -279,7 +279,7 @@ DIALOGS.push(
   "id": "d98",
   "title": "刷り直し — 終電までの十分",
   "scene": "직장·사무실",
-  "place": "東京 · 会社から駅までの道",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -429,7 +429,7 @@ DIALOGS.push(
   "id": "d99",
   "title": "志望動機 — ベンチで消した一行",
   "scene": "학교·어학원",
-  "place": "東京 · 大学キャンパスのベンチ",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -569,7 +569,7 @@ DIALOGS.push(
   "id": "d100",
   "title": "出張のホテル — 禁煙室がない",
   "scene": "공항·야외",
-  "place": "名古屋 · ビジネスホテルのフロント",
+  "place": "名古屋",
   "lv": "3",
   "chars": [
     "jihu",
@@ -705,7 +705,7 @@ DIALOGS.push(
   "id": "d101",
   "title": "冷凍ケースの警報 — エリアマネージャー",
   "scene": "편의점",
-  "place": "東京 · コンビニ「サンライズ」売り場",
+  "place": "東京",
   "lv": "3",
   "chars": [
     "jihu",
@@ -852,7 +852,7 @@ DIALOGS.push(
   "id": "d102",
   "title": "가을 저녁 — 부사와 의태어로 말하는 하루",
   "scene": "집·일상",
-  "place": "도쿄 · 유우키 자취방 부엌",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1007,7 +1007,7 @@ DIALOGS.push(
   "id": "d103",
   "title": "チンしたら溶ける — 12分後の電車",
   "scene": "23시, 다음 전철 전 편의점",
-  "place": "도쿄 · 시모키타자와역 앞 편의점 「サンライズ」 (23시05분)",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1162,7 +1162,7 @@ DIALOGS.push(
   "id": "d104",
   "title": "夏祭り企画 — 回らされた去年",
   "scene": "직장·사무실",
-  "place": "東京 · コンビニ本部の小会議室",
+  "place": "東京",
   "lv": "2",
   "chars": [
     "jihu",
@@ -1319,7 +1319,7 @@ DIALOGS.push(
   "id": "d105",
   "title": "上の階の音 — 薄い壁",
   "scene": "집·일상",
-  "place": "東京 · ユウキのアパート前",
+  "place": "東京",
   "lv": "2",
   "chars": [
     "jihu",
@@ -1446,7 +1446,7 @@ DIALOGS.push(
   "id": "d106",
   "title": "八枚の報告書 — 一枚に",
   "scene": "직장·사무실",
-  "place": "東京 · 会社の会議室",
+  "place": "東京",
   "lv": "1",
   "chars": [
     "jihu",
@@ -1596,7 +1596,7 @@ DIALOGS.push(
   "id": "d107",
   "title": "AIレポート — 賛成と反対",
   "scene": "학교·어학원",
-  "place": "東京 · 大学セミナー室",
+  "place": "東京",
   "lv": "1",
   "chars": [
     "jihu",

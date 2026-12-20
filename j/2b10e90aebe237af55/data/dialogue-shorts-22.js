@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t253",
   "title": "천장의 양동이 — 관리회사 전화",
   "scene": "집·수리",
-  "place": "요코하마 이소가고 · 유우키의 방",
+  "place": "요코하마 이소가고",
   "lv": "3",
   "chars": [
     "jihu",
@@ -153,7 +153,7 @@ DIALOGS.push(
   "id": "t254",
   "title": "돌려주지 않는 이유 — 카페",
   "scene": "카페·일상",
-  "place": "시부야 · 카페",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "jihu",
@@ -293,7 +293,7 @@ DIALOGS.push(
   "id": "t255",
   "title": "연장 대신 기획 — 진보초 사무실",
   "scene": "사무실·일",
-  "place": "진보초 · 사무실",
+  "place": "진보초",
   "lv": "4",
   "chars": [
     "jihu",
@@ -418,7 +418,7 @@ DIALOGS.push(
   "id": "t256",
   "title": "지워진 이름 — 편의점 밤 근무",
   "scene": "가게·저녁",
-  "place": "시모키타자와 · 편의점 「サンライズ」",
+  "place": "시모키타자와",
   "lv": "4",
   "chars": [
     "sato",
@@ -553,7 +553,7 @@ DIALOGS.push(
   "id": "t257",
   "title": "가게 앞의 종이 한 장 — 시모키타자와",
   "scene": "가게·낮",
-  "place": "시모키타자와 · 아키의 카페",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "hana",
@@ -688,7 +688,7 @@ DIALOGS.push(
   "id": "t258",
   "title": "세 개 남은 상자 — 도요스 창고",
   "scene": "창고·야간",
-  "place": "도요스 · 창고",
+  "place": "도요스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -823,7 +823,7 @@ DIALOGS.push(
   "id": "t259",
   "title": "푸른 은행나무 — 사람이 든 사진",
   "scene": "거리·산책",
-  "place": "가이엔마에 · 은행나무길",
+  "place": "가이엔마에",
   "lv": "4",
   "chars": [
     "jihu",
@@ -958,7 +958,7 @@ DIALOGS.push(
   "id": "t260",
   "title": "간판은 안에 — 옛 가게 앞",
   "scene": "가게·밤",
-  "place": "가와사키 · 옛 가게 앞",
+  "place": "가와사키",
   "lv": "3",
   "chars": [
     "sato",
@@ -1098,7 +1098,7 @@ DIALOGS.push(
   "id": "t261",
   "title": "이름을 넣는 조건 — 편집실",
   "scene": "편집·일",
-  "place": "시부야 · 미나의 편집실",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "mina",
@@ -1238,7 +1238,7 @@ DIALOGS.push(
   "id": "t262",
   "title": "부탁받지 않은 물 — 도요스 공원",
   "scene": "공원·낮",
-  "place": "도요스 · 공원",
+  "place": "도요스",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1373,7 +1373,7 @@ DIALOGS.push(
   "id": "t263",
   "title": "백 장 중 한 장 — 고엔지 공원",
   "scene": "공원·저녁",
-  "place": "고엔지 · 공원",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1508,7 +1508,7 @@ DIALOGS.push(
   "id": "t264",
   "title": "네 번째 자리 — 요코하마 이자카야",
   "scene": "이자카야·저녁",
-  "place": "요코하마 노게 · 이자카야",
+  "place": "요코하마 노게",
   "lv": "3",
   "chars": [
     "sato",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v091",
   "title": "야간 첫날 — 안내서 열세 페이지",
   "scene": "아르바이트",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -169,7 +169,7 @@ DIALOGS.push(
   "id": "v092",
   "title": "강둑의 사진 — 켄 선배의 운반",
   "scene": "친구·강변",
-  "place": "도쿄 · 강변",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -325,7 +325,7 @@ DIALOGS.push(
   "id": "v093",
   "title": "이사 첫날 — 표찰 밑의 메모",
   "scene": "이사",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

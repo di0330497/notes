@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d225",
   "title": "카페 마감 — 구인 광고 한 장",
   "scene": "카페",
-  "place": "도쿄 · 시모키타자와 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -175,7 +175,7 @@ DIALOGS.push(
   "id": "d85",
   "title": "이자카야 예약 — 여섯 번째 사람",
   "scene": "식당·이자카야",
-  "place": "도쿄 · 이자카야 「松」과 유우키의 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -329,7 +329,7 @@ DIALOGS.push(
   "id": "d86",
   "title": "면접 — 자리는 없다",
   "scene": "직장·사무실",
-  "place": "도쿄 · 회사 면접실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -479,7 +479,7 @@ DIALOGS.push(
   "id": "d87",
   "title": "헬스장 상담 — 일 년 계약",
   "scene": "스포츠·운동",
-  "place": "도쿄 · 동네 헬스장",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -598,7 +598,7 @@ DIALOGS.push(
   "id": "d88",
   "title": "새벽 등산 — 오합목",
   "scene": "공항·야외",
-  "place": "도쿄 · 다카오산 등산로",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -743,7 +743,7 @@ DIALOGS.push(
   "id": "d89",
   "title": "길 묻기 — 카드와 가드",
   "scene": "전철·교통",
-  "place": "도쿄 · 낯선 동네의 개찰구 앞",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -877,7 +877,7 @@ DIALOGS.push(
   "id": "d90",
   "title": "세미나 발표 — 서른 명과 한 명",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 세미나 교실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1029,7 +1029,7 @@ DIALOGS.push(
   "id": "d91",
   "title": "첫 월급 — 이십오일",
   "scene": "식당·이자카야",
-  "place": "도쿄 · 회사 근처 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1171,7 +1171,7 @@ DIALOGS.push(
   "id": "d92",
   "title": "카페 잡담 — 회사 사람",
   "scene": "카페",
-  "place": "도쿄 · 시모키타자와 카페 (영업 전)",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1326,7 +1326,7 @@ DIALOGS.push(
   "id": "d93",
   "title": "오사카 — 편도 표",
   "scene": "공항·야외",
-  "place": "오사카 · 신사이바시 상점가",
+  "place": "오사카",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1466,7 +1466,7 @@ DIALOGS.push(
   "id": "d94",
   "title": "여름 — 시골 할머니 댁에서 (숙자훈 어휘)",
   "scene": "집·일상",
-  "place": "나가노 · 유우키가 홈스테이하는 집 마당",
+  "place": "나가노",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1621,7 +1621,7 @@ DIALOGS.push(
   "id": "d95",
   "title": "퇴근 후 — 옮기는 것",
   "scene": "식당·이자카야",
-  "place": "도쿄 · 회사 근처 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t061",
   "title": "도쿄역 배웅 — 3,000엔과 책 세 권",
   "scene": "배웅·도쿄역",
-  "place": "도쿄역 · 택배 창구",
+  "place": "도쿄역",
   "lv": "3",
   "chars": [
     "jihu",
@@ -140,7 +140,7 @@ DIALOGS.push(
   "id": "t062",
   "title": "오미야 환승 — 철제 선반과 20배",
   "scene": "환승·오미야",
-  "place": "오미야 · 역사 코인로커",
+  "place": "오미야",
   "lv": "3",
   "chars": [
     "jihu",
@@ -275,7 +275,7 @@ DIALOGS.push(
   "id": "t063",
   "title": "삿포로 재회 — 신곡과 윗도리",
   "scene": "재회·삿포로",
-  "place": "삿포로 · 스스키노 라이브하우스",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -410,7 +410,7 @@ DIALOGS.push(
   "id": "t064",
   "title": "정산케이 온천 — 검토하겠습니다",
   "scene": "온천·삿포로",
-  "place": "삿포로 · 정산케이 온천 여관",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -525,7 +525,7 @@ DIALOGS.push(
   "id": "t065",
   "title": "노르베사 촬영 — 15초 안에",
   "scene": "촬영·삿포로",
-  "place": "삿포로 · 노르베사 관람차",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -640,7 +640,7 @@ DIALOGS.push(
   "id": "t066",
   "title": "동네 신사 축제 — 가마 무게",
   "scene": "축제·삿포로",
-  "place": "삿포로 · 동네 신사",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -760,7 +760,7 @@ DIALOGS.push(
   "id": "t067",
   "title": "오도리 공원 영상통화 — 도쿄는 30도",
   "scene": "영상통화·삿포로",
-  "place": "삿포로 · 오도리 공원",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -880,7 +880,7 @@ DIALOGS.push(
   "id": "t068",
   "title": "스스키노 회식 — 양고기와 기적 소리",
   "scene": "회식·스스키노",
-  "place": "삿포로 · 스스키노 징기스칸",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -990,7 +990,7 @@ DIALOGS.push(
   "id": "t069",
   "title": "발표 전날 — 원고를 줄인다",
   "scene": "원고·삿포로",
-  "place": "삿포로 · 유우키 자택 방",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1110,7 +1110,7 @@ DIALOGS.push(
   "id": "t070",
   "title": "다누키코지 — 상점가 교섭",
   "scene": "상점가·삿포로",
-  "place": "삿포로 · 다누키코지 상점가",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1220,7 +1220,7 @@ DIALOGS.push(
   "id": "t071",
   "title": "도요히라강 자전거 — 변상의 밤",
   "scene": "자전거·삿포로",
-  "place": "삿포로 · 도요히라강 자전거길",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1345,7 +1345,7 @@ DIALOGS.push(
   "id": "t072",
   "title": "돌아오는 열차 — 딱히, 로 끝내지 마",
   "scene": "마중·도쿄역",
-  "place": "도쿄역 · 마루노우치 광장",
+  "place": "도쿄역",
   "lv": "4",
   "chars": [
     "jihu",

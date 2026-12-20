@@ -4,7 +4,7 @@ DIALOGS.push(
   "id": "d291",
   "title": "閉店前の買い出し — 最後のパン",
   "scene": "商店街の小さな店",
-  "place": "도쿄 · 동네 가게",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -109,7 +109,7 @@ DIALOGS.push(
   "id": "d297",
   "title": "実行委員会 — 二ページに縮める",
   "scene": "祭りの実行委員会",
-  "place": "도쿄 · 동네 상점가 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -226,7 +226,7 @@ DIALOGS.push(
   "id": "d298",
   "title": "説明会の受付 — 名簿が届かない",
   "scene": "就職説明会の受付",
-  "place": "도쿄 · 대학 로비",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -305,7 +305,7 @@ DIALOGS.push(
   "id": "d299",
   "title": "ゼミの噂 — ケンに聞くか",
   "scene": "ゼミ発表の前日",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -395,7 +395,7 @@ DIALOGS.push(
   "id": "d300",
   "title": "閉店後の一杯 — 水だけ",
   "scene": "在庫作業のあと",
-  "place": "도쿄 · 골목 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -515,7 +515,7 @@ DIALOGS.push(
   "id": "d301",
   "title": "閉店十分前 — いつもの席",
   "scene": "閉店前のカフェ",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -610,7 +610,7 @@ DIALOGS.push(
   "id": "d302",
   "title": "引っ越し前の朝 — 段ボール",
   "scene": "引っ越しの荷造り",
-  "place": "삿포로 · 지후의 집",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "hana",
@@ -715,7 +715,7 @@ DIALOGS.push(
   "id": "d303",
   "title": "明日の山 — 雨ならどうする",
   "scene": "山行の最終確認",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -812,7 +812,7 @@ DIALOGS.push(
   "id": "d304",
   "title": "当日の朝 — 来賓の連絡",
   "scene": "祭り当日の朝",
-  "place": "도쿄 · 동네 상점가 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -909,7 +909,7 @@ DIALOGS.push(
   "id": "d305",
   "title": "客足の止まった夕方 — ネットの書き込み",
   "scene": "雨の日の店番",
-  "place": "도쿄 · 편의점 「サンライズ」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -1024,7 +1024,7 @@ DIALOGS.push(
   "id": "d306",
   "title": "終電五分前 — スマホの画面",
   "scene": "終電の駆け込み",
-  "place": "도쿄 · 전철 승강장",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1124,7 +1124,7 @@ DIALOGS.push(
   "id": "d313",
   "title": "正門の工事 — 遠回り",
   "scene": "朝の正門",
-  "place": "삿포로 · 대학 정문",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "hana",

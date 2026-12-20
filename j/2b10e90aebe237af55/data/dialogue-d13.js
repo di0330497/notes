@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d144",
   "title": "이사 견적 — 한 방과 두 방",
   "scene": "견적서를 펴 놓은 밤",
-  "place": "도쿄 · 유우키의 자취방 거실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -135,7 +135,7 @@ DIALOGS.push(
   "id": "d145",
   "title": "부품 세 상자 — 하나 다른 번호",
   "scene": "검품 전에 열어 본 상자",
-  "place": "도쿄 · 회사 창고",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -270,7 +270,7 @@ DIALOGS.push(
   "id": "d146",
   "title": "전시 문구 — 셋 중 하나",
   "scene": "작년 문구와 겹친 세 번째",
-  "place": "도쿄 · 대학 그룹 룸",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -387,7 +387,7 @@ DIALOGS.push(
   "id": "d147",
   "title": "면접 연습 — 시계 이야기",
   "scene": "세 번째 자기소개",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -519,7 +519,7 @@ DIALOGS.push(
   "id": "d148",
   "title": "냉장고 — 흠집과 부엌 치수",
   "scene": "전시품 냉장고 앞",
-  "place": "도쿄 · 가전 매장",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -641,7 +641,7 @@ DIALOGS.push(
   "id": "d149",
   "title": "동아리방 반납 — 상자와 열쇠",
   "scene": "반납일의 상자 두 개",
-  "place": "도쿄 · 대학 동아리방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -763,7 +763,7 @@ DIALOGS.push(
   "id": "d150",
   "title": "전단 2천 장 — 종이와 글자",
   "scene": "수량이 맞지 않는 발주",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -885,7 +885,7 @@ DIALOGS.push(
   "id": "d151",
   "title": "손끝의 세 장 — 사진을 지우는 밤",
   "scene": "사진을 고르는 이자카야",
-  "place": "도쿄 · 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1002,7 +1002,7 @@ DIALOGS.push(
   "id": "d162",
   "title": "수를 세는 말 — 조수사 1",
   "scene": "생선과 사진을 세는 저녁",
-  "place": "도쿄 · 상점가와 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -1129,7 +1129,7 @@ DIALOGS.push(
   "id": "d210",
   "title": "수를 세는 말 — 조수사 1 · 후편",
   "scene": "이사 짐을 세는 밤",
-  "place": "도쿄 · 상점가와 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1256,7 +1256,7 @@ DIALOGS.push(
   "id": "d163",
   "title": "아사쿠사 상점가에서 장 보기 — 건물·가게·음식 세기",
   "scene": "상점가를 세며 걷는 오후",
-  "place": "도쿄 · 아사쿠사 상점가와 골목 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1373,7 +1373,7 @@ DIALOGS.push(
   "id": "d211",
   "title": "이자카야 주문과 홋카이도 여행 계획 — 기간 세기",
   "scene": "몇 박 며칠로 갈 것인가",
-  "place": "도쿄 · 아사쿠사 골목 이자카야와 역 앞",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",

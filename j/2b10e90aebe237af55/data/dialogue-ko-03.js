@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "u031",
   "title": "개점 준비 — 원두 도착일 확인",
   "scene": "카페 · 개점 준비",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

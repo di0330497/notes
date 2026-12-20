@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "u081",
   "title": "개점 전 — 소금빵만 구운 아침",
   "scene": "아르바이트",
-  "place": "도쿄 · 시모키타자와 아키의 카페 COFFEE",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e061",
   "title": "호텔 — 체크인",
   "scene": "호텔",
-  "place": "삿포로 · 호텔 프런트",
+  "place": "삿포로",
   "lv": "5",
   "chars": [
     "jihu",
@@ -125,7 +125,7 @@ DIALOGS.push(
   "id": "e062",
   "title": "호텔 — 사토의 전화",
   "scene": "호텔",
-  "place": "삿포로 · 호텔 로비",
+  "place": "삿포로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -247,7 +247,7 @@ DIALOGS.push(
   "id": "e063",
   "title": "호텔 — 체크아웃",
   "scene": "호텔",
-  "place": "삿포로 · 호텔 프런트",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -369,7 +369,7 @@ DIALOGS.push(
   "id": "e064",
   "title": "료칸 — 방 고르기",
   "scene": "료칸",
-  "place": "조잔케이 · 료칸 프런트",
+  "place": "조잔케이",
   "lv": "5",
   "chars": [
     "hana",
@@ -496,7 +496,7 @@ DIALOGS.push(
   "id": "e065",
   "title": "료칸 — 온천 매너",
   "scene": "료칸",
-  "place": "조잔케이 · 료칸 대욕장 탈의실",
+  "place": "조잔케이",
   "lv": "4",
   "chars": [
     "jihu",
@@ -613,7 +613,7 @@ DIALOGS.push(
   "id": "e066",
   "title": "료칸 — 식사",
   "scene": "료칸",
-  "place": "조잔케이 · 료칸 객실",
+  "place": "조잔케이",
   "lv": "2",
   "chars": [
     "hana",
@@ -740,7 +740,7 @@ DIALOGS.push(
   "id": "e067",
   "title": "관광지 — 길 찾기",
   "scene": "관광지",
-  "place": "조잔케이 · 온천 거리",
+  "place": "조잔케이",
   "lv": "5",
   "chars": [
     "jihu",
@@ -867,7 +867,7 @@ DIALOGS.push(
   "id": "e068",
   "title": "관광지 — 사진",
   "scene": "관광지",
-  "place": "조잔케이 · 강변",
+  "place": "조잔케이",
   "lv": "4",
   "chars": [
     "hana",
@@ -1001,7 +1001,7 @@ DIALOGS.push(
   "id": "e069",
   "title": "관광지 — 역사",
   "scene": "관광지",
-  "place": "조잔케이 · 신사 앞",
+  "place": "조잔케이",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1123,7 +1123,7 @@ DIALOGS.push(
   "id": "e070",
   "title": "축제 — 음식",
   "scene": "축제",
-  "place": "조잔케이 · 축제 회장",
+  "place": "조잔케이",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1250,7 +1250,7 @@ DIALOGS.push(
   "id": "e071",
   "title": "축제 — 유카타",
   "scene": "축제",
-  "place": "조잔케이 · 축제 회장",
+  "place": "조잔케이",
   "lv": "4",
   "chars": [
     "hana",
@@ -1377,7 +1377,7 @@ DIALOGS.push(
   "id": "e072",
   "title": "축제 — 사진",
   "scene": "축제",
-  "place": "조잔케이 · 축제 회장",
+  "place": "조잔케이",
   "lv": "3",
   "chars": [
     "hana",

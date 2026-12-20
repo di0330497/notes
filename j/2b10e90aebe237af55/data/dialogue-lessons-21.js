@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e241",
   "title": "이웃 — 아침 인사",
   "scene": "쓰레기 수거일",
-  "place": "도쿄 · 유우키의 아파트 입구",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "e242",
   "title": "이웃 — 밤의 소리",
   "scene": "밤 열한 시",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -248,7 +248,7 @@ DIALOGS.push(
   "id": "e243",
   "title": "이웃 — 이름 없는 택배",
   "scene": "이층 앞",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -358,7 +358,7 @@ DIALOGS.push(
   "id": "e244",
   "title": "편의점 — 착불 택배",
   "scene": "착불 상자",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -458,7 +458,7 @@ DIALOGS.push(
   "id": "e245",
   "title": "편의점 — 또 부재",
   "scene": "부재자 통지서",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -563,7 +563,7 @@ DIALOGS.push(
   "id": "e246",
   "title": "편의점 — 조립 설명서",
   "scene": "나사 두 개",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -673,7 +673,7 @@ DIALOGS.push(
   "id": "e247",
   "title": "편의점 — 도시락 예약",
   "scene": "전시회 도시락",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -780,7 +780,7 @@ DIALOGS.push(
   "id": "e248",
   "title": "편의점 — 재고 문의",
   "scene": "전화 문의",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -900,7 +900,7 @@ DIALOGS.push(
   "id": "e249",
   "title": "편의점 — 잘못 걸린 전화",
   "scene": "다나카 씨 댁",
-  "place": "도쿄 · 편의점 サンライズ",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -1015,7 +1015,7 @@ DIALOGS.push(
   "id": "e250",
   "title": "약속 — 토요일 여섯 시 반",
   "scene": "상점가 벤치",
-  "place": "도쿄 · 동네 상점가",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1130,7 +1130,7 @@ DIALOGS.push(
   "id": "e251",
   "title": "약속 — 온라인 술자리",
   "scene": "상점가를 걷다",
-  "place": "도쿄 · 동네 상점가",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1245,7 +1245,7 @@ DIALOGS.push(
   "id": "e252",
   "title": "약속 — 휴일의 취미",
   "scene": "전시회 전날",
-  "place": "도쿄 · 동네 상점가",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

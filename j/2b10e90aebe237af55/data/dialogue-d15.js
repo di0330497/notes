@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d170",
   "title": "어떻게 하는지를 나타내는 말 2",
   "scene": "직장·사무실",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -138,7 +138,7 @@ DIALOGS.push(
   "id": "d218",
   "title": "어떻게 하는지를 나타내는 말 2",
   "scene": "직장·사무실",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -258,7 +258,7 @@ DIALOGS.push(
   "id": "d171",
   "title": "정도를 나타내는 말 1",
   "scene": "카페",
-  "place": "도쿄 · 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -373,7 +373,7 @@ DIALOGS.push(
   "id": "d172",
   "title": "정도를 나타내는 말 2",
   "scene": "카페",
-  "place": "도쿄 · 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -493,7 +493,7 @@ DIALOGS.push(
   "id": "d173",
   "title": "기분·양태의 말 1",
   "scene": "카페",
-  "place": "도쿄 · 카페 창가",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -628,7 +628,7 @@ DIALOGS.push(
   "id": "d174",
   "title": "기분·양태의 말 2",
   "scene": "카페",
-  "place": "도쿄 · 카페 창가",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -748,7 +748,7 @@ DIALOGS.push(
   "id": "d175",
   "title": "양을 나타내는 말 1",
   "scene": "쇼핑·가게",
-  "place": "도쿄 · 마트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -883,7 +883,7 @@ DIALOGS.push(
   "id": "d176",
   "title": "양을 나타내는 말 2",
   "scene": "쇼핑·가게",
-  "place": "도쿄 · 마트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1023,7 +1023,7 @@ DIALOGS.push(
   "id": "d177",
   "title": "소리를 흉내 내는 말",
   "scene": "전철·교통",
-  "place": "도쿄 · 전철과 집",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1133,7 +1133,7 @@ DIALOGS.push(
   "id": "d219",
   "title": "소리를 흉내 내는 말 2",
   "scene": "집·일상",
-  "place": "도쿄 · 전철과 집",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1258,7 +1258,7 @@ DIALOGS.push(
   "id": "d178",
   "title": "느낌·감각의 말",
   "scene": "집·일상",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1370,7 +1370,7 @@ DIALOGS.push(
   "id": "d220",
   "title": "느낌·감각의 말 2",
   "scene": "집·일상",
-  "place": "도쿄 · 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

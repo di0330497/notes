@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d25",
   "title": "신사에서 — 봉투 대신 포스트카드",
   "scene": "신사 참배, 봉투 대신 포스트카드",
-  "place": "도쿄 · 상점가의 작은 신사",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "d26",
   "title": "상점가 정식집 — 그릇 스무 장",
   "scene": "상점가 정식집, 그릇 스무 장",
-  "place": "도쿄 · 상점가의 정식집",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "aki",
@@ -258,7 +258,7 @@ DIALOGS.push(
   "id": "d27",
   "title": "눈 오는 로비 — 우산 두 자루",
   "scene": "눈 오는 아침, 결항 연락",
-  "place": "도쿄 · 오피스 빌딩 1층 로비",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -363,7 +363,7 @@ DIALOGS.push(
   "id": "d28",
   "title": "재검사 대기실 — 십 분",
   "scene": "재검사 대기실, 십 분",
-  "place": "도쿄 · 동네 클리닉 대기실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -463,7 +463,7 @@ DIALOGS.push(
   "id": "d29",
   "title": "삼십삼 도 — 에어컨이 멈춘 날",
   "scene": "삼십삼 도, 에어컨 고장",
-  "place": "도쿄 · 유우키의 원룸",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -568,7 +568,7 @@ DIALOGS.push(
   "id": "d30",
   "title": "세미나실 — 어긋난 대답",
   "scene": "세미나실, 면접 연습",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -683,7 +683,7 @@ DIALOGS.push(
   "id": "d31",
   "title": "편의점 계산대 — 봉투의 돈",
   "scene": "편의점 교환대, 봉투의 돈",
-  "place": "도쿄 · 역 앞 편의점 카운터",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "sato",
@@ -788,7 +788,7 @@ DIALOGS.push(
   "id": "d32",
   "title": "다카오산 — 내려오는 케이블카",
   "scene": "다카오산, 내려오는 케이블카",
-  "place": "도쿄 · 다카오산 케이블카 매표소",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -895,7 +895,7 @@ DIALOGS.push(
   "id": "d33",
   "title": "전화 — 토요일 신년회",
   "scene": "전화, 토요일 신년회",
-  "place": "도쿄 · 유우키의 방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -990,7 +990,7 @@ DIALOGS.push(
   "id": "d34",
   "title": "시부야 이층 — 삼월의 약속",
   "scene": "시부야 이층, 삼월의 약속",
-  "place": "도쿄 · 시부야 의류 매장",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -1096,7 +1096,7 @@ DIALOGS.push(
   "id": "d35",
   "title": "나리타 — 액자의 무게",
   "scene": "나리타, 액자의 무게",
-  "place": "도쿄 · 나리타 공항 출국장",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -1201,7 +1201,7 @@ DIALOGS.push(
   "id": "d36",
   "title": "복도 — 선생님이 남긴 세 마디",
   "scene": "복도, 선생님이 남긴 말",
-  "place": "도쿄 · 대학 세미나실 앞 복도",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",

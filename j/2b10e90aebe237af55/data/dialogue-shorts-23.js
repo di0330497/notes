@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t265",
   "title": "이사할 방 — 평수와 마당",
   "scene": "집·이사",
-  "place": "고엔지 · 부동산 사무소",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -148,7 +148,7 @@ DIALOGS.push(
   "id": "t266",
   "title": "카페 아침 — 늦은 전철과 새 앞치마",
   "scene": "카페·아침",
-  "place": "시모키타자와 · 아키의 카페",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "aki",
@@ -288,7 +288,7 @@ DIALOGS.push(
   "id": "t267",
   "title": "가마쿠라의 절 — 조용한 소나기",
   "scene": "여행·찻집",
-  "place": "가마쿠라 · 절집 근처 찻집",
+  "place": "가마쿠라",
   "lv": "4",
   "chars": [
     "hana",
@@ -433,7 +433,7 @@ DIALOGS.push(
   "id": "t268",
   "title": "도서관 — 탐정 소설과 복사기 마감",
   "scene": "대학·도서관",
-  "place": "메이지대 이즈미 캠퍼스 · 도서관",
+  "place": "메이지대 이즈미 캠퍼스",
   "lv": "4",
   "chars": [
     "ken",
@@ -568,7 +568,7 @@ DIALOGS.push(
   "id": "t269",
   "title": "실험실 — 무거운 문 너머",
   "scene": "대학·실험실",
-  "place": "메이지대 이즈미 캠퍼스 · 실험실",
+  "place": "메이지대 이즈미 캠퍼스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -713,7 +713,7 @@ DIALOGS.push(
   "id": "t270",
   "title": "새 케이크 — 가차 없는 평가",
   "scene": "카페·시식",
-  "place": "시모키타자와 · 아키의 카페",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "hana",
@@ -858,7 +858,7 @@ DIALOGS.push(
   "id": "t271",
   "title": "학식 점심 — 지방과 부양",
   "scene": "대학·식당",
-  "place": "메이지대 이즈미 캠퍼스 · 식당",
+  "place": "메이지대 이즈미 캠퍼스",
   "lv": "4",
   "chars": [
     "ken",
@@ -1003,7 +1003,7 @@ DIALOGS.push(
   "id": "t272",
   "title": "미술관 — 오래된 초상화",
   "scene": "미술관·관람",
-  "place": "우에노 · 국립서양미술관",
+  "place": "우에노",
   "lv": "4",
   "chars": [
     "hana",
@@ -1143,7 +1143,7 @@ DIALOGS.push(
   "id": "t273",
   "title": "체육관 — 허리와 내년 역할",
   "scene": "대학·체육관",
-  "place": "메이지대 이즈미 캠퍼스 · 체육관",
+  "place": "메이지대 이즈미 캠퍼스",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1298,7 +1298,7 @@ DIALOGS.push(
   "id": "t274",
   "title": "미나토미라이 새벽 — 돛배와 노래",
   "scene": "항구·새벽",
-  "place": "요코하마 · 미나토미라이 항구",
+  "place": "요코하마",
   "lv": "4",
   "chars": [
     "hana",
@@ -1448,7 +1448,7 @@ DIALOGS.push(
   "id": "t275",
   "title": "영화관 — 걸작과 자물쇠",
   "scene": "영화관·밤",
-  "place": "시모키타자와 · 영화관",
+  "place": "시모키타자와",
   "lv": "3",
   "chars": [
     "aki",
@@ -1593,7 +1593,7 @@ DIALOGS.push(
   "id": "t276",
   "title": "이자카야 — 삼촌과 시대극",
   "scene": "술집·밤",
-  "place": "요코하마 노게 · 이자카야",
+  "place": "요코하마 노게",
   "lv": "4",
   "chars": [
     "sato",

@@ -7,7 +7,7 @@ DIALOGS.push(
   "id": "d132",
   "title": "배송 위탁 계약서 조항 검토와 조건 협상",
   "scene": "편의점·계약",
-  "place": "도쿄 · 편의점 サンライズ 백오피스",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -148,7 +148,7 @@ DIALOGS.push(
   "id": "d133",
   "title": "신규 사업 프레젠테이션 리허설과 피드백",
   "scene": "직장·사무실",
-  "place": "도쿄 · 본사 회의실",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -289,7 +289,7 @@ DIALOGS.push(
   "id": "d134",
   "title": "시사 칼럼 읽기와 세미나 발표 준비",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 도서관 그룹스터디룸",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -415,7 +415,7 @@ DIALOGS.push(
   "id": "d135",
   "title": "납품 지연 사과와 재발 방지 대책 회의",
   "scene": "직장·사무실",
-  "place": "도쿄 · 편의점 サンライズ 백오피스",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -567,7 +567,7 @@ DIALOGS.push(
   "id": "d136",
   "title": "알바 재교육과 매뉴얼 확인",
   "scene": "편의점·교육",
-  "place": "도쿄 · 편의점 サンライズ 백오피스",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -693,7 +693,7 @@ DIALOGS.push(
   "id": "d137",
   "title": "동아리방 야식 수다 — 시험 끝난 밤",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 동아리방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -825,7 +825,7 @@ DIALOGS.push(
   "id": "d138",
   "title": "볼링장 내기와 노래방 뒤풀이",
   "scene": "볼링 내기, 그리고 노래방",
-  "place": "도쿄 · 이케부쿠로 볼링장과 노래방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -969,7 +969,7 @@ DIALOGS.push(
   "id": "d139",
   "title": "새 프로젝트 준비 — 손발 맞추기와 일손 분담",
   "scene": "편의점·발송",
-  "place": "도쿄 · 편의점 サンライズ 백오피스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -1095,7 +1095,7 @@ DIALOGS.push(
   "id": "d140",
   "title": "카페 신메뉴 준비 — 손길과 정성",
   "scene": "카페",
-  "place": "도쿄 · 시모키타자와 카페 주방과 홀",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -1216,7 +1216,7 @@ DIALOGS.push(
   "id": "d141",
   "title": "선배의 내정 소식과 부모님 설득",
   "scene": "학교·어학원",
-  "place": "도쿄 · 대학 앞 정식집",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -1367,7 +1367,7 @@ DIALOGS.push(
   "id": "d142",
   "title": "친구 고민 상담 — 오해 풀기와 화해",
   "scene": "카페",
-  "place": "도쿄 · 키치조지 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1494,7 +1494,7 @@ DIALOGS.push(
   "id": "d143",
   "title": "연말 송년회 — 한 해 돌아보기와 새해 다짐",
   "scene": "연말 회식, 계산대 앞",
-  "place": "도쿄 · 에비스 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "s051",
   "title": "지우기 전 계정 — 2020년 봄",
   "scene": "일상·카페",
-  "place": "도쿄 · 동네 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -155,7 +155,7 @@ DIALOGS.push(
   "id": "s052",
   "title": "점심 계약서 — 동결",
   "scene": "회사",
-  "place": "도쿄 · 사무실 휴게실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -298,7 +298,7 @@ DIALOGS.push(
   "id": "s053",
   "title": "학식 대본 — 15초",
   "scene": "학교",
-  "place": "도쿄 · 대학 구내식당",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",

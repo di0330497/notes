@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e025",
   "title": "갤러리 — 종이꽃 백 개",
   "scene": "갤러리",
-  "place": "도쿄 기요스미 · 갤러리",
+  "place": "도쿄 기요스미",
   "lv": "4",
   "chars": [
     "jihu",
@@ -133,7 +133,7 @@ DIALOGS.push(
   "id": "e026",
   "title": "갤러리 — 두 장의 사진",
   "scene": "갤러리",
-  "place": "도쿄 기요스미 · 갤러리",
+  "place": "도쿄 기요스미",
   "lv": "4",
   "chars": [
     "jihu",
@@ -253,7 +253,7 @@ DIALOGS.push(
   "id": "e027",
   "title": "구제옷 가게 — 바깥에 입는 옷",
   "scene": "구제옷 가게",
-  "place": "도쿄 고엔지 · 구제옷 가게",
+  "place": "도쿄 고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -373,7 +373,7 @@ DIALOGS.push(
   "id": "e028",
   "title": "편의점 — 새 선반",
   "scene": "편의점",
-  "place": "도쿄 시부야 · 편의점 「サンライズ」",
+  "place": "도쿄 시부야",
   "lv": "4",
   "chars": [
     "jihu",
@@ -488,7 +488,7 @@ DIALOGS.push(
   "id": "e029",
   "title": "편의점 — 시프트 표",
   "scene": "편의점",
-  "place": "도쿄 시부야 · 편의점 「サンライズ」 백룸",
+  "place": "도쿄 시부야",
   "lv": "3",
   "chars": [
     "jihu",
@@ -593,7 +593,7 @@ DIALOGS.push(
   "id": "e030",
   "title": "편의점 — 새 알바생",
   "scene": "편의점",
-  "place": "도쿄 시부야 · 편의점 「サンライズ」",
+  "place": "도쿄 시부야",
   "lv": "2",
   "chars": [
     "jihu",
@@ -708,7 +708,7 @@ DIALOGS.push(
   "id": "e031",
   "title": "서점 — 접힌 페이지",
   "scene": "서점",
-  "place": "도쿄 고엔지 · 서점",
+  "place": "도쿄 고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -813,7 +813,7 @@ DIALOGS.push(
   "id": "e032",
   "title": "서점 — 팔천 엔의 초판",
   "scene": "서점",
-  "place": "도쿄 고엔지 · 서점",
+  "place": "도쿄 고엔지",
   "lv": "4",
   "chars": [
     "jihu",
@@ -923,7 +923,7 @@ DIALOGS.push(
   "id": "e033",
   "title": "서점 — 두 정거장",
   "scene": "서점",
-  "place": "도쿄 고엔지 · 서점",
+  "place": "도쿄 고엔지",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1033,7 +1033,7 @@ DIALOGS.push(
   "id": "e034",
   "title": "카페 — 케이크를 든 손님",
   "scene": "카페",
-  "place": "도쿄 시모키타자와 · 카페 「COFFEE」",
+  "place": "도쿄 시모키타자와",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1133,7 +1133,7 @@ DIALOGS.push(
   "id": "e035",
   "title": "카페 — 맞은편 가게",
   "scene": "카페",
-  "place": "도쿄 시모키타자와 · 카페 「COFFEE」",
+  "place": "도쿄 시모키타자와",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1233,7 +1233,7 @@ DIALOGS.push(
   "id": "e036",
   "title": "카페 — 마지막 한 잔",
   "scene": "카페",
-  "place": "도쿄 시모키타자와 · 카페 「COFFEE」",
+  "place": "도쿄 시모키타자와",
   "lv": "3",
   "chars": [
     "jihu",

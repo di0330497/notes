@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e097",
   "title": "전화 — 예약",
   "scene": "전화",
-  "place": "나카메구로 · 카페 「COFFEE」",
+  "place": "나카메구로",
   "lv": "5",
   "chars": [
     "jihu",
@@ -119,7 +119,7 @@ DIALOGS.push(
   "id": "e098",
   "title": "전화 — 문의",
   "scene": "전화",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "4",
   "chars": [
     "jihu",
@@ -235,7 +235,7 @@ DIALOGS.push(
   "id": "e099",
   "title": "전화 — 잘못 걸린 전화",
   "scene": "전화",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "2",
   "chars": [
     "jihu",
@@ -358,7 +358,7 @@ DIALOGS.push(
   "id": "e100",
   "title": "친구 약속 — 토요일의 현장",
   "scene": "친구 약속",
-  "place": "야마노테선 · 역 앞",
+  "place": "야마노테선",
   "lv": "5",
   "chars": [
     "jihu",
@@ -454,7 +454,7 @@ DIALOGS.push(
   "id": "e101",
   "title": "친구 약속 — 선배의 취미",
   "scene": "친구 약속",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "4",
   "chars": [
     "jihu",
@@ -560,7 +560,7 @@ DIALOGS.push(
   "id": "e102",
   "title": "친구 약속 — 집에서의 취미",
   "scene": "친구 약속",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -656,7 +656,7 @@ DIALOGS.push(
   "id": "e103",
   "title": "가족 저녁 — 마지막 셋",
   "scene": "가족 저녁",
-  "place": "나카메구로 · 카페 「COFFEE」",
+  "place": "나카메구로",
   "lv": "5",
   "chars": [
     "jihu",
@@ -774,7 +774,7 @@ DIALOGS.push(
   "id": "e104",
   "title": "가족 저녁 — 가족 소개",
   "scene": "가족 저녁",
-  "place": "시모키타자와 · 카페 「COFFEE」",
+  "place": "시모키타자와",
   "lv": "4",
   "chars": [
     "jihu",
@@ -923,7 +923,7 @@ DIALOGS.push(
   "id": "e105",
   "title": "가족 저녁 — 고향",
   "scene": "가족 저녁",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1034,7 +1034,7 @@ DIALOGS.push(
   "id": "e106",
   "title": "연애 — 고백",
   "scene": "연애",
-  "place": "고엔지 · 공원",
+  "place": "고엔지",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1165,7 +1165,7 @@ DIALOGS.push(
   "id": "e107",
   "title": "연애 — 데이트",
   "scene": "연애",
-  "place": "에노시마 · 해변",
+  "place": "에노시마",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1281,7 +1281,7 @@ DIALOGS.push(
   "id": "e108",
   "title": "연애 — 이별",
   "scene": "연애",
-  "place": "고엔지 · 공원",
+  "place": "고엔지",
   "lv": "2",
   "chars": [
     "jihu",

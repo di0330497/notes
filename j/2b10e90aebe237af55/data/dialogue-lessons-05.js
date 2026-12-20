@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e049",
   "title": "우체국 — 오시십칠시",
   "scene": "소포 발송",
-  "place": "우체국 · 창구",
+  "place": "우체국",
   "lv": "4",
   "chars": [
     "aki",
@@ -112,7 +112,7 @@ DIALOGS.push(
   "id": "e050",
   "title": "우체국 — 빈 칸",
   "scene": "주소 문제",
-  "place": "우체국 · 책상",
+  "place": "우체국",
   "lv": "4",
   "chars": [
     "jihu",
@@ -226,7 +226,7 @@ DIALOGS.push(
   "id": "e051",
   "title": "우체국 — 십 킬로",
   "scene": "재배달",
-  "place": "우체국 · 입구",
+  "place": "우체국",
   "lv": "4",
   "chars": [
     "hana",
@@ -335,7 +335,7 @@ DIALOGS.push(
   "id": "e052",
   "title": "전철 — 급행",
   "scene": "길 묻기",
-  "place": "전철 · 공항행",
+  "place": "전철",
   "lv": "4",
   "chars": [
     "hana",
@@ -451,7 +451,7 @@ DIALOGS.push(
   "id": "e053",
   "title": "전철 — 멈춘 급행",
   "scene": "지연",
-  "place": "전철 · 차 안",
+  "place": "전철",
   "lv": "3",
   "chars": [
     "hana",
@@ -560,7 +560,7 @@ DIALOGS.push(
   "id": "e054",
   "title": "전철 — 환승",
   "scene": "환승",
-  "place": "전철 · 환승 통로",
+  "place": "전철",
   "lv": "4",
   "chars": [
     "jihu",
@@ -664,7 +664,7 @@ DIALOGS.push(
   "id": "e055",
   "title": "버스 — 파란 표지판 셋",
   "scene": "노선 확인",
-  "place": "공항 · 버스 정류장",
+  "place": "공항",
   "lv": "4",
   "chars": [
     "hana",
@@ -892,7 +892,7 @@ DIALOGS.push(
   "id": "e057",
   "title": "버스 — 지팡이",
   "scene": "하차",
-  "place": "공항 · 1터미널",
+  "place": "공항",
   "lv": "3",
   "chars": [
     "hana",
@@ -996,7 +996,7 @@ DIALOGS.push(
   "id": "e058",
   "title": "공항 — 오늘 편",
   "scene": "체크인",
-  "place": "공항 · 체크인 카운터",
+  "place": "공항",
   "lv": "3",
   "chars": [
     "aki",
@@ -1112,7 +1112,7 @@ DIALOGS.push(
   "id": "e059",
   "title": "공항 — 가위",
   "scene": "보안 검색",
-  "place": "공항 · 보안 검색대",
+  "place": "공항",
   "lv": "3",
   "chars": [
     "aki",
@@ -1223,7 +1223,7 @@ DIALOGS.push(
   "id": "e060",
   "title": "공항 — 사인",
   "scene": "탑승",
-  "place": "공항 · 탑승구",
+  "place": "공항",
   "lv": "4",
   "chars": [
     "jihu",

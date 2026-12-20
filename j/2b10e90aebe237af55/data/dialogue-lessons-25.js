@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e289",
   "title": "시장 — 연말 생선",
   "scene": "시장의 연말",
-  "place": "도쿄 · 상점가 시장",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -135,7 +135,7 @@ DIALOGS.push(
   "id": "e290",
   "title": "시장 — 배추",
   "scene": "겨울 냄비 재료",
-  "place": "도쿄 · 상점가 시장",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -272,7 +272,7 @@ DIALOGS.push(
   "id": "e291",
   "title": "시장 — 마지막 날",
   "scene": "시장의 마지막 날",
-  "place": "도쿄 · 상점가 시장",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -394,7 +394,7 @@ DIALOGS.push(
   "id": "e292",
   "title": "생선가게 — 값",
   "scene": "연말 생선 값",
-  "place": "도쿄 · 상점가 생선가게",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -516,7 +516,7 @@ DIALOGS.push(
   "id": "e293",
   "title": "생선가게 — 칼",
   "scene": "무딘 칼",
-  "place": "도쿄 · 상점가 생선가게 작업장",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -638,7 +638,7 @@ DIALOGS.push(
   "id": "e294",
   "title": "생선가게 — 냄비",
   "scene": "오뎅 솥",
-  "place": "도쿄 · 편의점 뒷주방",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -750,7 +750,7 @@ DIALOGS.push(
   "id": "e295",
   "title": "채소가게 — 배추",
   "scene": "연말 냄비 행사",
-  "place": "도쿄 · 상점가 채소가게",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -867,7 +867,7 @@ DIALOGS.push(
   "id": "e296",
   "title": "채소가게 — 문 닫은 날",
   "scene": "닫힌 채소가게",
-  "place": "도쿄 · 상점가 채소가게 앞",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -979,7 +979,7 @@ DIALOGS.push(
   "id": "e297",
   "title": "채소가게 — 솥",
   "scene": "백 인분의 냄비",
-  "place": "도쿄 · 상점가 행사장",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -1101,7 +1101,7 @@ DIALOGS.push(
   "id": "e298",
   "title": "N1 읽기 — 설명회",
   "scene": "설명회 다음 날",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -1223,7 +1223,7 @@ DIALOGS.push(
   "id": "e299",
   "title": "N1 읽기 — 영어",
   "scene": "전시 설명문",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -1335,7 +1335,7 @@ DIALOGS.push(
   "id": "e300",
   "title": "N1 읽기 — 이름",
   "scene": "연말 대청소 명단",
-  "place": "도쿄 · 상점가 사무소",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",

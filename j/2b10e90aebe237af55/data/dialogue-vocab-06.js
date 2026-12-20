@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v061",
   "title": "영화 동아리 상영회 — 날짜를 잡다",
   "scene": "대학 · 동아리",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -140,7 +140,7 @@ DIALOGS.push(
   "id": "v062",
   "title": "발표를 앞둔 팀 — 마감과 뒷말",
   "scene": "직장 · 발표 준비",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -287,7 +287,7 @@ DIALOGS.push(
   "id": "v063",
   "title": "시험이 끝나면 — 당일치기 바다 계획",
   "scene": "카페 · 친구",
-  "place": "도쿄 · 학교 근처 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

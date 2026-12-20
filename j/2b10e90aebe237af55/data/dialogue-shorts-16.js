@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t181",
   "title": "에노시마행 잡지 — 시부야 카페",
   "scene": "카페·여행 제안",
-  "place": "시부야 · 카페",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -123,7 +123,7 @@ DIALOGS.push(
   "id": "t182",
   "title": "개점 준비 — 편의점 백룸",
   "scene": "알바·개점 준비",
-  "place": "시부야 · 편의점 백룸",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "sato",
@@ -243,7 +243,7 @@ DIALOGS.push(
   "id": "t183",
   "title": "거리의 뉴스 — 스크램블 교차로",
   "scene": "거리·목격담",
-  "place": "시부야 · 스크램블 교차로",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -353,7 +353,7 @@ DIALOGS.push(
   "id": "t184",
   "title": "이틀 뒤 — 서점 취업 코너",
   "scene": "서점·취업",
-  "place": "시부야 · 서점",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "ken",
@@ -458,7 +458,7 @@ DIALOGS.push(
   "id": "t185",
   "title": "냉방 고장 — 마감 전화",
   "scene": "카페·전화",
-  "place": "시부야 · 카페 (전화)",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "aki",
@@ -563,7 +563,7 @@ DIALOGS.push(
   "id": "t186",
   "title": "팝업 철거 — 가게 뒷방",
   "scene": "SNS·철거",
-  "place": "시부야 · 팝업 공간",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -668,7 +668,7 @@ DIALOGS.push(
   "id": "t187",
   "title": "세 명의 저녁 — 창가 자리",
   "scene": "3인 수다",
-  "place": "시부야 · 패밀리레스토랑",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "ken",
@@ -775,7 +775,7 @@ DIALOGS.push(
   "id": "t188",
   "title": "비 오는 가마쿠라 — 자료관",
   "scene": "데이트·비",
-  "place": "가마쿠라 · 자료관",
+  "place": "가마쿠라",
   "lv": "3",
   "chars": [
     "hana",
@@ -880,7 +880,7 @@ DIALOGS.push(
   "id": "t189",
   "title": "에노시마 — 배터리 20퍼센트",
   "scene": "데이트·배터리",
-  "place": "에노시마 · 벤텐바시",
+  "place": "에노시마",
   "lv": "3",
   "chars": [
     "hana",
@@ -985,7 +985,7 @@ DIALOGS.push(
   "id": "t190",
   "title": "바다 — 3,000엔의 끝",
   "scene": "데이트·돈",
-  "place": "에노시마 · 바다",
+  "place": "에노시마",
   "lv": "3",
   "chars": [
     "hana",
@@ -1090,7 +1090,7 @@ DIALOGS.push(
   "id": "t191",
   "title": "돌아온 책 — 옛집 카페",
   "scene": "카페·회상",
-  "place": "가마쿠라 · 옛집 카페",
+  "place": "가마쿠라",
   "lv": "3",
   "chars": [
     "hana",
@@ -1185,7 +1185,7 @@ DIALOGS.push(
   "id": "t192",
   "title": "시부야역 — 안 올리는 사진",
   "scene": "역·마무리",
-  "place": "시부야 · 역",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",

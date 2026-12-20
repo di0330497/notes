@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d241",
   "title": "10分の言葉 — 契約の前に",
   "scene": "회의 전, 담당자 이름",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "d242",
   "title": "貸したペン — 保証人の欄",
   "scene": "도서관, 보증인 서류",
-  "place": "도쿄 · 대학 도서관",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -228,7 +228,7 @@ DIALOGS.push(
   "id": "d243",
   "title": "600円のはずが900円 — 18時の小田急線",
   "scene": "저녁 피크 전, 가격표 오류",
-  "place": "도쿄 · 시모키타자와역 앞 편의점 「サンライズ」 (금요일 17시55분)",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -375,7 +375,7 @@ DIALOGS.push(
   "id": "d244",
   "title": "赤い紙 — 16時に間に合わない",
   "scene": "포스터 마감, 20분 전",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -497,7 +497,7 @@ DIALOGS.push(
   "id": "d245",
   "title": "大阪の内定 — 断る前の1回",
   "scene": "이자카야, 내정 소식",
-  "place": "도쿄 · 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -631,7 +631,7 @@ DIALOGS.push(
   "id": "d246",
   "title": "書きかけの返事 — 金曜の18時",
   "scene": "캠퍼스, 단톡방 답장",
-  "place": "도쿄 · 대학 캠퍼스",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -758,7 +758,7 @@ DIALOGS.push(
   "id": "d247",
   "title": "28,000円のコート — 金曜まで",
   "scene": "옷가게, 가격표 앞",
-  "place": "도쿄 · 옷가게",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -885,7 +885,7 @@ DIALOGS.push(
   "id": "d253",
   "title": "レジの初日 — スマホ農場",
   "scene": "편의점, 첫 근무",
-  "place": "도쿄 · 편의점 「サンライズ」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1020,7 +1020,7 @@ DIALOGS.push(
   "id": "d254",
   "title": "雨の1枚 — 明日の5時",
   "scene": "이자카야, 전시 사진",
-  "place": "도쿄 · 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -1167,7 +1167,7 @@ DIALOGS.push(
   "id": "d255",
   "title": "逆の電車 — 7時の会議",
   "scene": "전철, 반대 방향",
-  "place": "도쿄 · 전철",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1292,7 +1292,7 @@ DIALOGS.push(
   "id": "d256",
   "title": "地下鉄の3ページ — 8時に送る",
   "scene": "지하철, 끊기는 전화",
-  "place": "도쿄 · 지하철과 회사 앞",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1412,7 +1412,7 @@ DIALOGS.push(
   "id": "d257",
   "title": "土曜の代わり — 日曜の朝",
   "scene": "가게 사무실, 시프트 교대",
-  "place": "도쿄 · 편의점 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

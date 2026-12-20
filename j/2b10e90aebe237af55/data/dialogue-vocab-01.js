@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v011",
   "title": "조별 과제 마감일 — 도서관에서",
   "scene": "대학",
-  "place": "도쿄 · 대학 도서관 세미나실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -143,7 +143,7 @@ DIALOGS.push(
   "id": "v012",
   "title": "인턴의 첫 기획 — 유리벽 회의실",
   "scene": "회사",
-  "place": "도쿄 · 회사 회의실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -268,7 +268,7 @@ DIALOGS.push(
   "id": "v013",
   "title": "이사 첫날 — 새집에서",
   "scene": "이사",
-  "place": "도쿄 · 새 아파트 거실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",

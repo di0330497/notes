@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d229",
   "title": "木曜の15時 — 椅子の下の写真",
   "scene": "카페 마감, 사진 한 장",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "aki",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "d230",
   "title": "名札の余白 — 商店街の歓迎会",
   "scene": "상점가 환영회 준비, 빈 명찰 두 장",
-  "place": "도쿄 · 상점가 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -253,7 +253,7 @@ DIALOGS.push(
   "id": "d231",
   "title": "古本屋の30分 — 3,000円のページ",
   "scene": "헌책방 앞, 주인은 돌아오지 않는다",
-  "place": "도쿄 · 대학 앞 헌책방",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -368,7 +368,7 @@ DIALOGS.push(
   "id": "d232",
   "title": "封筒の文字 — 火曜の9時半",
   "scene": "캠퍼스, 재검사 봉투",
-  "place": "도쿄 · 대학 캠퍼스",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -488,7 +488,7 @@ DIALOGS.push(
   "id": "d233",
   "title": "給湯室の箱 — 静かな退職",
   "scene": "탕비실, 자리 정리",
-  "place": "도쿄 · 회사 탕비실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -613,7 +613,7 @@ DIALOGS.push(
   "id": "d234",
   "title": "1枚の図 — 盆踊りの人数",
   "scene": "상점가 조합, 인원과 예산",
-  "place": "도쿄 · 상점가 회의실",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -737,7 +737,7 @@ DIALOGS.push(
   "id": "d235",
   "title": "消された店名 — 写真集の1ページ",
   "scene": "카페, 70년대 사진집",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -855,7 +855,7 @@ DIALOGS.push(
   "id": "d236",
   "title": "1965年の穴 — 閉館20分前",
   "scene": "도서관, 연표의 빈 해",
-  "place": "도쿄 · 대학 도서관",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "hana",
@@ -970,7 +970,7 @@ DIALOGS.push(
   "id": "d237",
   "title": "空いた4人目 — 予約の席",
   "scene": "카페, 네 자리 예약",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -1082,7 +1082,7 @@ DIALOGS.push(
   "id": "d238",
   "title": "土曜の夜 — 1枠",
   "scene": "임대료 인상, 시프트 한 칸",
-  "place": "도쿄 · 편의점 「サンライズ」 백룸",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -1228,7 +1228,7 @@ DIALOGS.push(
   "id": "d239",
   "title": "つけっぱなしの画面 — 明日の展示",
   "scene": "방, 우산과 리포트",
-  "place": "도쿄 · 유우키의 방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1358,7 +1358,7 @@ DIALOGS.push(
   "id": "d240",
   "title": "9時半の予約 — 新宿で8時半",
   "scene": "메이지다이마에역 앞, 내일 병원과 시프트 교환",
-  "place": "도쿄 · 메이지다이마에역 앞 (금요일 18시40분)",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",

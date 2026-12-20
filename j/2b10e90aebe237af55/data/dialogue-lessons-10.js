@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e109",
   "title": "시험 공부 — 단어",
   "scene": "시험 공부",
-  "place": "메이지대 이즈미 캠퍼스 · 도서관",
+  "place": "메이지대 이즈미 캠퍼스",
   "lv": "3",
   "chars": [
     "jihu",
@@ -125,7 +125,7 @@ DIALOGS.push(
   "id": "e110",
   "title": "밤의 녹음 — 벽을 두드리는 소리",
   "scene": "시험 공부",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -414,7 +414,7 @@ DIALOGS.push(
   "id": "e112",
   "title": "열두 번째 테이크 — 마지막 삼 초",
   "scene": "발음 연습",
-  "place": "유우키의 아파트 · 작업실",
+  "place": "유우키의 아파트",
   "lv": "5",
   "chars": [
     "jihu",
@@ -541,7 +541,7 @@ DIALOGS.push(
   "id": "e113",
   "title": "발음 연습 — 악센트",
   "scene": "발음 연습",
-  "place": "시모키타자와 · 카페 「COFFEE」 앞",
+  "place": "시모키타자와",
   "lv": "4",
   "chars": [
     "jihu",
@@ -680,7 +680,7 @@ DIALOGS.push(
   "id": "e114",
   "title": "폐점 오 분 전 — 진짜 목소리",
   "scene": "발음 연습",
-  "place": "COFFEE · 폐점 전",
+  "place": "COFFEE",
   "lv": "4",
   "chars": [
     "jihu",
@@ -819,7 +819,7 @@ DIALOGS.push(
   "id": "e115",
   "title": "가르치는 쪽 — 서툰 경어",
   "scene": "언어 학습",
-  "place": "COFFEE · 비 오는 오후",
+  "place": "COFFEE",
   "lv": "4",
   "chars": [
     "jihu",
@@ -946,7 +946,7 @@ DIALOGS.push(
   "id": "e116",
   "title": "이백 장 — 작은 글씨",
   "scene": "언어 학습",
-  "place": "도쿄 · 사토의 편의점",
+  "place": "도쿄",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1075,7 +1075,7 @@ DIALOGS.push(
   "id": "e117",
   "title": "왜 계속하냐고 물었다",
   "scene": "언어 학습",
-  "place": "COFFEE · 문 닫기 전",
+  "place": "COFFEE",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1192,7 +1192,7 @@ DIALOGS.push(
   "id": "e118",
   "title": "기사 — 여섯 번째 문단",
   "scene": "뉴스",
-  "place": "COFFEE · 일요일 아침",
+  "place": "COFFEE",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1326,7 +1326,7 @@ DIALOGS.push(
   "id": "e119",
   "title": "팔십칠 퍼센트 — 한 줄",
   "scene": "뉴스",
-  "place": "COFFEE · 오후",
+  "place": "COFFEE",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1450,7 +1450,7 @@ DIALOGS.push(
   "id": "e120",
   "title": "반값 도시락 — 주객전도",
   "scene": "뉴스",
-  "place": "도쿄 · 사토의 편의점",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

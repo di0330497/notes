@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t241",
   "title": "새 신발 — 카페 카운터",
   "scene": "카페·일상",
-  "place": "시부야 · 카페",
+  "place": "시부야",
   "lv": "3",
   "chars": [
     "hana",
@@ -108,7 +108,7 @@ DIALOGS.push(
   "id": "t242",
   "title": "원정 경기 전날 — 대학 체육관",
   "scene": "대학·운동",
-  "place": "시부야 · 대학 체육관",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "ken",
@@ -218,7 +218,7 @@ DIALOGS.push(
   "id": "t243",
   "title": "태풍 전날 — 낫과 흙",
   "scene": "야외·농장",
-  "place": "가와사키 · 시민 농원",
+  "place": "가와사키",
   "lv": "3",
   "chars": [
     "aki",
@@ -323,7 +323,7 @@ DIALOGS.push(
   "id": "t244",
   "title": "이삿날 — 책장과 현관",
   "scene": "집·이사",
-  "place": "가와사키 · 사토의 새 아파트",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "sato",
@@ -428,7 +428,7 @@ DIALOGS.push(
   "id": "t245",
   "title": "영화가 끝난 뒤 — 좌석 한쪽",
   "scene": "영화관·정전",
-  "place": "가와사키 · 시네마",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "jihu",
@@ -538,7 +538,7 @@ DIALOGS.push(
   "id": "t246",
   "title": "수묵화 앞에서 — 미술관",
   "scene": "미술관·일상",
-  "place": "요코하마 · 미술관",
+  "place": "요코하마",
   "lv": "4",
   "chars": [
     "jihu",
@@ -648,7 +648,7 @@ DIALOGS.push(
   "id": "t247",
   "title": "골목 노포 — 저녁 손님",
   "scene": "가게·저녁",
-  "place": "가와사키 · 골목 노포",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "tanaka",
@@ -760,7 +760,7 @@ DIALOGS.push(
   "id": "t248",
   "title": "캠핑 취소 — 불 피우기 전",
   "scene": "야외·캠핑",
-  "place": "가와사키 · 강변",
+  "place": "가와사키",
   "lv": "3",
   "chars": [
     "ken",
@@ -867,7 +867,7 @@ DIALOGS.push(
   "id": "t249",
   "title": "사진 공모전 — 전시장 입구",
   "scene": "전시·일상",
-  "place": "시부야 · 갤러리",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "hana",
@@ -972,7 +972,7 @@ DIALOGS.push(
   "id": "t250",
   "title": "동물원 — 호랑이 우리 앞",
   "scene": "동물원·일상",
-  "place": "요코하마 · 동물원",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "hana",
@@ -1072,7 +1072,7 @@ DIALOGS.push(
   "id": "t251",
   "title": "이사 준비 — 검진 결과",
   "scene": "집·건강",
-  "place": "가와사키 · 켄의 새 방",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "aki",
@@ -1177,7 +1177,7 @@ DIALOGS.push(
   "id": "t252",
   "title": "여름 회식 — 이자카야",
   "scene": "회식·저녁",
-  "place": "가와사키 · 이자카야",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "tanaka",

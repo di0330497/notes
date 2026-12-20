@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "u051",
   "title": "학축제 사흘 전 — 반입 시간이 틀렸다",
   "scene": "대학",
-  "place": "도쿄 · 대학 강의동 회의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

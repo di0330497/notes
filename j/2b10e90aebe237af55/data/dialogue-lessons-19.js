@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e217",
   "title": "가마쿠라 — 閉まった門",
   "scene": "관광지",
-  "place": "가마쿠라 · 坂の下",
+  "place": "가마쿠라",
   "lv": "3",
   "chars": [
     "jihu",
@@ -160,7 +160,7 @@ DIALOGS.push(
   "id": "e218",
   "title": "가마쿠라 — 鐘の間",
   "scene": "관광지",
-  "place": "가마쿠라 · 寺の門前",
+  "place": "가마쿠라",
   "lv": "3",
   "chars": [
     "jihu",
@@ -295,7 +295,7 @@ DIALOGS.push(
   "id": "e219",
   "title": "가마쿠라 — 待たせた十分",
   "scene": "관광지",
-  "place": "가마쿠라 · 寺の門前",
+  "place": "가마쿠라",
   "lv": "3",
   "chars": [
     "jihu",
@@ -410,7 +410,7 @@ DIALOGS.push(
   "id": "e220",
   "title": "축제 — 屋台の息子",
   "scene": "축제",
-  "place": "가마쿠라 · 축제 屋台通り",
+  "place": "가마쿠라",
   "lv": "4",
   "chars": [
     "jihu",
@@ -537,7 +537,7 @@ DIALOGS.push(
   "id": "e221",
   "title": "유카타 대여점 — 閉まるまで三十分",
   "scene": "유카타 대여점",
-  "place": "가마쿠라 · 유카타 대여점",
+  "place": "가마쿠라",
   "lv": "3",
   "chars": [
     "jihu",
@@ -652,7 +652,7 @@ DIALOGS.push(
   "id": "e222",
   "title": "축제 — 撮ろうとしたところ",
   "scene": "축제",
-  "place": "가마쿠라 · 축제 提灯の下",
+  "place": "가마쿠라",
   "lv": "4",
   "chars": [
     "jihu",
@@ -757,7 +757,7 @@ DIALOGS.push(
   "id": "e223",
   "title": "교실 — 担当は言わない",
   "scene": "학교",
-  "place": "대학 교실 · 수업 끝난 뒤",
+  "place": "대학 교실",
   "lv": "4",
   "chars": [
     "jihu",
@@ -872,7 +872,7 @@ DIALOGS.push(
   "id": "e224",
   "title": "카페 「COFFEE」 — ファンサの動画",
   "scene": "카페",
-  "place": "도쿄 나카메구로 · 카페 「COFFEE」",
+  "place": "도쿄 나카메구로",
   "lv": "5",
   "chars": [
     "jihu",
@@ -982,7 +982,7 @@ DIALOGS.push(
   "id": "e225",
   "title": "교실 — 白紙じゃないだけ",
   "scene": "학교",
-  "place": "대학 교실 · 시험 직후",
+  "place": "대학 교실",
   "lv": "5",
   "chars": [
     "jihu",
@@ -1082,7 +1082,7 @@ DIALOGS.push(
   "id": "e226",
   "title": "도서관 — 今朝返したばかり",
   "scene": "도서관",
-  "place": "대학 도서관 · 서가",
+  "place": "대학 도서관",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1202,7 +1202,7 @@ DIALOGS.push(
   "id": "e227",
   "title": "도서관 — 百二十円",
   "scene": "도서관",
-  "place": "대학 도서관 · 대출 카운터",
+  "place": "대학 도서관",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1312,7 +1312,7 @@ DIALOGS.push(
   "id": "e228",
   "title": "도서관 — 八時まで",
   "scene": "도서관",
-  "place": "대학 도서관 · 二階の席",
+  "place": "대학 도서관",
   "lv": "4",
   "chars": [
     "jihu",

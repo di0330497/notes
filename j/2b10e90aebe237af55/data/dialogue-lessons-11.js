@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e121",
   "title": "이층 방 — 빈칸",
   "scene": "비즈니스 미팅",
-  "place": "상점가 · 가게 위 이층",
+  "place": "상점가",
   "lv": "3",
   "chars": [
     "jihu",
@@ -136,7 +136,7 @@ DIALOGS.push(
   "id": "e122",
   "title": "금요일 네 시 반 — 삼십 분",
   "scene": "비즈니스 미팅",
-  "place": "상점가 · 폐점 준비",
+  "place": "상점가",
   "lv": "3",
   "chars": [
     "jihu",
@@ -264,7 +264,7 @@ DIALOGS.push(
   "id": "e123",
   "title": "서른 개 — 빈칸으로 두는 이름",
   "scene": "비즈니스 미팅",
-  "place": "COFFEE · 카운터",
+  "place": "COFFEE",
   "lv": "4",
   "chars": [
     "jihu",
@@ -397,7 +397,7 @@ DIALOGS.push(
   "id": "e124",
   "title": "오 분 — 지우지 않은 한 장",
   "scene": "프레젠테이션",
-  "place": "시나가와 · 본사 회의실",
+  "place": "시나가와",
   "lv": "5",
   "chars": [
     "jihu",
@@ -528,7 +528,7 @@ DIALOGS.push(
   "id": "e125",
   "title": "질의응답 — 같은 배",
   "scene": "프레젠테이션",
-  "place": "시나가와 · 본사 회의실",
+  "place": "시나가와",
   "lv": "5",
   "chars": [
     "jihu",
@@ -649,7 +649,7 @@ DIALOGS.push(
   "id": "e126",
   "title": "피드백 — 명경지수",
   "scene": "프레젠테이션",
-  "place": "시나가와 · 본사 회의실",
+  "place": "시나가와",
   "lv": "4",
   "chars": [
     "jihu",
@@ -770,7 +770,7 @@ DIALOGS.push(
   "id": "e127",
   "title": "서른 개 케이크 — 사진 한 장",
   "scene": "협상",
-  "place": "COFFEE · 카운터",
+  "place": "COFFEE",
   "lv": "4",
   "chars": [
     "jihu",
@@ -893,7 +893,7 @@ DIALOGS.push(
   "id": "e128",
   "title": "삼만 엔 — 두 개의 조건",
   "scene": "협상",
-  "place": "도쿄 · 사토의 편의점",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1024,7 +1024,7 @@ DIALOGS.push(
   "id": "e129",
   "title": "양보 — 정당방위",
   "scene": "협상",
-  "place": "상점가 · 사토의 가게",
+  "place": "상점가",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1145,7 +1145,7 @@ DIALOGS.push(
   "id": "e130",
   "title": "등산 준비 — 물 한 병",
   "scene": "자연·등산",
-  "place": "도쿄 · 개찰구",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1276,7 +1276,7 @@ DIALOGS.push(
   "id": "e131",
   "title": "산 정상 — 시기상조",
   "scene": "자연·등산",
-  "place": "다카오산 · 케이블카 앞",
+  "place": "다카오산",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1407,7 +1407,7 @@ DIALOGS.push(
   "id": "e132",
   "title": "자연·등산 — 경치",
   "scene": "자연·등산",
-  "place": "자연·등산 · 경치",
+  "place": "자연",
   "lv": "3",
   "chars": [
     "jihu",

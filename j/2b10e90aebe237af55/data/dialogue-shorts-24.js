@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t277",
   "title": "검토의 답 — 진보초 회의실",
   "scene": "회사·회의",
-  "place": "진보초 · 회의실",
+  "place": "진보초",
   "lv": "4",
   "chars": [
     "jihu",
@@ -152,7 +152,7 @@ DIALOGS.push(
   "id": "t278",
   "title": "예약 — 편의점 앞",
   "scene": "편의점·밤",
-  "place": "고엔지 · 편의점 앞",
+  "place": "고엔지",
   "lv": "4",
   "chars": [
     "jihu",
@@ -286,7 +286,7 @@ DIALOGS.push(
   "id": "t279",
   "title": "열쇠 반납 — 옛 가게",
   "scene": "카페·추억",
-  "place": "시모키타자와 · 옛 가게",
+  "place": "시모키타자와",
   "lv": "4",
   "chars": [
     "hana",
@@ -430,7 +430,7 @@ DIALOGS.push(
   "id": "t280",
   "title": "옛 간판 — 가게 영업 후",
   "scene": "가게·저녁",
-  "place": "가와사키 · 아키의 가게",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "sato",
@@ -569,7 +569,7 @@ DIALOGS.push(
   "id": "t281",
   "title": "이름 칸 — 도서관 전시실",
   "scene": "대학·전시",
-  "place": "시부야 · 대학 도서관 전시실",
+  "place": "시부야",
   "lv": "4",
   "chars": [
     "hana",
@@ -708,7 +708,7 @@ DIALOGS.push(
   "id": "t282",
   "title": "삼천 엔 — 비 오는 창가",
   "scene": "카페·비",
-  "place": "시모키타자와 · 카페 창가",
+  "place": "시모키타자와",
   "lv": "4",
   "chars": [
     "hana",
@@ -837,7 +837,7 @@ DIALOGS.push(
   "id": "t283",
   "title": "막차 앞 — 에노시마 바다",
   "scene": "바다·데이트",
-  "place": "가나가와 · 에노시마 해변",
+  "place": "가나가와",
   "lv": "3",
   "chars": [
     "hana",
@@ -966,7 +966,7 @@ DIALOGS.push(
   "id": "t284",
   "title": "재검사 — 병원 앞",
   "scene": "병원·대기",
-  "place": "가와사키 · 병원 앞",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "aki",
@@ -1100,7 +1100,7 @@ DIALOGS.push(
   "id": "t285",
   "title": "계약직 — 찻집",
   "scene": "회사·면담",
-  "place": "진보초 · 회사 앞 찻집",
+  "place": "진보초",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1239,7 +1239,7 @@ DIALOGS.push(
   "id": "t286",
   "title": "논공행상 — 선술집",
   "scene": "술집·회사",
-  "place": "가와사키 · 신점 앞 선술집",
+  "place": "가와사키",
   "lv": "4",
   "chars": [
     "sato",
@@ -1375,7 +1375,7 @@ DIALOGS.push(
   "id": "t287",
   "title": "비 갠 뒤 — 버스 정류장",
   "scene": "거리·저녁",
-  "place": "고엔지 · 버스 정류장",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "hana",
@@ -1509,7 +1509,7 @@ DIALOGS.push(
   "id": "t288",
   "title": "모기 — 자취방",
   "scene": "집·밤",
-  "place": "고엔지 · 유우키의 방",
+  "place": "고엔지",
   "lv": "4",
   "chars": [
     "hana",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d329",
   "title": "병원에서 — 몸이 안 좋아요",
   "scene": "열이 오른 아침",
-  "place": "도쿄 · 동네 병원",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -145,7 +145,7 @@ DIALOGS.push(
   "id": "d330",
   "title": "카페에서 — 마지막 주자",
   "scene": "역전 1위 소식",
-  "place": "도쿄 · 대학 앞 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -277,7 +277,7 @@ DIALOGS.push(
   "id": "d331",
   "title": "창고에서 — 부름과 실수, 그리고 인사",
   "scene": "상자 세 개",
-  "place": "도쿄 · 가게 창고",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -407,7 +407,7 @@ DIALOGS.push(
   "id": "d332",
   "title": "이자카야에서 — 두꺼운 고기와 얕은 그릇",
   "scene": "값비싼 실패",
-  "place": "도쿄 · 골목 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -564,7 +564,7 @@ DIALOGS.push(
   "id": "d333",
   "title": "캠퍼스에서 — 유명한 선생님",
   "scene": "과제 마감 당일",
-  "place": "도쿄 · 대학 강의동",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -709,7 +709,7 @@ DIALOGS.push(
   "id": "d334",
   "title": "집에서 — 동생 이야기",
   "scene": "동생과 개",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -844,7 +844,7 @@ DIALOGS.push(
   "id": "d335",
   "title": "대학에서 — 신입 후배 이야기",
   "scene": "신입 환영회 준비",
-  "place": "도쿄 · 대학 동아리방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -979,7 +979,7 @@ DIALOGS.push(
   "id": "d336",
   "title": "가게 저녁 — 맛과 감각",
   "scene": "짠 음식과 찬 음료",
-  "place": "오사카 · 아키의 가게",
+  "place": "오사카",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1086,7 +1086,7 @@ DIALOGS.push(
   "id": "d337",
   "title": "가게에서 — 큰 수와 값",
   "scene": "시계 값",
-  "place": "도쿄 · 잡화점",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1214,7 +1214,7 @@ DIALOGS.push(
   "id": "d338",
   "title": "목장에서 — 기념품 포장",
   "scene": "버스가 기다린다",
-  "place": "홋카이도 · 목장",
+  "place": "홋카이도",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1351,7 +1351,7 @@ DIALOGS.push(
   "id": "d345",
   "title": "세 번째 시험 — 밤샘 대신",
   "scene": "시험 전날 밤",
-  "place": "도쿄 · 대학 강의실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1506,7 +1506,7 @@ DIALOGS.push(
   "id": "d346",
   "title": "전표 쓰기 — 생활 속 숫자",
   "scene": "우편번호와 세금",
-  "place": "도쿄 · 사토의 편의점",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

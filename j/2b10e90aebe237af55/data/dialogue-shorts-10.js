@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t109",
   "title": "장마 첫날 — 자전거를 두고 가는 법",
   "scene": "카페·마감",
-  "place": "고엔지 · 골목 카페",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -128,7 +128,7 @@ DIALOGS.push(
   "id": "t110",
   "title": "자막 없는 영화 — 마지막 전철",
   "scene": "집·영화",
-  "place": "고엔지 · 유우키 자취방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -263,7 +263,7 @@ DIALOGS.push(
   "id": "t111",
   "title": "사진 인화 — 복사기 앞 30분",
   "scene": "편의점·복사기",
-  "place": "고엔지 · 편의점",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -388,7 +388,7 @@ DIALOGS.push(
   "id": "t112",
   "title": "쌀 5킬로 — 우체국 마감 5분 전",
   "scene": "우체국·마감",
-  "place": "고엔지 · 역 앞 우체국",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -513,7 +513,7 @@ DIALOGS.push(
   "id": "t113",
   "title": "이사 — 상자 세 개를 맡기다",
   "scene": "이사·짐",
-  "place": "고엔지 · 유우키 자취방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "hana",
@@ -638,7 +638,7 @@ DIALOGS.push(
   "id": "t114",
   "title": "생일 전날 — 3,000엔의 선택",
   "scene": "목욕탕·길",
-  "place": "고엔지 · 목욕탕 가는 길",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -768,7 +768,7 @@ DIALOGS.push(
   "id": "t115",
   "title": "경어 연습 — 마감 후 30분",
   "scene": "카페·경어",
-  "place": "고엔지 · 카페 마감 후",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -898,7 +898,7 @@ DIALOGS.push(
   "id": "t116",
   "title": "하이쿠 — 5·7·5의 고백",
   "scene": "부엌·하이쿠",
-  "place": "고엔지 · 카페 부엌",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "aki",
@@ -1023,7 +1023,7 @@ DIALOGS.push(
   "id": "t117",
   "title": "오해 — 빨래와 성지순례",
   "scene": "오해·빨래",
-  "place": "고엔지 · 유우키 자취방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "hana",
@@ -1150,7 +1150,7 @@ DIALOGS.push(
   "id": "t118",
   "title": "장보기 — 3,000엔의 냄비",
   "scene": "슈퍼·장보기",
-  "place": "고엔지 · 상점가 슈퍼",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1275,7 +1275,7 @@ DIALOGS.push(
   "id": "t119",
   "title": "일요일 아침 — 곰팡이와 계란",
   "scene": "아침·곰팡이",
-  "place": "고엔지 · 유우키 자취방",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "aki",
@@ -1400,7 +1400,7 @@ DIALOGS.push(
   "id": "t120",
   "title": "스모 중계 — 비 오는 일요일",
   "scene": "카페·스모",
-  "place": "고엔지 · 카페",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "ken",

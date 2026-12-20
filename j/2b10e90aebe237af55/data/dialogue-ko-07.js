@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "u071",
   "title": "마감 뒤 카페 — 서른 명짜리 명단",
   "scene": "카페",
-  "place": "도쿄 · 시모키타자와 아키의 카페 COFFEE",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

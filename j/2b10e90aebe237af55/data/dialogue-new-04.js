@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "n037",
   "title": "시부야역 — 멈춘 야마노테선",
   "scene": "전철·교통",
-  "place": "도쿄 시부야역 · 야마노테선 개찰구",
+  "place": "도쿄 시부야역",
   "lv": "1",
   "chars": [
     "jihu",
@@ -125,7 +125,7 @@ DIALOGS.push(
   "id": "n038",
   "title": "카페 테라스 — 태풍 전날",
   "scene": "카페",
-  "place": "도쿄 나카메구로 · 카페 「COFFEE」",
+  "place": "도쿄 나카메구로",
   "lv": "2",
   "chars": [
     "jihu",
@@ -235,7 +235,7 @@ DIALOGS.push(
   "id": "n039",
   "title": "켄의 방 — 상자와 논문",
   "scene": "집·일상",
-  "place": "도쿄 · 켄의 아파트",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",
@@ -440,7 +440,7 @@ DIALOGS.push(
   "id": "n041",
   "title": "유우키의 방 — 바닥의 상자",
   "scene": "집·일상",
-  "place": "도쿄 나카메구로 · 유우키의 아파트",
+  "place": "도쿄 나카메구로",
   "lv": "2",
   "chars": [
     "jihu",
@@ -550,7 +550,7 @@ DIALOGS.push(
   "id": "n042",
   "title": "편의점 — 파란 지갑",
   "scene": "편의점",
-  "place": "도쿄 시부야 · 편의점 「サンライズ」",
+  "place": "도쿄 시부야",
   "lv": "2",
   "chars": [
     "jihu",
@@ -662,7 +662,7 @@ DIALOGS.push(
   "id": "n043",
   "title": "상점가 — 서점이 닫힌 자리",
   "scene": "동네 상점가",
-  "place": "도쿄 나카메구로 · 상점가와 카페 「COFFEE」 앞",
+  "place": "도쿄 나카메구로",
   "lv": "2",
   "chars": [
     "jihu",
@@ -757,7 +757,7 @@ DIALOGS.push(
   "id": "n044",
   "title": "세미나실 — 면접 연습",
   "scene": "학교·어학원",
-  "place": "도쿄 사립대 · 3호관 세미나실",
+  "place": "도쿄 사립대",
   "lv": "2",
   "chars": [
     "jihu",
@@ -867,7 +867,7 @@ DIALOGS.push(
   "id": "n045",
   "title": "편의점 백룸 — 어제의 계산",
   "scene": "편의점",
-  "place": "도쿄 시부야 · 편의점 「サンライズ」 백룸",
+  "place": "도쿄 시부야",
   "lv": "1",
   "chars": [
     "jihu",
@@ -967,7 +967,7 @@ DIALOGS.push(
   "id": "n046",
   "title": "야마노테 승강장 — 막차 이후",
   "scene": "전철·교통",
-  "place": "도쿄 시부야역 · 야마노테선 승강장",
+  "place": "도쿄 시부야역",
   "lv": "1",
   "chars": [
     "jihu",
@@ -1068,7 +1068,7 @@ DIALOGS.push(
   "id": "n047",
   "title": "카페 — 깨진 접시 세 개",
   "scene": "카페",
-  "place": "도쿄 나카메구로 · 카페 「COFFEE」",
+  "place": "도쿄 나카메구로",
   "lv": "2",
   "chars": [
     "jihu",

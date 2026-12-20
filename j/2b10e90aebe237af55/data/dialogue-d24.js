@@ -4,7 +4,7 @@ DIALOGS.push(
   "id": "d314",
   "title": "倉庫の片付け — ネットの評価",
   "scene": "倉庫の奥の箱",
-  "place": "도쿄 · 사토의 가게 창고",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -94,7 +94,7 @@ DIALOGS.push(
   "id": "d315",
   "title": "雨の日のカフェ — 言葉の切り替え",
   "scene": "濡れた客と店員",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -194,7 +194,7 @@ DIALOGS.push(
   "id": "d316",
   "title": "図書館の廊下 — グループ室の奪い合い",
   "scene": "予約した部屋が埋まっている",
-  "place": "삿포로 · 대학 도서관",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -278,7 +278,7 @@ DIALOGS.push(
   "id": "d317",
   "title": "休み時間の廊下 — 卒論の聞き取り",
   "scene": "三年分のインタビュー",
-  "place": "삿포로 · 대학 강의동",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -370,7 +370,7 @@ DIALOGS.push(
   "id": "d318",
   "title": "イザカヤの角 — 水だけの約束",
   "scene": "財布の薄い夜",
-  "place": "도쿄 · 골목 이자카야",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -472,7 +472,7 @@ DIALOGS.push(
   "id": "d319",
   "title": "駅前の商店街 — 紹介の仕方",
   "scene": "キュレーターに会う前",
-  "place": "도쿄 · 역 앞 상점가",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -562,7 +562,7 @@ DIALOGS.push(
   "id": "d320",
   "title": "休日の昼 — パンとレポート",
   "scene": "起きたら二時",
-  "place": "삿포로 · 지후의 집",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -657,7 +657,7 @@ DIALOGS.push(
   "id": "d321",
   "title": "駅の階段 — 重い荷物",
   "scene": "落とした箱",
-  "place": "도쿄 · 역 계단",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -752,7 +752,7 @@ DIALOGS.push(
   "id": "d322",
   "title": "面接前日 — シャツの染み",
   "scene": "靴を磨く夜",
-  "place": "도쿄 · 대학 취업 상담실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -842,7 +842,7 @@ DIALOGS.push(
   "id": "d323",
   "title": "病院の待合室 — 熱の下がった朝",
   "scene": "診察を待つ間",
-  "place": "삿포로 · 동네 병원",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -937,7 +937,7 @@ DIALOGS.push(
   "id": "d324",
   "title": "大掃除の午後 — 写真の箱",
   "scene": "押し入れの写真",
-  "place": "삿포로 · 지후의 집",
+  "place": "삿포로",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1032,7 +1032,7 @@ DIALOGS.push(
   "id": "d325",
   "title": "雨の商店街 — 傘とサイズ",
   "scene": "面接前のシャツ",
-  "place": "도쿄 · 상점가",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

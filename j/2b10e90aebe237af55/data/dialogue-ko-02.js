@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "u021",
   "title": "가전 매장 이어폰 코너 — 割引과 値引き",
   "scene": "쇼핑",
-  "place": "도쿄 · 이케부쿠로 가전 양판점",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "u041",
   "title": "이삿날 — 청소비 특약 확인",
   "scene": "이사·새방",
-  "place": "도쿄 · 유우키의 원룸",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

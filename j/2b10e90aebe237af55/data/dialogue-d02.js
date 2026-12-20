@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d13",
   "title": "에비스 이자카야 — 남는 사람",
   "scene": "식당·이자카야",
-  "place": "에비스역 골목 · 야키토리 이자카야",
+  "place": "에비스역 골목",
   "lv": "4",
   "chars": [
     "ken",
@@ -132,7 +132,7 @@ DIALOGS.push(
   "id": "d14",
   "title": "하나의 자취방 — 1,200엔",
   "scene": "집·일상",
-  "place": "하나의 자취방 · 밤 10시",
+  "place": "하나의 자취방",
   "lv": "4",
   "chars": [
     "hana",
@@ -239,7 +239,7 @@ DIALOGS.push(
   "id": "d15",
   "title": "나리타 면세점 — 맡긴 명함",
   "scene": "쇼핑·가게",
-  "place": "나리타 공항 제2터미널 · 출국장 면세점",
+  "place": "나리타 공항 제2터미널",
   "lv": "3",
   "chars": [
     "jihu",
@@ -341,7 +341,7 @@ DIALOGS.push(
   "id": "d16",
   "title": "카페 「COFFEE」 — 아침 일곱 시",
   "scene": "카페",
-  "place": "도쿄 나카메구로 · 로스터리 카페 「COFFEE」",
+  "place": "도쿄 나카메구로",
   "lv": "4",
   "chars": [
     "jihu",
@@ -548,7 +548,7 @@ DIALOGS.push(
   "id": "d18",
   "title": "과장님 자리 — 이틀을 맞바꾸다",
   "scene": "직장·사무실",
-  "place": "본사 기획팀 · 다나카 자리 앞",
+  "place": "본사 기획팀",
   "lv": "3",
   "chars": [
     "jihu",
@@ -643,7 +643,7 @@ DIALOGS.push(
   "id": "d19",
   "title": "새해 첫날 — 같은 상자",
   "scene": "집·일상",
-  "place": "하나의 본가 거실 · 1월 1일",
+  "place": "하나의 본가 거실",
   "lv": "3",
   "chars": [
     "jihu",
@@ -868,7 +868,7 @@ DIALOGS.push(
   "id": "d21",
   "title": "야근 — 의미 없는 말",
   "scene": "직장·사무실",
-  "place": "도쿄 무역 회사 3층 · 밤 8시",
+  "place": "도쿄 무역 회사 3층",
   "lv": "3",
   "chars": [
     "tanaka",
@@ -973,7 +973,7 @@ DIALOGS.push(
   "id": "d22",
   "title": "휴게실 통화 — 대신 들어가는 사람",
   "scene": "편의점",
-  "place": "편의점 휴게실 · 밤",
+  "place": "편의점 휴게실",
   "lv": "4",
   "chars": [
     "aki",

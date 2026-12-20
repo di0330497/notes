@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "t121",
   "title": "마감 십 분 전 — 재떨이와 노트",
   "scene": "카페·마감",
-  "place": "고엔지 · 카페",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "aki",
@@ -109,7 +109,7 @@ DIALOGS.push(
   "id": "t122",
   "title": "마감 후 셋 — 남은 그래놀라",
   "scene": "카페·3인 수다",
-  "place": "고엔지 · 카페 (마감 후)",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "hana",
@@ -227,7 +227,7 @@ DIALOGS.push(
   "id": "t123",
   "title": "시험 끝나면 어디 — 지도 위의 논쟁",
   "scene": "카페·여행 계획",
-  "place": "대학 앞 · 카페",
+  "place": "대학 앞",
   "lv": "3",
   "chars": [
     "hana",
@@ -343,7 +343,7 @@ DIALOGS.push(
   "id": "t124",
   "title": "아침 중정 — 벤치에서 자는 선배",
   "scene": "대학·중정",
-  "place": "대학 · 중정",
+  "place": "대학",
   "lv": "3",
   "chars": [
     "jihu",
@@ -459,7 +459,7 @@ DIALOGS.push(
   "id": "t125",
   "title": "테라스 라이브 — 숲의 소다",
   "scene": "카페·SNS 라이브",
-  "place": "고엔지 · 카페 테라스",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "hana",
@@ -570,7 +570,7 @@ DIALOGS.push(
   "id": "t126",
   "title": "옥상 텃밭 — 떨어진 날",
   "scene": "대학·텃밭",
-  "place": "대학 · 옥상 텃밭",
+  "place": "대학",
   "lv": "3",
   "chars": [
     "jihu",
@@ -676,7 +676,7 @@ DIALOGS.push(
   "id": "t127",
   "title": "온수기 고장 — 사토의 면접",
   "scene": "카페·알바 응대",
-  "place": "고엔지 · 카페",
+  "place": "고엔지",
   "lv": "4",
   "chars": [
     "sato",
@@ -792,7 +792,7 @@ DIALOGS.push(
   "id": "t128",
   "title": "체육관 — 손가락과 목",
   "scene": "대학·운동",
-  "place": "대학 · 체육관",
+  "place": "대학",
   "lv": "3",
   "chars": [
     "ken",
@@ -893,7 +893,7 @@ DIALOGS.push(
   "id": "t129",
   "title": "모의 면접 — 구두 밑창",
   "scene": "카페·모의 면접",
-  "place": "고엔지 · 카페",
+  "place": "고엔지",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1011,7 +1011,7 @@ DIALOGS.push(
   "id": "t130",
   "title": "보건실 — 세 시간 수면",
   "scene": "대학·보건실",
-  "place": "대학 · 보건실",
+  "place": "대학",
   "lv": "3",
   "chars": [
     "hana",
@@ -1137,7 +1137,7 @@ DIALOGS.push(
   "id": "t131",
   "title": "시험 끝난 밤 — 배낭 무게",
   "scene": "카페 앞·밤",
-  "place": "고엔지 · 카페 앞",
+  "place": "고엔지",
   "lv": "3",
   "chars": [
     "hana",
@@ -1243,7 +1243,7 @@ DIALOGS.push(
   "id": "t132",
   "title": "옥상 — 결과 전날 밤",
   "scene": "대학·옥상",
-  "place": "대학 · 옥상",
+  "place": "대학",
   "lv": "3",
   "chars": [
     "hana",

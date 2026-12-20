@@ -6,7 +6,7 @@ DIALOGS.push(
   "id": "t073",
   "title": "전람회 다음 날 — 캡션엔 한 명만",
   "scene": "전시·찻집",
-  "place": "다카다노바바 · 골목 찻집",
+  "place": "다카다노바바",
   "lv": "3",
   "chars": [
     "hana",
@@ -137,7 +137,7 @@ DIALOGS.push(
   "id": "t074",
   "title": "오월제 준비 — 벗겨진 포스터",
   "scene": "대학·축제",
-  "place": "다카다노바바 · 대학 강의실",
+  "place": "다카다노바바",
   "lv": "3",
   "chars": [
     "ken",
@@ -263,7 +263,7 @@ DIALOGS.push(
   "id": "t075",
   "title": "이자카야 예약 — 여덟 명인데 다섯 명",
   "scene": "술자리·예약",
-  "place": "신주쿠 · 이자카야",
+  "place": "신주쿠",
   "lv": "3",
   "chars": [
     "hana",
@@ -389,7 +389,7 @@ DIALOGS.push(
   "id": "t076",
   "title": "병문안 — 푸딩과 충전기",
   "scene": "병원·문병",
-  "place": "다카다노바바 · 동네 내과",
+  "place": "다카다노바바",
   "lv": "3",
   "chars": [
     "hana",
@@ -530,7 +530,7 @@ DIALOGS.push(
   "id": "t077",
   "title": "신주쿠 개찰구 — 오사카로 가는 아키",
   "scene": "역·배웅",
-  "place": "신주쿠 · JR 개찰구",
+  "place": "신주쿠",
   "lv": "4",
   "chars": [
     "aki",
@@ -666,7 +666,7 @@ DIALOGS.push(
   "id": "t078",
   "title": "백 엔 숍 — 이름이 들어갈 사진",
   "scene": "쇼핑·계산",
-  "place": "다카다노바바 · 백 엔 숍",
+  "place": "다카다노바바",
   "lv": "3",
   "chars": [
     "hana",
@@ -787,7 +787,7 @@ DIALOGS.push(
   "id": "t079",
   "title": "기획 회의 — 손을 든 사람",
   "scene": "회사·회의",
-  "place": "신주쿠 · 회사 회의실",
+  "place": "신주쿠",
   "lv": "4",
   "chars": [
     "sato",
@@ -903,7 +903,7 @@ DIALOGS.push(
   "id": "t080",
   "title": "방 찾기 — 인기 1위는 예산 밖",
   "scene": "부동산",
-  "place": "신주쿠 · 부동산",
+  "place": "신주쿠",
   "lv": "3",
   "chars": [
     "ken",
@@ -1034,7 +1034,7 @@ DIALOGS.push(
   "id": "t081",
   "title": "시험 이틀 전 — 조명부터",
   "scene": "만화카페",
-  "place": "다카다노바바 · 만화카페",
+  "place": "다카다노바바",
   "lv": "3",
   "chars": [
     "hana",
@@ -1170,7 +1170,7 @@ DIALOGS.push(
   "id": "t082",
   "title": "도청 전망대 — 소나기 삼십 분",
   "scene": "전망대·소나기",
-  "place": "신주쿠 · 도청 전망실",
+  "place": "신주쿠",
   "lv": "3",
   "chars": [
     "hana",
@@ -1301,7 +1301,7 @@ DIALOGS.push(
   "id": "t083",
   "title": "영어 자료 — 이름이 빠졌다",
   "scene": "회사·자료",
-  "place": "신주쿠 · 회사 사무실",
+  "place": "신주쿠",
   "lv": "4",
   "chars": [
     "sato",
@@ -1437,7 +1437,7 @@ DIALOGS.push(
   "id": "t084",
   "title": "버스타 신주쿠 — 후쿠오카행",
   "scene": "터미널·배웅",
-  "place": "신주쿠 · 버스타 신주쿠",
+  "place": "신주쿠",
   "lv": "3",
   "chars": [
     "hana",

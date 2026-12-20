@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "v051",
   "title": "발표 전날 — 반쯤 남은 자료",
   "scene": "대학 · 세미나 준비",
-  "place": "도쿄 · 메이지대학 이즈미 세미나실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",
@@ -173,7 +173,7 @@ DIALOGS.push(
   "id": "v052",
   "title": "편의점 알바 — 부풀린 근무표",
   "scene": "아르바이트 · 편의점",
-  "place": "도쿄 · 시모키타자와 편의점 선라이즈",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -340,7 +340,7 @@ DIALOGS.push(
   "id": "v053",
   "title": "냉전 끝 — 늦은 화해",
   "scene": "연애 · 일상",
-  "place": "가나가와 · 요코하마 이소가고 아파트",
+  "place": "가나가와",
   "lv": "4",
   "chars": [
     "hana",

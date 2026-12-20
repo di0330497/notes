@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "s041",
   "title": "어머니의 가라케 — 보내지 못한 사진",
   "scene": "집·일상",
-  "place": "도쿄 · 유우키의 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -161,7 +161,7 @@ DIALOGS.push(
   "id": "s042",
   "title": "전시 크레딧 — ‘외 1명’",
   "scene": "카페",
-  "place": "도쿄 · 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -310,7 +310,7 @@ DIALOGS.push(
   "id": "s043",
   "title": "전단 배포 — 옛 계정",
   "scene": "SNS·회사",
-  "place": "도쿄 · 회사 근처 카페",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

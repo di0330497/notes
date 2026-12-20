@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d347",
   "title": "기획 회의 — 다시 낸 안",
   "scene": "기획안 재제출",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -118,7 +118,7 @@ DIALOGS.push(
   "id": "d348",
   "title": "자취방 잔소리 — 집주인이 온다",
   "scene": "집주인 방문",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -238,7 +238,7 @@ DIALOGS.push(
   "id": "d349",
   "title": "바다 계획 — 수영과 데려오기",
   "scene": "내일의 바다",
-  "place": "가나가와 · 즈시 해안",
+  "place": "가나가와",
   "lv": "3",
   "chars": [
     "hana",
@@ -368,7 +368,7 @@ DIALOGS.push(
   "id": "d350",
   "title": "새 업무 — 사라진 두 상자",
   "scene": "보고와 보류",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -493,7 +493,7 @@ DIALOGS.push(
   "id": "d351",
   "title": "교토 여행 — 할아버지의 사진",
   "scene": "료칸 아침",
-  "place": "교토 · 료칸",
+  "place": "교토",
   "lv": "3",
   "chars": [
     "ken",
@@ -648,7 +648,7 @@ DIALOGS.push(
   "id": "d352",
   "title": "만나러 가는 길 — 멈춘 전철",
   "scene": "지연된 전철",
-  "place": "도쿄 · 역",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -788,7 +788,7 @@ DIALOGS.push(
   "id": "d353",
   "title": "연구실 아침 — 졸업이 걸린 논문",
   "scene": "논문 마감",
-  "place": "도쿄 · 대학 연구실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -938,7 +938,7 @@ DIALOGS.push(
   "id": "d354",
   "title": "병원에서 — 혼자 가겠다고",
   "scene": "열과 진찰",
-  "place": "도쿄 · 병원",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -1095,7 +1095,7 @@ DIALOGS.push(
   "id": "d355",
   "title": "같은 상자 — 두 개의 내정",
   "scene": "내정 두 개",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "ken",
@@ -1240,7 +1240,7 @@ DIALOGS.push(
   "id": "d356",
   "title": "전근 통보 — 오사카 지점",
   "scene": "오사카 지점",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1380,7 +1380,7 @@ DIALOGS.push(
   "id": "d357",
   "title": "카페에서 — 신작이 궁금한 날",
   "scene": "신작 라테",
-  "place": "도쿄 · 아키의 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1535,7 +1535,7 @@ DIALOGS.push(
   "id": "d358",
   "title": "사무실 아침 — 手와 目가 붙는 말 2",
   "scene": "자료와 선반",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "tanaka",

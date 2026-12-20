@@ -6,7 +6,7 @@ DIALOGS.push(
   "id": "n025",
   "title": "도서관 — 세 달치 숫자",
   "scene": "도서관",
-  "place": "도쿄 · 대학 도서관",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "ken",
@@ -121,7 +121,7 @@ DIALOGS.push(
   "id": "n026",
   "title": "카페 — 값을 올리는 선",
   "scene": "카페",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -236,7 +236,7 @@ DIALOGS.push(
   "id": "n027",
   "title": "세미나실 — 빌라 백 장",
   "scene": "세미나실",
-  "place": "도쿄 · 대학 세미나실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "hana",
@@ -341,7 +341,7 @@ DIALOGS.push(
   "id": "n028",
   "title": "편의점 — 핫드링크 세 종류",
   "scene": "편의점",
-  "place": "도쿄 · 편의점 「サンライズ」",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -446,7 +446,7 @@ DIALOGS.push(
   "id": "n029",
   "title": "사무실 — 설명회 반나절",
   "scene": "사무실",
-  "place": "도쿄 · 사무실",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "tanaka",
@@ -546,7 +546,7 @@ DIALOGS.push(
   "id": "n030",
   "title": "도서관 — 내일 면접",
   "scene": "도서관",
-  "place": "도쿄 · 대학 도서관",
+  "place": "도쿄",
   "lv": "1",
   "chars": [
     "jihu",
@@ -646,7 +646,7 @@ DIALOGS.push(
   "id": "n031",
   "title": "갤러리 — 사흘짜리 반입",
   "scene": "갤러리",
-  "place": "도쿄 · 갤러리",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "hana",
@@ -741,7 +741,7 @@ DIALOGS.push(
   "id": "n032",
   "title": "카페 — 예약 첫 손님",
   "scene": "카페",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "aki",
@@ -841,7 +841,7 @@ DIALOGS.push(
   "id": "n033",
   "title": "편의점 — 발주와 날씨",
   "scene": "편의점",
-  "place": "도쿄 · 편의점 「サンライズ」 백룸",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "sato",
@@ -936,7 +936,7 @@ DIALOGS.push(
   "id": "n034",
   "title": "유우키의 아파트 — 아홉 개의 간격",
   "scene": "아파트",
-  "place": "도쿄 · 유우키의 아파트",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "hana",
@@ -1031,7 +1031,7 @@ DIALOGS.push(
   "id": "n035",
   "title": "상점가 — 테라스 경계",
   "scene": "상점가",
-  "place": "도쿄 · 동네 상점가",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "aki",
@@ -1111,7 +1111,7 @@ DIALOGS.push(
   "id": "n036",
   "title": "카페 — 토요일 오후",
   "scene": "카페",
-  "place": "도쿄 · 아키의 카페 「COFFEE」",
+  "place": "도쿄",
   "lv": "2",
   "chars": [
     "jihu",

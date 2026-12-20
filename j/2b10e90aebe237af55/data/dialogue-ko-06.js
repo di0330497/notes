@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "u061",
   "title": "예산 회의 — 이월금이 한 번인데",
   "scene": "대학",
-  "place": "도쿄 · 대학 실행위원회실",
+  "place": "도쿄",
   "lv": "4",
   "chars": [
     "jihu",

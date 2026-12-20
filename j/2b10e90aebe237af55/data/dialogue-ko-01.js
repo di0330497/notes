@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "u011",
   "title": "마감 뒤 백룸 — '검토'는 거절",
   "scene": "아르바이트",
-  "place": "도쿄 · 대학 앞 카페 백룸",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

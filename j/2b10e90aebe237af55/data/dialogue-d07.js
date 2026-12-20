@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "d73",
   "title": "영화관 매표소 — 학생 할인과 끝자리",
   "scene": "쇼핑·가게",
-  "place": "신주쿠 · 영화관 매표 카운터",
+  "place": "신주쿠",
   "lv": "3",
   "chars": [
     "jihu",
@@ -317,7 +317,7 @@ DIALOGS.push(
   "id": "d75",
   "title": "거래처 첫 방문 — 명함과 상석",
   "scene": "직장·사무실",
-  "place": "도쿄 · 식품회사 응접실",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -604,7 +604,7 @@ DIALOGS.push(
   "id": "d77",
   "title": "카페 예약 앱 — 금요일의 예약표",
   "scene": "카페",
-  "place": "도쿄 · 시모키타자와 카페 (영업 후)",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "aki",
@@ -751,7 +751,7 @@ DIALOGS.push(
   "id": "d78",
   "title": "도톤보리 — 바뀐 소스",
   "scene": "식당·이자카야",
-  "place": "오사카 · 도톤보리의 오코노미야키집",
+  "place": "오사카",
   "lv": "3",
   "chars": [
     "aki",
@@ -923,7 +923,7 @@ DIALOGS.push(
   "id": "d79",
   "title": "옆집 소음 — 밤 열한 시",
   "scene": "집·일상",
-  "place": "맨션 복도 · 옆집 현관 앞",
+  "place": "맨션 복도",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1052,7 +1052,7 @@ DIALOGS.push(
   "id": "d80",
   "title": "섣달그믐 — 세 사람분",
   "scene": "집·일상",
-  "place": "하나의 집 거실 · 12월 31일 밤 11시 반",
+  "place": "하나의 집 거실",
   "lv": "3",
   "chars": [
     "hana",
@@ -1211,7 +1211,7 @@ DIALOGS.push(
   "id": "d81",
   "title": "이사 당일 — 문폭",
   "scene": "집·일상",
-  "place": "도쿄 · 스미다구 맨션 3층 · 이사 당일 오후",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1354,7 +1354,7 @@ DIALOGS.push(
   "id": "d82",
   "title": "주말 근황 — 사례가 된 사진",
   "scene": "집·일상",
-  "place": "도쿄 · 유우키 자취방",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1499,7 +1499,7 @@ DIALOGS.push(
   "id": "d83",
   "title": "다음 주 약속 — 토요일 세 시",
   "scene": "집·일상",
-  "place": "도쿄 · 유우키의 방과 대학 앞",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1634,7 +1634,7 @@ DIALOGS.push(
   "id": "d84",
   "title": "카페 첫날 — 「いつもの」",
   "scene": "카페",
-  "place": "도쿄 · 시모키타자와 카페",
+  "place": "도쿄",
   "lv": "3",
   "chars": [
     "jihu",

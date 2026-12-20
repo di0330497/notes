@@ -3,7 +3,7 @@ DIALOGS.push(
   "id": "e013",
   "title": "패스트푸드 — 뒤집힌 셔츠",
   "scene": "패스트푸드",
-  "place": "도쿄 신주쿠 · 24시간 버거",
+  "place": "도쿄 신주쿠",
   "lv": "3",
   "chars": [
     "jihu",
@@ -118,7 +118,7 @@ DIALOGS.push(
   "id": "e014",
   "title": "편의점 — 오르는 숫자",
   "scene": "편의점",
-  "place": "도쿄 시부야 · 편의점 「サンライズ」 백룸",
+  "place": "도쿄 시부야",
   "lv": "4",
   "chars": [
     "jihu",
@@ -238,7 +238,7 @@ DIALOGS.push(
   "id": "e015",
   "title": "카페 — 막힌 입구",
   "scene": "카페",
-  "place": "도쿄 시모키타자와 · 카페 「COFFEE」 앞",
+  "place": "도쿄 시모키타자와",
   "lv": "3",
   "chars": [
     "jihu",
@@ -353,7 +353,7 @@ DIALOGS.push(
   "id": "e016",
   "title": "베이커리 — 이틀짜리 귀향",
   "scene": "베이커리",
-  "place": "도쿄 고엔지 · 베이커리",
+  "place": "도쿄 고엔지",
   "lv": "4",
   "chars": [
     "jihu",
@@ -458,7 +458,7 @@ DIALOGS.push(
   "id": "e017",
   "title": "베이커리 — 열두 번째 장",
   "scene": "베이커리",
-  "place": "도쿄 고엔지 · 베이커리",
+  "place": "도쿄 고엔지",
   "lv": "3",
   "chars": [
     "ken",
@@ -578,7 +578,7 @@ DIALOGS.push(
   "id": "e018",
   "title": "베이커리 — 삼 년치 숫자",
   "scene": "베이커리",
-  "place": "도쿄 고엔지 · 베이커리",
+  "place": "도쿄 고엔지",
   "lv": "4",
   "chars": [
     "aki",
@@ -683,7 +683,7 @@ DIALOGS.push(
   "id": "e019",
   "title": "슈퍼마켓 — 명함에 쓸 이름",
   "scene": "슈퍼마켓",
-  "place": "도쿄 시모키타자와 · 슈퍼마켓",
+  "place": "도쿄 시모키타자와",
   "lv": "3",
   "chars": [
     "aki",
@@ -798,7 +798,7 @@ DIALOGS.push(
   "id": "e020",
   "title": "편의점 — 반품 전화",
   "scene": "편의점",
-  "place": "도쿄 시부야 · 편의점 「サンライズ」",
+  "place": "도쿄 시부야",
   "lv": "4",
   "chars": [
     "sato",
@@ -908,7 +908,7 @@ DIALOGS.push(
   "id": "e021",
   "title": "슈퍼마켓 — 반값의 시간",
   "scene": "슈퍼마켓",
-  "place": "도쿄 고엔지 · 슈퍼마켓",
+  "place": "도쿄 고엔지",
   "lv": "3",
   "chars": [
     "hana",
@@ -1023,7 +1023,7 @@ DIALOGS.push(
   "id": "e022",
   "title": "쇼핑몰 — 여덟 시의 열쇠",
   "scene": "쇼핑몰",
-  "place": "요코하마 · 쇼핑몰 4층",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "jihu",
@@ -1138,7 +1138,7 @@ DIALOGS.push(
   "id": "e023",
   "title": "카페 — 다섯 시의 예약",
   "scene": "카페",
-  "place": "도쿄 시모키타자와 · 카페 「COFFEE」",
+  "place": "도쿄 시모키타자와",
   "lv": "4",
   "chars": [
     "jihu",
@@ -1243,7 +1243,7 @@ DIALOGS.push(
   "id": "e024",
   "title": "쇼핑몰 — 겨울 장갑",
   "scene": "쇼핑몰",
-  "place": "요코하마 · 쇼핑몰",
+  "place": "요코하마",
   "lv": "3",
   "chars": [
     "jihu",
