@@ -320,7 +320,7 @@ DIALOGS.push(
   "id": "e136",
   "title": "캠핑 — 장비",
   "scene": "캠핑",
-  "place": "산 · 캠핑장 입구",
+  "place": "도쿄 · 메이다이마에 역 앞",
   "lv": "3",
   "chars": [
     "jihu",
