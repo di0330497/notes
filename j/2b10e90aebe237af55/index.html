@@ -339,20 +339,23 @@
               <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
               <input id="qPos" type="search" placeholder="조사·부사·동사·형용사·낱말  ( / )" autocomplete="off">
             </div>
-            <div class="chips segChips" id="posView">
-              <button class="chip on" data-m="group" aria-controls="view-pos">묶음 보기</button>
-              <button class="chip" data-m="word" aria-controls="view-pos">낱말 보기</button>
+            <button class="furi posFltBtn" id="posFltBtn" type="button" aria-expanded="true" aria-controls="posFilters">필터</button>
+            <div class="posFilters" id="posFilters">
+              <div class="chips segChips" id="posView">
+                <button class="chip on" data-m="group" aria-controls="view-pos">묶음 보기</button>
+                <button class="chip" data-m="word" aria-controls="view-pos">낱말 보기</button>
+              </div>
+              <div class="chips lvchips" id="posP">
+                <button class="chip on" data-l="all">N 전체</button>
+                <button class="chip lv5" data-l="5">N5</button>
+                <button class="chip lv4" data-l="4">N4</button>
+                <button class="chip lv3" data-l="3">N3</button>
+                <button class="chip lv2" data-l="2">N2</button>
+                <button class="chip lv1" data-l="1">N1</button>
+              </div>
+              <button class="furi" data-furi>ふりがな ON</button>
+              <button class="furi" id="posReset" type="button">필터 초기화</button>
             </div>
-            <div class="chips lvchips" id="posP">
-              <button class="chip on" data-l="all">N 전체</button>
-              <button class="chip lv5" data-l="5">N5</button>
-              <button class="chip lv4" data-l="4">N4</button>
-              <button class="chip lv3" data-l="3">N3</button>
-              <button class="chip lv2" data-l="2">N2</button>
-              <button class="chip lv1" data-l="1">N1</button>
-            </div>
-            <button class="furi" data-furi>ふりがな ON</button>
-            <button class="furi" id="posReset" type="button">필터 초기화</button>
           </div>
 
                     <div class="note hidden" id="notePos">반대말끼리, 같은 자리끼리 붙여 두어 대조하며 외웁니다.</div>
@@ -587,6 +590,7 @@
 <script src="data/dialogue-lessons-25.js?v=20261221-final75"></script>
 <script src="data/dialogue-lessons-26.js?v=20261221-final86"></script>
 <script src="data/dialogue-extra-01.js?v=20261221-final72"></script>
+<script src="data/dialogue-n2-01.js?v=20261223-n2plus3"></script>
 <script src="data/dialogue-practice.js?v=20261221-final72"></script>
 <script src="data/dialogue-daily.js?v=20261221-final90"></script>
 <script src="data/dialogue-new-01.js?v=20261221-final82"></script>

@@ -1024,3 +1024,10 @@ h2 .ic{width:19px;height:19px;margin-right:9px;color:var(--primary)}
 .curFoot{font-size:11.5px;color:var(--faint);margin:6px 0 0}
 .curFoot code{font-family:var(--mono);font-size:11px;background:var(--surface-2);padding:1px 5px;border-radius:5px}
 @media (max-width:700px){.curUnitHead{flex-wrap:wrap}.curUnitProg{text-align:left}.curRow .rowTags{display:none}}
+
+/* ── 품사 필터 접기 (좁은 화면) ──
+   넓은 화면에서는 필터가 항상 보이고 버튼은 숨는다.
+   좁은 화면에서는 버튼으로 펼친다. */
+.posFilters{display:flex;flex-direction:column;gap:8px;width:100%}
+html:not(.narrow) .posFltBtn{display:none}
+html.narrow .posFilters:not(.open){display:none}

@@ -1930,6 +1930,26 @@ if($("#posReset"))$("#posReset").addEventListener("click",()=>{
   const q=$("#qPos"); if(q)q.value="";
   posP="all"; chipAll("#posP","l"); renderPos(); scrollTop();
 });
+/* 좁은 화면에서는 품사 필터를 접는다. 넓은 화면은 항상 펼침 */
+(function(){
+  const b=$("#posFltBtn"), f=$("#posFilters");
+  if(!b||!f)return;
+  const sync=()=>{
+    const narrow=document.documentElement.classList.contains("narrow");
+    if(!narrow)f.classList.add("open");
+    b.hidden=!narrow;
+    b.setAttribute("aria-expanded",String(f.classList.contains("open")));
+    b.textContent=f.classList.contains("open")?"필터 닫기":"필터";
+  };
+  f.classList.toggle("open",!document.documentElement.classList.contains("narrow"));
+  sync();
+  b.addEventListener("click",()=>{
+    const open=f.classList.toggle("open");
+    b.setAttribute("aria-expanded",String(open));
+    b.textContent=open?"필터 닫기":"필터";
+  });
+  window.addEventListener("resize",sync);
+})();
 
 /* ══════════ 표현·관용구 ══════════ */
 const EXPR_CATNAME={"aizuchi":"아이즈치(相槌)","kimari":"상용구·정형구(決まり文句)","spoken":"구어 표현(口語表現)","kanyou":"관용구·숙어(慣用句)","yoji":"四字熟語","kotowaza":"ことわざ·故事成語"};
