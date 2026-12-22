@@ -31,6 +31,9 @@ function suggest(kind, key) {
 
 let files = fs.readdirSync(CUR).filter(f => f.endsWith('.js'));
 files.sort((a, b) => a === '00-manifest.js' ? -1 : b === '00-manifest.js' ? 1 : a.localeCompare(b));
+/* 인자로 파일 하나를 주면 그 파일만 검사한다(서브에이전트가 동시에 돌 때 서로 덮어쓰지 않게). */
+const ONLY = process.argv[2] && /\.js$/.test(process.argv[2]) ? path.basename(process.argv[2]) : null;
+if (ONLY) files = ['00-manifest.js', ONLY].filter(f => fs.existsSync(path.join(CUR, f)));
 const src = files.map(f => fs.readFileSync(path.join(CUR, f), 'utf8')).join('\n;\n')
   + '\n;globalThis.__CUR={META:CURRICULUM_META,DLG:CURRICULUM};';
 new Function(src)();
@@ -41,7 +44,7 @@ const E = m => errors.push(m), W = m => warns.push(m);
 const ids = new Set();
 const unitIds = new Set((META.units || []).map(u => u.id));
 const byId = new Map(DLG.map(d => [d.id, d]));
-(META.units || []).forEach(u => (u.dialogues || []).forEach(id => { if (!byId.has(id)) E('unit ' + u.id + ': 없는 대화 ' + id); }));
+if (!ONLY) (META.units || []).forEach(u => (u.dialogues || []).forEach(id => { if (!byId.has(id)) E('unit ' + u.id + ': 없는 대화 ' + id); }));
 
 function plainOf(s, mode) {
   s = String(s || '').replace(/\{|\}/g, '');
@@ -58,7 +61,8 @@ DLG.forEach(d => {
   ['id', 'unit', 'title', 'scene', 'place', 'lv', 'chars', 'lines', 'points', 'tags'].forEach(k => {
     if (d[k] === undefined) E(id + ': 필드 없음 ' + k);
   });
-  if (!unitIds.has(d.unit)) E(id + ': 없는 unit ' + d.unit);
+  if (ONLY) { if (!unitIds.has(d.unit)) W(id + ': manifest에 아직 없는 unit ' + d.unit); }
+  else if (!unitIds.has(d.unit)) E(id + ': 없는 unit ' + d.unit);
   if (!Array.isArray(d.lines) || d.lines.length < 8 || d.lines.length > 40) E(id + ': 줄 수 ' + ((d.lines || []).length) + ' (8~40)');
   nLines += (d.lines || []).length;
 
@@ -141,7 +145,8 @@ const head = [
   errors.length ? '✗ 실패' : '✅ 통과'
 ];
 const txt = head.join('\n');
+const outName = ONLY ? 'validate-' + ONLY.replace(/\.js$/, '') + '.txt' : 'validate.txt';
 fs.mkdirSync(OUT, { recursive: true });
-fs.writeFileSync(path.join(OUT, 'validate.txt'), txt, 'utf8');
+fs.writeFileSync(path.join(OUT, outName), txt, 'utf8');
 console.log(txt);
 process.exitCode = errors.length ? 1 : 0;
