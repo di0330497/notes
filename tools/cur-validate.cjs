@@ -22,6 +22,12 @@ const norm = s => String(s == null ? '' : s)
   .toLowerCase();
 const INDEX = new Map();
 reg.items.forEach(x => INDEX.set(x.kind + '\u0000' + norm(x.key), x));
+function suggest(kind, key) {
+  const nk = norm(key);
+  const c = reg.items.filter(x => x.kind === kind).map(x => x.key);
+  const hit = c.find(k => norm(k) === nk) || c.find(k => norm(k).includes(nk) || nk.includes(norm(k)));
+  return hit ? ' (혹시: ' + hit + ')' : '';
+}
 
 let files = fs.readdirSync(CUR).filter(f => f.endsWith('.js'));
 files.sort((a, b) => a === '00-manifest.js' ? -1 : b === '00-manifest.js' ? 1 : a.localeCompare(b));
@@ -91,7 +97,7 @@ DLG.forEach(d => {
     (l.targets || []).forEach(t => {
       nTargets++;
       const hit = INDEX.get(t.kind + '\u0000' + norm(t.key));
-      if (!hit) { E(at + ': 사전에 없는 target ' + t.kind + ' · ' + t.key); return; }
+      if (!hit) { E(at + ': 사전에 없는 target ' + t.kind + ' · ' + t.key + suggest(t.kind, t.key)); return; }
       if (!t.surface) E(at + ': surface 없음 ' + t.key);
       else if (!n(plain).includes(n(t.surface)) && !n(spoken).includes(n(t.surface))) {
         E(at + ': surface 가 줄에 없음 「' + t.surface + '」 (' + t.key + ')');
