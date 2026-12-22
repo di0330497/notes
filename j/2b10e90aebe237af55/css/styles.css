@@ -987,3 +987,11 @@ h2 .ic{width:19px;height:19px;margin-right:9px;color:var(--primary)}
 .drillOk{color:#2e7d32;font-weight:700}
 .drillNo{color:#c62828;font-weight:700}
 .drillRule{color:var(--muted);margin-left:6px}
+
+/* ── 르포 ── */
+.repCard{max-width:none}
+.repKoHead{font-size:13px;color:var(--muted);margin:-2px 0 10px}
+.repMeta{display:inline-block;font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin:0 0 12px}
+.repPara{font-size:15px;line-height:1.95;margin:0 0 6px}
+.repKo{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px;padding-left:10px;border-left:2px solid var(--line)}
+.repTargets{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
