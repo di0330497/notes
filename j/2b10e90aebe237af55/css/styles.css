@@ -995,3 +995,32 @@ h2 .ic{width:19px;height:19px;margin-right:9px;color:var(--primary)}
 .repPara{font-size:15px;line-height:1.95;margin:0 0 6px}
 .repKo{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px;padding-left:10px;border-left:2px solid var(--line)}
 .repTargets{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+
+/* ══════════ 커리큘럼 (신규 코스 트랙) ══════════ */
+.curHero{border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px;background:linear-gradient(180deg,var(--surface-2),var(--surface))}
+.curKicker{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--primary);text-transform:uppercase}
+.curKicker span{color:var(--faint);letter-spacing:.04em;margin-left:8px}
+.curLead{margin:8px 0 14px;font-size:14.5px;color:var(--fg-dim);max-width:720px}
+.curStats{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12px;color:var(--muted)}
+.curStats b{display:block;font-family:var(--mono);font-size:17px;color:var(--fg);font-weight:600}
+.curUnit{border:1px solid var(--line);border-radius:14px;margin:0 0 18px;overflow:hidden;background:var(--surface)}
+.curUnitHead{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-bottom:1px solid var(--line);background:var(--surface-2)}
+.curUnitNo{font-family:var(--mono);font-size:24px;font-weight:600;color:var(--primary);line-height:1}
+.curUnitMain{flex:1;min-width:0}
+.curUnitMain h3{margin:0 0 4px;font-size:16px;color:var(--fg)}
+.curUnitMain h3 small{font-weight:400;font-size:12px;color:var(--muted);margin-left:6px}
+.curUnitMain p{margin:0;font-size:12.5px;color:var(--muted)}
+.curUnitProg{text-align:right;min-width:78px;font-size:11px;color:var(--muted)}
+.curUnitProg b{display:block;font-family:var(--mono);font-size:16px;color:var(--fg)}
+.curBar{height:4px;border-radius:99px;background:var(--line);margin-top:6px;overflow:hidden}
+.curBar i{display:block;height:100%;background:var(--primary);border-radius:99px}
+.curPath{padding:8px}
+.curRow{width:100%;border:0;border-bottom:1px dashed var(--line);border-radius:10px;background:transparent}
+.curRow:last-child{border-bottom:0}
+.curRow:hover{background:var(--surface-2)}
+.curRow.read .rowGo{color:var(--primary)}
+.curStep{font-family:var(--mono);font-size:11px;color:var(--faint);min-width:20px}
+.curEmpty{padding:24px;color:var(--muted)}
+.curFoot{font-size:11.5px;color:var(--faint);margin:6px 0 0}
+.curFoot code{font-family:var(--mono);font-size:11px;background:var(--surface-2);padding:1px 5px;border-radius:5px}
+@media (max-width:700px){.curUnitHead{flex-wrap:wrap}.curUnitProg{text-align:left}.curRow .rowTags{display:none}}
