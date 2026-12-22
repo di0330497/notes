@@ -98,7 +98,7 @@ const PORDER=Object.keys(PNAME);
 const QSEL={study:"#qStudy",pat:"#qPat",gram:"#qGram",conj:"#qConj",
   pos:"#qPos",spoken:"#qSpoken",expr:"#qExpr",talk:"#qTalk",report:"#qReport"};
 const MODE={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠",report:"르포"};
+            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠",report:"읽을거리"};
 
 /* ══════════ 대화 ↔ 전체 사전·한자 역색인 (Single Source of Truth) ══════════
    모든 카드(학습 카드·문형·문법·활용표·품사·구어체·표현)의 예문이
@@ -2156,7 +2156,7 @@ function showCover(){
     report:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h16v16H4z\"/><path d=\"M8 8h8M8 12h8M8 16h5\"/></svg>"
   };
   var LABEL={talk:"대화",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-             pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",report:"르포"};
+             pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",report:"읽을거리"};
   var items=[{v:"cover",t:"표지",ic:ICON.cover}].concat(
     (typeof VIEWS!=="undefined"?VIEWS:[]).map(function(v){
       return {v:v,t:LABEL[v]||v,ic:ICON[v]||""};
@@ -2207,7 +2207,7 @@ function switchView(v){
 function setCrumb(v){
   const el=$("#crumb");if(!el)return;
   const FULL={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"대화",report:"르포",cover:""};
+              pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"대화",report:"읽을거리",cover:""};
   const label=FULL[v]||"";
   el.innerHTML="<b>빈도순 일본어</b>"+(label?" · "+label:"");
   document.title=(label?label+" · ":"")+"빈도순 일본어";
@@ -2310,7 +2310,7 @@ function courseCounts(lv){
     ["pos","품사",(hasPOS?POS.filter(x=>String(x.lv)===k).length:0)+(hasWORDS?WORDS.filter(x=>String(x.lv)===k).length:0)],
     ["spoken","구어체",hasSPOKEN?SPOKEN.filter(x=>String(x.lv)===k).length:0],
     ["expr","표현",(typeof EXPR!=="undefined")?EXPR.filter(x=>exprLvOf(x)===k).length:0],
-    ["report","르포",(typeof REPORTAGE!=="undefined")?REPORTAGE.filter(x=>reportLv(x)===k).length:0]
+    ["report","읽을거리",(typeof REPORTAGE!=="undefined")?REPORTAGE.filter(x=>reportLv(x)===k).length:0]
   ];
 }
 function renderCourse(){
@@ -2388,7 +2388,7 @@ if($("#course"))$("#course").addEventListener("click",e=>{
     ["대화",num(talkDialog)+"편",num(talkLines)+"줄"],
     ["구어체",num(spoken)+"항목","변환 "+num(spRows)+"쌍"],
     ["표현·관용구",num(expr)+"개",exprCat+"분류"],
-    ["르포",num(rep)+"편","헤이세이 도쿄 · 구조적 틈새"]
+    ["읽을거리",num(rep)+"편","생활 르포 · 단신 · 문서"]
   ];
   const el=$("#props");
   if(el)el.innerHTML=props.map(p=>'<div class="prop"><span class="prop-k">'+p[0]+'</span>'
