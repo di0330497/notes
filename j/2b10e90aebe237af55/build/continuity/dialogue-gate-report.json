@@ -1,45 +1,45 @@
 {
- "generated": "2026-12-20T14:16:32.352Z",
- "total": 1914,
+ "generated": "2026-12-20T18:09:14.621Z",
+ "total": 1974,
  "byInv": {
-  "state": 57,
-  "uptake": 12958,
-  "novelty": 1075,
-  "voice": 2835
+  "state": 58,
+  "uptake": 13203,
+  "novelty": 1092,
+  "voice": 2904
  },
  "byCode": {
   "S3": 38,
   "U1": 180,
-  "U2": 1695,
-  "U3": 10289,
-  "N1": 132,
-  "N3": 695,
-  "N4": 148,
-  "D2": 1419,
-  "U4": 758,
-  "N2": 94,
-  "D1": 1314,
-  "D3": 102,
+  "U2": 1754,
+  "U3": 10474,
+  "N1": 130,
+  "N3": 708,
+  "N4": 152,
+  "D2": 1443,
+  "U4": 759,
+  "N2": 96,
+  "D1": 1357,
+  "D3": 104,
   "U5": 36,
-  "S1": 16,
+  "S1": 17,
   "S2": 3,
   "N5": 6
  },
  "byCodeScenes": {
   "S3": 38,
   "U1": 142,
-  "U2": 1695,
-  "U3": 1606,
+  "U2": 1754,
+  "U3": 1655,
   "N1": 114,
-  "N3": 608,
-  "N4": 144,
-  "D2": 1419,
-  "U4": 556,
-  "N2": 90,
-  "D1": 1314,
-  "D3": 93,
+  "N3": 620,
+  "N4": 148,
+  "D2": 1443,
+  "U4": 557,
+  "N2": 92,
+  "D1": 1357,
+  "D3": 95,
   "U5": 36,
-  "S1": 16,
+  "S1": 17,
   "S2": 3,
   "N5": 5
  },
@@ -8696,113 +8696,6 @@
      "inv": "voice",
      "line": -1,
      "msg": "엄격 로테이션 3순환"
-    },
-    {
-     "code": "D2",
-     "inv": "voice",
-     "line": -1,
-     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
-    }
-   ]
-  },
-  {
-   "id": "c085",
-   "title": "휴지 한 팩을 다시 세는 밤 — 시모키타자와 편의점",
-   "lines": 12,
-   "score": 10,
-   "codes": [
-    "U2",
-    "U3",
-    "U4",
-    "N1",
-    "N2",
-    "D1",
-    "D2"
-   ],
-   "violations": [
-    {
-     "code": "U2",
-     "inv": "uptake",
-     "line": -1,
-     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 3,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 4,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 5,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 6,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 7,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 8,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 9,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 10,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 11,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U4",
-     "inv": "uptake",
-     "line": 1,
-     "msg": "태그 줄 인접 배치(패턴 나열)"
-    },
-    {
-     "code": "N1",
-     "inv": "novelty",
-     "line": 5,
-     "msg": "고유명 인접 반복 パック L4,5"
-    },
-    {
-     "code": "N2",
-     "inv": "novelty",
-     "line": 2,
-     "msg": "パック x4 (L2,4,5,7)"
-    },
-    {
-     "code": "D1",
-     "inv": "voice",
-     "line": -1,
-     "msg": "엄격 로테이션 2순환"
     },
     {
      "code": "D2",
@@ -18345,6 +18238,106 @@
    ]
   },
   {
+   "id": "c085",
+   "title": "휴지 한 팩을 다시 세는 밤 — 시모키타자와 편의점",
+   "lines": 12,
+   "score": 9,
+   "codes": [
+    "U2",
+    "U3",
+    "U4",
+    "N2",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U4",
+     "inv": "uptake",
+     "line": 1,
+     "msg": "태그 줄 인접 배치(패턴 나열)"
+    },
+    {
+     "code": "N2",
+     "inv": "novelty",
+     "line": 2,
+     "msg": "パック(일반명사 주제) x4 (L2,4,5,7)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
    "id": "c112",
    "title": "미나토미라이에서 줄인 자기소개 — 요코하마",
    "lines": 18,
@@ -18362,7 +18355,7 @@
      "code": "U2",
      "inv": "uptake",
      "line": -1,
-     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
     },
     {
      "code": "U3",
@@ -21106,6 +21099,94 @@
      "inv": "voice",
      "line": -1,
      "msg": "화자 반복 어휘 hana:テープ x3"
+    }
+   ]
+  },
+  {
+   "id": "c519",
+   "title": "한 권뿐인 통계책",
+   "lines": 20,
+   "score": 9,
+   "codes": [
+    "U2",
+    "U3",
+    "U4",
+    "N3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U4",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "태그 줄 인접 배치(패턴 나열)"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ます x4"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
     }
    ]
   },
@@ -35995,18 +36076,6 @@
     {
      "code": "N1",
      "inv": "novelty",
-     "line": 3,
-     "msg": "고유명 인접 반복 ホット L2,3"
-    },
-    {
-     "code": "N1",
-     "inv": "novelty",
-     "line": 4,
-     "msg": "고유명 인접 반복 ホット L3,4"
-    },
-    {
-     "code": "N1",
-     "inv": "novelty",
      "line": 16,
      "msg": "고유명 인접 반복 アイス L15,16"
     },
@@ -36195,75 +36264,6 @@
      "inv": "novelty",
      "line": -1,
      "msg": "문장 종결 ん x4"
-    },
-    {
-     "code": "D2",
-     "inv": "voice",
-     "line": -1,
-     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
-    }
-   ]
-  },
-  {
-   "id": "c162",
-   "title": "작은 전기 포트와 두는 곳 — 시모키타자와 상점가",
-   "lines": 12,
-   "score": 8,
-   "codes": [
-    "U1",
-    "U2",
-    "U3",
-    "D1",
-    "D2"
-   ],
-   "violations": [
-    {
-     "code": "U1",
-     "inv": "uptake",
-     "line": 1,
-     "msg": "질문 연속 — 답 없는 질문"
-    },
-    {
-     "code": "U1",
-     "inv": "uptake",
-     "line": 2,
-     "msg": "질문 연속 — 답 없는 질문"
-    },
-    {
-     "code": "U2",
-     "inv": "uptake",
-     "line": -1,
-     "msg": "주제 점프 후보 4회 (인접 유사도 <0.06)"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 8,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 9,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 10,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 11,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "D1",
-     "inv": "voice",
-     "line": -1,
-     "msg": "엄격 로테이션 2순환"
     },
     {
      "code": "D2",
@@ -40367,6 +40367,118 @@
      "inv": "novelty",
      "line": -1,
      "msg": "문장 종결 か x5"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c520",
+   "title": "재배달 시간과 알바",
+   "lines": 18,
+   "score": 8,
+   "codes": [
+    "U2",
+    "U3",
+    "N1",
+    "N3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 9회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 12,
+     "msg": "고유명 인접 반복 サイン L11,12"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 です x5"
     },
     {
      "code": "D1",
@@ -52923,117 +53035,6 @@
    ]
   },
   {
-   "id": "e266",
-   "title": "발주 — 다섯 분",
-   "lines": 15,
-   "score": 7,
-   "codes": [
-    "U2",
-    "U3",
-    "N1",
-    "N2",
-    "D2"
-   ],
-   "violations": [
-    {
-     "code": "U2",
-     "inv": "uptake",
-     "line": -1,
-     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 3,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 4,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 5,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 6,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 7,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 8,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 9,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 10,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 11,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 12,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 13,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 14,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "N1",
-     "inv": "novelty",
-     "line": 5,
-     "msg": "고유명 인접 반복 ホット L4,5"
-    },
-    {
-     "code": "N2",
-     "inv": "novelty",
-     "line": 1,
-     "msg": "ホット x4 (L1,4,5,9)"
-    },
-    {
-     "code": "D2",
-     "inv": "voice",
-     "line": -1,
-     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
-    }
-   ]
-  },
-  {
    "id": "e269",
    "title": "인수인계 — 카드 한 장",
    "lines": 14,
@@ -61727,81 +61728,6 @@
    ]
   },
   {
-   "id": "c113",
-   "title": "프린터 종이가 떨어진 날 — 시모키타자와 카페",
-   "lines": 17,
-   "score": 7,
-   "codes": [
-    "U2",
-    "U3",
-    "N1",
-    "D1",
-    "D2"
-   ],
-   "violations": [
-    {
-     "code": "U2",
-     "inv": "uptake",
-     "line": -1,
-     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 11,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 12,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 13,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 14,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 15,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 16,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "N1",
-     "inv": "novelty",
-     "line": 16,
-     "msg": "고유명 인접 반복 パック L15,16"
-    },
-    {
-     "code": "D1",
-     "inv": "voice",
-     "line": -1,
-     "msg": "엄격 로테이션 2순환"
-    },
-    {
-     "code": "D2",
-     "inv": "voice",
-     "line": -1,
-     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
-    }
-   ]
-  },
-  {
    "id": "c114",
    "title": "접착 테이프가 없는 팝업 — 시모키타자와 상점가",
    "lines": 18,
@@ -62776,87 +62702,6 @@
      "inv": "novelty",
      "line": -1,
      "msg": "문장 종결 ます x4"
-    },
-    {
-     "code": "D1",
-     "inv": "voice",
-     "line": -1,
-     "msg": "엄격 로테이션 2순환"
-    },
-    {
-     "code": "D2",
-     "inv": "voice",
-     "line": -1,
-     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
-    }
-   ]
-  },
-  {
-   "id": "c158",
-   "title": "새 원두 두 개 중 하나 — 시모키타자와 카페",
-   "lines": 14,
-   "score": 7,
-   "codes": [
-    "U2",
-    "U3",
-    "N1",
-    "D1",
-    "D2"
-   ],
-   "violations": [
-    {
-     "code": "U2",
-     "inv": "uptake",
-     "line": -1,
-     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 3,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 4,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 5,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 6,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 7,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 12,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 13,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "N1",
-     "inv": "novelty",
-     "line": 10,
-     "msg": "고유명 인접 반복 パック L9,10"
     },
     {
      "code": "D1",
@@ -66851,7 +66696,7 @@
      "code": "U2",
      "inv": "uptake",
      "line": -1,
-     "msg": "주제 점프 후보 9회 (인접 유사도 <0.06)"
+     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
     },
     {
      "code": "U3",
@@ -67894,6 +67739,588 @@
      "inv": "voice",
      "line": -1,
      "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c505",
+   "title": "마감 십 분 전의 발주표",
+   "lines": 15,
+   "score": 7,
+   "codes": [
+    "U2",
+    "U3",
+    "N3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 か x4"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c508",
+   "title": "걸린 종이와 네 시 마감",
+   "lines": 20,
+   "score": 7,
+   "codes": [
+    "U2",
+    "U3",
+    "N3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 か x4"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c510",
+   "title": "핫과 아이스를 바꿔 내고",
+   "lines": 16,
+   "score": 7,
+   "codes": [
+    "U2",
+    "U3",
+    "N3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ます x4"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c522",
+   "title": "조용한 자리와 한 문장",
+   "lines": 16,
+   "score": 7,
+   "codes": [
+    "U2",
+    "U3",
+    "N1",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 2,
+     "msg": "고유명 인접 반복 ミキサー L1,2"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c523",
+   "title": "닫힌 화방",
+   "lines": 17,
+   "score": 7,
+   "codes": [
+    "U2",
+    "U3",
+    "N1",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 3,
+     "msg": "고유명 인접 반복 マーカー L2,3"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c526",
+   "title": "흔들리는 의자",
+   "lines": 18,
+   "score": 7,
+   "codes": [
+    "U2",
+    "U3",
+    "N3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 か x5"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c527",
+   "title": "육시의 장바구니",
+   "lines": 16,
+   "score": 7,
+   "codes": [
+    "U2",
+    "U3",
+    "N2",
+    "D1",
+    "D3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 5회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N2",
+     "inv": "novelty",
+     "line": 0,
+     "msg": "カップ(일반명사 주제) x5 (L0,1,5,6,8)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D3",
+     "inv": "voice",
+     "line": -1,
+     "msg": "화자 반복 어휘 aki:カップ x3"
+    }
+   ]
+  },
+  {
+   "id": "c536",
+   "title": "잘못 나온 커피",
+   "lines": 19,
+   "score": 7,
+   "codes": [
+    "U2",
+    "U3",
+    "N1",
+    "N2",
+    "D3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 18,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 3,
+     "msg": "고유명 인접 반복 ブラック L2,3"
+    },
+    {
+     "code": "N2",
+     "inv": "novelty",
+     "line": 2,
+     "msg": "ブラック x4 (L2,3,9,17)"
+    },
+    {
+     "code": "D3",
+     "inv": "voice",
+     "line": -1,
+     "msg": "화자 반복 어휘 aki:ブラック x3"
     }
    ]
   },
@@ -77851,110 +78278,6 @@
    ]
   },
   {
-   "id": "t316",
-   "title": "장보기 — 물가와 특매",
-   "lines": 17,
-   "score": 6,
-   "codes": [
-    "U2",
-    "U3",
-    "N1",
-    "D1"
-   ],
-   "violations": [
-    {
-     "code": "U2",
-     "inv": "uptake",
-     "line": -1,
-     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 3,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 4,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 5,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 6,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 7,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 8,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 9,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 10,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 11,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 12,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 13,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 14,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "N1",
-     "inv": "novelty",
-     "line": 1,
-     "msg": "고유명 인접 반복 パック L0,1"
-    },
-    {
-     "code": "D1",
-     "inv": "voice",
-     "line": -1,
-     "msg": "엄격 로테이션 2순환"
-    }
-   ]
-  },
-  {
    "id": "t323",
    "title": "자료실에서 — 남은 종이",
    "lines": 21,
@@ -82822,6 +83145,110 @@
      "inv": "novelty",
      "line": -1,
      "msg": "문장 종결 よ x5"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "e266",
+   "title": "발주 — 다섯 분",
+   "lines": 15,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "N2",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N2",
+     "inv": "novelty",
+     "line": 1,
+     "msg": "ホット(일반명사 주제) x4 (L1,4,5,9)"
     },
     {
      "code": "D2",
@@ -91787,7 +92214,7 @@
      "code": "U2",
      "inv": "uptake",
      "line": -1,
-     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
     },
     {
      "code": "U3",
@@ -93359,6 +93786,74 @@
    ]
   },
   {
+   "id": "c113",
+   "title": "프린터 종이가 떨어진 날 — 시모키타자와 카페",
+   "lines": 17,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
    "id": "c115",
    "title": "갱신 통지서와 보증인 — 요코하마 이소고",
    "lines": 18,
@@ -94368,7 +94863,7 @@
      "code": "U2",
      "inv": "uptake",
      "line": -1,
-     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
     },
     {
      "code": "U3",
@@ -94522,7 +95017,7 @@
      "code": "U2",
      "inv": "uptake",
      "line": -1,
-     "msg": "주제 점프 후보 4회 (인접 유사도 <0.06)"
+     "msg": "주제 점프 후보 5회 (인접 유사도 <0.06)"
     },
     {
      "code": "U3",
@@ -95171,6 +95666,80 @@
    ]
   },
   {
+   "id": "c158",
+   "title": "새 원두 두 개 중 하나 — 시모키타자와 카페",
+   "lines": 14,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
    "id": "c159",
    "title": "세 부 복사와 섞인 연도 — 이즈미 캠퍼스 세미나실",
    "lines": 14,
@@ -95394,6 +95963,62 @@
      "code": "U3",
      "inv": "uptake",
      "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c162",
+   "title": "작은 전기 포트와 두는 곳 — 시모키타자와 상점가",
+   "lines": 12,
+   "score": 6,
+   "codes": [
+    "U1",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U1",
+     "inv": "uptake",
+     "line": 1,
+     "msg": "질문 연속 — 답 없는 질문"
+    },
+    {
+     "code": "U1",
+     "inv": "uptake",
+     "line": 2,
+     "msg": "질문 연속 — 답 없는 질문"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
      "msg": "긴 진술 4연속"
     },
     {
@@ -97022,7 +97647,7 @@
      "code": "U2",
      "inv": "uptake",
      "line": -1,
-     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
     },
     {
      "code": "U3",
@@ -97082,24 +97707,6 @@
      "code": "U3",
      "inv": "uptake",
      "line": 12,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 13,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 14,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 15,
      "msg": "긴 진술 4연속"
     },
     {
@@ -99742,7 +100349,7 @@
      "code": "U2",
      "inv": "uptake",
      "line": -1,
-     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+     "msg": "주제 점프 후보 7회 (인접 유사도 <0.06)"
     },
     {
      "code": "U3",
@@ -102124,18 +102731,6 @@
      "code": "U3",
      "inv": "uptake",
      "line": 14,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 15,
-     "msg": "긴 진술 4연속"
-    },
-    {
-     "code": "U3",
-     "inv": "uptake",
-     "line": 16,
      "msg": "긴 진술 4연속"
     },
     {
@@ -105783,6 +106378,907 @@
      "code": "U3",
      "inv": "uptake",
      "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c485",
+   "title": "열다섯 장에서 한 장으로",
+   "lines": 18,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "N3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 てる x4"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c486",
+   "title": "한 장 빠진 신청서",
+   "lines": 18,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c487",
+   "title": "생선가게가 쉬는 날",
+   "lines": 17,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c493",
+   "title": "七時から七時半へ",
+   "lines": 18,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 15회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c494",
+   "title": "三時まで、やない",
+   "lines": 20,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 14회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 18,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 19,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c497",
+   "title": "最後の一パック",
+   "lines": 20,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "N3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 か x4"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c498",
+   "title": "半分を何分で測ったか",
+   "lines": 17,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c501",
+   "title": "窓際よりカウンター",
+   "lines": 20,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "N4",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 14회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 じゃ x3"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c503",
+   "title": "原稿は直す",
+   "lines": 20,
+   "score": 6,
+   "codes": [
+    "S1",
+    "U2",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "S1",
+     "inv": "state",
+     "line": 10,
+     "msg": "주문·제공 전 섭취 가정 패턴"
+    },
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 15회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c514",
+   "title": "한 시간 앞당겨진 공사",
+   "lines": 17,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c515",
+   "title": "미나토미라이에서 만난 상사",
+   "lines": 16,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c516",
+   "title": "삼백 장의 팸플릿",
+   "lines": 20,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 6회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c518",
+   "title": "벽에 붙일 수 없는 마지막 날",
+   "lines": 16,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c521",
+   "title": "벤치에서 고친 경어",
+   "lines": 20,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 9회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 18,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 19,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c525",
+   "title": "일 분짜리 자기소개",
+   "lines": 16,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c528",
+   "title": "십오 분의 도서관",
+   "lines": 18,
+   "score": 6,
+   "codes": [
+    "U2",
+    "U3",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
      "msg": "긴 진술 4연속"
     },
     {
@@ -110622,6 +112118,103 @@
      "inv": "novelty",
      "line": -1,
      "msg": "문장 종결 ます x4"
+    }
+   ]
+  },
+  {
+   "id": "t316",
+   "title": "장보기 — 물가와 특매",
+   "lines": 17,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
     }
    ]
   },
@@ -119266,6 +120859,763 @@
    ]
   },
   {
+   "id": "c483",
+   "title": "오 분짜리 면접 연습",
+   "lines": 19,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 9회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c484",
+   "title": "이사 첫날의 사진 한 장",
+   "lines": 16,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 9회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c489",
+   "title": "손님 역할은 아키가",
+   "lines": 18,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 14회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c490",
+   "title": "한 시간만 맡아 주는 짐",
+   "lines": 17,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 8회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c495",
+   "title": "二十枚から十六枚へ",
+   "lines": 18,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c496",
+   "title": "段ボールとシール",
+   "lines": 20,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 14회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 18,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c502",
+   "title": "真ん中の章",
+   "lines": 19,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c507",
+   "title": "비어 버린 캡션 파일",
+   "lines": 19,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 9회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c509",
+   "title": "센티와 밀리가 섞인 표",
+   "lines": 17,
+   "score": 5,
+   "codes": [
+    "U2",
+    "N1",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N1",
+     "inv": "novelty",
+     "line": 9,
+     "msg": "고유명 인접 반복 メジャー L8,9"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c512",
+   "title": "내일이 시프트 마감",
+   "lines": 16,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c517",
+   "title": "멈춘 충전기, 삼 분",
+   "lines": 16,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 9회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 5,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 7,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c524",
+   "title": "스무 분의 리허설",
+   "lines": 20,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 15회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 18,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 19,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c529",
+   "title": "폐점 전 재발주",
+   "lines": 20,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 した x4"
+    }
+   ]
+  },
+  {
+   "id": "c530",
+   "title": "발표 10분 전",
+   "lines": 22,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N4"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 20,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 …… x3"
+    }
+   ]
+  },
+  {
+   "id": "c537",
+   "title": "대출 중인 책",
+   "lines": 21,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N4"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 14회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 じゃ x3"
+    }
+   ]
+  },
+  {
+   "id": "c538",
+   "title": "작품 하나 고르기",
+   "lines": 21,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N4"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N4",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "줄머리 じゃ x3"
+    }
+   ]
+  },
+  {
+   "id": "c539",
+   "title": "편의점, 마지막 테이프",
+   "lines": 23,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 18,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 か x4"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 です x4"
+    }
+   ]
+  },
+  {
+   "id": "c540",
+   "title": "새 원두 시음",
+   "lines": 22,
+   "score": 5,
+   "codes": [
+    "U2",
+    "U3",
+    "N3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 12,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 ん x4"
+    }
+   ]
+  },
+  {
    "id": "d09",
    "title": "편의점 시프트 — 금요일 밤",
    "lines": 10,
@@ -125135,6 +127485,284 @@
    ]
   },
   {
+   "id": "c499",
+   "title": "新南口まで",
+   "lines": 17,
+   "score": 4,
+   "codes": [
+    "U2",
+    "D1",
+    "D2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    },
+    {
+     "code": "D2",
+     "inv": "voice",
+     "line": -1,
+     "msg": "짧은 반응줄 0개 (전부 완결 진술)"
+    }
+   ]
+  },
+  {
+   "id": "c500",
+   "title": "紙がない",
+   "lines": 20,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "c504",
+   "title": "開場五分前",
+   "lines": 20,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 4,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "c513",
+   "title": "논문의 기분과 전시 캡션",
+   "lines": 20,
+   "score": 4,
+   "codes": [
+    "U2",
+    "N3",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 14회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "N3",
+     "inv": "novelty",
+     "line": -1,
+     "msg": "문장 종결 か x5"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c531",
+   "title": "포스터의 사진",
+   "lines": 19,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "c532",
+   "title": "200엔이 안 맞는 청구서",
+   "lines": 19,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 14회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "c533",
+   "title": "두 개의 파일",
+   "lines": 20,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 3,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "c534",
+   "title": "생선가게 30주년",
+   "lines": 20,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 8,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 9,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 10,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 11,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
+   "id": "c535",
+   "title": "시나가와에서 갈아타기",
+   "lines": 23,
+   "score": 4,
+   "codes": [
+    "U2",
+    "U3"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 15회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 6,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 13,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 14,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 15,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 16,
+     "msg": "긴 진술 4연속"
+    },
+    {
+     "code": "U3",
+     "inv": "uptake",
+     "line": 17,
+     "msg": "긴 진술 4연속"
+    }
+   ]
+  },
+  {
    "id": "d04",
    "title": "첫 세미나 — 간사를 정하는 날",
    "lines": 11,
@@ -127391,6 +130019,150 @@
    ]
   },
   {
+   "id": "c481",
+   "title": "서랍에 끼인 만 엔 두 장",
+   "lines": 17,
+   "score": 3,
+   "codes": [
+    "U2",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c482",
+   "title": "십 분 더 열어 두는 카페",
+   "lines": 18,
+   "score": 3,
+   "codes": [
+    "U2",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c488",
+   "title": "한 줄짜리 이사 연락",
+   "lines": 19,
+   "score": 3,
+   "codes": [
+    "U2",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 11회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c491",
+   "title": "북쪽 출구와 남쪽 출구",
+   "lines": 19,
+   "score": 3,
+   "codes": [
+    "U2",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c492",
+   "title": "오 분 전의 메일",
+   "lines": 19,
+   "score": 3,
+   "codes": [
+    "U2",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 13회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
+   "id": "c511",
+   "title": "줄어든 예산과 열 장 육백 엔",
+   "lines": 18,
+   "score": 3,
+   "codes": [
+    "U2",
+    "D1"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 10회 (인접 유사도 <0.06)"
+    },
+    {
+     "code": "D1",
+     "inv": "voice",
+     "line": -1,
+     "msg": "엄격 로테이션 2순환"
+    }
+   ]
+  },
+  {
    "id": "d03",
    "title": "시부야역 승강장 — 십 분이 세 번",
    "lines": 13,
@@ -128383,6 +131155,23 @@
      "inv": "uptake",
      "line": -1,
      "msg": "주제 점프 후보 15회 (인접 유사도 <0.06)"
+    }
+   ]
+  },
+  {
+   "id": "c506",
+   "title": "우유가 떨어진 세 잔",
+   "lines": 20,
+   "score": 2,
+   "codes": [
+    "U2"
+   ],
+   "violations": [
+    {
+     "code": "U2",
+     "inv": "uptake",
+     "line": -1,
+     "msg": "주제 점프 후보 12회 (인접 유사도 <0.06)"
     }
    ]
   },

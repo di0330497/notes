@@ -1728,6 +1728,36 @@ function setPosMode(m){
   const c=$('#posView .chip[data-m="'+m+'"]');
   if(c)setChips("#posView",c);
 }
+/* ── 품사 상태를 주소에 싣는다 (#pos?m=word&p=2&q=…) ──
+   새로고침·뒤로가기·링크 공유에서 보기/레벨/검색이 그대로 복원된다.
+   hashchange 로 들어올 때는 applyPosHash, 화면이 바뀔 때는 syncPosHash. */
+function posHashParams(){
+  const h=(location.hash||"").replace(/^#/,"");
+  const i=h.indexOf("?");
+  if(i<0||h.slice(0,i)!=="pos")return null;
+  return new URLSearchParams(h.slice(i+1));
+}
+function applyPosHash(){
+  const p=posHashParams(); if(!p)return false;
+  const m=p.get("m")==="word"?"word":"group";
+  const lv=p.get("p")||"all";
+  const q=p.get("q")||"";
+  posMode=m; posP=lv;
+  const qi=$("#qPos"); if(qi)qi.value=q;
+  const mc=$('#posView .chip[data-m="'+m+'"]'); if(mc)setChips("#posView",mc);
+  const lc=$('#posP .chip[data-l="'+lv+'"]'); if(lc)setChips("#posP",lc);
+  return true;
+}
+function syncPosHash(){
+  if(!document.querySelector("#page-pos.on"))return;
+  const p=new URLSearchParams();
+  if(posMode!=="group")p.set("m",posMode);
+  if(posP!=="all")p.set("p",posP);
+  const q=$("#qPos")?$("#qPos").value.trim():"";
+  if(q)p.set("q",q);
+  const h="#pos"+(p.toString()?"?"+p.toString():"");
+  if(location.hash!==h){ try{history.replaceState(null,"",h);}catch(e){} }
+}
 (function(){
   if(!hasPOS)return;
   /* 분류 칩은 문형 탭처럼 JLPT 레벨(N5~N1)로 둔다. 품사별 분류는 묶음/낱말
@@ -1773,6 +1803,7 @@ function renderPosGroup(hlId){
   pgFlush("pos",pgSig(posP,posMode,q),blk,"#view-pos","pos");
   setCount(MODE.pos+" "+num(keep.length)+"항목","묶음 표 · "+num(rows)+"행");
   if(hlId){pgGoto("pos",hlId);focusCard("#ps-"+hlId);}
+  syncPosHash();
 }
 /* 같은 표제어가 두 분류에 있으면 카드 하나로 합친다(n2-pos.js). */
 const POS_HINT={
@@ -1876,6 +1907,7 @@ function renderPosWord(){
   PGFN.posW=()=>renderPosWord();
   pgFlush("posW",pgSig(posP,posMode,q),blk,"#view-pos","pos");
   setCount(MODE.pos+" "+num(keep.length)+"항목","낱말 · "+order.length+"갈래");
+  syncPosHash();
 }
 function renderPos(hlId){
   if(!hasPOS){$("#view-pos").innerHTML=loadFail("pos");return;}

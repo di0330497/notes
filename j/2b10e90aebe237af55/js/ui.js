@@ -81,9 +81,11 @@
   /* ── 해시 주소 ── (#cover / #study / #pat …) ── */
   function fromHash(){
     var h=(location.hash||'').replace('#','');
-    if(h==='cover'){ if(navCover) navCover.click(); return true; }
-    if(ORDER.indexOf(h)<0) return false;
-    if(typeof switchView==='function') switchView(h);
+    var v=h.split('?')[0];
+    if(v==='cover'){ if(navCover) navCover.click(); return true; }
+    if(ORDER.indexOf(v)<0) return false;
+    if(v==='pos'&&typeof applyPosHash==='function') applyPosHash();
+    if(typeof switchView==='function') switchView(v);
     paintCrumb();
     return true;
   }
