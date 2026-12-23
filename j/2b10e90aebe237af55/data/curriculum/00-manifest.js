@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-4",
+  version: "cur-pilot-5",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -85,6 +85,46 @@ const CURRICULUM_META = {
       level: "1",
       goal: "～べく·～を余儀なくされる·～といえども 같은 문어체 표현을 읽는다.",
       dialogues: ["cur-036", "cur-037", "cur-038", "cur-039"]
+    },
+    {
+      id: "u11",
+      title: "2주차 · N5 재활용",
+      sub: "쇼핑 · 길 · 병원",
+      level: "5",
+      goal: "1주차 N5 항목을 새 장면에서 다시 만나 2회차 노출을 만든다.",
+      dialogues: ["cur-040", "cur-041", "cur-042", "cur-043"]
+    },
+    {
+      id: "u12",
+      title: "2주차 · N4 재활용",
+      sub: "조건 · 비교 · 파생",
+      level: "4",
+      goal: "조건 4형과 동사 파생형을 새 상황에서 다시 쓴다.",
+      dialogues: ["cur-044", "cur-045", "cur-046", "cur-047"]
+    },
+    {
+      id: "u13",
+      title: "2주차 · N3 재활용",
+      sub: "국면 · 판단 · 근거",
+      level: "3",
+      goal: "～ところ·～はずだ·～おかげで를 새 대화에서 변주한다.",
+      dialogues: ["cur-048", "cur-049", "cur-050", "cur-051"]
+    },
+    {
+      id: "u14",
+      title: "2주차 · N2 재활용",
+      sub: "확신 · 불가피 · 강조",
+      level: "2",
+      goal: "～に違いない·～ざるを得ない·～こそ를 다른 장면에 옮겨 쓴다.",
+      dialogues: ["cur-052", "cur-053", "cur-054", "cur-055"]
+    },
+    {
+      id: "u15",
+      title: "2주차 · N1 재활용",
+      sub: "보도 · 한계 · 관용",
+      level: "1",
+      goal: "～べく·～を余儀なくされる·～といえども를 보도·업무 장면에서 다시 읽는다.",
+      dialogues: ["cur-056", "cur-057", "cur-058", "cur-059"]
     }
   ]
 };
