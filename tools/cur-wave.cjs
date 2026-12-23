@@ -18,6 +18,7 @@ const nUnits = Math.max(1, parseInt(process.argv[3] || '6', 10));
 const perDlg = Math.max(6, parseInt(process.argv[4] || '12', 10));
 const kanjiCap = Math.max(1, parseInt(process.argv[5] || '4', 10));
 const mode = process.argv[6] || 'mix'; /* mix | kanji */
+const includeName = process.argv[7] === 'name'; /* 인명용·표외 한자까지 포함 */
 const startNo = parseInt(String(startUnit).replace(/\D/g, ''), 10) || 16;
 
 /* 지금 있는 대화의 최대 번호 */
@@ -48,7 +49,7 @@ if (mode === 'kanji') {
 }
 
 const candidates = reg.items.filter(it => {
-  if (it.kind === '한자' && SKIP_KANJI.has(String(it.level))) return false;
+  if (it.kind === '한자' && !includeName && SKIP_KANJI.has(String(it.level))) return false;
   const l = ledBy.get(it.uid);
   const exp = l ? (l.cur.lines + l.cur.targets) : 0;
   return exp === 0;

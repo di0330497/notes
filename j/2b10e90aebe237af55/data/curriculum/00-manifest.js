@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-10",
+  version: "cur-pilot-11",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -349,6 +349,102 @@ const CURRICULUM_META = {
       level: "5",
       goal: "1회만 나온 항목을 다른 장면에서 다시 써 2회차 노출을 만든다.",
       dialogues: ["cur-168", "cur-169", "cur-170", "cur-171"]
+    },
+    {
+      id: "u44",
+      title: "한자 롱테일 1",
+      sub: "고유명사 우선",
+      level: "3",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-172", "cur-173", "cur-174", "cur-175"]
+    },
+    {
+      id: "u45",
+      title: "한자 롱테일 2",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-176", "cur-177", "cur-178", "cur-179"]
+    },
+    {
+      id: "u46",
+      title: "한자 롱테일 3",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-180", "cur-181", "cur-182", "cur-183"]
+    },
+    {
+      id: "u47",
+      title: "한자 롱테일 4",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-184", "cur-185", "cur-186", "cur-187"]
+    },
+    {
+      id: "u48",
+      title: "한자 롱테일 5",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-188", "cur-189", "cur-190", "cur-191"]
+    },
+    {
+      id: "u49",
+      title: "한자 롱테일 6",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-192", "cur-193", "cur-194", "cur-195"]
+    },
+    {
+      id: "u50",
+      title: "한자 롱테일 7",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-196", "cur-197", "cur-198", "cur-199"]
+    },
+    {
+      id: "u51",
+      title: "한자 롱테일 8",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-200", "cur-201", "cur-202", "cur-203"]
+    },
+    {
+      id: "u52",
+      title: "한자 롱테일 9",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-204", "cur-205", "cur-206", "cur-207"]
+    },
+    {
+      id: "u53",
+      title: "한자 롱테일 10",
+      sub: "고유명사 우선",
+      level: "2",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-208", "cur-209", "cur-210", "cur-211"]
+    },
+    {
+      id: "u54",
+      title: "한자 롱테일 11",
+      sub: "고유명사 우선",
+      level: "3",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-212", "cur-213", "cur-214", "cur-215"]
+    },
+    {
+      id: "u55",
+      title: "한자 롱테일 12",
+      sub: "고유명사 우선",
+      level: "4",
+      goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
+      dialogues: ["cur-216", "cur-217", "cur-218", "cur-219"]
     }
   ]
 };
