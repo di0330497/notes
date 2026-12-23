@@ -2642,6 +2642,14 @@ if($("#course"))$("#course").addEventListener("click",e=>{
 
 renderStudy();
 
+/* 헤더의 개수는 데이터에서 다시 센다. 데이터가 늘 때 HTML 이 낡지 않게 */
+(function(){
+  const set=(sel,v)=>{const el=document.querySelector(sel);if(el)el.textContent=v;};
+  if(typeof ALL!=="undefined")set("#page-study .pid",num(ALL.length)+"자");
+  if(typeof PATS!=="undefined")set("#page-pat .pid",num(PATS.length)+"개");
+  if(typeof GRAMMAR!=="undefined")set("#page-gram .pid",num(GRAMMAR.length)+"항목");
+  if(typeof EXPR!=="undefined")set("#page-expr .pid",new Set(EXPR.map(x=>x.cat)).size+"분류");
+})();
 
 /* ── 테마 — /it(it-2026-09-05) 와 같은 규격 ──
    밝음/어둠 둘 다 같은 셸이다. 값은 localStorage 에 기억하고,
