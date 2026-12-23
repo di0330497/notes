@@ -102,7 +102,7 @@ const hayPosWord=x=>hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n,PNAME[x.g]
 const QSEL={study:"#qStudy",pat:"#qPat",gram:"#qGram",conj:"#qConj",
   pos:"#qPos",spoken:"#qSpoken",expr:"#qExpr",talk:"#qTalk",report:"#qReport"};
 const MODE={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"쇼츠",report:"읽을거리"};
+            pos:"품사 사전",spoken:"구어체",expr:"표현·관용구",talk:"대화",report:"읽을거리"};
 
 /* ══════════ 대화 ↔ 전체 사전·한자 역색인 (Single Source of Truth) ══════════
    모든 카드(학습 카드·문형·문법·활용표·품사·구어체·표현)의 예문이
@@ -1740,7 +1740,8 @@ function posHashParams(){
 function applyPosHash(){
   const p=posHashParams(); if(!p)return false;
   const m=p.get("m")==="word"?"word":"group";
-  const lv=p.get("p")||"all";
+  const raw=p.get("p")||"all";
+  const lv=["5","4","3","2","1"].includes(raw)?raw:"all";
   const q=p.get("q")||"";
   posMode=m; posP=lv;
   const qi=$("#qPos"); if(qi)qi.value=q;
@@ -2633,6 +2634,8 @@ if($("#course"))$("#course").addEventListener("click",e=>{
     var el=$("#"+a[0]);if(el)el.setAttribute("aria-label",a[1]);});
   $$(".pgRank").forEach(function(el){el.setAttribute("aria-label","순위로 이동 (숫자 입력)");});
   var cnt=$("#cnt"); if(cnt){cnt.setAttribute("role","status");cnt.setAttribute("aria-live","polite");}
+  /* 개수 줄은 화면마다 다시 그려진다. 필터 결과를 스크린리더에도 알린다 */
+  $$(".count").forEach(function(el){el.setAttribute("aria-live","polite");});
   var ft=$("#fltToggle"); if(ft){ft.setAttribute("aria-controls","tbStudy");ft.setAttribute("aria-expanded","false");}
   $$('[data-furi]').forEach(function(fb){fb.setAttribute("aria-pressed",String(!document.body.classList.contains("noFuri")));});
 })();

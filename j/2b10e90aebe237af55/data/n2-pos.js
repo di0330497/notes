@@ -219,8 +219,23 @@ if (typeof POS_OTHER !== "undefined") {
       }
       if (p.cats.indexOf(x.c) < 0) p.cats.push(x.c);
       (x.ex || []).forEach(function (e) { if (!(p.ex || []).some(function (y) { return y.s === e.s; })) p.ex.push(e); });
+      if (!p.n && x.n) p.n = x.n;
       if (Number(x.lv) < Number(p.lv)) p.lv = x.lv;
     });
     POS_WORDS.length = 0; Array.prototype.push.apply(POS_WORDS, out);
   }
+})();
+
+/* ── 와세이 표 다섯 개에 비어 있던 예문 채우기 ── */
+(function () {
+  var EX = {
+    "ws-seikatsu": { s: "[体|からだ]の[具合|ぐあい]、[悪|わる]いんやったら[遠慮|えんりょ]せんと[休|やす]んで。", ko: "몸 상태 안 좋으면 사양하지 말고 쉬어." },
+    "ws-mono": { s: "[台所|だいどころ]の[蛇口|じゃぐち]を[閉|し]めたら、[湯気|ゆげ]が[消|き]えた。", ko: "부엌 수도꼭지를 잠그니 김이 사라졌다." },
+    "ws-jukuji": { s: "[土産|みやげ]を[買|か]って、[息子|むすこ]と[娘|むすめ]に[分|わ]けた。", ko: "선물을 사서 아들과 딸에게 나눠 줬다." },
+    "ws-ateji": { s: "[駅前|えきまえ]の[寿司|すし][屋|や]で[珈琲|コーヒー]を[出|だ]すのは[珍|めずら]しいね。", ko: "역 앞 초밥집에서 커피를 내는 건 드물네." },
+    "ws-doon": { s: "[勉強|べんきょう]のあと、[手紙|てがみ]に[切手|きって]を[貼|は]った。", ko: "공부한 뒤 편지에 우표를 붙였다." }
+  };
+  if (typeof POS_OTHER !== "undefined") POS_OTHER.forEach(function (x) {
+    if (EX[x.id] && !(x.ex || []).length) x.ex = [EX[x.id]];
+  });
 })();
