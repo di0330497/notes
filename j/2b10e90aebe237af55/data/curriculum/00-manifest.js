@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-5",
+  version: "cur-pilot-6",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -125,6 +125,54 @@ const CURRICULUM_META = {
       level: "1",
       goal: "～べく·～を余儀なくされる·～といえども를 보도·업무 장면에서 다시 읽는다.",
       dialogues: ["cur-056", "cur-057", "cur-058", "cur-059"]
+    },
+    {
+      id: "u16",
+      title: "3주차 · 보충 1",
+      sub: "N5~N4 빈틈",
+      level: "5",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-060", "cur-061", "cur-062", "cur-063"]
+    },
+    {
+      id: "u17",
+      title: "3주차 · 보충 2",
+      sub: "N4",
+      level: "4",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-064", "cur-065", "cur-066", "cur-067"]
+    },
+    {
+      id: "u18",
+      title: "3주차 · 보충 3",
+      sub: "N3~N4",
+      level: "3",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-068", "cur-069", "cur-070", "cur-071"]
+    },
+    {
+      id: "u19",
+      title: "3주차 · 보충 4",
+      sub: "N3~N4",
+      level: "4",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-072", "cur-073", "cur-074", "cur-075"]
+    },
+    {
+      id: "u20",
+      title: "3주차 · 보충 5",
+      sub: "N4",
+      level: "4",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-076", "cur-077", "cur-078", "cur-079"]
+    },
+    {
+      id: "u21",
+      title: "3주차 · 보충 6",
+      sub: "N3~N4",
+      level: "3",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-080", "cur-081", "cur-082", "cur-083"]
     }
   ]
 };
