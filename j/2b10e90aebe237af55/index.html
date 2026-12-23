@@ -62,6 +62,7 @@
         <div class="nav-group">말하기</div>
         <button class="nav-item tab" data-v="talk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>대화 <span class="mc" id="cntTalk">—</span></button>
         <button class="nav-item tab" data-v="spoken"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></svg>구어체 <span class="mc" id="cntSpoken">—</span></button>
+        <button class="nav-item tab" data-v="pitch"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c3 0 3-10 6-10s3 14 6 14 3-8 6-8"/></svg>높낮이 <span class="mc" id="cntPitch">—</span></button>
         <button class="nav-item tab" data-v="expr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/><path d="M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/></svg>표현·관용구 <span class="mc" id="cntExpr">—</span></button>
         <div class="nav-group">읽기</div>
         <button class="nav-item tab" data-v="report"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>읽을거리 <span class="mc" id="cntReport">—</span></button>
@@ -105,8 +106,10 @@
               <a class="st-card" href="#pat" data-v="pat"><span class="sn">05</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>문형 사전</b><em>「〜たい」「〜ばかり」 — 의미 분류로 묶어 대조</em></span><span class="st-n" id="stnPat">—</span></a>
               <a class="st-card" href="#talk" data-v="talk"><span class="sn">06</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>대화</b><em>도쿄·가나가와 일상 장면 대화 — 일본어·한국어 대역, 후리가나 켜고 끄기</em></span><span class="st-n" id="stnTalk">—</span></a>
               <a class="st-card" href="#spoken" data-v="spoken"><span class="sn">07</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></svg>구어체</b><em>축약 · 종조사 · 반말 · 방언 · 비속어</em></span><span class="st-n" id="stnSpoken">—</span></a>
-              <a class="st-card" href="#expr" data-v="expr"><span class="sn">08</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/><path d="M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/></svg>표현·관용구</b><em>아이즈치 · 상용구 · 구어 표현 · 관용구</em></span><span class="st-n" id="stnExpr">—</span></a>
-              <a class="st-card" href="#report" data-v="report"><span class="sn">09</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>읽을거리</b><em>생활 르포 · 단신 · 문서로 읽는 일본어</em></span><span class="st-n" id="stnReport">—</span></a>
+              <a class="st-card" href="#pitch" data-v="pitch"><span class="sn">08</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c3 0 3-10 6-10s3 14 6 14 3-8 6-8"/></svg>높낮이</b><em>모라 · 액센트 · 인토네이션</em></span><span class="st-n" id="stnPitch">—</span></a>
+              <a class="st-card" href="#expr" data-v="expr"><span class="sn">09</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/><path d="M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/></svg>표현·관용구</b><em>아이즈치 · 상용구 · 구어 표현 · 관용구</em></span><span class="st-n" id="stnExpr">—</span></a>
+              <a class="st-card" href="#report" data-v="report"><span class="sn">10</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>읽을거리</b><em>생활 르포 · 단신 · 문서로 읽는 일본어</em></span><span class="st-n" id="stnReport">—</span></a>
+              <a class="st-card" href="#cur" data-v="cur"><span class="sn">11</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>커리큘럼</b><em>단원 순서대로 읽는 코스</em></span><span class="st-n" id="stnCur">—</span></a>
             </div>
 
             <details class="fold info">
@@ -170,7 +173,7 @@
       <section class="page" id="page-cur">
         <div class="wrap wide">
           <header class="phead">
-            <div class="crumb"><span class="pn">10</span> 커리큘럼 <span class="pid">신규 코스 트랙</span></div>
+            <div class="crumb"><span class="pn">11</span> 커리큘럼 <span class="pid">신규 코스 트랙</span></div>
             <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>커리큘럼</h2>
             <p class="deft" id="curDeft">단원 순서대로 읽는 코스. 기존 대화 탭과 데이터·원장이 분리되어 있습니다.</p>
           </header>
@@ -395,11 +398,42 @@
         </div>
       </section>
 
+      <!-- ══ 높낮이 ═════════════════════════════════════ -->
+      <section class="page" id="page-pitch">
+        <div class="wrap wide">
+          <header class="phead">
+            <div class="crumb"><span class="pn">08</span> 높낮이 <span class="pid">액센트 · 인토네이션</span></div>
+            <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c3 0 3-10 6-10s3 14 6 14 3-8 6-8"/></svg>높낮이</h2>
+            <p class="deft">강세가 아니라 <b>높이</b>입니다. 모라를 세고, 액센트 핵이 어디서 떨어지는지, 문장 끝을 올릴지 내릴지를 표로 정리했습니다. 표기는 도쿄식(<b>H</b> 높음 · <b>L</b> 낮음 · <b>↓</b> 하강)입니다.</p>
+          </header>
+
+          <div class="toolbar hidden" id="tbPitch">
+            <div class="search">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input id="qPitch" type="search" placeholder="액센트·인토네이션·모라  ( / )" autocomplete="off">
+            </div>
+            <div class="chips lvchips" id="pitchLv">
+              <button class="chip on" data-l="all">N 전체</button>
+              <button class="chip lv5" data-l="5">N5</button>
+              <button class="chip lv4" data-l="4">N4</button>
+              <button class="chip lv3" data-l="3">N3</button>
+              <button class="chip lv2" data-l="2">N2</button>
+              <button class="chip lv1" data-l="1">N1</button>
+            </div>
+            <button class="furi" data-furi>ふりがな ON</button>
+          </div>
+
+          <div class="note hidden" id="notePitch">도쿄식 표기(H 높음 · L 낮음 · ↓ 하강)로 정리했습니다.</div>
+          <div class="count"></div>
+          <div id="view-pitch" class="hidden"></div>
+        </div>
+      </section>
+
       <!-- ══ 표현·관용구 ═════════════════════════════════ -->
       <section class="page" id="page-expr">
         <div class="wrap wide">
           <header class="phead">
-            <div class="crumb"><span class="pn">08</span> 표현·관용구 <span class="pid">6분류</span></div>
+            <div class="crumb"><span class="pn">09</span> 표현·관용구 <span class="pid">6분류</span></div>
             <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/><path d="M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/></svg>표현·관용구</h2>
             <p class="deft">아이즈치(相槌) · 상용구·정형구(決まり文句) · 구어 표현(口語表現) · 관용구·숙어(慣用句) · 四字熟語 · ことわざ·故事成語 여섯 갈래입니다. 예문 속 밑줄은 해당 표현이 쓰인 자리입니다.</p>
           </header>
@@ -430,7 +464,7 @@
       <section class="page" id="page-report">
         <div class="wrap wide">
           <header class="phead">
-            <div class="crumb"><span class="pn">09</span> 읽을거리 <span class="pid">산문 · 단신</span></div>
+            <div class="crumb"><span class="pn">10</span> 읽을거리 <span class="pid">산문 · 단신</span></div>
             <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>읽을거리</h2>
             <p class="deft">대화 밖의 긴 문장을 읽는 코너입니다. 생활 르포, 구조적 틈새를 다룬 서사, 단신과 문서를 한 카드씩 모았습니다. 모든 한자에 후리가나가 붙어 있고, N레벨로 걸러 읽습니다.</p>
           </header>
@@ -681,7 +715,7 @@
 <script src="data/reportage-01.js?v=20261222-report3"></script>
 <script src="data/tracks.js?v=20261114-fix3"></script>
 <script src="data/targets-auto.js?v=20261213-final23"></script>
-<script src="data/curriculum/00-manifest.js?v=20261223-cur8"></script>
+<script src="data/curriculum/00-manifest.js?v=20261223-cur9"></script>
 <script src="data/curriculum/cur-01.js?v=20261222-cur1"></script>
 <script src="data/curriculum/cur-02.js?v=20261223-cur2"></script>
 <script src="data/curriculum/cur-03.js?v=20261223-cur2"></script>
@@ -707,6 +741,12 @@
 <script src="data/curriculum/cur-23.js?v=20261223-cur7"></script>
 <script src="data/curriculum/cur-24.js?v=20261223-cur7"></script>
 <script src="data/curriculum/cur-25.js?v=20261223-cur8"></script>
+<script src="data/curriculum/cur-26.js?v=20261223-cur9"></script>
+<script src="data/curriculum/cur-27.js?v=20261223-cur9"></script>
+<script src="data/curriculum/cur-28.js?v=20261223-cur9"></script>
+<script src="data/curriculum/cur-29.js?v=20261223-cur9"></script>
+<script src="data/curriculum/cur-30.js?v=20261223-cur9"></script>
+<script src="data/curriculum/cur-31.js?v=20261223-cur9"></script>
 <script src="data/coverage-patch.js?v=20261115-shorts"></script>
 <script src="data/tag-patch.js?v=20261129-tag"></script>
 <script src="data/lessons.js?v=20261118-tracks5"></script>
@@ -715,6 +755,7 @@
 <script src="data/dialect.js?v=20261018-o"></script>
 <script src="data/slang.js?v=20261018-o"></script>
 <script src="data/slang-2026.js?v=20261018-o"></script>
+<script src="data/pitch.js?v=20261223-pitch1"></script>
 <script src="data/pos-josa.js?v=20261018-o"></script>
 <script src="data/pos-fukushi.js?v=20261018-o"></script>
 <script src="data/pos-other.js?v=20261018-o"></script>

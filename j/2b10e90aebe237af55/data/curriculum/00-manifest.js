@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-8",
+  version: "cur-pilot-9",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -205,6 +205,54 @@ const CURRICULUM_META = {
       level: "3",
       goal: "남은 문법 8개를 포함해 마지막 gap을 소화한다.",
       dialogues: ["cur-096", "cur-097", "cur-098", "cur-099"]
+    },
+    {
+      id: "u26",
+      title: "4주차 · 한자 1",
+      sub: "고유명사 우선",
+      level: "3",
+      goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
+      dialogues: ["cur-100", "cur-101", "cur-102", "cur-103"]
+    },
+    {
+      id: "u27",
+      title: "4주차 · 한자 2",
+      sub: "고유명사 우선",
+      level: "3",
+      goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
+      dialogues: ["cur-104", "cur-105", "cur-106", "cur-107"]
+    },
+    {
+      id: "u28",
+      title: "4주차 · 한자 3",
+      sub: "고유명사 우선",
+      level: "3",
+      goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
+      dialogues: ["cur-108", "cur-109", "cur-110", "cur-111"]
+    },
+    {
+      id: "u29",
+      title: "4주차 · 한자 4",
+      sub: "고유명사 우선",
+      level: "3",
+      goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
+      dialogues: ["cur-112", "cur-113", "cur-114", "cur-115"]
+    },
+    {
+      id: "u30",
+      title: "4주차 · 한자 5",
+      sub: "고유명사 우선",
+      level: "3",
+      goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
+      dialogues: ["cur-116", "cur-117", "cur-118", "cur-119"]
+    },
+    {
+      id: "u31",
+      title: "4주차 · 한자 6",
+      sub: "고유명사 우선",
+      level: "3",
+      goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
+      dialogues: ["cur-120", "cur-121", "cur-122", "cur-123"]
     }
   ]
 };
