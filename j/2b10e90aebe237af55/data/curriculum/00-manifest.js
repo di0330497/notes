@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-6",
+  version: "cur-pilot-7",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -173,6 +173,30 @@ const CURRICULUM_META = {
       level: "3",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
       dialogues: ["cur-080", "cur-081", "cur-082", "cur-083"]
+    },
+    {
+      id: "u22",
+      title: "3주차 · 보충 7",
+      sub: "N3",
+      level: "3",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-084", "cur-085", "cur-086", "cur-087"]
+    },
+    {
+      id: "u23",
+      title: "3주차 · 보충 8",
+      sub: "N3",
+      level: "3",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-088", "cur-089", "cur-090", "cur-091"]
+    },
+    {
+      id: "u24",
+      title: "3주차 · 보충 9",
+      sub: "N3",
+      level: "3",
+      goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
+      dialogues: ["cur-092", "cur-093", "cur-094", "cur-095"]
     }
   ]
 };
