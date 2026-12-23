@@ -75,6 +75,9 @@
   <!-- ── 본문 ──────────────────────────────────────────── -->
   <div class="main">
     <div class="topbar"><span class="crumb" id="crumb"></span><span class="pos" id="posStat"></span>
+      <span class="lvGlobalWrap"><span class="lvGlobalL">LV</span><select id="lvGlobal" class="lvGlobal" aria-label="모든 탭에 적용할 레벨">
+        <option value="all">전체</option><option value="5">N5</option><option value="4">N4</option><option value="3">N3</option><option value="2">N2</option><option value="1">N1</option>
+      </select></span>
       <button type="button" class="search-btn" id="searchBtn" title="검색 (Ctrl/⌘+K)">검색 <kbd>⌘K</kbd></button>
       <button type="button" class="theme" id="themeToggle" title="테마 전환 (다크/라이트)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
       <div class="prog" id="topProg"></div>
@@ -111,6 +114,11 @@
               <a class="st-card" href="#report" data-v="report"><span class="sn">10</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>읽을거리</b><em>생활 르포 · 단신 · 문서로 읽는 일본어</em></span><span class="st-n" id="stnReport">—</span></a>
               <a class="st-card" href="#cur" data-v="cur"><span class="sn">11</span><span class="st-body"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>커리큘럼</b><em>단원 순서대로 읽는 코스</em></span><span class="st-n" id="stnCur">—</span></a>
             </div>
+
+            <details class="fold info" id="topicFold">
+              <summary>주제로 찾기</summary>
+              <div class="topicGrid" id="topicGrid"></div>
+            </details>
 
             <details class="fold info">
               <summary>이 자료가 어디에서 왔는가</summary>
@@ -787,6 +795,7 @@
 <script src="data/taxonomy.js?v=20261223-tax1"></script>
 <script src="data/taxonomy-map2.js?v=20261223-tax1"></script>
 <script src="data/taxonomy-apply.js?v=20261223-tax1"></script>
+<script src="data/topics.js?v=20261224-topics1"></script>
 <script src="js/app.js?v=20261222-cur1"></script>
 <script src="js/ui.js?v=20261222-cur1"></script>
 </body>

@@ -12,7 +12,12 @@ if(typeof FOOD!=="undefined")FOOD.forEach(function(f){ALL.push(f);});
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 const CATNAME={"basic":"기본 문형·명사문","josa":"조사","conj":"동사 활용·의지·명령","expr":"능력·희망·경험","give":"수수 표현","te":"て형 확장","time":"시간·타이밍","reason":"이유·원인·근거","contrast":"역접·양보","cond":"조건·가정·한정","guess":"추측·판단·확신","quote":"전문·인용","topic":"화제·대상·입장","degree":"정도·비교·강조","state":"상태·경향·모습","change":"변화·결정·습관","purpose":"목적·수단·기준","duty":"의무·허가·충고","final":"문말 표현 (감정·평가)","neg":"부정·이중부정","nom":"형식명사 (こと・もの・わけ)","link":"접속·나열·전개","lit":"문어체·격식","keigo":"경어","adv":"부사 호응"};
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-function setChips(sel,el){$$(sel+" .chip").forEach(function(x){var on=x===el;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on);});}
+/* 전역 레벨 — 한 번 고르면 모든 탭이 같은 레벨로 열린다 */
+let GLOBAL_LV="all";
+function setChips(sel,el){$$(sel+" .chip").forEach(function(x){var on=x===el;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on);});
+  /* 레벨 칩이 바뀌면 전역 선택기도 따라온다 */
+  if(el&&el.dataset&&el.dataset.l){GLOBAL_LV=el.dataset.l;const s=document.querySelector("#lvGlobal");if(s)s.value=el.dataset.l;}
+}
 
 /* 루비 표기를 바로잡는다. 데이터에 네 꼴이 섞여 들어와 있다 —
      [漢字|よみ]   루비
@@ -2451,8 +2456,40 @@ function showCover(){
   paintModebar("cover");
 })();
 
+/* ══════════ 전역 레벨 ══════════
+   한 번 고르면 모든 탭이 같은 레벨로 열린다. 탭 안의 레벨 칩을 눌러도
+   setChips 가 GLOBAL_LV 를 같이 맞추므로, 다음 탭으로 이동해도 유지된다. */
+function currentView(){const on=document.querySelector(".tab.on");return on?on.dataset.v:"study";}
+const LVBIND={
+  study:{set:v=>fLv=v,chip:"#lvChips",render:renderStudy},
+  pos:{set:v=>posP=v,chip:"#posP",render:()=>renderPos()},
+  gram:{set:v=>gLv=v,chip:"#gramLv",render:renderGrammar},
+  conj:{set:v=>cjLv=v,chip:"#conjLv",render:renderConj},
+  pat:{set:v=>pLv=v,chip:"#patLv",render:renderPat},
+  talk:{set:v=>tkLv=v,chip:"#talkLv",render:renderTalk},
+  spoken:{set:v=>spLv=v,chip:"#spokenLv",render:renderSpoken},
+  pitch:{set:v=>pitchLv=v,chip:"#pitchLv",render:renderPitch},
+  expr:{set:v=>exLv=v,chip:"#exprLv",render:renderExpr},
+  report:{set:v=>rLv=v,chip:"#reportLv",render:renderReport}
+};
+function applyGlobalLevel(v){
+  GLOBAL_LV=v;
+  const b=LVBIND[currentView()]; if(!b)return;
+  b.set(v);
+  const c=$(b.chip+' .chip[data-l="'+v+'"]');
+  if(c)setChips(b.chip,c);
+  b.render();
+}
+if($("#lvGlobal"))$("#lvGlobal").addEventListener("change",e=>applyGlobalLevel(e.target.value));
+
 function switchView(v){
   if(VIEWS.indexOf(v)<0)v="study";
+  const lvb=LVBIND[v];
+  if(lvb){
+    lvb.set(GLOBAL_LV);
+    const c=$(lvb.chip+' .chip[data-l="'+GLOBAL_LV+'"]');
+    if(c)setChips(lvb.chip,c);
+  }
   $$(".tab").forEach(t=>{var on=t.dataset.v===v;t.classList.toggle("on",on);t.setAttribute("aria-pressed",on);});
   showPage("page-"+v);
   VIEWS.forEach(x=>{
@@ -2585,6 +2622,34 @@ function renderCourse(){
       const links=courseCounts(lv).map(([v,label,n])=>'<button type="button" class="chip courseChip" data-course="'+v+'" data-lv="'+lv+'"'+(n?'':' disabled')+'>'+esc(label)+' <b>'+num(n)+'</b></button>').join("");
       return '<div class="courseRow"><span class="courseLv lv'+lv+'">'+name+'</span><span class="courseLinks">'+links+'</span></div>';
     }).join("");
+}
+
+/* ══════════ 주제 허브 ══════════
+   탭(유형) 축과 별개로, 개념(주제) 축에서 여러 탭을 가로지른다.
+   TOPICS 는 data/topics.js 가 정의한다 (없으면 표지는 비운다). */
+function openTopicLink(v,q,m){
+  if(v==="pos"){
+    switchView("pos");
+    const qi=$("#qPos"); if(qi)qi.value=q||"";
+    posP="all"; chipAll("#posP","l"); setPosMode(m||"group");
+    renderPos(); scrollTop(); return;
+  }
+  if(typeof gsToTab==="function"){ gsToTab(v,q||""); return; }
+  switchView(v);
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-topic-link]"); if(!b)return;
+  openTopicLink(b.dataset.v,b.dataset.q,b.dataset.m||"");
+});
+function renderTopics(){
+  const el=$("#topicGrid"); if(!el)return;
+  if(typeof TOPICS==="undefined"||!TOPICS.length){el.innerHTML="";return;}
+  el.innerHTML=TOPICS.map(tp=>'<details class="topicCard">'
+    +'<summary>'+esc(tp.ko)+'<span class="tpJa">'+esc(tp.ja||"")+'</span>'
+    +'<span class="tpDesc">'+esc(tp.desc||"")+'</span></summary>'
+    +'<div class="topicLinks">'+(tp.links||[]).map(l=>
+      '<button type="button" class="chip" data-topic-link data-v="'+esc(l.v)+'" data-q="'+esc(l.q||"")+'" data-m="'+esc(l.m||"")+'">'+esc(l.label||l.v)+'</button>'
+    ).join("")+'</div></details>').join("");
 }
 function openLevel(view,lv){
   switchView(view);
@@ -2783,3 +2848,4 @@ function toast(msg){
 
 /* 표지의 레벨 코스는 모든 사전이 로드된 뒤 마지막에 그린다 */
 renderCourse();
+renderTopics();

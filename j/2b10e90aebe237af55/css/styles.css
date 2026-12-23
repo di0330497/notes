@@ -1031,3 +1031,20 @@ h2 .ic{width:19px;height:19px;margin-right:9px;color:var(--primary)}
 .posFilters{display:flex;flex-direction:column;gap:8px;width:100%}
 html:not(.narrow) .posFltBtn{display:none}
 html.narrow .posFilters:not(.open){display:none}
+
+/* ── 전역 레벨 선택기 ── */
+.lvGlobalWrap{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto}
+.lvGlobalL{font-family:var(--mono);font-size:10px;color:var(--faint);letter-spacing:.04em}
+.lvGlobal{font:inherit;font-size:11.5px;background:var(--surface-2);color:var(--fg-dim);
+  border:1px solid var(--line-2);border-radius:7px;padding:3px 6px;max-width:90px}
+html.narrow .lvGlobalWrap{margin-left:auto}
+
+/* ── 주제 허브 (표지) ── */
+.topicGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:12px}
+.topicCard{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:10px 12px}
+.topicCard summary{cursor:pointer;font-weight:600;color:var(--fg);list-style:none}
+.topicCard summary::-webkit-details-marker{display:none}
+.topicCard .tpJa{font-family:var(--jp);color:var(--muted);font-weight:400;margin-left:6px;font-size:12px}
+.topicCard .tpDesc{display:block;font-weight:400;color:var(--faint);font-size:11.5px;margin-top:2px}
+.topicLinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.topicLinks .chip{font-size:11.5px}
