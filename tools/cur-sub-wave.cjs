@@ -80,6 +80,8 @@ const cmpUid = (a, b) => (a.uid < b.uid ? -1 : a.uid > b.uid ? 1 : 0);
 const queues = new Map(KINDS.map(k => [k, []]));
 sub.items.forEach(x => {
   if (!queues.has(x.kind) || !zeroCoverage(x)) return;
+  /* 훈독이 '—' 처럼 가나가 아닌 읽기는 어떤 루비로도 실현할 수 없으니 뺀다. */
+  if (x.kind === '한자읽기' && !/^[\u3040-\u30FF\u30FC]+$/.test(String(x.reading || ''))) return;
   queues.get(x.kind).push(x);
 });
 queues.forEach(q => q.sort((a, b) => (parentLevelOf(b) - parentLevelOf(a)) || cmpUid(a, b)));

@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-9",
+  version: "cur-pilot-10",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -253,6 +253,102 @@ const CURRICULUM_META = {
       level: "3",
       goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
       dialogues: ["cur-120", "cur-121", "cur-122", "cur-123"]
+    },
+    {
+      id: "u32",
+      title: "5주차 · 보충 1",
+      sub: "커리큘럼 단독 gap",
+      level: "3",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-124", "cur-125", "cur-126", "cur-127"]
+    },
+    {
+      id: "u33",
+      title: "5주차 · 보충 2",
+      sub: "커리큘럼 단독 gap",
+      level: "3",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-128", "cur-129", "cur-130", "cur-131"]
+    },
+    {
+      id: "u34",
+      title: "5주차 · 보충 3",
+      sub: "커리큘럼 단독 gap",
+      level: "3",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-132", "cur-133", "cur-134", "cur-135"]
+    },
+    {
+      id: "u35",
+      title: "5주차 · 서브 1",
+      sub: "읽기·활용행·품사행",
+      level: "3",
+      goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
+      dialogues: ["cur-136", "cur-137", "cur-138", "cur-139"]
+    },
+    {
+      id: "u36",
+      title: "5주차 · 서브 2",
+      sub: "읽기·활용행·품사행",
+      level: "3",
+      goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
+      dialogues: ["cur-140", "cur-141", "cur-142", "cur-143"]
+    },
+    {
+      id: "u37",
+      title: "5주차 · 서브 3",
+      sub: "읽기·활용행·품사행",
+      level: "3",
+      goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
+      dialogues: ["cur-144", "cur-145", "cur-146", "cur-147"]
+    },
+    {
+      id: "u38",
+      title: "5주차 · 서브 4",
+      sub: "읽기·활용행·품사행",
+      level: "3",
+      goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
+      dialogues: ["cur-148", "cur-149", "cur-150", "cur-151"]
+    },
+    {
+      id: "u39",
+      title: "5주차 · 서브 5",
+      sub: "읽기·활용행·품사행",
+      level: "3",
+      goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
+      dialogues: ["cur-152", "cur-153", "cur-154", "cur-155"]
+    },
+    {
+      id: "u40",
+      title: "5주차 · 서브 6",
+      sub: "읽기·활용행·품사행",
+      level: "4",
+      goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
+      dialogues: ["cur-156", "cur-157", "cur-158", "cur-159"]
+    },
+    {
+      id: "u41",
+      title: "5주차 · 반복 1",
+      sub: "2회차 노출",
+      level: "5",
+      goal: "1회만 나온 항목을 다른 장면에서 다시 써 2회차 노출을 만든다.",
+      dialogues: ["cur-160", "cur-161", "cur-162", "cur-163"]
+    },
+    {
+      id: "u42",
+      title: "5주차 · 반복 2",
+      sub: "2회차 노출",
+      level: "5",
+      goal: "1회만 나온 항목을 다른 장면에서 다시 써 2회차 노출을 만든다.",
+      dialogues: ["cur-164", "cur-165", "cur-166", "cur-167"]
+    },
+    {
+      id: "u43",
+      title: "5주차 · 반복 3",
+      sub: "2회차 노출",
+      level: "5",
+      goal: "1회만 나온 항목을 다른 장면에서 다시 써 2회차 노출을 만든다.",
+      dialogues: ["cur-168", "cur-169", "cur-170", "cur-171"]
     }
   ]
 };
