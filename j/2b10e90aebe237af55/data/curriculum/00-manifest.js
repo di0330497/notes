@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-11",
+  version: "cur-pilot-12",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -445,6 +445,38 @@ const CURRICULUM_META = {
       level: "4",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
       dialogues: ["cur-216", "cur-217", "cur-218", "cur-219"]
+    },
+    {
+      id: "u56",
+      title: "이름 한자 1",
+      sub: "인명용·표외",
+      level: "1",
+      goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
+      dialogues: ["cur-220", "cur-221", "cur-222", "cur-223"]
+    },
+    {
+      id: "u57",
+      title: "이름 한자 2",
+      sub: "인명용·표외",
+      level: "1",
+      goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
+      dialogues: ["cur-224", "cur-225", "cur-226", "cur-227"]
+    },
+    {
+      id: "u58",
+      title: "이름 한자 3",
+      sub: "인명용·표외",
+      level: "1",
+      goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
+      dialogues: ["cur-228", "cur-229", "cur-230", "cur-231"]
+    },
+    {
+      id: "u59",
+      title: "이름 한자 4",
+      sub: "인명용·표외",
+      level: "3",
+      goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
+      dialogues: ["cur-232", "cur-233", "cur-234", "cur-235"]
     }
   ]
 };
