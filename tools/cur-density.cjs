@@ -10,7 +10,9 @@ const OUT = path.join(ROOT, 'build/curriculum');
 const CAP = Math.max(1, parseInt(process.argv[2] || '8', 10));
 const reg = JSON.parse(fs.readFileSync(path.join(OUT, 'registry.json'), 'utf8'));
 const K = new Map(reg.items.filter(x => x.kind === '한자').map(x => [x.key, x]));
-const RARE = ch => { const x = K.get(ch); return !x || ['8', '9', '10', '0'].includes(String(x.level)) || x.level == null; };
+/* KANJIDIC 등급: 1~6 초·중등, 8 상용한자, 9 인명용, 10 표외, 0 미분류.
+   희귀 = 9·10·0·미등록만. 8(상용한자)은 성인이면 다 아는 글자라 희귀로 세지 않는다. */
+const RARE = ch => { const x = K.get(ch); return !x || ['9', '10', '0'].includes(String(x.level)) || x.level == null; };
 
 let files = fs.readdirSync(CUR).filter(f => f.endsWith('.js'));
 files.sort((a, b) => a === '00-manifest.js' ? -1 : b === '00-manifest.js' ? 1 : a.localeCompare(b));
