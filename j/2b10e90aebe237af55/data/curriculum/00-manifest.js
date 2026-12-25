@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-19",
+  version: "cur-pilot-20",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -652,7 +652,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-632", "cur-633", "cur-634", "cur-635"]
+      dialogues: ["cur-632", "cur-633", "cur-634", "cur-635", "cur-710", "cur-711", "cur-712", "cur-713", "cur-714", "cur-715", "cur-716", "cur-717"]
     },
     {
       id: "u82",
@@ -660,7 +660,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-636", "cur-637", "cur-638", "cur-639"]
+      dialogues: ["cur-636", "cur-637", "cur-638", "cur-639", "cur-718", "cur-719", "cur-720", "cur-721", "cur-722", "cur-723", "cur-724", "cur-725"]
     },
     {
       id: "u83",
@@ -668,7 +668,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-640", "cur-641", "cur-642", "cur-643"]
+      dialogues: ["cur-640", "cur-641", "cur-642", "cur-643", "cur-726", "cur-727", "cur-728", "cur-729", "cur-730", "cur-731", "cur-732", "cur-733"]
     },
     {
       id: "u84",
@@ -676,7 +676,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-644", "cur-645", "cur-646", "cur-647"]
+      dialogues: ["cur-644", "cur-645", "cur-646", "cur-647", "cur-734", "cur-735", "cur-736", "cur-737", "cur-738", "cur-739", "cur-740", "cur-741"]
     },
     {
       id: "u85",
@@ -684,7 +684,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-648", "cur-649", "cur-650", "cur-651"]
+      dialogues: ["cur-648", "cur-649", "cur-650", "cur-651", "cur-742", "cur-743", "cur-744", "cur-745", "cur-746", "cur-747", "cur-748", "cur-749"]
     },
     {
       id: "u86",
@@ -781,6 +781,54 @@ const CURRICULUM_META = {
       level: "5",
       goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
       dialogues: ["cur-706", "cur-707", "cur-708", "cur-709"]
+    },
+    {
+      id: "u98",
+      title: "서브아이템 3-13",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-751", "cur-752", "cur-753", "cur-754"]
+    },
+    {
+      id: "u99",
+      title: "서브아이템 3-14",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-755", "cur-756", "cur-757", "cur-758"]
+    },
+    {
+      id: "u100",
+      title: "서브아이템 3-15",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-759", "cur-760", "cur-761", "cur-762"]
+    },
+    {
+      id: "u101",
+      title: "서브아이템 3-16",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-763", "cur-764", "cur-765", "cur-766"]
+    },
+    {
+      id: "u102",
+      title: "서브아이템 3-17",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-767", "cur-768", "cur-769", "cur-770"]
+    },
+    {
+      id: "u103",
+      title: "서브아이템 3-18",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-771", "cur-772", "cur-773", "cur-774"]
     }
   ]
 };
