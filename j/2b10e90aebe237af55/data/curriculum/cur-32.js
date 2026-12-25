@@ -726,10 +726,10 @@ CURRICULUM.push(
       "targets": [] },
     { "who": "hana",
       "item": "표현 · ご愁傷様です",
-      "s": "あら。{ご[愁傷様|しゅうしょうさま]です}。",
+      "s": "あら。{ごしゅうしょうさまです}。",
       "ko": "어머. 삼가 조의를 표합니다.",
       "targets": [
-        { "kind": "표현", "key": "ご愁傷様です", "surface": "ご愁傷様です", "role": "intro" }
+        { "kind": "표현", "key": "ご愁傷様です", "surface": "ごしゅうしょうさまです", "role": "intro" }
       ] },
     { "who": "jihu",
       "item": "한자 · 迦",
