@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-14",
+  version: "cur-pilot-15",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -533,6 +533,54 @@ const CURRICULUM_META = {
       level: "3",
       goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
       dialogues: ["cur-571", "cur-572", "cur-573", "cur-574"]
+    },
+    {
+      id: "u67",
+      title: "서브아이템 2-7",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-575", "cur-576", "cur-577", "cur-578"]
+    },
+    {
+      id: "u68",
+      title: "서브아이템 2-8",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-579", "cur-580", "cur-581", "cur-582"]
+    },
+    {
+      id: "u69",
+      title: "서브아이템 2-9",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-583", "cur-584", "cur-585", "cur-586"]
+    },
+    {
+      id: "u70",
+      title: "서브아이템 2-10",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-587", "cur-588", "cur-589", "cur-590"]
+    },
+    {
+      id: "u71",
+      title: "서브아이템 2-11",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-591", "cur-592", "cur-593", "cur-594"]
+    },
+    {
+      id: "u72",
+      title: "서브아이템 2-12",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-595", "cur-596", "cur-597", "cur-598"]
     }
   ]
 };
