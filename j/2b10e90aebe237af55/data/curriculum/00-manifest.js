@@ -836,7 +836,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "3",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-775", "cur-776", "cur-777", "cur-778"]
+      dialogues: ["cur-775", "cur-776", "cur-777", "cur-778", "cur-824", "cur-825", "cur-826", "cur-827", "cur-828", "cur-829", "cur-830"]
     },
     {
       id: "u105",
@@ -844,7 +844,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "3",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-779", "cur-780", "cur-781", "cur-782"]
+      dialogues: ["cur-779", "cur-780", "cur-781", "cur-782", "cur-831", "cur-832", "cur-833", "cur-834"]
     },
     {
       id: "u106",
@@ -852,7 +852,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "3",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-783", "cur-784", "cur-785", "cur-786"]
+      dialogues: ["cur-783", "cur-784", "cur-785", "cur-786", "cur-835", "cur-836", "cur-837", "cur-838"]
     },
     {
       id: "u107",
@@ -860,7 +860,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-787", "cur-788", "cur-789", "cur-790"]
+      dialogues: ["cur-787", "cur-788", "cur-789", "cur-790", "cur-839", "cur-840", "cur-841", "cur-842"]
     },
     {
       id: "u108",
@@ -868,7 +868,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-791", "cur-792", "cur-793", "cur-794"]
+      dialogues: ["cur-791", "cur-792", "cur-793", "cur-794", "cur-843", "cur-844", "cur-845", "cur-846"]
     },
     {
       id: "u109",
@@ -876,7 +876,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-795", "cur-796", "cur-797", "cur-798"]
+      dialogues: ["cur-795", "cur-796", "cur-797", "cur-798", "cur-847", "cur-848", "cur-849", "cur-850"]
     },
     {
       id: "u110",
