@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-15",
+  version: "cur-pilot-16",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -581,6 +581,62 @@ const CURRICULUM_META = {
       level: "3",
       goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
       dialogues: ["cur-595", "cur-596", "cur-597", "cur-598"]
+    },
+    {
+      id: "u73",
+      title: "서브아이템 2-13",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-599", "cur-600", "cur-601", "cur-602"]
+    },
+    {
+      id: "u74",
+      title: "서브아이템 2-14",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-603", "cur-604", "cur-605", "cur-606"]
+    },
+    {
+      id: "u75",
+      title: "서브아이템 2-15",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-607", "cur-608", "cur-609", "cur-610"]
+    },
+    {
+      id: "u76",
+      title: "서브아이템 2-16",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-611", "cur-612", "cur-613", "cur-614"]
+    },
+    {
+      id: "u77",
+      title: "서브아이템 2-17",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-615", "cur-616", "cur-617", "cur-618"]
+    },
+    {
+      id: "u78",
+      title: "서브아이템 2-18",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-619", "cur-620", "cur-621", "cur-622"]
+    },
+    {
+      id: "u79",
+      title: "서브아이템 2-19",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-599", "cur-600", "cur-601", "cur-602"]
     }
   ]
 };
