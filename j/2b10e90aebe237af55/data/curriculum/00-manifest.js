@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-21",
+  version: "cur-pilot-22",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -925,6 +925,102 @@ const CURRICULUM_META = {
       level: "5",
       goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
       dialogues: ["cur-820", "cur-821", "cur-822", "cur-823"]
+    },
+    {
+      id: "u116",
+      title: "콘텐츠 보충 13",
+      sub: "커리큘럼 단독 gap",
+      level: "2",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-851", "cur-852", "cur-853", "cur-854"]
+    },
+    {
+      id: "u117",
+      title: "콘텐츠 보충 14",
+      sub: "커리큘럼 단독 gap",
+      level: "2",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-855", "cur-856", "cur-857", "cur-858"]
+    },
+    {
+      id: "u118",
+      title: "콘텐츠 보충 15",
+      sub: "커리큘럼 단독 gap",
+      level: "2",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-859", "cur-860", "cur-861", "cur-862"]
+    },
+    {
+      id: "u119",
+      title: "콘텐츠 보충 16",
+      sub: "커리큘럼 단독 gap",
+      level: "1",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-863", "cur-864", "cur-865", "cur-866"]
+    },
+    {
+      id: "u120",
+      title: "콘텐츠 보충 17",
+      sub: "커리큘럼 단독 gap",
+      level: "1",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-867", "cur-868", "cur-869", "cur-870"]
+    },
+    {
+      id: "u121",
+      title: "콘텐츠 보충 18",
+      sub: "커리큘럼 단독 gap",
+      level: "1",
+      goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
+      dialogues: ["cur-871"]
+    },
+    {
+      id: "u122",
+      title: "서브아이템 3-25",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-873", "cur-874", "cur-875", "cur-876"]
+    },
+    {
+      id: "u123",
+      title: "서브아이템 3-26",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-877", "cur-878", "cur-879", "cur-880"]
+    },
+    {
+      id: "u124",
+      title: "서브아이템 3-27",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-881", "cur-882", "cur-883", "cur-884"]
+    },
+    {
+      id: "u125",
+      title: "서브아이템 3-28",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-885", "cur-886", "cur-887", "cur-888"]
+    },
+    {
+      id: "u126",
+      title: "서브아이템 3-29",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-889", "cur-890", "cur-891", "cur-892"]
+    },
+    {
+      id: "u127",
+      title: "서브아이템 3-30",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-893", "cur-894", "cur-895", "cur-896"]
     }
   ]
 };
