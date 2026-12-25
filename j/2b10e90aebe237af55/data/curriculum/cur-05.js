@@ -252,10 +252,10 @@ CURRICULUM.push(
       "targets": [] },
     { "who": "jihu",
       "item": "문형 · ～ていく",
-      "s": "[味|あじ]が{[染|し]みていく}からね。",
+      "s": "[味|あじ]が{しみていく}からね。",
       "ko": "맛이 스며들 테니까.",
       "targets": [
-        { "kind": "문형", "key": "～ていく", "surface": "染みていく", "role": "intro" }
+        { "kind": "문형", "key": "～ていく", "surface": "しみていく", "role": "intro" }
       ] },
     { "who": "hana",
       "item": "문형 · ～ておく",
