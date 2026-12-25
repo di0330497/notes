@@ -39,7 +39,7 @@ let dlgNo = maxDlg + 1;
 
 const ledBy = new Map(led.items.map(x => [x.uid, x]));
 const KINDS = ['활용행', '품사행', '의미', '한자읽기'];
-const CAP = { '활용행': 2, '품사행': 4, '의미': 3, '한자읽기': 5 };
+const CAP = { '활용행': 2, '품사행': 4, '의미': 3, '한자읽기': 10 };
 const ASCII = { '활용행': 'CONJ-ROW', '품사행': 'POS-ROW', '의미': 'SENSE', '한자읽기': 'HANJA-READING' };
 
 function zeroCoverage(x) {
