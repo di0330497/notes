@@ -21,6 +21,7 @@ const nUnits = Math.max(1, parseInt(process.argv[3] || '6', 10) || 6);
 const perDlg = Math.max(1, parseInt(process.argv[4] || '14', 10) || 14);
 const startNo = parseInt(String(startArg).replace(/\D/g, ''), 10) || 35;
 const startUnit = 'u' + String(startNo).padStart(2, '0');
+const forceStartDlg = parseInt(process.argv[5] || '0', 10) || 0;
 
 /* ── 대화 번호: 매니페스트 + 이미 계획된 내용 웨이브의 최대값 뒤부터 ──
    plan-sub-*.json 은 이 도구의 산출물이므로 세지 않는다(두 번 돌려도 같은 JSON). */
@@ -40,7 +41,11 @@ fs.readdirSync(OUT).filter(f => /^plan-u.*\.json$/.test(f)).sort().forEach(f => 
     if (m) maxDlg = Math.max(maxDlg, +m[1]);
   });
 });
-let dlgNo = maxDlg + 1;
+/* 실제 커리큘럼 데이터의 최대 대화 번호도 본다(분할 웨이브가 만든 cur-NNN). */
+fs.readdirSync(CUR).filter(f => f.endsWith('.js')).forEach(f => {
+  maxDlg = Math.max(maxDlg, maxCurInText(fs.readFileSync(path.join(CUR, f), 'utf8')));
+});
+let dlgNo = Math.max(maxDlg + 1, forceStartDlg);
 
 /* ── 후보: 원장 커버리지 0 ── */
 const ledBy = new Map(led.items.map(x => [x.uid, x]));

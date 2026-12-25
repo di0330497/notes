@@ -38,9 +38,15 @@ D.forEach(d => {
     const rare = chars.filter(RARE);
     if (!rare.length) return;
     const required = new Set();
-    (l.targets || []).forEach(x => { if (x.kind === '한자') [...x.key].forEach(ch => { if (KANJI.test(ch)) required.add(ch); }); });
+    (l.targets || []).forEach(x => {
+      if (x.kind === '한자') [...x.key].forEach(ch => { if (KANJI.test(ch)) required.add(ch); });
+      /* target 표층형 안의 한자도 그 줄에서는 바꿀 수 없다(예: お会計は別々になさいますか, 界隈). */
+      String(x.surface || '').replace(/\[([^\]|]+)\|[^\]]+\]/g, '$1').replace(/\[|\]/g, '')
+        .split('').forEach(ch => { if (KANJI.test(ch)) required.add(ch); });
+    });
     const keep = rare.filter(ch => required.has(ch));
-    const drop = rare.filter(ch => !required.has(ch));
+    /* 々 는 반복 기호(踊り字)라 한자 교체 대상이 아니다. */
+    const drop = rare.filter(ch => !required.has(ch) && ch !== '々');
     const runs = (t.match(/[\u4E00-\u9FFF\u3400-\u4DBF々〆ヶ]{4,}/g) || []);
     if (drop.length === 0 && rare.length < 2 && !runs.length) return;
     entries.push({

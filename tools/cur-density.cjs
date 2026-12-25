@@ -20,14 +20,21 @@ new Function(files.map(f => fs.readFileSync(path.join(CUR, f), 'utf8')).join('\n
 const D = globalThis.__D;
 const plain = s => String(s || '').replace(/\{|\}/g, '').replace(/\[([^\]|]+)\|([^\]]+)\]/g, '$1').replace(/\[([^\]]+)\]/g, '$1');
 
+const KSEG = /[\u4E00-\u9FFF\u3400-\u4DBF々〆ヶ]+/g;
+const rareOf = ch => /[\u4E00-\u9FFF\u3400-\u4DBF]/.test(ch) && RARE(ch);
+/* 한 줄에 '희귀 한자가 들어간 단어(한자 덩어리)'가 몇 개인지 센다.
+   琵琶湖처럼 한 단어 안에 희귀 한자가 두 글자인 경우는 1개로 본다. */
+const rareWords = p => (p.match(KSEG) || []).filter(seg => [...seg].some(rareOf)).length;
 const rows = D.map(d => {
   let tg = 0, rare = 0, maxRareLine = 0, maxTgLine = 0, chars = 0;
   (d.lines || []).forEach(l => {
     const t = (l.targets || []).length; tg += t;
     if (t > maxTgLine) maxTgLine = t;
     const p = plain(l.s); chars += p.length;
-    const r = [...p].filter(ch => /[\u4E00-\u9FFF\u3400-\u4DBF]/.test(ch) && RARE(ch)).length;
-    rare += r; if (r > maxRareLine) maxRareLine = r;
+    const r = [...p].filter(rareOf).length;
+    rare += r;
+    const rw = rareWords(p);
+    if (rw > maxRareLine) maxRareLine = rw;
   });
   return { id: d.id, unit: d.unit, lv: d.lv, lines: (d.lines || []).length, tg, rare, maxRareLine, maxTgLine, chars,
     per100: chars ? +(tg / chars * 100).toFixed(1) : 0,
