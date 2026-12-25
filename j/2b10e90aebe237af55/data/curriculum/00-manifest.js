@@ -12,7 +12,7 @@ const CURRICULUM_META = {
       sub: "만남 · 카페 · 약속",
       level: "5",
       goal: "です・ます체와 기본 조사로 짧은 대화를 끝까지 읽는다.",
-      dialogues: ["cur-001", "cur-002", "cur-003", "cur-004"]
+      dialogues: ["cur-001", "cur-002", "cur-003", "cur-004", "cur-242", "cur-243", "cur-244", "cur-245", "cur-276", "cur-277", "cur-278", "cur-279", "cur-280", "cur-281", "cur-282", "cur-283", "cur-284", "cur-285", "cur-286", "cur-287"]
     },
     {
       id: "u02",
@@ -20,7 +20,7 @@ const CURRICULUM_META = {
       sub: "길 묻기 · 수량 · 주말",
       level: "5",
       goal: "지시어·위치명사·조수사로 구체적인 상황을 말한다.",
-      dialogues: ["cur-005", "cur-006", "cur-007", "cur-008"]
+      dialogues: ["cur-005", "cur-006", "cur-007", "cur-008", "cur-288", "cur-289", "cur-290", "cur-291"]
     },
     {
       id: "u03",
@@ -28,7 +28,7 @@ const CURRICULUM_META = {
       sub: "조건 · 수동·사역 · 수수",
       level: "4",
       goal: "조건 4형과 동사의 파생형(수동·사역·가능)을 구별해 읽는다.",
-      dialogues: ["cur-009", "cur-010", "cur-011"]
+      dialogues: ["cur-009", "cur-010", "cur-011", "cur-292", "cur-293", "cur-294", "cur-295"]
     },
     {
       id: "u04",
@@ -36,7 +36,7 @@ const CURRICULUM_META = {
       sub: "추량 · 비교 · 이유",
       level: "4",
       goal: "추량·비교·이유의 표현을 장면에 맞게 구별해 읽는다.",
-      dialogues: ["cur-012", "cur-013", "cur-014", "cur-015"]
+      dialogues: ["cur-012", "cur-013", "cur-014", "cur-015", "cur-296", "cur-297", "cur-298"]
     },
     {
       id: "u05",
@@ -44,7 +44,7 @@ const CURRICULUM_META = {
       sub: "국면 · 변화 · 결정",
       level: "3",
       goal: "～ところ·～ながら·～てある/ておく·～はずだ로 상황의 국면과 변화를 말한다.",
-      dialogues: ["cur-016", "cur-017", "cur-018", "cur-019"]
+      dialogues: ["cur-016", "cur-017", "cur-018", "cur-019", "cur-299", "cur-300"]
     },
     {
       id: "u06",
@@ -52,7 +52,7 @@ const CURRICULUM_META = {
       sub: "대상 · 양보 · 원인",
       level: "3",
       goal: "～について·～に対して·～ものの·～おかげで로 근거와 평가를 말한다.",
-      dialogues: ["cur-020", "cur-021", "cur-022", "cur-023"]
+      dialogues: ["cur-020", "cur-021", "cur-022", "cur-023", "cur-301", "cur-302", "cur-303"]
     },
     {
       id: "u07",
@@ -60,7 +60,7 @@ const CURRICULUM_META = {
       sub: "목적 · 정도 · 부정",
       level: "3",
       goal: "～ために·～ほど·～わけではない로 목적과 정도, 부분 부정을 구별한다.",
-      dialogues: ["cur-024", "cur-025", "cur-026", "cur-027"]
+      dialogues: ["cur-024", "cur-025", "cur-026", "cur-027", "cur-304", "cur-305", "cur-306"]
     },
     {
       id: "u08",
@@ -68,7 +68,7 @@ const CURRICULUM_META = {
       sub: "확신 · 불가피 · 양보",
       level: "2",
       goal: "～に違いない·～ざるを得ない·～からといって로 확신과 불가피, 양보를 말한다.",
-      dialogues: ["cur-028", "cur-029", "cur-030", "cur-031"]
+      dialogues: ["cur-028", "cur-029", "cur-030", "cur-031", "cur-307", "cur-308", "cur-309", "cur-310"]
     },
     {
       id: "u09",
@@ -76,7 +76,7 @@ const CURRICULUM_META = {
       sub: "인과 · 비교 · 강조",
       level: "2",
       goal: "～ばかりに·～にしては·～こそ로 원인과 기준, 강조를 구별한다.",
-      dialogues: ["cur-032", "cur-033", "cur-034", "cur-035"]
+      dialogues: ["cur-032", "cur-033", "cur-034", "cur-035", "cur-311", "cur-312", "cur-313"]
     },
     {
       id: "u10",
@@ -84,7 +84,7 @@ const CURRICULUM_META = {
       sub: "문어 · 불가피 · 관용",
       level: "1",
       goal: "～べく·～を余儀なくされる·～といえども 같은 문어체 표현을 읽는다.",
-      dialogues: ["cur-036", "cur-037", "cur-038", "cur-039"]
+      dialogues: ["cur-036", "cur-037", "cur-038", "cur-039", "cur-314", "cur-315", "cur-316"]
     },
     {
       id: "u11",
@@ -92,7 +92,7 @@ const CURRICULUM_META = {
       sub: "쇼핑 · 길 · 병원",
       level: "5",
       goal: "1주차 N5 항목을 새 장면에서 다시 만나 2회차 노출을 만든다.",
-      dialogues: ["cur-040", "cur-041", "cur-042", "cur-043"]
+      dialogues: ["cur-040", "cur-041", "cur-042", "cur-043", "cur-317", "cur-318", "cur-319", "cur-320", "cur-321", "cur-322"]
     },
     {
       id: "u12",
@@ -100,7 +100,7 @@ const CURRICULUM_META = {
       sub: "조건 · 비교 · 파생",
       level: "4",
       goal: "조건 4형과 동사 파생형을 새 상황에서 다시 쓴다.",
-      dialogues: ["cur-044", "cur-045", "cur-046", "cur-047"]
+      dialogues: ["cur-044", "cur-045", "cur-046", "cur-047", "cur-323", "cur-324", "cur-325", "cur-326", "cur-327", "cur-328"]
     },
     {
       id: "u13",
@@ -108,7 +108,7 @@ const CURRICULUM_META = {
       sub: "국면 · 판단 · 근거",
       level: "3",
       goal: "～ところ·～はずだ·～おかげで를 새 대화에서 변주한다.",
-      dialogues: ["cur-048", "cur-049", "cur-050", "cur-051"]
+      dialogues: ["cur-048", "cur-049", "cur-050", "cur-051", "cur-329", "cur-330", "cur-331", "cur-332"]
     },
     {
       id: "u14",
@@ -116,7 +116,7 @@ const CURRICULUM_META = {
       sub: "확신 · 불가피 · 강조",
       level: "2",
       goal: "～に違いない·～ざるを得ない·～こそ를 다른 장면에 옮겨 쓴다.",
-      dialogues: ["cur-052", "cur-053", "cur-054", "cur-055"]
+      dialogues: ["cur-052", "cur-053", "cur-054", "cur-055", "cur-259", "cur-260", "cur-333"]
     },
     {
       id: "u15",
@@ -124,7 +124,7 @@ const CURRICULUM_META = {
       sub: "보도 · 한계 · 관용",
       level: "1",
       goal: "～べく·～を余儀なくされる·～といえども를 보도·업무 장면에서 다시 읽는다.",
-      dialogues: ["cur-056", "cur-057", "cur-058", "cur-059"]
+      dialogues: ["cur-056", "cur-057", "cur-058", "cur-059", "cur-334", "cur-335", "cur-336", "cur-337"]
     },
     {
       id: "u16",
@@ -132,7 +132,7 @@ const CURRICULUM_META = {
       sub: "N5~N4 빈틈",
       level: "5",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-060", "cur-061", "cur-062", "cur-063"]
+      dialogues: ["cur-060", "cur-061", "cur-062", "cur-063", "cur-338", "cur-339", "cur-340", "cur-341"]
     },
     {
       id: "u17",
@@ -140,7 +140,7 @@ const CURRICULUM_META = {
       sub: "N4",
       level: "4",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-064", "cur-065", "cur-066", "cur-067"]
+      dialogues: ["cur-064", "cur-065", "cur-066", "cur-067", "cur-342", "cur-343", "cur-344", "cur-345"]
     },
     {
       id: "u18",
@@ -148,7 +148,7 @@ const CURRICULUM_META = {
       sub: "N3~N4",
       level: "3",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-068", "cur-069", "cur-070", "cur-071"]
+      dialogues: ["cur-068", "cur-069", "cur-070", "cur-071", "cur-346", "cur-347", "cur-348", "cur-349", "cur-350"]
     },
     {
       id: "u19",
@@ -156,7 +156,7 @@ const CURRICULUM_META = {
       sub: "N3~N4",
       level: "4",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-072", "cur-073", "cur-074", "cur-075"]
+      dialogues: ["cur-072", "cur-073", "cur-074", "cur-075", "cur-351", "cur-352", "cur-353", "cur-354"]
     },
     {
       id: "u20",
@@ -164,7 +164,7 @@ const CURRICULUM_META = {
       sub: "N4",
       level: "4",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-076", "cur-077", "cur-078", "cur-079"]
+      dialogues: ["cur-076", "cur-077", "cur-078", "cur-079", "cur-355", "cur-356", "cur-357", "cur-358"]
     },
     {
       id: "u21",
@@ -172,7 +172,7 @@ const CURRICULUM_META = {
       sub: "N3~N4",
       level: "3",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-080", "cur-081", "cur-082", "cur-083"]
+      dialogues: ["cur-080", "cur-081", "cur-082", "cur-083", "cur-359", "cur-360", "cur-361", "cur-362"]
     },
     {
       id: "u22",
@@ -180,7 +180,7 @@ const CURRICULUM_META = {
       sub: "N3",
       level: "3",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-084", "cur-085", "cur-086", "cur-087"]
+      dialogues: ["cur-084", "cur-085", "cur-086", "cur-087", "cur-363", "cur-364", "cur-365", "cur-366"]
     },
     {
       id: "u23",
@@ -188,7 +188,7 @@ const CURRICULUM_META = {
       sub: "N3",
       level: "3",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-088", "cur-089", "cur-090", "cur-091"]
+      dialogues: ["cur-088", "cur-089", "cur-090", "cur-091", "cur-261", "cur-367", "cur-368", "cur-369"]
     },
     {
       id: "u24",
@@ -196,7 +196,7 @@ const CURRICULUM_META = {
       sub: "N3",
       level: "3",
       goal: "원장에서 0회였던 항목을 실제 대화 문맥에서 처음 소화한다.",
-      dialogues: ["cur-092", "cur-093", "cur-094", "cur-095"]
+      dialogues: ["cur-092", "cur-093", "cur-094", "cur-095", "cur-370", "cur-371", "cur-372", "cur-373"]
     },
     {
       id: "u25",
@@ -204,7 +204,7 @@ const CURRICULUM_META = {
       sub: "N3",
       level: "3",
       goal: "남은 문법 8개를 포함해 마지막 gap을 소화한다.",
-      dialogues: ["cur-096", "cur-097", "cur-098", "cur-099"]
+      dialogues: ["cur-096", "cur-097", "cur-098", "cur-099", "cur-374", "cur-375", "cur-376", "cur-377"]
     },
     {
       id: "u26",
@@ -212,7 +212,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "3",
       goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
-      dialogues: ["cur-100", "cur-101", "cur-102", "cur-103"]
+      dialogues: ["cur-100", "cur-101", "cur-102", "cur-103", "cur-255", "cur-378", "cur-379", "cur-380"]
     },
     {
       id: "u27",
@@ -220,7 +220,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "3",
       goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
-      dialogues: ["cur-104", "cur-105", "cur-106", "cur-107"]
+      dialogues: ["cur-104", "cur-105", "cur-106", "cur-107", "cur-249", "cur-381", "cur-382", "cur-383"]
     },
     {
       id: "u28",
@@ -228,7 +228,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "3",
       goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
-      dialogues: ["cur-108", "cur-109", "cur-110", "cur-111"]
+      dialogues: ["cur-108", "cur-109", "cur-110", "cur-111", "cur-253", "cur-384", "cur-385", "cur-386"]
     },
     {
       id: "u29",
@@ -236,7 +236,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "3",
       goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
-      dialogues: ["cur-112", "cur-113", "cur-114", "cur-115"]
+      dialogues: ["cur-112", "cur-113", "cur-114", "cur-115", "cur-254", "cur-387", "cur-388", "cur-389"]
     },
     {
       id: "u30",
@@ -244,7 +244,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "3",
       goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
-      dialogues: ["cur-116", "cur-117", "cur-118", "cur-119"]
+      dialogues: ["cur-116", "cur-117", "cur-118", "cur-119", "cur-246", "cur-390", "cur-391", "cur-392"]
     },
     {
       id: "u31",
@@ -252,7 +252,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "3",
       goal: "희귀 한자를 지명·음식명·인명 우선으로 실제 문맥에 넣는다.",
-      dialogues: ["cur-120", "cur-121", "cur-122", "cur-123"]
+      dialogues: ["cur-120", "cur-121", "cur-122", "cur-123", "cur-250", "cur-393", "cur-394", "cur-395"]
     },
     {
       id: "u32",
@@ -260,7 +260,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "3",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-124", "cur-125", "cur-126", "cur-127"]
+      dialogues: ["cur-124", "cur-125", "cur-126", "cur-127", "cur-264", "cur-396", "cur-397", "cur-398"]
     },
     {
       id: "u33",
@@ -268,7 +268,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "3",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-128", "cur-129", "cur-130", "cur-131"]
+      dialogues: ["cur-128", "cur-129", "cur-130", "cur-131", "cur-399", "cur-400", "cur-401", "cur-402"]
     },
     {
       id: "u34",
@@ -276,7 +276,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "3",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-132", "cur-133", "cur-134", "cur-135"]
+      dialogues: ["cur-132", "cur-133", "cur-134", "cur-135", "cur-265", "cur-403", "cur-404", "cur-405"]
     },
     {
       id: "u35",
@@ -284,7 +284,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행",
       level: "3",
       goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
-      dialogues: ["cur-136", "cur-137", "cur-138", "cur-139"]
+      dialogues: ["cur-136", "cur-137", "cur-138", "cur-139", "cur-523", "cur-524", "cur-525", "cur-526", "cur-527"]
     },
     {
       id: "u36",
@@ -292,7 +292,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행",
       level: "3",
       goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
-      dialogues: ["cur-140", "cur-141", "cur-142", "cur-143"]
+      dialogues: ["cur-140", "cur-141", "cur-142", "cur-143", "cur-528", "cur-529", "cur-530", "cur-531"]
     },
     {
       id: "u37",
@@ -300,7 +300,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행",
       level: "3",
       goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
-      dialogues: ["cur-144", "cur-145", "cur-146", "cur-147"]
+      dialogues: ["cur-144", "cur-145", "cur-146", "cur-147", "cur-256", "cur-532", "cur-533", "cur-534"]
     },
     {
       id: "u38",
@@ -308,7 +308,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행",
       level: "3",
       goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
-      dialogues: ["cur-148", "cur-149", "cur-150", "cur-151"]
+      dialogues: ["cur-148", "cur-149", "cur-150", "cur-151", "cur-535", "cur-536", "cur-537", "cur-538"]
     },
     {
       id: "u39",
@@ -316,7 +316,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행",
       level: "3",
       goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
-      dialogues: ["cur-152", "cur-153", "cur-154", "cur-155"]
+      dialogues: ["cur-152", "cur-153", "cur-154", "cur-155", "cur-539", "cur-540", "cur-541", "cur-542"]
     },
     {
       id: "u40",
@@ -324,7 +324,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행",
       level: "4",
       goal: "한자 읽기·활용 행·품사 행·의미를 실제 문맥에 넣는다.",
-      dialogues: ["cur-156", "cur-157", "cur-158", "cur-159"]
+      dialogues: ["cur-156", "cur-157", "cur-158", "cur-159", "cur-543", "cur-544", "cur-545", "cur-546"]
     },
     {
       id: "u41",
@@ -332,7 +332,7 @@ const CURRICULUM_META = {
       sub: "2회차 노출",
       level: "5",
       goal: "1회만 나온 항목을 다른 장면에서 다시 써 2회차 노출을 만든다.",
-      dialogues: ["cur-160", "cur-161", "cur-162", "cur-163"]
+      dialogues: ["cur-160", "cur-161", "cur-162", "cur-163", "cur-510", "cur-511", "cur-512", "cur-513"]
     },
     {
       id: "u42",
@@ -340,7 +340,7 @@ const CURRICULUM_META = {
       sub: "2회차 노출",
       level: "5",
       goal: "1회만 나온 항목을 다른 장면에서 다시 써 2회차 노출을 만든다.",
-      dialogues: ["cur-164", "cur-165", "cur-166", "cur-167"]
+      dialogues: ["cur-164", "cur-165", "cur-166", "cur-167", "cur-514", "cur-515", "cur-516", "cur-517", "cur-518"]
     },
     {
       id: "u43",
@@ -348,7 +348,7 @@ const CURRICULUM_META = {
       sub: "2회차 노출",
       level: "5",
       goal: "1회만 나온 항목을 다른 장면에서 다시 써 2회차 노출을 만든다.",
-      dialogues: ["cur-168", "cur-169", "cur-170", "cur-171"]
+      dialogues: ["cur-168", "cur-169", "cur-170", "cur-171", "cur-519", "cur-520", "cur-521", "cur-522"]
     },
     {
       id: "u44",
@@ -356,7 +356,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "3",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-172", "cur-173", "cur-174", "cur-175"]
+      dialogues: ["cur-172", "cur-173", "cur-174", "cur-175", "cur-251", "cur-252", "cur-406", "cur-407", "cur-408", "cur-409", "cur-410", "cur-411"]
     },
     {
       id: "u45",
@@ -364,7 +364,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-176", "cur-177", "cur-178", "cur-179"]
+      dialogues: ["cur-176", "cur-177", "cur-178", "cur-179", "cur-262", "cur-263", "cur-412", "cur-413", "cur-414", "cur-415", "cur-416", "cur-417"]
     },
     {
       id: "u46",
@@ -372,7 +372,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-180", "cur-181", "cur-182", "cur-183"]
+      dialogues: ["cur-180", "cur-181", "cur-182", "cur-183", "cur-418", "cur-419", "cur-420", "cur-421", "cur-422", "cur-423", "cur-424", "cur-425"]
     },
     {
       id: "u47",
@@ -380,7 +380,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-184", "cur-185", "cur-186", "cur-187"]
+      dialogues: ["cur-184", "cur-185", "cur-186", "cur-187", "cur-266", "cur-267", "cur-426", "cur-427", "cur-428", "cur-429", "cur-430", "cur-431"]
     },
     {
       id: "u48",
@@ -388,7 +388,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-188", "cur-189", "cur-190", "cur-191"]
+      dialogues: ["cur-188", "cur-189", "cur-190", "cur-191", "cur-432", "cur-433", "cur-434", "cur-435", "cur-436", "cur-437", "cur-438", "cur-439"]
     },
     {
       id: "u49",
@@ -396,7 +396,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-192", "cur-193", "cur-194", "cur-195"]
+      dialogues: ["cur-192", "cur-193", "cur-194", "cur-195", "cur-268", "cur-269", "cur-440", "cur-441", "cur-442", "cur-443", "cur-444", "cur-445"]
     },
     {
       id: "u50",
@@ -404,7 +404,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-196", "cur-197", "cur-198", "cur-199"]
+      dialogues: ["cur-196", "cur-197", "cur-198", "cur-199", "cur-446", "cur-447", "cur-448", "cur-449", "cur-450", "cur-451", "cur-452", "cur-453"]
     },
     {
       id: "u51",
@@ -412,7 +412,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-200", "cur-201", "cur-202", "cur-203"]
+      dialogues: ["cur-200", "cur-201", "cur-202", "cur-203", "cur-270", "cur-271", "cur-454", "cur-455", "cur-456", "cur-457", "cur-458", "cur-459"]
     },
     {
       id: "u52",
@@ -420,7 +420,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-204", "cur-205", "cur-206", "cur-207"]
+      dialogues: ["cur-204", "cur-205", "cur-206", "cur-207", "cur-460", "cur-461", "cur-462", "cur-463", "cur-464", "cur-465", "cur-466", "cur-467"]
     },
     {
       id: "u53",
@@ -428,7 +428,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "2",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-208", "cur-209", "cur-210", "cur-211"]
+      dialogues: ["cur-208", "cur-209", "cur-210", "cur-211", "cur-257", "cur-258", "cur-468", "cur-469", "cur-470", "cur-471", "cur-472", "cur-473"]
     },
     {
       id: "u54",
@@ -436,7 +436,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "3",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-212", "cur-213", "cur-214", "cur-215"]
+      dialogues: ["cur-212", "cur-213", "cur-214", "cur-215", "cur-272", "cur-273", "cur-474", "cur-475", "cur-476", "cur-477", "cur-478", "cur-479"]
     },
     {
       id: "u55",
@@ -444,7 +444,7 @@ const CURRICULUM_META = {
       sub: "고유명사 우선",
       level: "4",
       goal: "남은 희귀 한자를 실제 고유명사·단어 문맥으로 소화한다.",
-      dialogues: ["cur-216", "cur-217", "cur-218", "cur-219"]
+      dialogues: ["cur-216", "cur-217", "cur-218", "cur-219", "cur-274", "cur-275", "cur-480", "cur-481", "cur-482", "cur-483", "cur-484", "cur-485"]
     },
     {
       id: "u56",
@@ -452,7 +452,7 @@ const CURRICULUM_META = {
       sub: "인명용·표외",
       level: "1",
       goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
-      dialogues: ["cur-220", "cur-221", "cur-222", "cur-223"]
+      dialogues: ["cur-220", "cur-221", "cur-222", "cur-223", "cur-236", "cur-237", "cur-486", "cur-487", "cur-488", "cur-489", "cur-490", "cur-491"]
     },
     {
       id: "u57",
@@ -460,7 +460,7 @@ const CURRICULUM_META = {
       sub: "인명용·표외",
       level: "1",
       goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
-      dialogues: ["cur-224", "cur-225", "cur-226", "cur-227"]
+      dialogues: ["cur-224", "cur-225", "cur-226", "cur-227", "cur-247", "cur-248", "cur-492", "cur-493", "cur-494", "cur-495", "cur-496", "cur-497"]
     },
     {
       id: "u58",
@@ -468,7 +468,7 @@ const CURRICULUM_META = {
       sub: "인명용·표외",
       level: "1",
       goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
-      dialogues: ["cur-228", "cur-229", "cur-230", "cur-231"]
+      dialogues: ["cur-228", "cur-229", "cur-230", "cur-231", "cur-240", "cur-241", "cur-498", "cur-499", "cur-500", "cur-501", "cur-502", "cur-503"]
     },
     {
       id: "u59",
@@ -476,7 +476,7 @@ const CURRICULUM_META = {
       sub: "인명용·표외",
       level: "3",
       goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
-      dialogues: ["cur-232", "cur-233", "cur-234", "cur-235"]
+      dialogues: ["cur-232", "cur-233", "cur-234", "cur-235", "cur-238", "cur-239", "cur-504", "cur-505", "cur-506", "cur-507", "cur-508", "cur-509"]
     },
     {
       id: "u60",
@@ -588,7 +588,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행·의미",
       level: "3",
       goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
-      dialogues: ["cur-599", "cur-600", "cur-601", "cur-602"]
+      dialogues: []
     },
     {
       id: "u74",
@@ -596,7 +596,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행·의미",
       level: "3",
       goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
-      dialogues: ["cur-603", "cur-604", "cur-605", "cur-606"]
+      dialogues: ["cur-603", "cur-604", "cur-605", "cur-606", "cur-623"]
     },
     {
       id: "u75",
@@ -620,7 +620,7 @@ const CURRICULUM_META = {
       sub: "읽기·활용행·품사행·의미",
       level: "3",
       goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
-      dialogues: ["cur-615", "cur-616", "cur-617", "cur-618"]
+      dialogues: ["cur-615", "cur-616", "cur-617", "cur-618", "cur-624", "cur-625", "cur-626", "cur-627"]
     },
     {
       id: "u78",
