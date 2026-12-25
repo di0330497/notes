@@ -932,7 +932,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-851", "cur-852", "cur-853", "cur-854"]
+      dialogues: ["cur-851", "cur-852", "cur-853", "cur-854", "cur-897", "cur-898", "cur-899", "cur-900"]
     },
     {
       id: "u117",
@@ -940,7 +940,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-855", "cur-856", "cur-857", "cur-858"]
+      dialogues: ["cur-855", "cur-856", "cur-857", "cur-858", "cur-901", "cur-902", "cur-903", "cur-904"]
     },
     {
       id: "u118",
@@ -948,7 +948,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "2",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-859", "cur-860", "cur-861", "cur-862"]
+      dialogues: ["cur-859", "cur-860", "cur-861", "cur-862", "cur-905", "cur-906", "cur-907", "cur-908"]
     },
     {
       id: "u119",
@@ -956,7 +956,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "1",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-863", "cur-864", "cur-865", "cur-866"]
+      dialogues: ["cur-863", "cur-864", "cur-865", "cur-866", "cur-909", "cur-910", "cur-911", "cur-912"]
     },
     {
       id: "u120",
@@ -964,7 +964,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "1",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-867", "cur-868", "cur-869", "cur-870"]
+      dialogues: ["cur-867", "cur-868", "cur-869", "cur-870", "cur-913", "cur-914", "cur-915", "cur-916"]
     },
     {
       id: "u121",
