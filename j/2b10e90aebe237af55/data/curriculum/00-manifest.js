@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-18",
+  version: "cur-pilot-19",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -644,7 +644,7 @@ const CURRICULUM_META = {
       sub: "커리큘럼 단독 gap",
       level: "3",
       goal: "커리큘럼에 아직 없는 최상위 항목을 채운다.",
-      dialogues: ["cur-628", "cur-629", "cur-630", "cur-631"]
+      dialogues: ["cur-628", "cur-629", "cur-630", "cur-631", "cur-677", "cur-678", "cur-679", "cur-680", "cur-681", "cur-682", "cur-683", "cur-684"]
     },
     {
       id: "u81",
@@ -733,6 +733,54 @@ const CURRICULUM_META = {
       level: "5",
       goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
       dialogues: ["cur-673", "cur-674", "cur-675", "cur-676"]
+    },
+    {
+      id: "u92",
+      title: "서브아이템 3-7",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-686", "cur-687", "cur-688", "cur-689"]
+    },
+    {
+      id: "u93",
+      title: "서브아이템 3-8",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-690", "cur-691", "cur-692", "cur-693"]
+    },
+    {
+      id: "u94",
+      title: "서브아이템 3-9",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-694", "cur-695", "cur-696", "cur-697"]
+    },
+    {
+      id: "u95",
+      title: "서브아이템 3-10",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-698", "cur-699", "cur-700", "cur-701"]
+    },
+    {
+      id: "u96",
+      title: "서브아이템 3-11",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-702", "cur-703", "cur-704", "cur-705"]
+    },
+    {
+      id: "u97",
+      title: "서브아이템 3-12",
+      sub: "읽기·활용행·품사행·의미",
+      level: "5",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-706", "cur-707", "cur-708", "cur-709"]
     }
   ]
 };
