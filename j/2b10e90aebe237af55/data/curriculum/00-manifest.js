@@ -2,7 +2,7 @@
    기존 DIALOGS 와 섞지 않는다. 대화 본문은 cur-*.js 가 CURRICULUM 에 push 한다.
    원장·검증: node tools/cur-ledger.cjs / node tools/cur-validate.cjs */
 const CURRICULUM_META = {
-  version: "cur-pilot-12",
+  version: "cur-pilot-14",
   title: "커리큘럼",
   lead: "기존 대화와 분리된 코스 트랙입니다. 단원 순서대로 읽고, 항목별 노출은 원장이 기록합니다.",
   units: [
@@ -477,6 +477,62 @@ const CURRICULUM_META = {
       level: "3",
       goal: "인명용·표외 한자를 실제 이름·지명으로 소화한다.",
       dialogues: ["cur-232", "cur-233", "cur-234", "cur-235"]
+    },
+    {
+      id: "u60",
+      title: "한자 마무리",
+      sub: "누락 14자 + 보완 10개",
+      level: "3",
+      goal: "남은 인명용 한자와 목표에서 빠진 항목을 자연스러운 장면에 다시 넣는다.",
+      dialogues: ["cur-547", "cur-548", "cur-549", "cur-550"]
+    },
+    {
+      id: "u61",
+      title: "서브아이템 2-1",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-551", "cur-552", "cur-553", "cur-554"]
+    },
+    {
+      id: "u62",
+      title: "서브아이템 2-2",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-555", "cur-556", "cur-557", "cur-558"]
+    },
+    {
+      id: "u63",
+      title: "서브아이템 2-3",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-559", "cur-560", "cur-561", "cur-562"]
+    },
+    {
+      id: "u64",
+      title: "서브아이템 2-4",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-563", "cur-564", "cur-565", "cur-566"]
+    },
+    {
+      id: "u65",
+      title: "서브아이템 2-5",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-567", "cur-568", "cur-569", "cur-570"]
+    },
+    {
+      id: "u66",
+      title: "서브아이템 2-6",
+      sub: "읽기·활용행·품사행·의미",
+      level: "3",
+      goal: "하위 항목(한자 읽기·활용 행·품사 행·의미)을 실제 문맥에 넣는다.",
+      dialogues: ["cur-571", "cur-572", "cur-573", "cur-574"]
     }
   ]
 };
