@@ -287,7 +287,7 @@ CURRICULUM.push(
   "id": "cur-990",
   "unit": "u145",
   "kind": "core",
-  "title": "영하의 아침 무료 급식",
+  "title": "영하의 아침 자취 요리",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 아파트",
   "lv": "5",

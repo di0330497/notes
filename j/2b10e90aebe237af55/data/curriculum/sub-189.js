@@ -281,7 +281,7 @@ CURRICULUM.push(
   "id": "cur-1300",
   "unit": "u221",
   "kind": "core",
-  "title": "오늘 밤에 만난 결정체와 달력",
+  "title": "오늘 밤의 결정체와 달력",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 원룸",
   "lv": "5",

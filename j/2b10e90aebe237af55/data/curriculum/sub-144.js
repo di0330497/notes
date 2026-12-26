@@ -321,7 +321,7 @@ CURRICULUM.push(
   "id": "cur-1117",
   "unit": "u176",
   "kind": "core",
-  "title": "벽장 정리하는 저녁",
+  "title": "해질녘 붙박이장 정리",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 자취방",
   "lv": "5",

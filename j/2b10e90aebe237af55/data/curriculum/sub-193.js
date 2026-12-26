@@ -120,7 +120,7 @@ CURRICULUM.push(
   "id": "cur-1315",
   "unit": "u225",
   "kind": "core",
-  "title": "척추 화면과 지갑 새로 바꾸기",
+  "title": "척추가 보이는 화면과 지갑 바꾸기",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",

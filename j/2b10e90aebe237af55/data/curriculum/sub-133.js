@@ -304,7 +304,7 @@ CURRICULUM.push(
   "id": "cur-1072",
   "unit": "u165",
   "kind": "core",
-  "title": "이사한 방과 홍차",
+  "title": "이사한 방과 차 한 잔",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 원룸",
   "lv": "5",

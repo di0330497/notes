@@ -201,7 +201,7 @@ CURRICULUM.push(
   "id": "cur-1124",
   "unit": "u178",
   "kind": "core",
-  "title": "두 번째 교실에서 과제",
+  "title": "두 번째 교실 과제",
   "scene": "대학",
   "place": "도쿄 · 대학 강의동",
   "lv": "5",

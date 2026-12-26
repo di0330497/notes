@@ -203,7 +203,7 @@ CURRICULUM.push(
   "id": "cur-1132",
   "unit": "u180",
   "kind": "core",
-  "title": "리포트와 카드의 밤",
+  "title": "보고서와 가족 이야기",
   "scene": "대학",
   "place": "도쿄 · 대학 도서관 앞",
   "lv": "5",

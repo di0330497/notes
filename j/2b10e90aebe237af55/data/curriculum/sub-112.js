@@ -8,7 +8,7 @@ CURRICULUM.push(
   "id": "cur-983",
   "unit": "u144",
   "kind": "core",
-  "title": "비둘기 두 마리와 졸린 오후",
+  "title": "비둘기 두 마리와 졸린 손님",
   "scene": "카페",
   "place": "도쿄 · 신주쿠의 카페",
   "lv": "5",

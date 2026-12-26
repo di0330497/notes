@@ -178,7 +178,7 @@ CURRICULUM.push(
   "id": "cur-1140",
   "unit": "u182",
   "kind": "core",
-  "title": "신사 자료와 정원",
+  "title": "잡담과 만화 이야기",
   "scene": "대학",
   "place": "도쿄 · 대학교 도서관 앞",
   "lv": "5",

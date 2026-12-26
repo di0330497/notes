@@ -199,7 +199,7 @@ CURRICULUM.push(
   "id": "cur-1279",
   "unit": "u216",
   "kind": "core",
-  "title": "계층 수업과 산 사진",
+  "title": "계층 구조 수업과 산 사진",
   "scene": "대학",
   "place": "도쿄 · 대학 교실",
   "lv": "5",

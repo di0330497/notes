@@ -215,7 +215,7 @@ CURRICULUM.push(
   "id": "cur-441",
   "unit": "u49",
   "kind": "core",
-  "title": "카페의 한자 잡담 — 나미에의 물고기",
+  "title": "카페의 한자 잡담 — 나미에와 물고기",
   "scene": "카페",
   "place": "도쿄 · 시부야의 작은 카페",
   "lv": "2",

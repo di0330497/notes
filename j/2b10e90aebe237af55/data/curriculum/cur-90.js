@@ -49,7 +49,7 @@ CURRICULUM.push(
   "id": "cur-843",
   "unit": "u108",
   "kind": "core",
-  "title": "카페에서 — 교복 소매 수선",
+  "title": "카페에서 — 교복 소매 고치기",
   "scene": "카페",
   "place": "도쿄 · 시모키타자와 카페",
   "lv": "2",

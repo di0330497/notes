@@ -8,7 +8,7 @@ CURRICULUM.push(
   "id": "cur-1105",
   "unit": "u174",
   "kind": "core",
-  "title": "아르바이트 이야기와 밥",
+  "title": "파트타임 일 이야기와 밥",
   "scene": "카페",
   "place": "도쿄 · 카페 카운터",
   "lv": "5",

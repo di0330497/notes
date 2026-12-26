@@ -769,7 +769,7 @@ CURRICULUM.push(
   "id": "cur-280",
   "unit": "u01",
   "kind": "review",
-  "title": "다음 날 도서관 — 시간과 도착점 표현",
+  "title": "다음 날 도서관 — 시간과 도착지",
   "scene": "대학",
   "place": "도쿄 · 대학 도서관",
   "lv": "5",
