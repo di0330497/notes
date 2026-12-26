@@ -13,7 +13,7 @@ CURRICULUM.push(
   "place": "도쿄 · 시부야의 작은 카페",
   "lv": "3",
   "chars": ["jihu", "aki"],
-  "cast": { "jihu": "ユウキ", "aki": "アキ" },
+  "cast": { "jihu": "유우키", "aki": "아키" },
   "goal": "수량·비율 표현과 ～まい·べからず를 쓰고, 優·儲의 읽기를 익힌다.",
   "lines": [
     { "who": "aki",
@@ -118,7 +118,7 @@ CURRICULUM.push(
   "place": "도쿄 · 대학 앞 편의점",
   "lv": "3",
   "chars": ["jihu", "sato"],
-  "cast": { "jihu": "ユウキ", "sato": "サトウ" },
+  "cast": { "jihu": "유우키", "sato": "사토" },
   "goal": "회수·점수 표현과 ～ものだ·もん을 쓰고, 充·克·免의 읽기를 익힌다.",
   "lines": [
     { "who": "sato",
@@ -217,7 +217,7 @@ CURRICULUM.push(
   "place": "도쿄 · 대학 교실",
   "lv": "3",
   "chars": ["jihu", "hana"],
-  "cast": { "jihu": "ユウキ", "hana": "ハナ" },
+  "cast": { "jihu": "유우키", "hana": "하나" },
   "goal": "순서·간격 표현과 〜らしいよ를 쓰고, 兜·兼·冒·再의 읽기를 익힌다.",
   "lines": [
     { "who": "hana",
@@ -309,7 +309,7 @@ CURRICULUM.push(
   "place": "도쿄 · 유우키의 아파트",
   "lv": "3",
   "chars": ["jihu", "hana"],
-  "cast": { "jihu": "ユウキ", "hana": "ハナ" },
+  "cast": { "jihu": "유우키", "hana": "하나" },
   "goal": "시점 부사를 쓰고 〜わよ의 뉘앙스를 익히며, 冗·冥·冴의 읽기를 익힌다.",
   "lines": [
     { "who": "hana",
