@@ -293,7 +293,7 @@ CURRICULUM.push(
   "id": "cur-1288",
   "unit": "u218",
   "kind": "core",
-  "title": "집에서 읽을 새 책",
+  "title": "집에서 읽는 새 책",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 원룸",
   "lv": "5",

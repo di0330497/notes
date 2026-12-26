@@ -20,7 +20,7 @@ CURRICULUM.push(
   "id": "cur-1330",
   "unit": "u229",
   "kind": "core",
-  "title": "모자와 그윽한 숲 사진집",
+  "title": "모자와 그윽한 숲의 사진집",
   "scene": "카페",
   "place": "도쿄 · 카페 테이블석",
   "lv": "5",

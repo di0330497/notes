@@ -112,7 +112,7 @@ CURRICULUM.push(
   "id": "cur-1351",
   "unit": "u234",
   "kind": "core",
-  "title": "계산대의 중추",
+  "title": "계산대의 핵심 자리",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",

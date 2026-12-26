@@ -99,7 +99,7 @@ CURRICULUM.push(
   "id": "cur-1270",
   "unit": "u214",
   "kind": "core",
-  "title": "천 엔 미만 가방과 스탬프 세 개 적립",
+  "title": "천 엔 미만 봉지와 스탬프 세 점",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",

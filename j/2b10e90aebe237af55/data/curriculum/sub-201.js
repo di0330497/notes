@@ -109,7 +109,7 @@ CURRICULUM.push(
   "id": "cur-1347",
   "unit": "u233",
   "kind": "core",
-  "title": "오늘 밤 장보기와 결정 입욕제",
+  "title": "오늘 밤 장보기와 알갱이 입욕제",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",

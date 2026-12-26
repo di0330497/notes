@@ -123,7 +123,7 @@ CURRICULUM.push(
   "id": "cur-1274",
   "unit": "u215",
   "kind": "core",
-  "title": "혼인 특집과 그림책",
+  "title": "결혼 특집과 그림책",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",

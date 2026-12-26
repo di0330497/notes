@@ -188,7 +188,7 @@ CURRICULUM.push(
   "id": "cur-1136",
   "unit": "u181",
   "kind": "core",
-  "title": "전시회와 고갯길 사진",
+  "title": "전람회와 고개의 사진",
   "scene": "대학",
   "place": "도쿄 · 대학 도서관 앞",
   "lv": "5",

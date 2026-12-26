@@ -279,7 +279,7 @@ CURRICULUM.push(
   "id": "cur-1121",
   "unit": "u177",
   "kind": "core",
-  "title": "이사 갈 준비",
+  "title": "이사 준비",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 원룸",
   "lv": "5",

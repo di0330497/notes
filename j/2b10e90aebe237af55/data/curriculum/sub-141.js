@@ -195,7 +195,7 @@ CURRICULUM.push(
   "id": "cur-1103",
   "unit": "u173",
   "kind": "core",
-  "title": "겨울 공원의 새싹",
+  "title": "기타와 교정의 꽃",
   "scene": "대학",
   "place": "도쿄 · 대학 캠퍼스",
   "lv": "5",

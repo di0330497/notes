@@ -275,7 +275,7 @@ CURRICULUM.push(
   "id": "cur-1088",
   "unit": "u169",
   "kind": "core",
-  "title": "초밥과 쇼기",
+  "title": "초밥과 일본 장기의 밤",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 원룸",
   "lv": "5",

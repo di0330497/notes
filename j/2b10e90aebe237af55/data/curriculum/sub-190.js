@@ -293,7 +293,7 @@ CURRICULUM.push(
   "id": "cur-1304",
   "unit": "u222",
   "kind": "core",
-  "title": "살구 향기와 엉성한 계획",
+  "title": "살구 향기와 허술한 계획",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 원룸",
   "lv": "5",

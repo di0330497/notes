@@ -48,7 +48,7 @@ CURRICULUM.push(
   "id": "cur-923",
   "unit": "u129",
   "kind": "core",
-  "title": "비 오는 날 우산을 고르는 편의점",
+  "title": "비 오는 날, 우산을 고르는 편의점",
   "scene": "편의점",
   "place": "도쿄 · 편의점",
   "lv": "5",

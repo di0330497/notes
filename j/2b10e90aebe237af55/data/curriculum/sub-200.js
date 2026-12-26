@@ -108,7 +108,7 @@ CURRICULUM.push(
   "id": "cur-1343",
   "unit": "u232",
   "kind": "core",
-  "title": "둔황 특집 잡지",
+  "title": "둔황 잡지",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",

@@ -108,7 +108,7 @@ CURRICULUM.push(
   "id": "cur-1306",
   "unit": "u223",
   "kind": "core",
-  "title": "입구의 꽃과 새로 놓인 다리",
+  "title": "입구의 꽃과 새 다리",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",

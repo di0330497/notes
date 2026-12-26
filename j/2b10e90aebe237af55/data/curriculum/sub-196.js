@@ -109,7 +109,7 @@ CURRICULUM.push(
   "id": "cur-1327",
   "unit": "u228",
   "kind": "core",
-  "title": "곶 전시회",
+  "title": "해안 곶 전시",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",

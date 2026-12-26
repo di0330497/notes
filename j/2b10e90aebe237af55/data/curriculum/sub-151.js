@@ -14,7 +14,7 @@ CURRICULUM.push(
   "id": "cur-1142",
   "unit": "u183",
   "kind": "core",
-  "title": "현관 앞 고양이의 느낌",
+  "title": "창가 자리와 악역",
   "scene": "카페",
   "place": "도쿄 · 카페 창가 자리",
   "lv": "5",

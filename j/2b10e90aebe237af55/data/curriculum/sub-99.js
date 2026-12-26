@@ -8,7 +8,7 @@ CURRICULUM.push(
   "id": "cur-930",
   "unit": "u131",
   "kind": "core",
-  "title": "폐점 무렵 달콤한 케이크",
+  "title": "폐점 무렵의 달콤한 케이크",
   "scene": "카페",
   "place": "도쿄 · 신주쿠의 카페",
   "lv": "5",

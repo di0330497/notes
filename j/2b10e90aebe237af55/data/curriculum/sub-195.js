@@ -330,7 +330,7 @@ CURRICULUM.push(
   "id": "cur-1325",
   "unit": "u227",
   "kind": "core",
-  "title": "추운 방과 과묵한 사람에게 보내는 편지",
+  "title": "추운 방과 말수 적은 사람에게 쓴 편지",
   "scene": "집·일상",
   "place": "도쿄 · 유우키의 원룸",
   "lv": "5",

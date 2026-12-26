@@ -199,7 +199,7 @@ CURRICULUM.push(
   "id": "cur-1107",
   "unit": "u174",
   "kind": "core",
-  "title": "마감과 상쾌한 바람",
+  "title": "마감과 기분 좋은 바람",
   "scene": "대학",
   "place": "도쿄 · 대학 도서관 앞",
   "lv": "5",

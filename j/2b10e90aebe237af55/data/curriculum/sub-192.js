@@ -16,7 +16,7 @@ CURRICULUM.push(
   "id": "cur-1310",
   "unit": "u224",
   "kind": "core",
-  "title": "찻집의 책과 신선 이야기",
+  "title": "찻집의 책과 신선의 이야기",
   "scene": "카페",
   "place": "도쿄 · 카페 홀",
   "lv": "5",

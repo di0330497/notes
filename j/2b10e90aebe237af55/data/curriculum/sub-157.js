@@ -116,7 +116,7 @@ CURRICULUM.push(
   "id": "cur-1168",
   "unit": "u189",
   "kind": "core",
-  "title": "책장 둘러보기",
+  "title": "선반 둘러보기",
   "scene": "편의점",
   "place": "도쿄 · 편의점 매장",
   "lv": "5",
