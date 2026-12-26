@@ -9,7 +9,7 @@ CURRICULUM.push(
   "id": "cur-1028",
   "unit": "u155",
   "kind": "core",
-  "title": "久しぶりと夜のケーキ",
+  "title": "오랜만의 밤 케이크",
   "scene": "카페",
   "place": "도쿄 · 신주쿠의 카페",
   "lv": "5",

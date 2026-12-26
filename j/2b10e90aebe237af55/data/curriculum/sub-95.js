@@ -8,7 +8,7 @@ CURRICULUM.push(
   "id": "cur-893",
   "unit": "u127",
   "kind": "core",
-  "title": "和風の席で眠気を払う午後",
+  "title": "일식 자리에서 졸음을 쫓는 오후",
   "scene": "카페",
   "place": "도쿄 · 신주쿠의 카페",
   "lv": "5",
