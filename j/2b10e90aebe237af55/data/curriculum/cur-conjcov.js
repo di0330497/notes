@@ -13,6 +13,7 @@ CURRICULUM.push(
   "chars": ["ken", "jihu"],
   "cast": { "ken": "켄", "jihu": "유우키" },
   "goal": "1그룹·2그룹 명령형과 기본형을 대화 속에서 확인한다.",
+  "conjTables": ["v-grp","v-g1","v-g2"],
   "lines": [
     { "who": "ken", "item": "문형 · ～てください", "s": "ユウキ、ここに[名前|なまえ]を{[書|か]いてください}。", "ko": "유우키, 여기에 이름을 써 주세요.", "targets": [{"kind":"문형","key":"～てください","surface":"書いてください","role":"intro"}] },
     { "who": "jihu", "s": "うん、[書|か]くよ。どこに[書|か]けばいい？", "ko": "응, 쓸게. 어디에 쓰면 돼?", "targets": [] },
@@ -69,6 +70,7 @@ CURRICULUM.push(
   "chars": ["aki", "jihu"],
   "cast": { "aki": "점원 아키", "jihu": "유우키" },
   "goal": "カフェのバイト敬語の自然な言い方を確認する。",
+  "conjTables": ["k-baito"],
   "lines": [
     { "who": "aki", "item": "표현 · いらっしゃいませ", "s": "{いらっしゃいませ}。ご[注文|ちゅうもん]はお[決|き]まりですか。", "ko": "어서 오세요. 주문은 정하셨나요?", "targets": [{"kind":"표현","key":"いらっしゃいませ","surface":"いらっしゃいませ","role":"intro"}] },
     { "who": "jihu", "s": "コーヒーをお[願|ねが]いします。", "ko": "커피 부탁합니다.", "targets": [] },
@@ -124,6 +126,7 @@ CURRICULUM.push(
   "chars": ["minjun", "hana"],
   "cast": { "minjun": "민준", "hana": "하나" },
   "goal": "1그룹 て형 음편(いて/いで/って/んで/して)과 行って를 대화에서 확인한다.",
+  "conjTables": ["v-onbin"],
   "lines": [
     { "who": "hana", "s": "[昨日|きのう]、[宿題|しゅくだい]を[書|か]いてからゲームしたよ。", "ko": "어제 숙제 쓰고 나서 게임했어.", "targets": [] },
     { "who": "minjun", "s": "いいね。[私|わたし]は[海|うみ]で[泳|およ]いで、[疲|つか]れたよ。", "ko": "좋네. 나는 바다에서 수영해서 피곤해.", "targets": [] },
@@ -151,6 +154,7 @@ CURRICULUM.push(
   "chars": ["hana", "jihu"],
   "cast": { "hana": "하나", "jihu": "유우키" },
   "goal": "ている/てある/ておく/てしまう/てみる/ていく/てくる/てくれる/てもらう/てあげる/ていただく를 대화에서 확인한다.",
+  "conjTables": ["v-hojo"],
   "lines": [
     { "who": "hana", "s": "ユウキはもう[来|き]てる？[私|わたし]はここで[待|ま]っているよ。", "ko": "유우키는 벌써 와 있어? 나는 여기서 기다리고 있어.", "targets": [] },
     { "who": "jihu", "s": "うん、[予約|よやく]はもうしてあるよ。", "ko": "응, 예약은 이미 해 뒀어.", "targets": [] },
@@ -179,6 +183,7 @@ CURRICULUM.push(
   "chars": ["minjun", "jihu"],
   "cast": { "minjun": "민준", "jihu": "유우키" },
   "goal": "날짜의 특수 읽기(ついたち~とおか, はつか, しがつ 등)를 대화에서 확인한다.",
+  "conjTables": ["w-cal-full","w-date"],
   "lines": [
     { "who": "minjun", "s": "[今日|きょう]は[何日|なんにち]？", "ko": "오늘은 며칠이야?", "targets": [] },
     { "who": "jihu", "s": "[四月|しがつ][一日|ついたち]だよ。", "ko": "4월 1일이야.", "targets": [] },
@@ -206,6 +211,7 @@ CURRICULUM.push(
   "chars": ["hana", "minjun"],
   "cast": { "hana": "하나", "minjun": "민준" },
   "goal": "시각(よじ/しちじ/くじ)과 분(ぷん/ふん)의 특수 읽기를 대화에서 확인한다.",
+  "conjTables": ["w-time-full"],
   "lines": [
     { "who": "hana", "s": "[今|いま][何時|なんじ]？", "ko": "지금 몇 시야?", "targets": [] },
     { "who": "minjun", "s": "[四時|よじ][十分|じゅっぷん]だよ。", "ko": "4시 10분이야.", "targets": [] },
@@ -234,6 +240,7 @@ CURRICULUM.push(
   "chars": ["hana", "minjun"],
   "cast": { "hana": "하나", "minjun": "민준" },
   "goal": "자동사·타동사 짝을 대화에서 구별한다.",
+  "conjTables": ["v-jita"],
   "lines": [
     { "who": "hana", "s": "ドアが[開|あ]いたよ。[窓|まど]を[開|あ]けてくれる？", "ko": "문이 열렸어. 창문 열어줄래?", "targets": [] },
     { "who": "minjun", "s": "うん。[店|みせ]がもう[閉|し]まるから、ドアを[閉|し]めて[行|い]こう。", "ko": "응. 가게가 이제 닫히니까 문 닫고 가자.", "targets": [] },
@@ -266,6 +273,7 @@ CURRICULUM.push(
   "chars": ["jihu", "hana"],
   "cast": { "jihu": "유우키", "hana": "하나" },
   "goal": "조건형·조동사·코소아도 표현을 대화에서 확인한다.",
+  "conjTables": ["c-cond","x-aux"],
   "lines": [
     { "who": "hana", "s": "[雨|あめ]が[降|ふ]ると、ここは[込|こ]むね。", "ko": "비가 오면 여기는 붐비네.", "targets": [] },
     { "who": "jihu", "s": "[安|やす]ければ[買|か]うし、[時間|じかん]があったら[行|い]こう。", "ko": "싸면 사고, 시간이 있으면 가자.", "targets": [] },
@@ -294,6 +302,7 @@ CURRICULUM.push(
   "chars": ["sato", "jihu"],
   "cast": { "sato": "점장", "jihu": "유우키" },
   "goal": "의문사·부사호응·기본 경어 표현을 대화에서 확인한다.",
+  "conjTables": ["w-q"],
   "lines": [
     { "who": "jihu", "s": "すみません、[何|なに]を[探|さが]せばいいですか。", "ko": "죄송한데, 뭘 찾으면 될까요?", "targets": [] },
     { "who": "sato", "s": "[誰|だれ]が[使|つか]いますか。いつ[必要|ひつよう]ですか。", "ko": "누가 쓰나요? 언제 필요하세요?", "targets": [] },
@@ -322,6 +331,7 @@ CURRICULUM.push(
   "chars": ["sato", "jihu"],
   "cast": { "sato": "점장", "jihu": "유우키" },
   "goal": "사람·개수·잔·병·장·권·벌·층·회·나이·금액 조수사를 확인한다.",
+  "conjTables": ["w-cnt-full"],
   "lines": [
     { "who": "jihu", "s": "[友達|ともだち]は[二人|ふたり]で、[子|こ]どもは[三人|さんにん]います。", "ko": "친구는 두 명이고, 아이는 세 명 있어요.", "targets": [] },
     { "who": "sato", "s": "りんごは[一|ひと]つから[買|か]えますよ。", "ko": "사과는 하나부터 살 수 있어요.", "targets": [] },
@@ -405,6 +415,7 @@ CURRICULUM.push(
   "chars": ["hana", "jihu"],
   "cast": { "hana": "하나", "jihu": "유우키" },
   "goal": "숙자훈과 아테지 표현을 대화에서 확인한다.",
+  "conjTables": ["w-jukujikun"],
   "lines": [
     { "who": "hana", "s": "[今日|きょう]は[暑|あつ]いね。[明日|あした]はどう？", "ko": "오늘은 덥네. 내일은 어때?", "targets": [] },
     { "who": "jihu", "s": "[昨日|きのう]よりましだよ。[一昨日|おととい]は[雨|あめ]だった。", "ko": "어제보다 나아. 그저께는 비였어.", "targets": [] },
@@ -459,6 +470,7 @@ CURRICULUM.push(
   "chars": ["hana", "minjun"],
   "cast": { "hana": "하나", "minjun": "민준" },
   "goal": "부정·추량·가정과 호응하는 부사를 확인한다.",
+  "conjTables": ["w-adv"],
   "lines": [
     { "who": "hana", "s": "[最近|さいきん]、[全然|ぜんぜん][運動|うんどう]してない。", "ko": "요즘 전혀 운동 안 해.", "targets": [] },
     { "who": "minjun", "s": "[私|わたし]もあまり[寝|ね]てないよ。", "ko": "나도 별로 못 잤어.", "targets": [] },
@@ -513,6 +525,7 @@ CURRICULUM.push(
   "chars": ["jihu", "hana"],
   "cast": { "jihu": "유우키", "hana": "하나" },
   "goal": "こそあど 지시어(これ/それ/あれ/どれ, この/その/あの/どの, ここ/そこ/あそこ/どこ 등)를 확인한다.",
+  "conjTables": ["w-kosoado"],
   "lines": [
     { "who": "hana", "s": "これ、かわいいね。それはどう？", "ko": "이거 귀엽다. 그건 어때?", "targets": [] },
     { "who": "jihu", "s": "あれもいいけど、どれが[一番|いちばん][安|やす]い？", "ko": "저것도 좋은데, 어느 게 제일 싸?", "targets": [] },
@@ -541,6 +554,7 @@ CURRICULUM.push(
   "chars": ["minjun", "hana"],
   "cast": { "minjun": "민준", "hana": "하나" },
   "goal": "기본 조수사 1~10(つ/人/本/枚/個)의 읽기를 확인한다.",
+  "conjTables": ["w-counter"],
   "lines": [
     { "who": "hana", "s": "りんごが[一|ひと]つあります。[二|ふた]つ[食|た]べる？", "ko": "사과가 하나 있어. 두 개 먹을래?", "targets": [] },
     { "who": "minjun", "s": "じゃあ[三|みっ]つに[分|わ]けよう。[一人|ひとり]じゃ[多|おお]いよ。", "ko": "그럼 세 개로 나누자. 혼자서는 많아.", "targets": [] },
@@ -568,6 +582,7 @@ CURRICULUM.push(
   "chars": ["hana", "jihu"],
   "cast": { "hana": "하나", "jihu": "유우키" },
   "goal": "い형용사의 부정·과거·て형·부사형·조건형·양태·명사화를 확인한다.",
+  "conjTables": ["a-i"],
   "lines": [
     { "who": "hana", "s": "このバッグは[高|たか]いね。", "ko": "이 가방은 비싸네.", "targets": [] },
     { "who": "jihu", "s": "でも[高|たか]くないよ。セールだから。", "ko": "하지만 비싸지 않아. 세일이니까.", "targets": [] },
@@ -595,6 +610,7 @@ CURRICULUM.push(
   "chars": ["minjun", "jihu"],
   "cast": { "minjun": "민준", "jihu": "유우키" },
   "goal": "な형용사와 명사문의 현재/과거/부정/조건/연결을 확인한다.",
+  "conjTables": ["a-na"],
   "lines": [
     { "who": "minjun", "s": "この[教室|きょうしつ]は[静|しず]かだね。", "ko": "이 교실은 조용하네.", "targets": [] },
     { "who": "jihu", "s": "うん、[静|しず]かです。[昨日|きのう]はにぎやかだったけど。", "ko": "응, 조용해요. 어제는 떠들썩했지만.", "targets": [] },
@@ -622,6 +638,7 @@ CURRICULUM.push(
   "chars": ["ken", "jihu"],
   "cast": { "ken": "켄", "jihu": "유우키" },
   "goal": "접속 형태와 조건 4형을 대화에서 확인한다.",
+  "conjTables": ["c-form"],
   "lines": [
     { "who": "ken", "s": "[駅|えき]に[着|つ]くなら、[電話|でんわ]して。", "ko": "역에 도착하면 전화해.", "targets": [] },
     { "who": "jihu", "s": "うん。[着|つ]いたらすぐ[電話|でんわ]する。", "ko": "응. 도착하면 바로 전화할게.", "targets": [] },
@@ -677,6 +694,7 @@ CURRICULUM.push(
   "chars": ["jihu", "minjun"],
   "cast": { "jihu": "유우키", "minjun": "민준" },
   "goal": "전문(そうだ)·보통형·접속 형태를 대화에서 확인한다.",
+  "conjTables": ["a-futsu"],
   "lines": [
     { "who": "minjun", "s": "[明日|あした]は[雨|あめ]が[降|ふ]るそうだよ。", "ko": "내일 비가 온대.", "targets": [] },
     { "who": "jihu", "s": "[先生|せんせい]が[言|い]うには、テストは[易|やさ]しいそうだ。", "ko": "선생님이 말하기로는 시험이 쉽대.", "targets": [] },
@@ -893,6 +911,7 @@ CURRICULUM.push(
   "chars": ["ken", "jihu"],
   "cast": { "ken": "켄", "jihu": "유우키" },
   "goal": "する/来る의 기본·부정·가능·의지·명령·조건 활용을 확인한다.",
+  "conjTables": ["v-g3"],
   "lines": [
     { "who": "ken", "s": "[今日|きょう]は[宿題|しゅくだい]をする？", "ko": "오늘 숙제 할 거야?", "targets": [] },
     { "who": "jihu", "s": "うん、あとでします。でも[今|いま]はしない。", "ko": "응, 나중에 할게. 하지만 지금은 안 해.", "targets": [] },
@@ -1055,6 +1074,7 @@ CURRICULUM.push(
   "chars": ["hana", "jihu"],
   "cast": { "hana": "하나", "jihu": "유우키" },
   "goal": "くれる/もらう/あげる/くださる의 대응을 확인한다.",
+  "conjTables": ["c-juju"],
   "lines": [
     { "who": "hana", "s": "[友達|ともだち]がプレゼントをくれたよ。", "ko": "친구가 선물을 줬어.", "targets": [] },
     { "who": "jihu", "s": "いいね。[私|わたし]も[友達|ともだち]に[本|ほん]をあげたよ。", "ko": "좋네. 나도 친구에게 책을 줬어.", "targets": [] },
@@ -1352,6 +1372,7 @@ CURRICULUM.push(
   "chars": ["jihu", "tanaka"],
   "cast": { "jihu": "유우키", "tanaka": "다나카" },
   "goal": "기본 동사의 존경어/겸양어를 확인한다.",
+  "conjTables": ["k-tbl"],
   "lines": [
     { "who": "jihu", "s": "[先生|せんせい]は[今|いま]いらっしゃいますか。", "ko": "선생님은 지금 계세요?", "targets": [] },
     { "who": "tanaka", "s": "はい、います。もうすぐ[来|き]ますよ。", "ko": "네, 계세요. 곧 오실 거예요.", "targets": [] },
@@ -1676,6 +1697,7 @@ CURRICULUM.push(
   "chars": ["ken", "hana"],
   "cast": { "ken": "켄", "hana": "하나" },
   "goal": "가능형과 ば 조건의 1그룹 형태를 마무리 확인한다.",
+  "conjTables": ["v-grp","v-g1","v-g2","v-g3","v-onbin","v-jita","v-hojo","a-i","a-na","a-futsu","c-form","c-cond","c-juju","x-aux","k-tbl","k-baito","w-kosoado","w-counter","w-date","w-q","w-adv","w-cal-full","w-time-full","w-cnt-full","w-jukujikun"],
   "lines": [
     { "who": "ken", "s": "[日本語|にほんご]が[読|よ]めるようになったよ。", "ko": "일본어를 읽을 수 있게 됐어.", "targets": [] },
     { "who": "hana", "s": "すごいね。[漢字|かんじ]も[書|か]ける？", "ko": "대단하네. 한자도 쓸 수 있어?", "targets": [] },
@@ -1689,6 +1711,8 @@ CURRICULUM.push(
   ],
   "points": [
     { "t": "가능/ば 마무리", "d": "読める/書ける/走れる, 降れば/よければ/行けば를 확인한다." }
+  ,
+    { "t": "활용표 커버(conjugation) 매핑", "d": "conjugation 25표 커버 매핑: v-grp 동사 3그룹 판별 / v-g1 1그룹(5단) 활용 총람 / v-g2 2그룹(1단) 활용 총람 / v-g3 3그룹 する·来る 활용 총람 / v-onbin て형 음편(音便) 규칙 / v-jita 자동사·타동사 짝 / v-hojo て형+보조동사 정리 / a-i い형용사 활용 / a-na な형용사·명사문 활용 / a-futsu 보통형(普通形) 총람 / c-form 접속 형태별 대표 표현 / c-cond 조건 4형 비교 / c-juju 수수(授受) 표현 방향 / x-aux 조동사·문말 표현의 활용 유형 / k-tbl 경어 대응표 / k-baito バイト敬語 / w-kosoado 지시어 코소아도(こそあど) / w-counter 조수사(助数詞) 읽기 / w-date 날짜·시간 읽기의 예외 / w-q 의문사 정리 / w-adv 부사 호응(呼応の副詞) / w-cal-full 달력 날짜 완전표 / w-time-full 시각·시간 완전표 / w-cnt-full 상황별 실전 조수사 완전표 / w-jukujikun 숙자훈·아테지 필수 60선 총람" }
   ],
   "tags": []
 }
