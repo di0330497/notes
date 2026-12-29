@@ -1,0 +1,3931 @@
+{
+  "total": 232,
+  "covered": 232,
+  "missing": 0,
+  "rows": [
+    {
+      "table": "v-grp",
+      "tableName": "동사 3그룹 판별",
+      "row": 0,
+      "label": "3그룹 (불규칙)",
+      "covered": true,
+      "found": [
+        "来る",
+        "勉強する",
+        "持ってくる"
+      ],
+      "sample": [
+        "来る",
+        "勉強する",
+        "持ってくる"
+      ]
+    },
+    {
+      "table": "v-grp",
+      "tableName": "동사 3그룹 판별",
+      "row": 1,
+      "label": "2그룹 (1단동사)",
+      "covered": true,
+      "found": [
+        "食べる",
+        "見る",
+        "起きる",
+        "教える"
+      ],
+      "sample": [
+        "食べる",
+        "見る",
+        "起きる",
+        "教える"
+      ]
+    },
+    {
+      "table": "v-grp",
+      "tableName": "동사 3그룹 판별",
+      "row": 2,
+      "label": "1그룹 (5단동사)",
+      "covered": true,
+      "found": [
+        "書く",
+        "飲む",
+        "買う",
+        "乗る"
+      ],
+      "sample": [
+        "書く",
+        "飲む",
+        "買う",
+        "乗る"
+      ]
+    },
+    {
+      "table": "v-grp",
+      "tableName": "동사 3그룹 판별",
+      "row": 3,
+      "label": "예외 — 겉보기 2그룹, 실제 1그룹",
+      "covered": true,
+      "found": [
+        "帰る",
+        "入る",
+        "走る",
+        "切る"
+      ],
+      "sample": [
+        "帰る",
+        "入る",
+        "走る",
+        "切る",
+        "知る",
+        "要る"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 0,
+      "label": "사전형",
+      "covered": true,
+      "found": [
+        "書く",
+        "飲む",
+        "買う"
+      ],
+      "sample": [
+        "書く",
+        "飲む",
+        "買う"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 1,
+      "label": "ます형",
+      "covered": true,
+      "found": [
+        "書きます",
+        "飲みます",
+        "買います"
+      ],
+      "sample": [
+        "書きます",
+        "飲みます",
+        "買います"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 2,
+      "label": "ない형",
+      "covered": true,
+      "found": [
+        "書かない",
+        "飲まない",
+        "買わない"
+      ],
+      "sample": [
+        "書かない",
+        "飲まない",
+        "買わない"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 3,
+      "label": "て형",
+      "covered": true,
+      "found": [
+        "書いて",
+        "飲んで",
+        "買って"
+      ],
+      "sample": [
+        "書いて",
+        "飲んで",
+        "買って"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 4,
+      "label": "た형",
+      "covered": true,
+      "found": [
+        "書いた",
+        "飲んだ",
+        "買った"
+      ],
+      "sample": [
+        "書いた",
+        "飲んだ",
+        "買った"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 5,
+      "label": "가능형",
+      "covered": true,
+      "found": [
+        "飲める",
+        "買える"
+      ],
+      "sample": [
+        "書ける",
+        "飲める",
+        "買える"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 6,
+      "label": "의지형",
+      "covered": true,
+      "found": [
+        "書こう",
+        "飲もう",
+        "買おう"
+      ],
+      "sample": [
+        "書こう",
+        "飲もう",
+        "買おう"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 7,
+      "label": "명령형",
+      "covered": true,
+      "found": [
+        "書け",
+        "飲め",
+        "買え"
+      ],
+      "sample": [
+        "書け",
+        "飲め",
+        "買え"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 8,
+      "label": "금지형",
+      "covered": true,
+      "found": [
+        "書くな",
+        "買うな"
+      ],
+      "sample": [
+        "書くな",
+        "飲むな",
+        "買うな"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 9,
+      "label": "조건형 ば",
+      "covered": true,
+      "found": [
+        "書けば",
+        "飲めば",
+        "買えば"
+      ],
+      "sample": [
+        "書けば",
+        "飲めば",
+        "買えば"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 10,
+      "label": "수동형",
+      "covered": true,
+      "found": [
+        "書かれる",
+        "飲まれる",
+        "買われる"
+      ],
+      "sample": [
+        "書かれる",
+        "飲まれる",
+        "買われる"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 11,
+      "label": "사역형",
+      "covered": true,
+      "found": [
+        "せる"
+      ],
+      "sample": [
+        "せる",
+        "書かせる",
+        "飲ませる",
+        "買わせる"
+      ]
+    },
+    {
+      "table": "v-g1",
+      "tableName": "1그룹(5단) 활용 총람",
+      "row": 12,
+      "label": "사역수동형",
+      "covered": true,
+      "found": [
+        "される"
+      ],
+      "sample": [
+        "される",
+        "書かされる",
+        "飲まされる",
+        "買わされる"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 0,
+      "label": "사전형",
+      "covered": true,
+      "found": [
+        "食べる",
+        "見る"
+      ],
+      "sample": [
+        "食べる",
+        "見る"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 1,
+      "label": "ます형",
+      "covered": true,
+      "found": [
+        "食べます",
+        "見ます"
+      ],
+      "sample": [
+        "食べます",
+        "見ます"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 2,
+      "label": "ない형",
+      "covered": true,
+      "found": [
+        "食べない",
+        "見ない"
+      ],
+      "sample": [
+        "食べない",
+        "見ない"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 3,
+      "label": "て형",
+      "covered": true,
+      "found": [
+        "食べて",
+        "見て"
+      ],
+      "sample": [
+        "食べて",
+        "見て"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 4,
+      "label": "た형",
+      "covered": true,
+      "found": [
+        "食べた",
+        "見た"
+      ],
+      "sample": [
+        "食べた",
+        "見た"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 5,
+      "label": "가능형",
+      "covered": true,
+      "found": [
+        "食べられる",
+        "見られる"
+      ],
+      "sample": [
+        "食べられる",
+        "見られる"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 6,
+      "label": "의지형",
+      "covered": true,
+      "found": [
+        "食べよう",
+        "見よう"
+      ],
+      "sample": [
+        "食べよう",
+        "見よう"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 7,
+      "label": "명령형",
+      "covered": true,
+      "found": [
+        "食べろ",
+        "見ろ"
+      ],
+      "sample": [
+        "食べろ",
+        "見ろ"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 8,
+      "label": "금지형",
+      "covered": true,
+      "found": [
+        "見るな"
+      ],
+      "sample": [
+        "食べるな",
+        "見るな"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 9,
+      "label": "조건형 ば",
+      "covered": true,
+      "found": [
+        "れば",
+        "食べれば",
+        "見れば"
+      ],
+      "sample": [
+        "れば",
+        "食べれば",
+        "見れば"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 10,
+      "label": "수동형",
+      "covered": true,
+      "found": [
+        "食べられる",
+        "見られる"
+      ],
+      "sample": [
+        "食べられる",
+        "見られる"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 11,
+      "label": "사역형",
+      "covered": true,
+      "found": [
+        "させる",
+        "食べさせる"
+      ],
+      "sample": [
+        "させる",
+        "食べさせる",
+        "見させる"
+      ]
+    },
+    {
+      "table": "v-g2",
+      "tableName": "2그룹(1단) 활용 총람",
+      "row": 12,
+      "label": "사역수동형",
+      "covered": true,
+      "found": [
+        "させられる",
+        "食べさせられる"
+      ],
+      "sample": [
+        "させられる",
+        "食べさせられる",
+        "見させられる"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 0,
+      "label": "사전형",
+      "covered": true,
+      "found": [
+        "来る"
+      ],
+      "sample": [
+        "来る"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 1,
+      "label": "ます형",
+      "covered": true,
+      "found": [
+        "来ます"
+      ],
+      "sample": [
+        "来ます"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 2,
+      "label": "ない형",
+      "covered": true,
+      "found": [
+        "しない",
+        "来ない"
+      ],
+      "sample": [
+        "しない",
+        "来ない"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 3,
+      "label": "て형",
+      "covered": true,
+      "found": [
+        "来て"
+      ],
+      "sample": [
+        "来て"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 4,
+      "label": "た형",
+      "covered": true,
+      "found": [
+        "来た"
+      ],
+      "sample": [
+        "来た"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 5,
+      "label": "가능형",
+      "covered": true,
+      "found": [
+        "来られる"
+      ],
+      "sample": [
+        "来られる",
+        "来れる"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 6,
+      "label": "의지형",
+      "covered": true,
+      "found": [
+        "しよう",
+        "来よう"
+      ],
+      "sample": [
+        "しよう",
+        "来よう"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 7,
+      "label": "명령형",
+      "covered": true,
+      "found": [
+        "しろ",
+        "せよ",
+        "来い"
+      ],
+      "sample": [
+        "しろ",
+        "せよ",
+        "来い"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 8,
+      "label": "금지형",
+      "covered": true,
+      "found": [
+        "するな"
+      ],
+      "sample": [
+        "するな",
+        "来るな"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 9,
+      "label": "조건형 ば",
+      "covered": true,
+      "found": [
+        "すれば",
+        "来れば"
+      ],
+      "sample": [
+        "すれば",
+        "来れば"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 10,
+      "label": "수동형",
+      "covered": true,
+      "found": [
+        "される",
+        "来られる"
+      ],
+      "sample": [
+        "される",
+        "来られる"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 11,
+      "label": "사역형",
+      "covered": true,
+      "found": [
+        "させる"
+      ],
+      "sample": [
+        "させる",
+        "来させる"
+      ]
+    },
+    {
+      "table": "v-g3",
+      "tableName": "3그룹 する·来る 활용 총람",
+      "row": 12,
+      "label": "사역수동형",
+      "covered": true,
+      "found": [
+        "させられる"
+      ],
+      "sample": [
+        "させられる",
+        "来させられる"
+      ]
+    },
+    {
+      "table": "v-onbin",
+      "tableName": "て형 음편(音便) 규칙 — 1그룹 전용",
+      "row": 0,
+      "label": "く",
+      "covered": true,
+      "found": [
+        "いて",
+        "いた",
+        "書く",
+        "書いて"
+      ],
+      "sample": [
+        "いて",
+        "いた",
+        "書く",
+        "書いて",
+        "書いた"
+      ]
+    },
+    {
+      "table": "v-onbin",
+      "tableName": "て형 음편(音便) 규칙 — 1그룹 전용",
+      "row": 1,
+      "label": "ぐ",
+      "covered": true,
+      "found": [
+        "いで",
+        "いだ",
+        "泳ぐ",
+        "泳いで"
+      ],
+      "sample": [
+        "いで",
+        "いだ",
+        "泳ぐ",
+        "泳いで",
+        "泳いだ"
+      ]
+    },
+    {
+      "table": "v-onbin",
+      "tableName": "て형 음편(音便) 규칙 — 1그룹 전용",
+      "row": 2,
+      "label": "う · つ · る",
+      "covered": true,
+      "found": [
+        "った",
+        "買う",
+        "買って",
+        "待つ"
+      ],
+      "sample": [
+        "った",
+        "買う",
+        "買って",
+        "待つ",
+        "待って",
+        "乗る"
+      ]
+    },
+    {
+      "table": "v-onbin",
+      "tableName": "て형 음편(音便) 규칙 — 1그룹 전용",
+      "row": 3,
+      "label": "ぬ · ぶ · む",
+      "covered": true,
+      "found": [
+        "んで",
+        "んだ",
+        "死ぬ",
+        "遊ぶ"
+      ],
+      "sample": [
+        "んで",
+        "んだ",
+        "死ぬ",
+        "死んで",
+        "遊ぶ",
+        "遊んで"
+      ]
+    },
+    {
+      "table": "v-onbin",
+      "tableName": "て형 음편(音便) 규칙 — 1그룹 전용",
+      "row": 4,
+      "label": "す",
+      "covered": true,
+      "found": [
+        "話す",
+        "話して",
+        "話した"
+      ],
+      "sample": [
+        "話す",
+        "話して",
+        "話した"
+      ]
+    },
+    {
+      "table": "v-onbin",
+      "tableName": "て형 음편(音便) 규칙 — 1그룹 전용",
+      "row": 5,
+      "label": "예외 [行|い]く",
+      "covered": true,
+      "found": [
+        "行く",
+        "行って",
+        "行った"
+      ],
+      "sample": [
+        "行く",
+        "行って",
+        "行った",
+        "いいて"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 0,
+      "label": "[開|あ]く",
+      "covered": true,
+      "found": [
+        "開く",
+        "開ける"
+      ],
+      "sample": [
+        "開く",
+        "開ける"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 1,
+      "label": "[閉|し]まる",
+      "covered": true,
+      "found": [
+        "閉まる",
+        "閉める"
+      ],
+      "sample": [
+        "閉まる",
+        "閉める"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 2,
+      "label": "[始|はじ]まる",
+      "covered": true,
+      "found": [
+        "始まる",
+        "始める"
+      ],
+      "sample": [
+        "始まる",
+        "始める"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 3,
+      "label": "[終|お]わる",
+      "covered": true,
+      "found": [
+        "終わる",
+        "終える"
+      ],
+      "sample": [
+        "終わる",
+        "終える"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 4,
+      "label": "[入|はい]る",
+      "covered": true,
+      "found": [
+        "入る",
+        "入れる"
+      ],
+      "sample": [
+        "入る",
+        "入れる"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 5,
+      "label": "[出|で]る",
+      "covered": true,
+      "found": [
+        "出る",
+        "出す"
+      ],
+      "sample": [
+        "出る",
+        "出す"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 6,
+      "label": "[付|つ]く",
+      "covered": true,
+      "found": [
+        "付く",
+        "付ける"
+      ],
+      "sample": [
+        "付く",
+        "付ける"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 7,
+      "label": "[消|き]える",
+      "covered": true,
+      "found": [
+        "消える",
+        "消す"
+      ],
+      "sample": [
+        "消える",
+        "消す"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 8,
+      "label": "[落|お]ちる",
+      "covered": true,
+      "found": [
+        "落ちる",
+        "落とす"
+      ],
+      "sample": [
+        "落ちる",
+        "落とす"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 9,
+      "label": "[壊|こわ]れる",
+      "covered": true,
+      "found": [
+        "壊れる",
+        "壊す"
+      ],
+      "sample": [
+        "壊れる",
+        "壊す"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 10,
+      "label": "[集|あつ]まる",
+      "covered": true,
+      "found": [
+        "集める"
+      ],
+      "sample": [
+        "集まる",
+        "集める"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 11,
+      "label": "[決|き]まる",
+      "covered": true,
+      "found": [
+        "決まる",
+        "決める"
+      ],
+      "sample": [
+        "決まる",
+        "決める"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 12,
+      "label": "[変|か]わる",
+      "covered": true,
+      "found": [
+        "変わる",
+        "変える"
+      ],
+      "sample": [
+        "変わる",
+        "変える"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 13,
+      "label": "[止|と]まる",
+      "covered": true,
+      "found": [
+        "止まる",
+        "止める"
+      ],
+      "sample": [
+        "止まる",
+        "止める"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 14,
+      "label": "[並|なら]ぶ",
+      "covered": true,
+      "found": [
+        "並ぶ",
+        "並べる"
+      ],
+      "sample": [
+        "並ぶ",
+        "並べる"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 15,
+      "label": "[起|お]きる",
+      "covered": true,
+      "found": [
+        "起きる"
+      ],
+      "sample": [
+        "起きる",
+        "起こす"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 16,
+      "label": "[残|のこ]る",
+      "covered": true,
+      "found": [
+        "残る",
+        "残す"
+      ],
+      "sample": [
+        "残る",
+        "残す"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 17,
+      "label": "[届|とど]く",
+      "covered": true,
+      "found": [
+        "届く",
+        "届ける"
+      ],
+      "sample": [
+        "届く",
+        "届ける"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 18,
+      "label": "[増|ふ]える",
+      "covered": true,
+      "found": [
+        "増える",
+        "増やす"
+      ],
+      "sample": [
+        "増える",
+        "増やす"
+      ]
+    },
+    {
+      "table": "v-jita",
+      "tableName": "자동사 · 타동사 짝",
+      "row": 19,
+      "label": "[続|つづ]く",
+      "covered": true,
+      "found": [
+        "続く",
+        "続ける"
+      ],
+      "sample": [
+        "続く",
+        "続ける"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 0,
+      "label": "～ている",
+      "covered": true,
+      "found": [
+        "ている",
+        "待っている",
+        "てる"
+      ],
+      "sample": [
+        "ている",
+        "待っている",
+        "てる"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 1,
+      "label": "～てある",
+      "covered": true,
+      "found": [
+        "てある",
+        "書いてある"
+      ],
+      "sample": [
+        "てある",
+        "書いてある"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 2,
+      "label": "～ておく",
+      "covered": true,
+      "found": [
+        "ておく",
+        "買っておく",
+        "とく",
+        "どく"
+      ],
+      "sample": [
+        "ておく",
+        "買っておく",
+        "とく",
+        "どく"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 3,
+      "label": "～てしまう",
+      "covered": true,
+      "found": [
+        "てしまう",
+        "忘れてしまう",
+        "ちゃう",
+        "じゃう"
+      ],
+      "sample": [
+        "てしまう",
+        "忘れてしまう",
+        "ちゃう",
+        "じゃう"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 4,
+      "label": "～てみる",
+      "covered": true,
+      "found": [
+        "てみる",
+        "食べてみる"
+      ],
+      "sample": [
+        "てみる",
+        "食べてみる"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 5,
+      "label": "～ていく",
+      "covered": true,
+      "found": [
+        "ていく",
+        "持っていく",
+        "てく"
+      ],
+      "sample": [
+        "ていく",
+        "持っていく",
+        "てく"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 6,
+      "label": "～てくる",
+      "covered": true,
+      "found": [
+        "てくる",
+        "買ってくる"
+      ],
+      "sample": [
+        "てくる",
+        "買ってくる"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 7,
+      "label": "～てくれる",
+      "covered": true,
+      "found": [
+        "てくれる",
+        "教えてくれる",
+        "てくんない"
+      ],
+      "sample": [
+        "てくれる",
+        "教えてくれる",
+        "てくんない"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 8,
+      "label": "～てもらう",
+      "covered": true,
+      "found": [
+        "てもらう"
+      ],
+      "sample": [
+        "てもらう",
+        "教えてもらう"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 9,
+      "label": "～てあげる",
+      "covered": true,
+      "found": [
+        "てあげる"
+      ],
+      "sample": [
+        "てあげる",
+        "貸してあげる"
+      ]
+    },
+    {
+      "table": "v-hojo",
+      "tableName": "て형 + 보조동사 정리",
+      "row": 10,
+      "label": "～ていただく",
+      "covered": true,
+      "found": [
+        "ていただく"
+      ],
+      "sample": [
+        "ていただく",
+        "見ていただく"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 0,
+      "label": "사전형 · 명사수식",
+      "covered": true,
+      "found": [
+        "いい人"
+      ],
+      "sample": [
+        "高い本",
+        "いい人"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 1,
+      "label": "정중",
+      "covered": true,
+      "found": [
+        "高いです",
+        "いいです"
+      ],
+      "sample": [
+        "高いです",
+        "いいです"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 2,
+      "label": "부정",
+      "covered": true,
+      "found": [
+        "高くない",
+        "よくない"
+      ],
+      "sample": [
+        "高くない",
+        "よくない"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 3,
+      "label": "과거",
+      "covered": true,
+      "found": [
+        "高かった",
+        "よかった"
+      ],
+      "sample": [
+        "高かった",
+        "よかった"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 4,
+      "label": "과거부정",
+      "covered": true,
+      "found": [
+        "くなかった",
+        "高くなかった",
+        "よくなかった"
+      ],
+      "sample": [
+        "くなかった",
+        "高くなかった",
+        "よくなかった"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 5,
+      "label": "て형 (연결)",
+      "covered": true,
+      "found": [
+        "高くて",
+        "よくて"
+      ],
+      "sample": [
+        "高くて",
+        "よくて"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 6,
+      "label": "부사형",
+      "covered": true,
+      "found": [
+        "よく分かる"
+      ],
+      "sample": [
+        "高く売る",
+        "よく分かる"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 7,
+      "label": "조건형 ば",
+      "covered": true,
+      "found": [
+        "ければ",
+        "高ければ",
+        "よければ"
+      ],
+      "sample": [
+        "ければ",
+        "高ければ",
+        "よければ"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 8,
+      "label": "양태 そう",
+      "covered": true,
+      "found": [
+        "そう",
+        "高そう",
+        "よさそう"
+      ],
+      "sample": [
+        "そう",
+        "高そう",
+        "よさそう"
+      ]
+    },
+    {
+      "table": "a-i",
+      "tableName": "い형용사 활용",
+      "row": 9,
+      "label": "명사화 さ",
+      "covered": true,
+      "found": [
+        "高さ",
+        "よさ"
+      ],
+      "sample": [
+        "高さ",
+        "よさ"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 0,
+      "label": "현재 (반말)",
+      "covered": true,
+      "found": [
+        "静かだ",
+        "学生だ"
+      ],
+      "sample": [
+        "静かだ",
+        "学生だ"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 1,
+      "label": "현재 (정중)",
+      "covered": true,
+      "found": [
+        "静かです",
+        "学生です"
+      ],
+      "sample": [
+        "静かです",
+        "学生です"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 2,
+      "label": "부정",
+      "covered": true,
+      "found": [
+        "静かじゃない",
+        "ではない"
+      ],
+      "sample": [
+        "静かじゃない",
+        "ではない",
+        "学生じゃない"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 3,
+      "label": "과거",
+      "covered": true,
+      "found": [
+        "静かだった"
+      ],
+      "sample": [
+        "静かだった",
+        "学生だった"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 4,
+      "label": "과거부정",
+      "covered": true,
+      "found": [
+        "静かじゃなかった"
+      ],
+      "sample": [
+        "静かじゃなかった",
+        "学生じゃなかった"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 5,
+      "label": "명사수식",
+      "covered": true,
+      "found": [
+        "静か",
+        "学生"
+      ],
+      "sample": [
+        "静か",
+        "学生"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 6,
+      "label": "て형 (연결)",
+      "covered": true,
+      "found": [
+        "静か",
+        "学生"
+      ],
+      "sample": [
+        "静か",
+        "学生"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 7,
+      "label": "부사형",
+      "covered": true,
+      "found": [
+        "静か",
+        "歩く"
+      ],
+      "sample": [
+        "静か",
+        "歩く"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 8,
+      "label": "조건형",
+      "covered": true,
+      "found": [
+        "静かなら",
+        "学生なら"
+      ],
+      "sample": [
+        "静かなら",
+        "学生なら"
+      ]
+    },
+    {
+      "table": "a-na",
+      "tableName": "な형용사 · 명사문 활용",
+      "row": 9,
+      "label": "양태 そう",
+      "covered": true,
+      "found": [
+        "そう",
+        "静かそう"
+      ],
+      "sample": [
+        "そう",
+        "静かそう"
+      ]
+    },
+    {
+      "table": "a-futsu",
+      "tableName": "보통형(普通形) 총람",
+      "row": 0,
+      "label": "동사",
+      "covered": true,
+      "found": [
+        "行く",
+        "行かない",
+        "行った"
+      ],
+      "sample": [
+        "行く",
+        "行かない",
+        "行った",
+        "行かなかった"
+      ]
+    },
+    {
+      "table": "a-futsu",
+      "tableName": "보통형(普通形) 총람",
+      "row": 1,
+      "label": "い형용사",
+      "covered": true,
+      "found": [
+        "高い",
+        "高くない",
+        "高かった",
+        "高くなかった"
+      ],
+      "sample": [
+        "高い",
+        "高くない",
+        "高かった",
+        "高くなかった"
+      ]
+    },
+    {
+      "table": "a-futsu",
+      "tableName": "보통형(普通形) 총람",
+      "row": 2,
+      "label": "な형용사",
+      "covered": true,
+      "found": [
+        "静かだ",
+        "静かじゃない",
+        "静かだった",
+        "静かじゃなかった"
+      ],
+      "sample": [
+        "静かだ",
+        "静かじゃない",
+        "静かだった",
+        "静かじゃなかった"
+      ]
+    },
+    {
+      "table": "a-futsu",
+      "tableName": "보통형(普通形) 총람",
+      "row": 3,
+      "label": "명사",
+      "covered": true,
+      "found": [
+        "雨だ",
+        "雨じゃない",
+        "雨だった"
+      ],
+      "sample": [
+        "雨だ",
+        "雨じゃない",
+        "雨だった",
+        "雨じゃなかった"
+      ]
+    },
+    {
+      "table": "c-form",
+      "tableName": "접속 형태별 대표 표현",
+      "row": 0,
+      "label": "사전형",
+      "covered": true,
+      "found": [
+        "ことができる",
+        "つもりだ",
+        "前に",
+        "ところだ"
+      ],
+      "sample": [
+        "ことができる",
+        "つもりだ",
+        "前に",
+        "ところだ",
+        "べきだ"
+      ]
+    },
+    {
+      "table": "c-form",
+      "tableName": "접속 형태별 대표 표현",
+      "row": 1,
+      "label": "ます형 (연용형)",
+      "covered": true,
+      "found": [
+        "たい",
+        "なさい",
+        "始める"
+      ],
+      "sample": [
+        "たい",
+        "なさい",
+        "始める"
+      ]
+    },
+    {
+      "table": "c-form",
+      "tableName": "접속 형태별 대표 표현",
+      "row": 2,
+      "label": "て형",
+      "covered": true,
+      "found": [
+        "ている",
+        "てある",
+        "ておく",
+        "てしまう"
+      ],
+      "sample": [
+        "ている",
+        "てある",
+        "ておく",
+        "てしまう",
+        "てから",
+        "てもいい"
+      ]
+    },
+    {
+      "table": "c-form",
+      "tableName": "접속 형태별 대표 표현",
+      "row": 3,
+      "label": "た형",
+      "covered": true,
+      "found": [
+        "たことがある",
+        "たあとで",
+        "たまま",
+        "たばかり"
+      ],
+      "sample": [
+        "たことがある",
+        "たあとで",
+        "たまま",
+        "たばかり",
+        "たきり"
+      ]
+    },
+    {
+      "table": "c-form",
+      "tableName": "접속 형태별 대표 표현",
+      "row": 4,
+      "label": "ない형",
+      "covered": true,
+      "found": [
+        "ないでください",
+        "なければならない",
+        "ないうちに",
+        "ないで"
+      ],
+      "sample": [
+        "ないでください",
+        "なければならない",
+        "ないうちに",
+        "ないで",
+        "ずに"
+      ]
+    },
+    {
+      "table": "c-form",
+      "tableName": "접속 형태별 대표 표현",
+      "row": 5,
+      "label": "보통형",
+      "covered": true,
+      "found": [
+        "思う",
+        "そうだ",
+        "らしい",
+        "かもしれない"
+      ],
+      "sample": [
+        "思う",
+        "そうだ",
+        "らしい",
+        "かもしれない",
+        "でしょう",
+        "んです"
+      ]
+    },
+    {
+      "table": "c-form",
+      "tableName": "접속 형태별 대표 표현",
+      "row": 6,
+      "label": "명사수식형",
+      "covered": true,
+      "found": [
+        "とき",
+        "わけ",
+        "ようだ"
+      ],
+      "sample": [
+        "とき",
+        "わけ",
+        "ようだ",
+        "ばあい"
+      ]
+    },
+    {
+      "table": "c-form",
+      "tableName": "접속 형태별 대표 표현",
+      "row": 7,
+      "label": "어간",
+      "covered": true,
+      "found": [
+        "そうだ",
+        "がる"
+      ],
+      "sample": [
+        "そうだ",
+        "がる"
+      ]
+    },
+    {
+      "table": "c-cond",
+      "tableName": "조건 4형 비교 — と · ば · たら · なら",
+      "row": 0,
+      "label": "と",
+      "covered": true,
+      "found": [
+        "ない"
+      ],
+      "sample": [
+        "ない"
+      ]
+    },
+    {
+      "table": "c-cond",
+      "tableName": "조건 4형 비교 — と · ば · たら · なら",
+      "row": 1,
+      "label": "ば",
+      "covered": true,
+      "found": [
+        "ばよかった"
+      ],
+      "sample": [
+        "ばよかった"
+      ]
+    },
+    {
+      "table": "c-cond",
+      "tableName": "조건 4형 비교 — と · ば · たら · なら",
+      "row": 2,
+      "label": "たら",
+      "covered": true,
+      "found": [
+        "たら"
+      ],
+      "sample": [
+        "たら"
+      ]
+    },
+    {
+      "table": "c-cond",
+      "tableName": "조건 4형 비교 — と · ば · たら · なら",
+      "row": 3,
+      "label": "なら",
+      "covered": true,
+      "found": [
+        "なら"
+      ],
+      "sample": [
+        "なら"
+      ]
+    },
+    {
+      "table": "c-juju",
+      "tableName": "수수(授受) 표현 방향",
+      "row": 0,
+      "label": "あげる",
+      "covered": true,
+      "found": [
+        "あげる",
+        "やる"
+      ],
+      "sample": [
+        "あげる",
+        "差し上げる",
+        "やる"
+      ]
+    },
+    {
+      "table": "c-juju",
+      "tableName": "수수(授受) 표현 방향",
+      "row": 1,
+      "label": "くれる",
+      "covered": true,
+      "found": [
+        "くれる",
+        "くださる"
+      ],
+      "sample": [
+        "くれる",
+        "くださる"
+      ]
+    },
+    {
+      "table": "c-juju",
+      "tableName": "수수(授受) 표현 방향",
+      "row": 2,
+      "label": "もらう",
+      "covered": true,
+      "found": [
+        "もらう",
+        "いただく"
+      ],
+      "sample": [
+        "もらう",
+        "いただく"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 0,
+      "label": "～たい (희망)",
+      "covered": true,
+      "found": [
+        "たい",
+        "食べたい",
+        "食べたかった"
+      ],
+      "sample": [
+        "たい",
+        "食べたい",
+        "食べたくない",
+        "食べたかった"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 1,
+      "label": "～ない (부정)",
+      "covered": true,
+      "found": [
+        "行かない"
+      ],
+      "sample": [
+        "行かない",
+        "行かなかった",
+        "行かなくて"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 2,
+      "label": "～(ら)れる (수동·가능·존경)",
+      "covered": true,
+      "found": [
+        "見られる"
+      ],
+      "sample": [
+        "見られる",
+        "見られない",
+        "見られた"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 3,
+      "label": "～(さ)せる (사역)",
+      "covered": true,
+      "found": [
+        "せる",
+        "行かせる"
+      ],
+      "sample": [
+        "せる",
+        "行かせる",
+        "行かせない",
+        "行かせて"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 4,
+      "label": "～そうだ (양태 · ~해 보인다)",
+      "covered": true,
+      "found": [
+        "そうだ",
+        "おいしそうだ",
+        "おいしそうな"
+      ],
+      "sample": [
+        "そうだ",
+        "おいしそうだ",
+        "おいしそうな",
+        "おいしそうに"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 5,
+      "label": "～そうだ (전문 · ~라고 한다)",
+      "covered": true,
+      "found": [
+        "そうだ",
+        "降るそうだ"
+      ],
+      "sample": [
+        "そうだ",
+        "降るそうだ",
+        "降るそうな"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 6,
+      "label": "～ようだ (비유 · 추측)",
+      "covered": true,
+      "found": [
+        "ようだ"
+      ],
+      "sample": [
+        "ようだ",
+        "雨のようだ",
+        "雨のような",
+        "雨のように"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 7,
+      "label": "～らしい (추정 · 전형)",
+      "covered": true,
+      "found": [
+        "らしい"
+      ],
+      "sample": [
+        "らしい",
+        "学生らしい",
+        "学生らしくない"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 8,
+      "label": "～はずだ (당연)",
+      "covered": true,
+      "found": [
+        "はずだ",
+        "来るはずだ",
+        "来るはずがない"
+      ],
+      "sample": [
+        "はずだ",
+        "来るはずだ",
+        "来るはずだった",
+        "来るはずがない"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 9,
+      "label": "～べきだ (당위)",
+      "covered": true,
+      "found": [
+        "べきだ",
+        "すべき"
+      ],
+      "sample": [
+        "べきだ",
+        "すべき",
+        "行くべきだ",
+        "行くべきだった"
+      ]
+    },
+    {
+      "table": "x-aux",
+      "tableName": "조동사 · 문말 표현의 활용 유형",
+      "row": 10,
+      "label": "～みたいだ (구어 추측)",
+      "covered": true,
+      "found": [
+        "みたいだ",
+        "雨みたいに"
+      ],
+      "sample": [
+        "みたいだ",
+        "雨みたいだ",
+        "雨みたいな",
+        "雨みたいに"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 0,
+      "label": "いる",
+      "covered": true,
+      "found": [
+        "いらっしゃる",
+        "おる",
+        "います"
+      ],
+      "sample": [
+        "いらっしゃる",
+        "おいでになる",
+        "おる",
+        "います"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 1,
+      "label": "[行|い]く · [来|く]る",
+      "covered": true,
+      "found": [
+        "行く",
+        "来る",
+        "いらっしゃる",
+        "参る"
+      ],
+      "sample": [
+        "行く",
+        "来る",
+        "いらっしゃる",
+        "お越しになる",
+        "参る",
+        "伺う"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 2,
+      "label": "する",
+      "covered": true,
+      "found": [
+        "なさる",
+        "いたす"
+      ],
+      "sample": [
+        "なさる",
+        "いたす"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 3,
+      "label": "[言|い]う",
+      "covered": true,
+      "found": [
+        "言う",
+        "おっしゃる",
+        "申す",
+        "申し上げる"
+      ],
+      "sample": [
+        "言う",
+        "おっしゃる",
+        "申す",
+        "申し上げる",
+        "言います"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 4,
+      "label": "[食|た]べる · [飲|の]む",
+      "covered": true,
+      "found": [
+        "食べる",
+        "飲む",
+        "召し上がる",
+        "いただく"
+      ],
+      "sample": [
+        "食べる",
+        "飲む",
+        "召し上がる",
+        "いただく",
+        "食べます"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 5,
+      "label": "[見|み]る",
+      "covered": true,
+      "found": [
+        "見る",
+        "ご覧になる",
+        "拝見する",
+        "見ます"
+      ],
+      "sample": [
+        "見る",
+        "ご覧になる",
+        "拝見する",
+        "見ます"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 6,
+      "label": "[聞|き]く",
+      "covered": true,
+      "found": [
+        "聞く",
+        "伺う",
+        "承る",
+        "聞きます"
+      ],
+      "sample": [
+        "聞く",
+        "お聞きになる",
+        "伺う",
+        "承る",
+        "聞きます"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 7,
+      "label": "[知|し]っている",
+      "covered": true,
+      "found": [
+        "知っている",
+        "知っています"
+      ],
+      "sample": [
+        "知っている",
+        "ご存じだ",
+        "存じております",
+        "知っています"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 8,
+      "label": "[会|あ]う",
+      "covered": true,
+      "found": [
+        "会う",
+        "会います"
+      ],
+      "sample": [
+        "会う",
+        "お会いになる",
+        "お目にかかる",
+        "会います"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 9,
+      "label": "あげる",
+      "covered": true,
+      "found": [
+        "あげる",
+        "あげます"
+      ],
+      "sample": [
+        "あげる",
+        "差し上げる",
+        "あげます"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 10,
+      "label": "もらう",
+      "covered": true,
+      "found": [
+        "もらう",
+        "いただく",
+        "もらいます"
+      ],
+      "sample": [
+        "もらう",
+        "いただく",
+        "頂戴する",
+        "もらいます"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 11,
+      "label": "くれる",
+      "covered": true,
+      "found": [
+        "くれる",
+        "くださる",
+        "くれます"
+      ],
+      "sample": [
+        "くれる",
+        "くださる",
+        "くれます"
+      ]
+    },
+    {
+      "table": "k-tbl",
+      "tableName": "경어 대응표 — 핵심 동사",
+      "row": 12,
+      "label": "[思|おも]う",
+      "covered": true,
+      "found": [
+        "思う",
+        "思います"
+      ],
+      "sample": [
+        "思う",
+        "思し召す",
+        "存じる",
+        "思います"
+      ]
+    },
+    {
+      "table": "k-baito",
+      "tableName": "バイト敬語 — 자주 쓰지만 어긋난 경어",
+      "row": 0,
+      "label": "よろしかったでしょうか",
+      "covered": true,
+      "found": [
+        "よろしかったでしょうか",
+        "よろしいでしょうか"
+      ],
+      "sample": [
+        "よろしかったでしょうか",
+        "よろしいでしょうか"
+      ]
+    },
+    {
+      "table": "k-baito",
+      "tableName": "バイト敬語 — 자주 쓰지만 어긋난 경어",
+      "row": 1,
+      "label": "こちらコーヒーになります",
+      "covered": true,
+      "found": [
+        "こちらコーヒーになります",
+        "こちらがコーヒーでございます"
+      ],
+      "sample": [
+        "こちらコーヒーになります",
+        "こちらがコーヒーでございます"
+      ]
+    },
+    {
+      "table": "k-baito",
+      "tableName": "バイト敬語 — 자주 쓰지만 어긋난 경어",
+      "row": 2,
+      "label": "1000[円|えん]からお[預|あず]かりします",
+      "covered": true,
+      "found": [
+        "円からお預かりします",
+        "円お預かりします"
+      ],
+      "sample": [
+        "円からお預かりします",
+        "円お預かりします"
+      ]
+    },
+    {
+      "table": "k-baito",
+      "tableName": "バイト敬語 — 자주 쓰지만 어긋난 경어",
+      "row": 3,
+      "label": "お[名前|なまえ]をいただけますか",
+      "covered": true,
+      "found": [
+        "名前をいただけますか"
+      ],
+      "sample": [
+        "名前をいただけますか",
+        "お名前を伺ってもよろしいですか"
+      ]
+    },
+    {
+      "table": "k-baito",
+      "tableName": "バイト敬語 — 자주 쓰지만 어긋난 경어",
+      "row": 4,
+      "label": "ご[注文|ちゅうもん]の[方|ほう]は",
+      "covered": true,
+      "found": [
+        "ご注文は"
+      ],
+      "sample": [
+        "注文の方は",
+        "ご注文は"
+      ]
+    },
+    {
+      "table": "k-baito",
+      "tableName": "バイト敬語 — 자주 쓰지만 어긋난 경어",
+      "row": 5,
+      "label": "とんでもございません",
+      "covered": true,
+      "found": [
+        "とんでもない"
+      ],
+      "sample": [
+        "とんでもございません",
+        "とんでもない",
+        "とんでもないことでございます"
+      ]
+    },
+    {
+      "table": "k-baito",
+      "tableName": "バイト敬語 — 자주 쓰지만 어긋난 경어",
+      "row": 6,
+      "label": "[了解|りょうかい]しました",
+      "covered": true,
+      "found": [
+        "了解しました",
+        "承知しました",
+        "かしこまりました"
+      ],
+      "sample": [
+        "了解しました",
+        "承知しました",
+        "かしこまりました"
+      ]
+    },
+    {
+      "table": "k-baito",
+      "tableName": "バイト敬語 — 자주 쓰지만 어긋난 경어",
+      "row": 7,
+      "label": "ご[苦労|くろう][様|さま]です",
+      "covered": true,
+      "found": [
+        "お疲れ様です"
+      ],
+      "sample": [
+        "苦労様です",
+        "お疲れ様です"
+      ]
+    },
+    {
+      "table": "w-kosoado",
+      "tableName": "지시어 코소아도(こそあど)",
+      "row": 0,
+      "label": "사물",
+      "covered": true,
+      "found": [
+        "これ",
+        "それ",
+        "あれ",
+        "どれ"
+      ],
+      "sample": [
+        "これ",
+        "それ",
+        "あれ",
+        "どれ"
+      ]
+    },
+    {
+      "table": "w-kosoado",
+      "tableName": "지시어 코소아도(こそあど)",
+      "row": 1,
+      "label": "명사수식",
+      "covered": true,
+      "found": [
+        "この",
+        "その本",
+        "あの本"
+      ],
+      "sample": [
+        "この",
+        "その本",
+        "あの本",
+        "どの本"
+      ]
+    },
+    {
+      "table": "w-kosoado",
+      "tableName": "지시어 코소아도(こそあど)",
+      "row": 2,
+      "label": "장소",
+      "covered": true,
+      "found": [
+        "ここ",
+        "そこ",
+        "あそこ",
+        "どこ"
+      ],
+      "sample": [
+        "ここ",
+        "そこ",
+        "あそこ",
+        "どこ"
+      ]
+    },
+    {
+      "table": "w-kosoado",
+      "tableName": "지시어 코소아도(こそあど)",
+      "row": 3,
+      "label": "방향 (정중)",
+      "covered": true,
+      "found": [
+        "こちら",
+        "そちら",
+        "あちら",
+        "どちら"
+      ],
+      "sample": [
+        "こちら",
+        "そちら",
+        "あちら",
+        "どちら"
+      ]
+    },
+    {
+      "table": "w-kosoado",
+      "tableName": "지시어 코소아도(こそあど)",
+      "row": 4,
+      "label": "방향 (회화)",
+      "covered": true,
+      "found": [
+        "こっち",
+        "そっち",
+        "あっち",
+        "どっち"
+      ],
+      "sample": [
+        "こっち",
+        "そっち",
+        "あっち",
+        "どっち"
+      ]
+    },
+    {
+      "table": "w-kosoado",
+      "tableName": "지시어 코소아도(こそあど)",
+      "row": 5,
+      "label": "사람 (거친 말)",
+      "covered": true,
+      "found": [
+        "こいつ",
+        "そいつ",
+        "あいつ",
+        "どいつ"
+      ],
+      "sample": [
+        "こいつ",
+        "そいつ",
+        "あいつ",
+        "どいつ"
+      ]
+    },
+    {
+      "table": "w-kosoado",
+      "tableName": "지시어 코소아도(こそあど)",
+      "row": 6,
+      "label": "모양·성질",
+      "covered": true,
+      "found": [
+        "こんな",
+        "そんな",
+        "あんな",
+        "どんな"
+      ],
+      "sample": [
+        "こんな",
+        "そんな",
+        "あんな",
+        "どんな"
+      ]
+    },
+    {
+      "table": "w-kosoado",
+      "tableName": "지시어 코소아도(こそあど)",
+      "row": 7,
+      "label": "방법·정도",
+      "covered": true,
+      "found": [
+        "こう",
+        "そう",
+        "ああ",
+        "どう"
+      ],
+      "sample": [
+        "こう",
+        "そう",
+        "ああ",
+        "どう"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 0,
+      "label": "1",
+      "covered": true,
+      "found": [
+        "ひとつ",
+        "ひとり",
+        "いっこ"
+      ],
+      "sample": [
+        "ひとつ",
+        "ひとり",
+        "いっぽん",
+        "いちまい",
+        "いっこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 1,
+      "label": "2",
+      "covered": true,
+      "found": [
+        "ふたつ",
+        "ふたり",
+        "にほん",
+        "にこ"
+      ],
+      "sample": [
+        "ふたつ",
+        "ふたり",
+        "にほん",
+        "にまい",
+        "にこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 2,
+      "label": "3",
+      "covered": true,
+      "found": [
+        "みっつ",
+        "さんにん",
+        "さんまい",
+        "さんこ"
+      ],
+      "sample": [
+        "みっつ",
+        "さんにん",
+        "さんぼん",
+        "さんまい",
+        "さんこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 3,
+      "label": "4",
+      "covered": true,
+      "found": [
+        "よっつ"
+      ],
+      "sample": [
+        "よっつ",
+        "よにん",
+        "よんほん",
+        "よんまい",
+        "よんこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 4,
+      "label": "5",
+      "covered": true,
+      "found": [
+        "いつつ",
+        "ごこ"
+      ],
+      "sample": [
+        "いつつ",
+        "ごにん",
+        "ごほん",
+        "ごまい",
+        "ごこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 5,
+      "label": "6",
+      "covered": true,
+      "found": [
+        "むっつ"
+      ],
+      "sample": [
+        "むっつ",
+        "ろくにん",
+        "ろっぽん",
+        "ろくまい",
+        "ろっこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 6,
+      "label": "7",
+      "covered": true,
+      "found": [
+        "ななつ"
+      ],
+      "sample": [
+        "ななつ",
+        "しちにん",
+        "ななにん",
+        "ななほん",
+        "ななまい",
+        "ななこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 7,
+      "label": "8",
+      "covered": true,
+      "found": [
+        "やっつ"
+      ],
+      "sample": [
+        "やっつ",
+        "はちにん",
+        "はっぽん",
+        "はちまい",
+        "はっこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 8,
+      "label": "9",
+      "covered": true,
+      "found": [
+        "ここのつ"
+      ],
+      "sample": [
+        "ここのつ",
+        "きゅうにん",
+        "きゅうほん",
+        "きゅうまい",
+        "きゅうこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 9,
+      "label": "10",
+      "covered": true,
+      "found": [
+        "とお"
+      ],
+      "sample": [
+        "とお",
+        "じゅうにん",
+        "じっぽん",
+        "じゅっぽん",
+        "じゅうまい",
+        "じっこ"
+      ]
+    },
+    {
+      "table": "w-counter",
+      "tableName": "조수사(助数詞) 읽기",
+      "row": 10,
+      "label": "몇?",
+      "covered": true,
+      "found": [
+        "いくつ",
+        "なんまい"
+      ],
+      "sample": [
+        "いくつ",
+        "なんにん",
+        "なんぼん",
+        "なんまい",
+        "なんこ"
+      ]
+    },
+    {
+      "table": "w-date",
+      "tableName": "날짜 · 시간 읽기의 예외",
+      "row": 0,
+      "label": "[日|にち] (날짜)",
+      "covered": true,
+      "found": [
+        "ついたち",
+        "ふつか",
+        "みっか",
+        "よっか"
+      ],
+      "sample": [
+        "ついたち",
+        "ふつか",
+        "みっか",
+        "よっか",
+        "いつか",
+        "むいか"
+      ]
+    },
+    {
+      "table": "w-date",
+      "tableName": "날짜 · 시간 읽기의 예외",
+      "row": 1,
+      "label": "[時|じ] (시)",
+      "covered": true,
+      "found": [
+        "よじ",
+        "しちじ",
+        "くじ",
+        "ななじ"
+      ],
+      "sample": [
+        "よじ",
+        "しちじ",
+        "くじ",
+        "よんじ",
+        "ななじ",
+        "きゅうじ"
+      ]
+    },
+    {
+      "table": "w-date",
+      "tableName": "날짜 · 시간 읽기의 예외",
+      "row": 2,
+      "label": "[分|ふん] (분)",
+      "covered": true,
+      "found": [
+        "いっぷん"
+      ],
+      "sample": [
+        "いっぷん",
+        "さんぷん",
+        "よんぷん",
+        "ろっぷん",
+        "はっぷん",
+        "じゅっぷん"
+      ]
+    },
+    {
+      "table": "w-date",
+      "tableName": "날짜 · 시간 읽기의 예외",
+      "row": 3,
+      "label": "[月|がつ] (월)",
+      "covered": true,
+      "found": [
+        "しがつ",
+        "しちがつ",
+        "くがつ"
+      ],
+      "sample": [
+        "しがつ",
+        "しちがつ",
+        "くがつ"
+      ]
+    },
+    {
+      "table": "w-date",
+      "tableName": "날짜 · 시간 읽기의 예외",
+      "row": 4,
+      "label": "[曜日|ようび]",
+      "covered": true,
+      "found": [
+        "曜日"
+      ],
+      "sample": [
+        "曜日"
+      ]
+    },
+    {
+      "table": "w-date",
+      "tableName": "날짜 · 시간 읽기의 예외",
+      "row": 5,
+      "label": "기간 [間|かん]",
+      "covered": true,
+      "found": [
+        "週間",
+        "いっしゅうかん",
+        "か月",
+        "いっかげつ"
+      ],
+      "sample": [
+        "週間",
+        "いっしゅうかん",
+        "か月",
+        "いっかげつ",
+        "年間",
+        "いちねんかん"
+      ]
+    },
+    {
+      "table": "w-date",
+      "tableName": "날짜 · 시간 읽기의 예외",
+      "row": 6,
+      "label": "상대 날짜",
+      "covered": true,
+      "found": [
+        "おととい",
+        "きのう",
+        "きょう",
+        "あした"
+      ],
+      "sample": [
+        "おととい",
+        "きのう",
+        "きょう",
+        "あした",
+        "あさって",
+        "先週"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 0,
+      "label": "[何|なに] · [何|なん]",
+      "covered": true,
+      "found": [
+        "何を",
+        "何で",
+        "何の",
+        "何か"
+      ],
+      "sample": [
+        "何を",
+        "何で",
+        "何の",
+        "何か",
+        "何も"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 1,
+      "label": "[誰|だれ]",
+      "covered": true,
+      "found": [
+        "誰が",
+        "誰か",
+        "誰も",
+        "どなた"
+      ],
+      "sample": [
+        "誰が",
+        "誰か",
+        "誰も",
+        "どなた"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 2,
+      "label": "いつ",
+      "covered": true,
+      "found": [
+        "いつ",
+        "いつから",
+        "いつか",
+        "いつも"
+      ],
+      "sample": [
+        "いつ",
+        "いつから",
+        "いつまで",
+        "いつか",
+        "いつも"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 3,
+      "label": "どこ",
+      "covered": true,
+      "found": [
+        "どこ",
+        "どこで",
+        "どこか",
+        "どこも"
+      ],
+      "sample": [
+        "どこ",
+        "どこで",
+        "どこか",
+        "どこも",
+        "どちら"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 4,
+      "label": "なぜ · どうして · [何|なん]で",
+      "covered": true,
+      "found": [
+        "なぜ",
+        "どうして",
+        "何で",
+        "のですか"
+      ],
+      "sample": [
+        "なぜ",
+        "どうして",
+        "何で",
+        "のですか"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 5,
+      "label": "どう · いかが",
+      "covered": true,
+      "found": [
+        "どう",
+        "いかが",
+        "どうですか",
+        "いかがですか"
+      ],
+      "sample": [
+        "どう",
+        "いかが",
+        "どうですか",
+        "いかがですか"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 6,
+      "label": "どんな",
+      "covered": true,
+      "found": [
+        "どんな"
+      ],
+      "sample": [
+        "どんな"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 7,
+      "label": "どの · どれ · どっち",
+      "covered": true,
+      "found": [
+        "どの",
+        "どれ",
+        "どっち"
+      ],
+      "sample": [
+        "どの",
+        "どれ",
+        "どっち"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 8,
+      "label": "いくら",
+      "covered": true,
+      "found": [
+        "いくら"
+      ],
+      "sample": [
+        "いくら"
+      ]
+    },
+    {
+      "table": "w-q",
+      "tableName": "의문사 정리",
+      "row": 9,
+      "label": "いくつ",
+      "covered": true,
+      "found": [
+        "いくつ",
+        "おいくつですか"
+      ],
+      "sample": [
+        "いくつ",
+        "おいくつですか"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 0,
+      "label": "[全然|ぜんぜん]",
+      "covered": true,
+      "found": [
+        "全然"
+      ],
+      "sample": [
+        "全然",
+        "全然おいしい"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 1,
+      "label": "あまり · あんまり",
+      "covered": true,
+      "found": [
+        "あまり",
+        "あんまり"
+      ],
+      "sample": [
+        "あまり",
+        "あんまり"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 2,
+      "label": "[決|けっ]して",
+      "covered": true,
+      "found": [
+        "決して"
+      ],
+      "sample": [
+        "決して"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 3,
+      "label": "めったに",
+      "covered": true,
+      "found": [
+        "めったに"
+      ],
+      "sample": [
+        "めったに"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 4,
+      "label": "まったく",
+      "covered": true,
+      "found": [
+        "まったく"
+      ],
+      "sample": [
+        "まったく"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 5,
+      "label": "[必|かなら]ずしも",
+      "covered": true,
+      "found": [
+        "必ずしも",
+        "とは限らない"
+      ],
+      "sample": [
+        "必ずしも",
+        "とは限らない"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 6,
+      "label": "たぶん · おそらく",
+      "covered": true,
+      "found": [
+        "たぶん",
+        "おそらく",
+        "だろう",
+        "思う"
+      ],
+      "sample": [
+        "たぶん",
+        "おそらく",
+        "だろう",
+        "思う"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 7,
+      "label": "きっと",
+      "covered": true,
+      "found": [
+        "きっと",
+        "はずだ",
+        "だろう"
+      ],
+      "sample": [
+        "きっと",
+        "はずだ",
+        "だろう"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 8,
+      "label": "まるで",
+      "covered": true,
+      "found": [
+        "まるで",
+        "ようだ",
+        "みたいだ"
+      ],
+      "sample": [
+        "まるで",
+        "ようだ",
+        "みたいだ"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 9,
+      "label": "もし",
+      "covered": true,
+      "found": [
+        "もし"
+      ],
+      "sample": [
+        "もし"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 10,
+      "label": "たとえ",
+      "covered": true,
+      "found": [
+        "たとえ"
+      ],
+      "sample": [
+        "たとえ"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 11,
+      "label": "いくら · どんなに",
+      "covered": true,
+      "found": [
+        "いくら",
+        "どんなに"
+      ],
+      "sample": [
+        "いくら",
+        "どんなに"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 12,
+      "label": "ぜひ",
+      "covered": true,
+      "found": [
+        "ぜひ",
+        "たい",
+        "てください"
+      ],
+      "sample": [
+        "ぜひ",
+        "たい",
+        "てください"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 13,
+      "label": "どうぞ",
+      "covered": true,
+      "found": [
+        "どうぞ",
+        "てください"
+      ],
+      "sample": [
+        "どうぞ",
+        "てください"
+      ]
+    },
+    {
+      "table": "w-adv",
+      "tableName": "부사 호응(呼応の副詞)",
+      "row": 14,
+      "label": "さすが",
+      "covered": true,
+      "found": [
+        "さすが",
+        "だけあって"
+      ],
+      "sample": [
+        "さすが",
+        "だけあって"
+      ]
+    },
+    {
+      "table": "w-cal-full",
+      "tableName": "달력 날짜 완전표 — 1일(ついたち)~31일 & 1월~12월",
+      "row": 0,
+      "label": "[一日|ついたち] ~ [五日|いつか]",
+      "covered": true,
+      "found": [
+        "一日",
+        "五日",
+        "ついたち",
+        "ふつか"
+      ],
+      "sample": [
+        "一日",
+        "五日",
+        "ついたち",
+        "ふつか",
+        "みっか",
+        "よっか"
+      ]
+    },
+    {
+      "table": "w-cal-full",
+      "tableName": "달력 날짜 완전표 — 1일(ついたち)~31일 & 1월~12월",
+      "row": 1,
+      "label": "[六日|むいか] ~ [十日|とおか]",
+      "covered": true,
+      "found": [
+        "六日",
+        "十日",
+        "むいか",
+        "なのか"
+      ],
+      "sample": [
+        "六日",
+        "十日",
+        "むいか",
+        "なのか",
+        "ようか",
+        "ここのか"
+      ]
+    },
+    {
+      "table": "w-cal-full",
+      "tableName": "달력 날짜 완전표 — 1일(ついたち)~31일 & 1월~12월",
+      "row": 2,
+      "label": "11일 ~ 19일 (예외: 14일)",
+      "covered": true,
+      "found": [
+        "十四日",
+        "十七日",
+        "十九日"
+      ],
+      "sample": [
+        "十四日",
+        "十七日",
+        "十九日",
+        "じゅういちにち",
+        "じゅうににち"
+      ]
+    },
+    {
+      "table": "w-cal-full",
+      "tableName": "달력 날짜 완전표 — 1일(ついたち)~31일 & 1월~12월",
+      "row": 3,
+      "label": "20일 ~ 31일 (예외: 20일·24일)",
+      "covered": true,
+      "found": [
+        "二十日",
+        "しち",
+        "くにち",
+        "はつか"
+      ],
+      "sample": [
+        "二十日",
+        "二十四日",
+        "しち",
+        "くにち",
+        "はつか",
+        "はたち"
+      ]
+    },
+    {
+      "table": "w-cal-full",
+      "tableName": "달력 날짜 완전표 — 1일(ついたち)~31일 & 1월~12월",
+      "row": 4,
+      "label": "1월 ~ 12월 (예외: 4·7·9월)",
+      "covered": true,
+      "found": [
+        "四月",
+        "七月",
+        "九月"
+      ],
+      "sample": [
+        "四月",
+        "七月",
+        "九月",
+        "よんがつ",
+        "なながつ",
+        "きゅうがつ"
+      ]
+    },
+    {
+      "table": "w-cal-full",
+      "tableName": "달력 날짜 완전표 — 1일(ついたち)~31일 & 1월~12월",
+      "row": 5,
+      "label": "그저께·어제·오늘·내일·모레",
+      "covered": true,
+      "found": [
+        "一昨日",
+        "昨日",
+        "今日",
+        "明日"
+      ],
+      "sample": [
+        "一昨日",
+        "昨日",
+        "今日",
+        "明日",
+        "明後日"
+      ]
+    },
+    {
+      "table": "w-cal-full",
+      "tableName": "달력 날짜 완전표 — 1일(ついたち)~31일 & 1월~12월",
+      "row": 6,
+      "label": "작년·올해·내년 / 아침·저녁",
+      "covered": true,
+      "found": [
+        "去年",
+        "今年",
+        "来年",
+        "今朝"
+      ],
+      "sample": [
+        "去年",
+        "今年",
+        "来年",
+        "今朝",
+        "今夜",
+        "ことし"
+      ]
+    },
+    {
+      "table": "w-time-full",
+      "tableName": "시각·시간 완전표 — 1시~12시 & 1분~60분(ぷん/ふん 규칙)",
+      "row": 0,
+      "label": "～[時|じ] (시각)",
+      "covered": true,
+      "found": [
+        "にじ",
+        "さんじ",
+        "四時",
+        "七時"
+      ],
+      "sample": [
+        "いちじ",
+        "にじ",
+        "さんじ",
+        "四時",
+        "ごじ",
+        "ろくじ"
+      ]
+    },
+    {
+      "table": "w-time-full",
+      "tableName": "시각·시간 완전표 — 1시~12시 & 1분~60분(ぷん/ふん 규칙)",
+      "row": 1,
+      "label": "～[分|ふん/ぷん] (분)",
+      "covered": true,
+      "found": [
+        "一分",
+        "にふん",
+        "三分",
+        "四分"
+      ],
+      "sample": [
+        "一分",
+        "にふん",
+        "三分",
+        "四分",
+        "ごふん",
+        "六分"
+      ]
+    },
+    {
+      "table": "w-time-full",
+      "tableName": "시각·시간 완전표 — 1시~12시 & 1분~60분(ぷん/ふん 규칙)",
+      "row": 2,
+      "label": "15분 · 30분(반) · 몇 분",
+      "covered": true,
+      "found": [
+        "二十分",
+        "三十分",
+        "何分"
+      ],
+      "sample": [
+        "十五分",
+        "二十分",
+        "三十分",
+        "何分"
+      ]
+    },
+    {
+      "table": "w-time-full",
+      "tableName": "시각·시간 완전표 — 1시~12시 & 1분~60분(ぷん/ふん 규칙)",
+      "row": 3,
+      "label": "～[時間|じかん] (시간 동안)",
+      "covered": true,
+      "found": [
+        "時間",
+        "四時間"
+      ],
+      "sample": [
+        "時間",
+        "いちじかん",
+        "にじかん",
+        "四時間",
+        "しちじかん",
+        "ななじかん"
+      ]
+    },
+    {
+      "table": "w-time-full",
+      "tableName": "시각·시간 완전표 — 1시~12시 & 1분~60분(ぷん/ふん 규칙)",
+      "row": 4,
+      "label": "～[週間|しゅうかん] · ～[ヶ月|かげつ]",
+      "covered": true,
+      "found": [
+        "週間",
+        "ヶ月",
+        "一週間",
+        "一ヶ月"
+      ],
+      "sample": [
+        "週間",
+        "ヶ月",
+        "一週間",
+        "八週間",
+        "一ヶ月",
+        "六ヶ月"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 0,
+      "label": "인원 (～[人|にん])",
+      "covered": true,
+      "found": [
+        "一人",
+        "二人",
+        "さんにん",
+        "四人"
+      ],
+      "sample": [
+        "一人",
+        "二人",
+        "さんにん",
+        "四人",
+        "ごにん",
+        "ろくにん"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 1,
+      "label": "만능 개수 (～つ)",
+      "covered": true,
+      "found": [
+        "一つ",
+        "二つ",
+        "三つ",
+        "四つ"
+      ],
+      "sample": [
+        "一つ",
+        "二つ",
+        "三つ",
+        "四つ",
+        "五つ",
+        "六つ"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 2,
+      "label": "작은 물건 (～[個|こ])",
+      "covered": true,
+      "found": [
+        "一個",
+        "にこ",
+        "さんこ",
+        "ごこ"
+      ],
+      "sample": [
+        "一個",
+        "にこ",
+        "さんこ",
+        "よんこ",
+        "ごこ",
+        "六個"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 3,
+      "label": "잔·그릇 (～[杯|はい/ぱい/ばい])",
+      "covered": true,
+      "found": [
+        "一杯",
+        "にはい",
+        "三杯"
+      ],
+      "sample": [
+        "一杯",
+        "にはい",
+        "三杯",
+        "よんはい",
+        "ごはい",
+        "六杯"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 4,
+      "label": "병·우산·꼬치 (～[本|ほん/ぽん/ぼん])",
+      "covered": true,
+      "found": [
+        "一本",
+        "にほん",
+        "三本",
+        "六本"
+      ],
+      "sample": [
+        "一本",
+        "にほん",
+        "三本",
+        "よんほん",
+        "ごほん",
+        "六本"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 5,
+      "label": "종이·티셔츠·접시 (～[枚|まい])",
+      "covered": true,
+      "found": [
+        "さんまい",
+        "何枚"
+      ],
+      "sample": [
+        "いちまい",
+        "にまい",
+        "さんまい",
+        "よんまい",
+        "ごまい",
+        "何枚"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 6,
+      "label": "책·노트 (～[冊|さつ])",
+      "covered": true,
+      "found": [
+        "一冊",
+        "何冊"
+      ],
+      "sample": [
+        "一冊",
+        "にさつ",
+        "さんさつ",
+        "よんさつ",
+        "ごさつ",
+        "八冊"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 7,
+      "label": "옷 벌 (～[着|ちゃく]) · 신발 (～[足|そく])",
+      "covered": true,
+      "found": [
+        "一着",
+        "一足",
+        "三足"
+      ],
+      "sample": [
+        "一着",
+        "にちゃく",
+        "一足",
+        "三足",
+        "八着",
+        "十着"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 8,
+      "label": "건물 층수 (～[階|かい/がい])",
+      "covered": true,
+      "found": [
+        "一階",
+        "にかい",
+        "三階"
+      ],
+      "sample": [
+        "一階",
+        "にかい",
+        "三階",
+        "よんかい",
+        "ごかい",
+        "六階"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 9,
+      "label": "횟수·번 (～[回|かい]) · 박 (～[泊|はく])",
+      "covered": true,
+      "found": [
+        "一回",
+        "一泊",
+        "二泊三日"
+      ],
+      "sample": [
+        "一回",
+        "六回",
+        "一泊",
+        "にはく",
+        "三泊",
+        "一泊二日"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 10,
+      "label": "나이 (～[歳|さい])",
+      "covered": true,
+      "found": [
+        "八歳",
+        "十歳",
+        "二十歳",
+        "何歳"
+      ],
+      "sample": [
+        "一歳",
+        "八歳",
+        "十歳",
+        "二十歳",
+        "何歳",
+        "おいくつ"
+      ]
+    },
+    {
+      "table": "w-cnt-full",
+      "tableName": "상황별 실전 조수사 1~10 완전표 (식당·쇼핑·금액·생활)",
+      "row": 11,
+      "label": "금액 백·천 (～[百|ひゃく]·～[千|せん])",
+      "covered": true,
+      "found": [
+        "三百",
+        "六百",
+        "八百",
+        "三千"
+      ],
+      "sample": [
+        "三百",
+        "六百",
+        "八百",
+        "三千",
+        "八千",
+        "一万"
+      ]
+    },
+    {
+      "table": "w-jukujikun",
+      "tableName": "숙자훈(熟字訓) · 아테지(当て字) 필수 60선 총람",
+      "row": 0,
+      "label": "시간 · 날짜",
+      "covered": true,
+      "found": [
+        "今日",
+        "明日",
+        "昨日",
+        "一昨日"
+      ],
+      "sample": [
+        "今日",
+        "明日",
+        "昨日",
+        "一昨日",
+        "明後日",
+        "今朝"
+      ]
+    },
+    {
+      "table": "w-jukujikun",
+      "tableName": "숙자훈(熟字訓) · 아테지(当て字) 필수 60선 총람",
+      "row": 1,
+      "label": "사람 · 나이",
+      "covered": true,
+      "found": [
+        "一人",
+        "二人",
+        "大人",
+        "二十歳"
+      ],
+      "sample": [
+        "一人",
+        "二人",
+        "大人",
+        "二十歳",
+        "友達",
+        "従兄弟"
+      ]
+    },
+    {
+      "table": "w-jukujikun",
+      "tableName": "숙자훈(熟字訓) · 아테지(当て字) 필수 60선 총람",
+      "row": 2,
+      "label": "날씨 · 자연",
+      "covered": true,
+      "found": [
+        "梅雨",
+        "夕立",
+        "吹雪",
+        "雪崩"
+      ],
+      "sample": [
+        "梅雨",
+        "夕立",
+        "吹雪",
+        "雪崩",
+        "稲妻",
+        "日差し"
+      ]
+    },
+    {
+      "table": "w-jukujikun",
+      "tableName": "숙자훈(熟字訓) · 아테지(当て字) 필수 60선 총람",
+      "row": 3,
+      "label": "음식 · 생물",
+      "covered": true,
+      "found": [
+        "土産",
+        "果物",
+        "出汁",
+        "蕎麦"
+      ],
+      "sample": [
+        "土産",
+        "果物",
+        "出汁",
+        "蕎麦",
+        "海老",
+        "烏賊"
+      ]
+    },
+    {
+      "table": "w-jukujikun",
+      "tableName": "숙자훈(熟字訓) · 아테지(当て字) 필수 60선 총람",
+      "row": 4,
+      "label": "생활 · 사물",
+      "covered": true,
+      "found": [
+        "眼鏡",
+        "煙草",
+        "浴衣",
+        "部屋"
+      ],
+      "sample": [
+        "眼鏡",
+        "煙草",
+        "浴衣",
+        "部屋",
+        "八百屋",
+        "時計"
+      ]
+    },
+    {
+      "table": "w-jukujikun",
+      "tableName": "숙자훈(熟字訓) · 아테지(当て字) 필수 60선 총람",
+      "row": 5,
+      "label": "아테지 부사·형용동사",
+      "covered": true,
+      "found": [
+        "真面目",
+        "素敵",
+        "折角",
+        "生憎"
+      ],
+      "sample": [
+        "流石",
+        "真面目",
+        "素敵",
+        "折角",
+        "生憎",
+        "丁度"
+      ]
+    }
+  ]
+}

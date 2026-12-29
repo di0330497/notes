@@ -232,10 +232,10 @@ CURRICULUM.push(
       "targets": [] },
     { "who": "jihu",
       "item": "한자 · 挿",
-      "s": "[花|はな]を{[挿む|はさむ]}のも[楽しい|たのしい]ですね。",
+      "s": "[花|はな]を{[挿す|さす]}のも[楽しい|たのしい]ですね。",
       "ko": "꽃을 꽂는 것도 즐겁네요.",
       "targets": [
-        { "kind": "한자", "key": "挿", "surface": "挿む", "role": "intro" }
+        { "kind": "한자", "key": "挿", "surface": "挿す", "role": "intro" }
       ] },
     { "who": "ken",
       "item": "한자 · 捉",

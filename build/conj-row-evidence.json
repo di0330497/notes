@@ -1,0 +1,2326 @@
+{
+  "total": 232,
+  "missing": 0,
+  "rows": [
+    {
+      "table": "v-grp",
+      "row": 0,
+      "label": "3그룹 (불규칙)",
+      "ok": true,
+      "evidence": {
+        "token": "する",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "v-grp",
+      "row": 1,
+      "label": "2그룹 (1단동사)",
+      "ok": true,
+      "evidence": {
+        "token": "食べる",
+        "file": "cur-12.js"
+      }
+    },
+    {
+      "table": "v-grp",
+      "row": 2,
+      "label": "1그룹 (5단동사)",
+      "ok": true,
+      "evidence": {
+        "token": "書く",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-grp",
+      "row": 3,
+      "label": "예외 — 겉보기 2그룹, 실제 1그룹",
+      "ok": true,
+      "evidence": {
+        "token": "帰る",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 0,
+      "label": "사전형",
+      "ok": true,
+      "evidence": {
+        "token": "書く",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 1,
+      "label": "ます형",
+      "ok": true,
+      "evidence": {
+        "token": "ます",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 2,
+      "label": "ない형",
+      "ok": true,
+      "evidence": {
+        "token": "ない",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 3,
+      "label": "て형",
+      "ok": true,
+      "evidence": {
+        "token": "書いて",
+        "file": "cur-02.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 4,
+      "label": "た형",
+      "ok": true,
+      "evidence": {
+        "token": "書いた",
+        "file": "cur-16.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 5,
+      "label": "가능형",
+      "ok": true,
+      "evidence": {
+        "token": "飲める",
+        "file": "cur-14.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 6,
+      "label": "의지형",
+      "ok": true,
+      "evidence": {
+        "token": "書こう",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 7,
+      "label": "명령형",
+      "ok": true,
+      "evidence": {
+        "token": "書け",
+        "file": "cur-23.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 8,
+      "label": "금지형",
+      "ok": true,
+      "evidence": {
+        "token": "書くな",
+        "file": "cur-15.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 9,
+      "label": "조건형 ば",
+      "ok": true,
+      "evidence": {
+        "token": "書けば",
+        "file": "cur-52.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 10,
+      "label": "수동형",
+      "ok": true,
+      "evidence": {
+        "token": "れる",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 11,
+      "label": "사역형",
+      "ok": true,
+      "evidence": {
+        "token": "せる",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-g1",
+      "row": 12,
+      "label": "사역수동형",
+      "ok": true,
+      "evidence": {
+        "token": "される",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 0,
+      "label": "사전형",
+      "ok": true,
+      "evidence": {
+        "token": "食べる",
+        "file": "cur-12.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 1,
+      "label": "ます형",
+      "ok": true,
+      "evidence": {
+        "token": "ます",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 2,
+      "label": "ない형",
+      "ok": true,
+      "evidence": {
+        "token": "ない",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 3,
+      "label": "て형",
+      "ok": true,
+      "evidence": {
+        "token": "食べて",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 4,
+      "label": "た형",
+      "ok": true,
+      "evidence": {
+        "token": "食べた",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 5,
+      "label": "가능형",
+      "ok": true,
+      "evidence": {
+        "token": "られる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 6,
+      "label": "의지형",
+      "ok": true,
+      "evidence": {
+        "token": "よう",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 7,
+      "label": "명령형",
+      "ok": true,
+      "evidence": {
+        "token": "食べろ",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 8,
+      "label": "금지형",
+      "ok": true,
+      "evidence": {
+        "token": "見るな",
+        "file": "cur-52.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 9,
+      "label": "조건형 ば",
+      "ok": true,
+      "evidence": {
+        "token": "れば",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 10,
+      "label": "수동형",
+      "ok": true,
+      "evidence": {
+        "token": "られる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 11,
+      "label": "사역형",
+      "ok": true,
+      "evidence": {
+        "token": "させる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-g2",
+      "row": 12,
+      "label": "사역수동형",
+      "ok": true,
+      "evidence": {
+        "token": "させられる",
+        "file": "cur-17.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 0,
+      "label": "사전형",
+      "ok": true,
+      "evidence": {
+        "token": "する",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 1,
+      "label": "ます형",
+      "ok": true,
+      "evidence": {
+        "token": "ます",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 2,
+      "label": "ない형",
+      "ok": true,
+      "evidence": {
+        "token": "ない",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 3,
+      "label": "て형",
+      "ok": true,
+      "evidence": {
+        "token": "して",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 4,
+      "label": "た형",
+      "ok": true,
+      "evidence": {
+        "token": "した",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 5,
+      "label": "가능형",
+      "ok": true,
+      "evidence": {
+        "token": "できる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 6,
+      "label": "의지형",
+      "ok": true,
+      "evidence": {
+        "token": "しよう",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 7,
+      "label": "명령형",
+      "ok": true,
+      "evidence": {
+        "token": "しろ",
+        "file": "cur-27.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 8,
+      "label": "금지형",
+      "ok": true,
+      "evidence": {
+        "token": "するな",
+        "file": "cur-15.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 9,
+      "label": "조건형 ば",
+      "ok": true,
+      "evidence": {
+        "token": "すれば",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 10,
+      "label": "수동형",
+      "ok": true,
+      "evidence": {
+        "token": "される",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 11,
+      "label": "사역형",
+      "ok": true,
+      "evidence": {
+        "token": "させる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-g3",
+      "row": 12,
+      "label": "사역수동형",
+      "ok": true,
+      "evidence": {
+        "token": "させられる",
+        "file": "cur-17.js"
+      }
+    },
+    {
+      "table": "v-onbin",
+      "row": 0,
+      "label": "く",
+      "ok": true,
+      "evidence": {
+        "token": "いて",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-onbin",
+      "row": 1,
+      "label": "ぐ",
+      "ok": true,
+      "evidence": {
+        "token": "いで",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-onbin",
+      "row": 2,
+      "label": "う · つ · る",
+      "ok": true,
+      "evidence": {
+        "token": "って",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-onbin",
+      "row": 3,
+      "label": "ぬ · ぶ · む",
+      "ok": true,
+      "evidence": {
+        "token": "んで",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-onbin",
+      "row": 4,
+      "label": "す",
+      "ok": true,
+      "evidence": {
+        "token": "して",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-onbin",
+      "row": 5,
+      "label": "예외 [行|い]く",
+      "ok": true,
+      "evidence": {
+        "token": "行く",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 0,
+      "label": "[開|あ]く",
+      "ok": true,
+      "evidence": {
+        "token": "開く",
+        "file": "cur-18.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 1,
+      "label": "[閉|し]まる",
+      "ok": true,
+      "evidence": {
+        "token": "閉まる",
+        "file": "cur-20.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 2,
+      "label": "[始|はじ]まる",
+      "ok": true,
+      "evidence": {
+        "token": "始まる",
+        "file": "cur-07.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 3,
+      "label": "[終|お]わる",
+      "ok": true,
+      "evidence": {
+        "token": "終わる",
+        "file": "cur-08.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 4,
+      "label": "[入|はい]る",
+      "ok": true,
+      "evidence": {
+        "token": "入る",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 5,
+      "label": "[出|で]る",
+      "ok": true,
+      "evidence": {
+        "token": "出る",
+        "file": "cur-07.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 6,
+      "label": "[付|つ]く",
+      "ok": true,
+      "evidence": {
+        "token": "付く",
+        "file": "cur-22.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 7,
+      "label": "[消|き]える",
+      "ok": true,
+      "evidence": {
+        "token": "消える",
+        "file": "cur-53.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 8,
+      "label": "[落|お]ちる",
+      "ok": true,
+      "evidence": {
+        "token": "落ちる",
+        "file": "cur-06.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 9,
+      "label": "[壊|こわ]れる",
+      "ok": true,
+      "evidence": {
+        "token": "壊れる",
+        "file": "cur-08.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 10,
+      "label": "[集|あつ]まる",
+      "ok": true,
+      "evidence": {
+        "token": "集める",
+        "file": "cur-44.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 11,
+      "label": "[決|き]まる",
+      "ok": true,
+      "evidence": {
+        "token": "決まる",
+        "file": "sub-44.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 12,
+      "label": "[変|か]わる",
+      "ok": true,
+      "evidence": {
+        "token": "変わる",
+        "file": "cur-13.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 13,
+      "label": "[止|と]まる",
+      "ok": true,
+      "evidence": {
+        "token": "止まる",
+        "file": "cur-08.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 14,
+      "label": "[並|なら]ぶ",
+      "ok": true,
+      "evidence": {
+        "token": "並ぶ",
+        "file": "cur-34.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 15,
+      "label": "[起|お]きる",
+      "ok": true,
+      "evidence": {
+        "token": "起きる",
+        "file": "cur-15.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 16,
+      "label": "[残|のこ]る",
+      "ok": true,
+      "evidence": {
+        "token": "残る",
+        "file": "cur-08.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 17,
+      "label": "[届|とど]く",
+      "ok": true,
+      "evidence": {
+        "token": "届く",
+        "file": "cur-88.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 18,
+      "label": "[増|ふ]える",
+      "ok": true,
+      "evidence": {
+        "token": "増える",
+        "file": "cur-34.js"
+      }
+    },
+    {
+      "table": "v-jita",
+      "row": 19,
+      "label": "[続|つづ]く",
+      "ok": true,
+      "evidence": {
+        "token": "続く",
+        "file": "cur-32.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 0,
+      "label": "～ている",
+      "ok": true,
+      "evidence": {
+        "token": "ている",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 1,
+      "label": "～てある",
+      "ok": true,
+      "evidence": {
+        "token": "てある",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 2,
+      "label": "～ておく",
+      "ok": true,
+      "evidence": {
+        "token": "ておく",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 3,
+      "label": "～てしまう",
+      "ok": true,
+      "evidence": {
+        "token": "てしまう",
+        "file": "cur-05.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 4,
+      "label": "～てみる",
+      "ok": true,
+      "evidence": {
+        "token": "てみる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 5,
+      "label": "～ていく",
+      "ok": true,
+      "evidence": {
+        "token": "ていく",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 6,
+      "label": "～てくる",
+      "ok": true,
+      "evidence": {
+        "token": "てくる",
+        "file": "cur-05.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 7,
+      "label": "～てくれる",
+      "ok": true,
+      "evidence": {
+        "token": "てくれる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 8,
+      "label": "～てもらう",
+      "ok": true,
+      "evidence": {
+        "token": "てもらう",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 9,
+      "label": "～てあげる",
+      "ok": true,
+      "evidence": {
+        "token": "てあげる",
+        "file": "cur-08.js"
+      }
+    },
+    {
+      "table": "v-hojo",
+      "row": 10,
+      "label": "～ていただく",
+      "ok": true,
+      "evidence": {
+        "token": "ていただく",
+        "file": "cur-29.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 0,
+      "label": "사전형 · 명사수식",
+      "ok": true,
+      "evidence": {
+        "token": "いい人",
+        "file": "cur-16.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 1,
+      "label": "정중",
+      "ok": true,
+      "evidence": {
+        "token": "です",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 2,
+      "label": "부정",
+      "ok": true,
+      "evidence": {
+        "token": "くない",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 3,
+      "label": "과거",
+      "ok": true,
+      "evidence": {
+        "token": "かった",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 4,
+      "label": "과거부정",
+      "ok": true,
+      "evidence": {
+        "token": "くなかった",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 5,
+      "label": "て형 (연결)",
+      "ok": true,
+      "evidence": {
+        "token": "くて",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 6,
+      "label": "부사형",
+      "ok": true,
+      "evidence": {
+        "token": "よく分かる",
+        "file": "cur-59.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 7,
+      "label": "조건형 ば",
+      "ok": true,
+      "evidence": {
+        "token": "ければ",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 8,
+      "label": "양태 そう",
+      "ok": true,
+      "evidence": {
+        "token": "そう",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-i",
+      "row": 9,
+      "label": "명사화 さ",
+      "ok": true,
+      "evidence": {
+        "token": "高さ",
+        "file": "sub-133.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 0,
+      "label": "현재 (반말)",
+      "ok": true,
+      "evidence": {
+        "token": "静かだ",
+        "file": "cur-23.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 1,
+      "label": "현재 (정중)",
+      "ok": true,
+      "evidence": {
+        "token": "静かです",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 2,
+      "label": "부정",
+      "ok": true,
+      "evidence": {
+        "token": "静かじゃない",
+        "file": "cur-44.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 3,
+      "label": "과거",
+      "ok": true,
+      "evidence": {
+        "token": "静かだった",
+        "file": "cur-23.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 4,
+      "label": "과거부정",
+      "ok": true,
+      "evidence": {
+        "token": "静かじゃなかった",
+        "file": "ret-42.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 5,
+      "label": "명사수식",
+      "ok": true,
+      "evidence": {
+        "token": "静か",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 6,
+      "label": "て형 (연결)",
+      "ok": true,
+      "evidence": {
+        "token": "静か",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 7,
+      "label": "부사형",
+      "ok": true,
+      "evidence": {
+        "token": "静か",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 8,
+      "label": "조건형",
+      "ok": true,
+      "evidence": {
+        "token": "静かなら",
+        "file": "sub-36.js"
+      }
+    },
+    {
+      "table": "a-na",
+      "row": 9,
+      "label": "양태 そう",
+      "ok": true,
+      "evidence": {
+        "token": "そう",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-futsu",
+      "row": 0,
+      "label": "동사",
+      "ok": true,
+      "evidence": {
+        "token": "行く",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "a-futsu",
+      "row": 1,
+      "label": "い형용사",
+      "ok": true,
+      "evidence": {
+        "token": "高い",
+        "file": "cur-06.js"
+      }
+    },
+    {
+      "table": "a-futsu",
+      "row": 2,
+      "label": "な형용사",
+      "ok": true,
+      "evidence": {
+        "token": "静かだ",
+        "file": "cur-23.js"
+      }
+    },
+    {
+      "table": "a-futsu",
+      "row": 3,
+      "label": "명사",
+      "ok": true,
+      "evidence": {
+        "token": "雨だ",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "c-form",
+      "row": 0,
+      "label": "사전형",
+      "ok": true,
+      "evidence": {
+        "token": "ことができる",
+        "file": "cur-17.js"
+      }
+    },
+    {
+      "table": "c-form",
+      "row": 1,
+      "label": "ます형 (연용형)",
+      "ok": true,
+      "evidence": {
+        "token": "ます",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "c-form",
+      "row": 2,
+      "label": "て형",
+      "ok": true,
+      "evidence": {
+        "token": "ている",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "c-form",
+      "row": 3,
+      "label": "た형",
+      "ok": true,
+      "evidence": {
+        "token": "たら",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "c-form",
+      "row": 4,
+      "label": "ない형",
+      "ok": true,
+      "evidence": {
+        "token": "ない",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "c-form",
+      "row": 5,
+      "label": "보통형",
+      "ok": true,
+      "evidence": {
+        "token": "思う",
+        "file": "cur-12.js"
+      }
+    },
+    {
+      "table": "c-form",
+      "row": 6,
+      "label": "명사수식형",
+      "ok": true,
+      "evidence": {
+        "token": "とき",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "c-form",
+      "row": 7,
+      "label": "어간",
+      "ok": true,
+      "evidence": {
+        "token": "そうだ",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "c-cond",
+      "row": 0,
+      "label": "と",
+      "ok": true,
+      "evidence": {
+        "token": "ない",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "c-cond",
+      "row": 1,
+      "label": "ば",
+      "ok": true,
+      "evidence": {
+        "token": "ばよかった",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "c-cond",
+      "row": 2,
+      "label": "たら",
+      "ok": true,
+      "evidence": {
+        "token": "たら",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "c-cond",
+      "row": 3,
+      "label": "なら",
+      "ok": true,
+      "evidence": {
+        "token": "なら",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "c-juju",
+      "row": 0,
+      "label": "あげる",
+      "ok": true,
+      "evidence": {
+        "token": "あげる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "c-juju",
+      "row": 1,
+      "label": "くれる",
+      "ok": true,
+      "evidence": {
+        "token": "くれる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "c-juju",
+      "row": 2,
+      "label": "もらう",
+      "ok": true,
+      "evidence": {
+        "token": "もらう",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 0,
+      "label": "～たい (희망)",
+      "ok": true,
+      "evidence": {
+        "token": "たい",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 1,
+      "label": "～ない (부정)",
+      "ok": true,
+      "evidence": {
+        "token": "ない",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 2,
+      "label": "～(ら)れる (수동·가능·존경)",
+      "ok": true,
+      "evidence": {
+        "token": "れる",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 3,
+      "label": "～(さ)せる (사역)",
+      "ok": true,
+      "evidence": {
+        "token": "せる",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 4,
+      "label": "～そうだ (양태 · ~해 보인다)",
+      "ok": true,
+      "evidence": {
+        "token": "そうだ",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 5,
+      "label": "～そうだ (전문 · ~라고 한다)",
+      "ok": true,
+      "evidence": {
+        "token": "そうだ",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 6,
+      "label": "～ようだ (비유 · 추측)",
+      "ok": true,
+      "evidence": {
+        "token": "ようだ",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 7,
+      "label": "～らしい (추정 · 전형)",
+      "ok": true,
+      "evidence": {
+        "token": "らしい",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 8,
+      "label": "～はずだ (당연)",
+      "ok": true,
+      "evidence": {
+        "token": "はずだ",
+        "file": "00-manifest.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 9,
+      "label": "～べきだ (당위)",
+      "ok": true,
+      "evidence": {
+        "token": "べきだ",
+        "file": "cur-08.js"
+      }
+    },
+    {
+      "table": "x-aux",
+      "row": 10,
+      "label": "～みたいだ (구어 추측)",
+      "ok": true,
+      "evidence": {
+        "token": "みたいだ",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 0,
+      "label": "いる",
+      "ok": true,
+      "evidence": {
+        "token": "いる",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 1,
+      "label": "[行|い]く · [来|く]る",
+      "ok": true,
+      "evidence": {
+        "token": "行く",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 2,
+      "label": "する",
+      "ok": true,
+      "evidence": {
+        "token": "する",
+        "file": "cur-04.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 3,
+      "label": "[言|い]う",
+      "ok": true,
+      "evidence": {
+        "token": "言う",
+        "file": "cur-06.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 4,
+      "label": "[食|た]べる · [飲|の]む",
+      "ok": true,
+      "evidence": {
+        "token": "食べる",
+        "file": "cur-12.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 5,
+      "label": "[見|み]る",
+      "ok": true,
+      "evidence": {
+        "token": "見る",
+        "file": "cur-07.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 6,
+      "label": "[聞|き]く",
+      "ok": true,
+      "evidence": {
+        "token": "聞く",
+        "file": "cur-07.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 7,
+      "label": "[知|し]っている",
+      "ok": true,
+      "evidence": {
+        "token": "知っている",
+        "file": "sub-73.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 8,
+      "label": "[会|あ]う",
+      "ok": true,
+      "evidence": {
+        "token": "会う",
+        "file": "cur-02.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 9,
+      "label": "あげる",
+      "ok": true,
+      "evidence": {
+        "token": "あげる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 10,
+      "label": "もらう",
+      "ok": true,
+      "evidence": {
+        "token": "もらう",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 11,
+      "label": "くれる",
+      "ok": true,
+      "evidence": {
+        "token": "くれる",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "k-tbl",
+      "row": 12,
+      "label": "[思|おも]う",
+      "ok": true,
+      "evidence": {
+        "token": "思う",
+        "file": "cur-12.js"
+      }
+    },
+    {
+      "table": "k-baito",
+      "row": 0,
+      "label": "よろしかったでしょうか",
+      "ok": true,
+      "evidence": {
+        "token": "よろしかったでしょうか",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "k-baito",
+      "row": 1,
+      "label": "こちらコーヒーになります",
+      "ok": true,
+      "evidence": {
+        "token": "こちらコーヒーになります",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "k-baito",
+      "row": 2,
+      "label": "1000[円|えん]からお[預|あず]かりします",
+      "ok": true,
+      "evidence": {
+        "token": "円からお預かりします",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "k-baito",
+      "row": 3,
+      "label": "お[名前|なまえ]をいただけますか",
+      "ok": true,
+      "evidence": {
+        "token": "名前をいただけますか",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "k-baito",
+      "row": 4,
+      "label": "ご[注文|ちゅうもん]の[方|ほう]は",
+      "ok": true,
+      "evidence": {
+        "token": "ご注文は",
+        "file": "cur-32.js"
+      }
+    },
+    {
+      "table": "k-baito",
+      "row": 5,
+      "label": "とんでもございません",
+      "ok": true,
+      "evidence": {
+        "token": "とんでもない",
+        "file": "cur-46.js"
+      }
+    },
+    {
+      "table": "k-baito",
+      "row": 6,
+      "label": "[了解|りょうかい]しました",
+      "ok": true,
+      "evidence": {
+        "token": "了解しました",
+        "file": "sub-108.js"
+      }
+    },
+    {
+      "table": "k-baito",
+      "row": 7,
+      "label": "ご[苦労|くろう][様|さま]です",
+      "ok": true,
+      "evidence": {
+        "token": "お疲れ様です",
+        "file": "cur-30.js"
+      }
+    },
+    {
+      "table": "w-kosoado",
+      "row": 0,
+      "label": "사물",
+      "ok": true,
+      "evidence": {
+        "token": "これ",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-kosoado",
+      "row": 1,
+      "label": "명사수식",
+      "ok": true,
+      "evidence": {
+        "token": "この",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-kosoado",
+      "row": 2,
+      "label": "장소",
+      "ok": true,
+      "evidence": {
+        "token": "ここ",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-kosoado",
+      "row": 3,
+      "label": "방향 (정중)",
+      "ok": true,
+      "evidence": {
+        "token": "こちら",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-kosoado",
+      "row": 4,
+      "label": "방향 (회화)",
+      "ok": true,
+      "evidence": {
+        "token": "こっち",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-kosoado",
+      "row": 5,
+      "label": "사람 (거친 말)",
+      "ok": true,
+      "evidence": {
+        "token": "こいつ",
+        "file": "sub-41.js"
+      }
+    },
+    {
+      "table": "w-kosoado",
+      "row": 6,
+      "label": "모양·성질",
+      "ok": true,
+      "evidence": {
+        "token": "こんな",
+        "file": "cur-08.js"
+      }
+    },
+    {
+      "table": "w-kosoado",
+      "row": 7,
+      "label": "방법·정도",
+      "ok": true,
+      "evidence": {
+        "token": "こう",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 0,
+      "label": "1",
+      "ok": true,
+      "evidence": {
+        "token": "ひとつ",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 1,
+      "label": "2",
+      "ok": true,
+      "evidence": {
+        "token": "ふたつ",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 2,
+      "label": "3",
+      "ok": true,
+      "evidence": {
+        "token": "みっつ",
+        "file": "cur-16.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 3,
+      "label": "4",
+      "ok": true,
+      "evidence": {
+        "token": "よっつ",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 4,
+      "label": "5",
+      "ok": true,
+      "evidence": {
+        "token": "いつつ",
+        "file": "sub-45.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 5,
+      "label": "6",
+      "ok": true,
+      "evidence": {
+        "token": "むっつ",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 6,
+      "label": "7",
+      "ok": true,
+      "evidence": {
+        "token": "ななつ",
+        "file": "sub-41.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 7,
+      "label": "8",
+      "ok": true,
+      "evidence": {
+        "token": "やっつ",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 8,
+      "label": "9",
+      "ok": true,
+      "evidence": {
+        "token": "ここのつ",
+        "file": "sub-41.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 9,
+      "label": "10",
+      "ok": true,
+      "evidence": {
+        "token": "とお",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "w-counter",
+      "row": 10,
+      "label": "몇?",
+      "ok": true,
+      "evidence": {
+        "token": "いくつ",
+        "file": "cur-16.js"
+      }
+    },
+    {
+      "table": "w-date",
+      "row": 0,
+      "label": "[日|にち] (날짜)",
+      "ok": true,
+      "evidence": {
+        "token": "ついたち",
+        "file": "cur-27.js"
+      }
+    },
+    {
+      "table": "w-date",
+      "row": 1,
+      "label": "[時|じ] (시)",
+      "ok": true,
+      "evidence": {
+        "token": "よじ",
+        "file": "cur-18.js"
+      }
+    },
+    {
+      "table": "w-date",
+      "row": 2,
+      "label": "[分|ふん] (분)",
+      "ok": true,
+      "evidence": {
+        "token": "いっぷん",
+        "file": "sub-36.js"
+      }
+    },
+    {
+      "table": "w-date",
+      "row": 3,
+      "label": "[月|がつ] (월)",
+      "ok": true,
+      "evidence": {
+        "token": "しがつ",
+        "file": "cur-24.js"
+      }
+    },
+    {
+      "table": "w-date",
+      "row": 4,
+      "label": "[曜日|ようび]",
+      "ok": true,
+      "evidence": {
+        "token": "曜日",
+        "file": "cur-02.js"
+      }
+    },
+    {
+      "table": "w-date",
+      "row": 5,
+      "label": "기간 [間|かん]",
+      "ok": true,
+      "evidence": {
+        "token": "週間",
+        "file": "cur-05.js"
+      }
+    },
+    {
+      "table": "w-date",
+      "row": 6,
+      "label": "상대 날짜",
+      "ok": true,
+      "evidence": {
+        "token": "おととい",
+        "file": "cur-17.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 0,
+      "label": "[何|なに] · [何|なん]",
+      "ok": true,
+      "evidence": {
+        "token": "何を",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 1,
+      "label": "[誰|だれ]",
+      "ok": true,
+      "evidence": {
+        "token": "誰が",
+        "file": "cur-15.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 2,
+      "label": "いつ",
+      "ok": true,
+      "evidence": {
+        "token": "いつ",
+        "file": "cur-02.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 3,
+      "label": "どこ",
+      "ok": true,
+      "evidence": {
+        "token": "どこ",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 4,
+      "label": "なぜ · どうして · [何|なん]で",
+      "ok": true,
+      "evidence": {
+        "token": "なぜ",
+        "file": "cur-30.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 5,
+      "label": "どう · いかが",
+      "ok": true,
+      "evidence": {
+        "token": "どう",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 6,
+      "label": "どんな",
+      "ok": true,
+      "evidence": {
+        "token": "どんな",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 7,
+      "label": "どの · どれ · どっち",
+      "ok": true,
+      "evidence": {
+        "token": "どの",
+        "file": "cur-02.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 8,
+      "label": "いくら",
+      "ok": true,
+      "evidence": {
+        "token": "いくら",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-q",
+      "row": 9,
+      "label": "いくつ",
+      "ok": true,
+      "evidence": {
+        "token": "いくつ",
+        "file": "cur-16.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 0,
+      "label": "[全然|ぜんぜん]",
+      "ok": true,
+      "evidence": {
+        "token": "全然",
+        "file": "cur-06.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 1,
+      "label": "あまり · あんまり",
+      "ok": true,
+      "evidence": {
+        "token": "あまり",
+        "file": "cur-02.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 2,
+      "label": "[決|けっ]して",
+      "ok": true,
+      "evidence": {
+        "token": "決して",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 3,
+      "label": "めったに",
+      "ok": true,
+      "evidence": {
+        "token": "めったに",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 4,
+      "label": "まったく",
+      "ok": true,
+      "evidence": {
+        "token": "まったく",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 5,
+      "label": "[必|かなら]ずしも",
+      "ok": true,
+      "evidence": {
+        "token": "必ずしも",
+        "file": "cur-22.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 6,
+      "label": "たぶん · おそらく",
+      "ok": true,
+      "evidence": {
+        "token": "たぶん",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 7,
+      "label": "きっと",
+      "ok": true,
+      "evidence": {
+        "token": "きっと",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 8,
+      "label": "まるで",
+      "ok": true,
+      "evidence": {
+        "token": "まるで",
+        "file": "cur-06.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 9,
+      "label": "もし",
+      "ok": true,
+      "evidence": {
+        "token": "もし",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 10,
+      "label": "たとえ",
+      "ok": true,
+      "evidence": {
+        "token": "たとえ",
+        "file": "cur-08.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 11,
+      "label": "いくら · どんなに",
+      "ok": true,
+      "evidence": {
+        "token": "いくら",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 12,
+      "label": "ぜひ",
+      "ok": true,
+      "evidence": {
+        "token": "ぜひ",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 13,
+      "label": "どうぞ",
+      "ok": true,
+      "evidence": {
+        "token": "どうぞ",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-adv",
+      "row": 14,
+      "label": "さすが",
+      "ok": true,
+      "evidence": {
+        "token": "さすが",
+        "file": "cur-06.js"
+      }
+    },
+    {
+      "table": "w-cal-full",
+      "row": 0,
+      "label": "[一日|ついたち] ~ [五日|いつか]",
+      "ok": true,
+      "evidence": {
+        "token": "一日",
+        "file": "cur-11.js"
+      }
+    },
+    {
+      "table": "w-cal-full",
+      "row": 1,
+      "label": "[六日|むいか] ~ [十日|とおか]",
+      "ok": true,
+      "evidence": {
+        "token": "六日",
+        "file": "cur-32.js"
+      }
+    },
+    {
+      "table": "w-cal-full",
+      "row": 2,
+      "label": "11일 ~ 19일 (예외: 14일)",
+      "ok": true,
+      "evidence": {
+        "token": "十四日",
+        "file": "sub-37.js"
+      }
+    },
+    {
+      "table": "w-cal-full",
+      "row": 3,
+      "label": "20일 ~ 31일 (예외: 20일·24일)",
+      "ok": true,
+      "evidence": {
+        "token": "二十日",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-cal-full",
+      "row": 4,
+      "label": "1월 ~ 12월 (예외: 4·7·9월)",
+      "ok": true,
+      "evidence": {
+        "token": "四月",
+        "file": "cur-24.js"
+      }
+    },
+    {
+      "table": "w-cal-full",
+      "row": 5,
+      "label": "그저께·어제·오늘·내일·모레",
+      "ok": true,
+      "evidence": {
+        "token": "一昨日",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-cal-full",
+      "row": 6,
+      "label": "작년·올해·내년 / 아침·저녁",
+      "ok": true,
+      "evidence": {
+        "token": "去年",
+        "file": "cur-06.js"
+      }
+    },
+    {
+      "table": "w-time-full",
+      "row": 0,
+      "label": "～[時|じ] (시각)",
+      "ok": true,
+      "evidence": {
+        "token": "にじ",
+        "file": "sub-135.js"
+      }
+    },
+    {
+      "table": "w-time-full",
+      "row": 1,
+      "label": "～[分|ふん/ぷん] (분)",
+      "ok": true,
+      "evidence": {
+        "token": "一分",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-time-full",
+      "row": 2,
+      "label": "15분 · 30분(반) · 몇 분",
+      "ok": true,
+      "evidence": {
+        "token": "二十分",
+        "file": "cur-05.js"
+      }
+    },
+    {
+      "table": "w-time-full",
+      "row": 3,
+      "label": "～[時間|じかん] (시간 동안)",
+      "ok": true,
+      "evidence": {
+        "token": "時間",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-time-full",
+      "row": 4,
+      "label": "～[週間|しゅうかん] · ～[ヶ月|かげつ]",
+      "ok": true,
+      "evidence": {
+        "token": "週間",
+        "file": "cur-05.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 0,
+      "label": "인원 (～[人|にん])",
+      "ok": true,
+      "evidence": {
+        "token": "一人",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 1,
+      "label": "만능 개수 (～つ)",
+      "ok": true,
+      "evidence": {
+        "token": "一つ",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 2,
+      "label": "작은 물건 (～[個|こ])",
+      "ok": true,
+      "evidence": {
+        "token": "一個",
+        "file": "cur-47.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 3,
+      "label": "잔·그릇 (～[杯|はい/ぱい/ばい])",
+      "ok": true,
+      "evidence": {
+        "token": "一杯",
+        "file": "cur-09.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 4,
+      "label": "병·우산·꼬치 (～[本|ほん/ぽん/ぼん])",
+      "ok": true,
+      "evidence": {
+        "token": "一本",
+        "file": "cur-11.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 5,
+      "label": "종이·티셔츠·접시 (～[枚|まい])",
+      "ok": true,
+      "evidence": {
+        "token": "さんまい",
+        "file": "sub-135.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 6,
+      "label": "책·노트 (～[冊|さつ])",
+      "ok": true,
+      "evidence": {
+        "token": "一冊",
+        "file": "cur-02.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 7,
+      "label": "옷 벌 (～[着|ちゃく]) · 신발 (～[足|そく])",
+      "ok": true,
+      "evidence": {
+        "token": "一着",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 8,
+      "label": "건물 층수 (～[階|かい/がい])",
+      "ok": true,
+      "evidence": {
+        "token": "一階",
+        "file": "cur-03.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 9,
+      "label": "횟수·번 (～[回|かい]) · 박 (～[泊|はく])",
+      "ok": true,
+      "evidence": {
+        "token": "一回",
+        "file": "cur-06.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 10,
+      "label": "나이 (～[歳|さい])",
+      "ok": true,
+      "evidence": {
+        "token": "八歳",
+        "file": "cur-conjcov.js"
+      }
+    },
+    {
+      "table": "w-cnt-full",
+      "row": 11,
+      "label": "금액 백·천 (～[百|ひゃく]·～[千|せん])",
+      "ok": true,
+      "evidence": {
+        "token": "三百",
+        "file": "cur-02.js"
+      }
+    },
+    {
+      "table": "w-jukujikun",
+      "row": 0,
+      "label": "시간 · 날짜",
+      "ok": true,
+      "evidence": {
+        "token": "今日",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-jukujikun",
+      "row": 1,
+      "label": "사람 · 나이",
+      "ok": true,
+      "evidence": {
+        "token": "一人",
+        "file": "cur-01.js"
+      }
+    },
+    {
+      "table": "w-jukujikun",
+      "row": 2,
+      "label": "날씨 · 자연",
+      "ok": true,
+      "evidence": {
+        "token": "梅雨",
+        "file": "cur-58.js"
+      }
+    },
+    {
+      "table": "w-jukujikun",
+      "row": 3,
+      "label": "음식 · 생물",
+      "ok": true,
+      "evidence": {
+        "token": "土産",
+        "file": "cur-32.js"
+      }
+    },
+    {
+      "table": "w-jukujikun",
+      "row": 4,
+      "label": "생활 · 사물",
+      "ok": true,
+      "evidence": {
+        "token": "眼鏡",
+        "file": "cur-23.js"
+      }
+    },
+    {
+      "table": "w-jukujikun",
+      "row": 5,
+      "label": "아테지 부사·형용동사",
+      "ok": true,
+      "evidence": {
+        "token": "真面目",
+        "file": "cur-09.js"
+      }
+    }
+  ]
+}

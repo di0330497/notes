@@ -273,7 +273,7 @@ CURRICULUM.push(
   "kind": "core",
   "title": "버스 안에서 도자기 마을로 — 도착 기다리기",
   "scene": "버스",
-  "place": "도쿄에서 도예 마을로 가는 버스 안",
+  "place": "도쿄 · 버스 안",
   "lv": "2",
   "chars": ["jihu", "hana"],
   "cast": { "jihu": "유우키", "hana": "하나" },

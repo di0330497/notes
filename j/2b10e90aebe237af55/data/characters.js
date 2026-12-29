@@ -15,5 +15,7 @@ const CHARACTERS=[
 {id:"tanaka",name:"다나카",kana:"다나카",color:"#0e7490",role:"직장 상사 · 40대",
  note:"유난히 정중하다. 이 사람에게만 敬語이 나온다. 지방 사정을 곤란하게 이해하는 면도 있다."},
 {id:"sato",name:"사토",kana:"사토",color:"#4d7c0f",role:"가게 직원",
- note:"직장 상사와 같은 높이의 거리. 이 사람에게도 敬語이 나온다."}
+ note:"직장 상사와 같은 높이의 거리. 이 사람에게도 敬語이 나온다."},
+{id:"misaki",name:"미사키",kana:"ミサキ",color:"#9333ea",role:"카페 손님 · 단골",note:"카페에 자주 오는 단골 손님."},
+{id:"grandma",name:"할머니",kana:"おばあちゃん",color:"#a16207",role:"동네 어르신",note:"동네에서 오래 산 어르신."},
 ];
