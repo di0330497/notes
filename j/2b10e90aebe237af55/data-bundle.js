@@ -296592,7 +296592,7 @@ CURRICULUM.push(
   "id": "cur-2043",
   "unit": "uConjCov",
   "kind": "core",
-  "title": "학교에서 이름 쓰기와 금지",
+  "title": "학교에서 이름 쓰기와 약속",
   "scene": "학교",
   "place": "도쿄 · 교실",
   "lv": "4",
