@@ -2699,7 +2699,7 @@ if($("#course"))$("#course").addEventListener("click",e=>{
   /* LESSONS 는 DIALOGS 안 장면을 가리키는 목차라, 더하면 두 번 센다 */
   set("cntTalk",talkDialog);
   set("stnTalk",talkDialog);set("stnBtalk",btalkDialog);set("stnStudy",kanji);set("stnPat",pats);set("stnGram",gram);
-  set("stnConj",conj);set("stnSpoken",spoken);set("stnPitch",pitch);set("stnExpr",expr);set("stnReport",rep);
+  set("stnConj",conj);set("stnSpoken",spoken);set("stnPitch",pitch);set("stnExpr",expr);
   const spEl=$("#stnPos");if(spEl)spEl.textContent=posLabel;
   set("stnBible",(typeof BIBLE!=="undefined"?BIBLE.length:0));
   const conjRows=hasCONJ?CONJ.reduce((a,c)=>a+c.rows.length,0):0;
