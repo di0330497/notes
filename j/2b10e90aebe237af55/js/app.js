@@ -2384,11 +2384,11 @@ function renderCur(){
 }
 
 /* ══════════ 탭/툴바 ══════════ */
-const VIEWS=GS_ORDER;
+const VIEWS=GS_ORDER.indexOf('column')>=0?GS_ORDER:(GS_ORDER.concat(['column']));
 const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",pitch:"tbPitch",expr:"tbExpr"};
 const NOTEID={talk:"noteTalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",pitch:"notePitch",expr:"noteExpr"};
 const RENDER={study:renderStudy,pat:renderPat,gram:renderGrammar,conj:renderConj,
-              pos:renderPos,spoken:renderSpoken,pitch:renderPitch,expr:renderExpr,talk:renderTalk,cur:renderCur};
+              pos:renderPos,spoken:renderSpoken,pitch:renderPitch,expr:renderExpr,talk:renderTalk,cur:renderCur,column:renderColumn};
 /* 스크롤 컨테이너 — 셸이 .scroll 을 엔진으로 쓰므로 창이 아니라 그쪽을 되감는다 */
 const SCROLL=function(){return document.getElementById("main")||document.scrollingElement;};
 function scrollTop(){const s=SCROLL();if(s&&s.scrollTo)s.scrollTo({top:0});else window.scrollTo({top:0});}
@@ -2859,3 +2859,20 @@ window.addEventListener('popstate',function(){
     showPage('page-cover');
   }
 });
+
+
+/* ══════════ 칼럼 ══════════ */
+function renderColumn(){
+  const host=$("#view-column"); if(!host) return;
+  if(typeof COLUMNS==="undefined"||!COLUMNS.length){
+    host.innerHTML='<p class="curEmpty">칼럼 데이터가 없습니다.</p>';return;
+  }
+  const h=COLUMNS.map(c=>'<div class="uCard" id="col-'+esc(c.id)+'">'
+    +'<div class="dlgHead"><span class="lvdot n'+esc(c.lv)+'">N'+esc(c.lv)+'</span>'
+    +'<span class="dlgScene">칼럼 '+c.n+'</span><span class="dlgTitle">'+esc(c.title)+'</span></div>'
+    +'<div class="uDesc" style="white-space:pre-line;margin-top:8px;">'+esc(c.summary)+'</div>'
+    +'<div class="uDesc" style="white-space:pre-line;margin-top:10px;font-size:13px;line-height:1.7;">'+esc(c.body)+'</div>'
+    +'</div>').join('');
+  host.innerHTML='<div class="curHero"><div class="curKicker">COLUMN <span>한자어 사고</span></div>'
+    +'<p class="curLead">한자어가 만드는 일본식 문법적 사고 — 20편</p></div>'+h;
+}

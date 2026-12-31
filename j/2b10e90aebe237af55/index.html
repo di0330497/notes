@@ -58,6 +58,7 @@
         <button class="nav-item tab" data-v="pos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/></svg>품사·문법 <span class="mc" id="cntPos">—</span></button>
         <div class="nav-group">듣기·표현</div>
         <button class="nav-item tab" data-v="talk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>대화·표현 <span class="mc" id="cntTalk">—</span></button>
+        <button class="nav-item tab" data-v="column"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>칼럼 <span class="mc" id="cntColumn">20</span></button>
         <a class="nav-item" href="read-manual.html" target="_blank" style="text-decoration:none;margin-top:8px;"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span class="nl">매뉴얼</span></a>
       </div>    </nav>
     <button class="sidebar-close" id="sidebarClose" aria-label="닫기">&times;</button>
@@ -468,7 +469,8 @@
 
                     <div class="note hidden" id="noteExpr">여섯 갈래로 나눠 정리했습니다.</div>
           <div class="count"></div>
-          <div id="view-expr" class="hidden"></div>
+          <div id="view-column" class="hidden"></div>
+      <div id="view-expr" class="hidden"></div>
         </div>
       </section>
 
@@ -485,6 +487,7 @@
 <div class="pal" role="dialog" aria-label="통합 검색" id="palbox"><input class="pal-input" id="qAll" type="text" placeholder="한자·문형·문법·품사·구어체·표현·대화 통합 검색  (Esc 닫기)" spellcheck="false"><div class="pal-list" id="gsPanel" role="listbox"></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="data/columns.js" defer></script>
 <script src="data-bundle-core.js" defer></script>
 <script src="js/app.js?v=20270101-hash" defer></script>
 <script src="js/ui.js?v=20261222-cur1" defer></script>
