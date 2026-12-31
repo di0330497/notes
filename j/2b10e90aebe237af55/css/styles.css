@@ -1092,3 +1092,10 @@ html.narrow .lvGlobalWrap{margin-left:auto}
   .sidebar{position:static;left:auto;transition:none;box-shadow:none;}
   .scrim{display:none !important;}
 }
+
+
+/* ── 네비 그룹 접기/펼치기 ── */
+.nav-group{cursor:pointer;user-select:none;position:relative;padding-right:24px;}
+.nav-group::after{content:'▾';position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:10px;opacity:.6;transition:transform .2s;}
+.nav-group.collapsed::after{transform:translateY(-50%) rotate(-90deg);}
+.nav-group:hover{opacity:.8;}

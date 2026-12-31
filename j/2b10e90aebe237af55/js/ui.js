@@ -169,20 +169,42 @@
 })();
 
 
-/* 모바일 네비 그룹 접기/펼치기 */
+/* 네비 그룹 접기/펼치기 (데스크톱+모바일) */
 (function(){
-  if(window.innerWidth>768)return;
-  document.querySelectorAll('.nav-group').forEach(g=>{
+  const groups=document.querySelectorAll('.nav-group');
+  if(!groups.length)return;
+  // Initially collapse all groups except the one containing the active item
+  groups.forEach(g=>{
     g.style.cursor='pointer';
+    g.style.userSelect='none';
+    // find items belonging to this group
+    const items=[];
+    let next=g.nextElementSibling;
+    while(next && !next.classList.contains('nav-group')){
+      if(next.classList.contains('nav-item')) items.push(next);
+      next=next.nextElementSibling;
+    }
+    // collapse by default (except active group)
+    const hasActive=items.some(it=>it.classList.contains('on')||it.classList.contains('active'));
+    if(!hasActive){
+      items.forEach(it=>it.style.display='none');
+      g.classList.add('collapsed');
+    }
     g.addEventListener('click',()=>{
-      let next=g.nextElementSibling;
-      while(next && !next.classList.contains('nav-group') && !next.classList.contains('nav-item')?.closest?.('.nav-group')){
-        // toggle visibility of items until next group
-        if(next.classList.contains('nav-item') || next.classList.contains('nav-item')){
-          next.style.display = next.style.display==='none' ? '' : 'none';
+      const isCollapsed=g.classList.contains('collapsed');
+      // collapse all other groups first
+      groups.forEach(og=>{
+        if(og===g)return;
+        let on=og.nextElementSibling;
+        while(on && !on.classList.contains('nav-group')){
+          if(on.classList.contains('nav-item')) on.style.display='none';
+          on=on.nextElementSibling;
         }
-        next=next.nextElementSibling;
-      }
+        og.classList.add('collapsed');
+      });
+      // toggle this group
+      items.forEach(it=>it.style.display=isCollapsed?'':'none');
+      g.classList.toggle('collapsed',!isCollapsed);
     });
   });
 })();
