@@ -167,3 +167,22 @@
   }));
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
 })();
+
+
+/* 모바일 네비 그룹 접기/펼치기 */
+(function(){
+  if(window.innerWidth>768)return;
+  document.querySelectorAll('.nav-group').forEach(g=>{
+    g.style.cursor='pointer';
+    g.addEventListener('click',()=>{
+      let next=g.nextElementSibling;
+      while(next && !next.classList.contains('nav-group') && !next.classList.contains('nav-item')?.closest?.('.nav-group')){
+        // toggle visibility of items until next group
+        if(next.classList.contains('nav-item') || next.classList.contains('nav-item')){
+          next.style.display = next.style.display==='none' ? '' : 'none';
+        }
+        next=next.nextElementSibling;
+      }
+    });
+  });
+})();
