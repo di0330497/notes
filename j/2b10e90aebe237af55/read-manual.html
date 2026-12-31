@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>conjcov 자연스러움 개선 매뉴얼</title>
+<style>
+body{font-family:'Pretendard',sans-serif;max-width:800px;margin:0 auto;padding:24px;line-height:1.7;color:#1a1a1a;}
+h1{font-size:22px;border-bottom:2px solid #e5e5e5;padding-bottom:8px;}
+h2{font-size:18px;margin-top:24px;color:#2563eb;}
+h3{font-size:15px;margin-top:16px;}
+code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:13px;}
+pre{background:#f1f5f9;padding:16px;border-radius:8px;overflow-x:auto;font-size:13px;line-height:1.5;}
+table{border-collapse:collapse;width:100%;margin:12px 0;}
+th,td{border:1px solid #e2e8f0;padding:8px 12px;text-align:left;}
+th{background:#f8fafc;font-weight:600;}
+ul,ol{padding-left:20px;}
+li{margin:4px 0;}
+.back{display:inline-block;margin-bottom:16px;color:#2563eb;text-decoration:none;font-size:14px;}
+</style>
+</head>
+<body>
+<a class="back" href="index.html">← 사이트로 돌아가기</a>
+<h1>conjcov 대화 자연스러움 개선 매뉴얼</h1>
+
+<h2>개요</h2>
+<p><code>cur-conjcov.js</code>의 62개 대화(cur-2001~cur-2062)에 대한 문맥 자연스러움 개선 프로세스.</p>
+
+<h2>루브릭</h2>
+<p><code>eo/rubrics/rubric-conjcov-v3.md</code> 참조 (R1~R5)</p>
+
+<h2>평가자 프롬프트 (복사용)</h2>
+<pre>너는 평가자(Evaluator)다. 읽기 전용. 파일 수정 금지.
+
+작업:
+1. 루브릭 `C:\Users\user\Downloads\japanese-pages\eo\rubrics\rubric-conjcov-v3.md`를 읽어라.
+2. 대상: `j/2b10e90aebe237af55/data/curriculum/cur-conjcov.js` (62개 대화, cur-2001~cur-2062).
+3. R1: Node로 cur-conjcov.js를 로드해 chars/who/scene/place/cast/lines/conjTables 구조 점검. unknown speaker, scene/chars 불일치 0건, conjTables 존재 62/62, 8줄 이상.
+4. R2: item 태그가 있는 줄에서 surface/longest token이 해당 줄 s에 존재하는지 점검. context_audit.cjs 기준. 명백한 불일치만 FAIL.
+5. R3: daily 트랙에 corporate vocab 혼입 0건. 장면과 대화 내용 일관성 점검. 갑작스러운 주제 전환 0건.
+6. R4: 자연스러움 강화 2 점검:
+   - 제목에 문법 용어(명령형, ます/ない/た, て형, 조동사, 조수사, 숙자훈, 양태, 부사형, 명사화, 보통형, 조건형, 추량, 가정, 양보, 가능, 수동, 사역, 금지, 의지, 기본형, 접속형, 명사수식, 어간, 음변, 추정, 당위, 부정, 과거부정, 기본, 활용, ～, ·) 포함 여부. 포함 시 FAIL.
+   - 대화가 단순 활용형 나열이 아닌 일관된 주제의 2턴 이상 왕복. ko가 자연스러운 한국어.
+   - 제목이 대화의 실제 주제를 반영하는지.
+   - 갑작스러운 주제 전환 2번 이상 시 FAIL.
+   명백한 FAIL만.
+7. R5: conjTables 존재 62/62, targets 0인 대화 10개 이하, cur-validate PASS.
+8. 결과를 `C:\Users\user\Downloads\japanese-pages\eo\evals\eval-conjcov-v3-round-NNN.md`에 write. 항목별 PASS/FAIL과 근거(파일/행/키) 기록.
+9. 마지막 줄에 `VERDICT: ALL_PASS` 또는 `VERDICT: FAIL(items: ...)`를 써라.
+
+이전 결과 참고 금지. 명백한 FAIL만 FAIL.</pre>
+
+<h2>생성자 프롬프트 (복사용)</h2>
+<pre>너는 생성자(Generator)다. 평가 보고서를 읽고 FAIL 항목만 수정한다.
+
+작업:
+1. 최신 eval 보고서 `C:\Users\user\Downloads\japanese-pages\eo\evals\eval-conjcov-v3-round-NNN.md`를 읽어라.
+2. FAIL 항목만 수정한다. PASS 항목은 건드리지 않는다.
+3. 수정 시 targets/conjTables는 유지 (커버리지 보존).
+4. UTF-8 안전하게 Node 스크립트로 수정.
+5. 수정 후 `node tools/cur-validate.cjs` 실행.
+6. 커밋·푸시.
+7. 결과를 `C:\Users\user\Downloads\japanese-pages\eo\gens\gen-conjcov-round-NNN.md`에 write.
+
+수정 원칙:
+- 제목: 문법 용어 제거, 실제 장면 기반 제목
+- 대화: 단일 주제 2턴 이상 왕복, 자연스러운 흐름
+- ko: 일본어 인용 없이 자연스러운 한국어
+- 갑작스러운 주제 전환 0</pre>
+
+<h2>EO 루프 실행 절차</h2>
+<ol>
+<li>evaluator 서브에이전트 띄우기 (읽기 전용)</li>
+<li>FAIL 시 generator 서브에이전트 띄우기 (수정)</li>
+<li>re-evaluator 띄우기 (같은 라운드)</li>
+<li>15연속 ALL_PASS 달성 시 최종 보고</li>
+<li>중간 진행 보고 금지 (15 달성 시에만 보고)</li>
+</ol>
+
+<h2>파일 배치</h2>
+<pre>eo/rubrics/rubric-conjcov-v3.md
+eo/evals/eval-conjcov-v3-round-NNN.md
+eo/gens/gen-conjcov-round-NNN.md
+j/2b10e90aebe237af55/data/curriculum/cur-conjcov.js</pre>
+
+<h2>검증 게이트</h2>
+<ul>
+<li><code>node tools/cur-validate.cjs</code> PASS (ERRORS 0)</li>
+<li>context_audit.cjs 기준 4항목 0건</li>
+<li>targets 0인 대화 10개 이하</li>
+</ul>
+
+<h2>주요 수정 패턴</h2>
+<ul>
+<li>제목: "활용표 커버 — X" → "장면에서 상황" (예: "공원 벤치에서 이름 쓰기")</li>
+<li>대화: 활용형 나열 → 단일 주제 자연스러운 대화</li>
+<li>ko: 번역체 제거, 자연스러운 한국어</li>
+<li>targets: 0인 대화에 1개 이상 추가 (kind="활용표", valid key 사용)</li>
+</ul>
+
+<h2>참고</h2>
+<ul>
+<li>dict-v2 루프: 30연속 PASS (r099-r128)</li>
+<li>conjcov-v3 루프: 15연속 PASS (r020b-r034b)</li>
+<li>사이트: <a href="https://di0330497.github.io/notes/j/2b10e90aebe237af55/">https://di0330497.github.io/notes/j/2b10e90aebe237af55/</a></li>
+</ul>
+</body>
+</html>
