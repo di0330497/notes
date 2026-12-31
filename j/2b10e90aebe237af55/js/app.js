@@ -840,6 +840,20 @@ function tableHTML(head,rows,exCells){
     +rows.map((r,ri)=>'<tr>'+r.map((c,ci)=>'<td class="cellJP">'+fmt(c)+cellExHTML(exCells&&exCells[ri]?exCells[ri][ci]:null)+'</td>').join("")+'</tr>').join("")
     +'</tbody></table></div>';
 }
+function buildConjExList(c){
+  const out=[];
+  if(c.ex&&c.ex.length)out.push(...c.ex);
+  if(c.exCells){
+    c.exCells.forEach(row=>{
+      if(!Array.isArray(row))return;
+      row.forEach(cell=>{
+        if(Array.isArray(cell))cell.forEach(x=>{if(x&&x.s&&!out.some(o=>o.s===x.s))out.push(x);});
+        else if(cell&&cell.s&&!out.some(o=>o.s===cell.s))out.push(cell);
+      });
+    });
+  }
+  return out;
+}
 function renderConj(hlId){
   if(!hasCONJ){$("#view-conj").innerHTML=loadFail("conj");return;}
   const q=$("#qConj").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
@@ -862,7 +876,7 @@ function renderConj(hlId){
       +'<div class="uDesc">'+fmt(c.desc)+'</div>'
       +tableHTML(c.head,c.rows,c.exCells)
       +(c.tip?tipBox(fmt(c.tip)):"")
-      +exList(c.ex,{itemKind:"활용표",itemKey:c.t})
+      +exList(buildConjExList(c),{itemKind:"활용표",itemKey:c.t})
       +'</div>'});
   });
   PGFN.conj=()=>renderConj(hlId);
