@@ -208,3 +208,39 @@
     });
   });
 })();
+
+
+/* 사전/연습 서브탭 */
+(function(){
+  function syncSubTabs(v){
+    document.querySelectorAll('.subTabs').forEach(bar=>{
+      const isDict=bar.id==='subTabs-dict';
+      const isPractice=bar.id==='subTabs-practice';
+      const showDict=isDict && (v==='pos'||v==='gram'||v==='conj'||v==='pat');
+      const showPractice=isPractice && (v==='talk'||v==='spoken'||v==='pitch'||v==='expr');
+      bar.style.display=(showDict||showPractice)?'flex':'none';
+      bar.querySelectorAll('.subTab').forEach(b=>{
+        b.classList.toggle('on', b.dataset.sub===v);
+      });
+    });
+  }
+  // initial
+  syncSubTabs('pos');
+  // listen for nav clicks
+  document.querySelectorAll('.nav-item.tab').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const v=btn.dataset.v;
+      if(v) syncSubTabs(v);
+    });
+  });
+  // sub-tab clicks
+  document.querySelectorAll('.subTab').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const bar=btn.closest('.subTabs');
+      bar.querySelectorAll('.subTab').forEach(b=>b.classList.remove('on'));
+      btn.classList.add('on');
+      const v=btn.dataset.sub;
+      if(typeof switchView==='function') switchView(v);
+    });
+  });
+})();
