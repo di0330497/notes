@@ -2842,3 +2842,4 @@ function toast(msg){
 /* 표지의 레벨 코스는 모든 사전이 로드된 뒤 마지막에 그린다 */
 renderCourse();
 renderTopics();
+const _lo=document.getElementById("loadingOverlay");if(_lo)_lo.remove();
