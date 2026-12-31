@@ -2276,6 +2276,7 @@ function gsMove(d){
 })();
 /* ══════════ 커리큘럼 ══════════ */
 const CUR_READ_KEY="jp_cur_read";
+let curPage=0;
 function curRead(){
   try{return new Set(JSON.parse(localStorage.getItem(CUR_READ_KEY)||"[]"));}catch(e){return new Set();}
 }
@@ -2308,12 +2309,18 @@ function renderCur(){
       +'<span><b>'+num(uniq.size)+'</b>고유 항목</span>'
       +'<span><b>'+num(done)+'/'+num(total)+'</b>읽음</span>'
     +'</div></div>';
-  units.forEach((u,ui)=>{
+  const CUR_PER=12;
+  const totalPages=Math.ceil(units.length/CUR_PER);
+  if(curPage<0)curPage=0;
+  if(curPage>=totalPages)curPage=totalPages-1;
+  const startUnit=curPage*CUR_PER;
+  const pageUnits=units.slice(startUnit,startUnit+CUR_PER);
+  pageUnits.forEach((u,ui)=>{const ui2=startUnit+ui;
     const ds=(u.dialogues||[]).map(id=>CURRICULUM.filter(d=>d.id===id)[0]).filter(Boolean);
     const rd=ds.filter(d=>read.has(d.id)).length;
     h+='<div class="curUnit">'
       +'<div class="curUnitHead">'
-      +'<span class="curUnitNo">'+String(ui+1).padStart(2,"0")+'</span>'
+      +'<span class="curUnitNo">'+String(ui2+1).padStart(2,"0")+'</span>'
       +'<div class="curUnitMain"><h3>'+esc(u.title)+' <small>'+esc(u.sub||"")+'</small></h3><p>'+esc(u.goal||"")+'</p></div>'
       +'<div class="curUnitProg"><b>'+rd+'/'+ds.length+'</b><span>읽음</span><div class="curBar"><i style="width:'+(ds.length?Math.round(rd/ds.length*100):0)+'%"></i></div></div>'
       +'</div><div class="curPath">';
@@ -2330,8 +2337,11 @@ function renderCur(){
     });
     h+='</div></div>';
   });
+  if(totalPages>1){var _pd=(curPage<=0)?" disabled":"";var _nd=(curPage>=totalPages-1)?" disabled":"";h+="<div class=\"curPager\" style=\"margin:16px 0;display:flex;gap:8px;align-items:center;justify-content:center;\"><button type=\"button\" class=\"pgBtn\" data-cpga=\"prev\""+_pd+">이전</button><span class=\"pgInfo\""+">"+(curPage+1)+" / "+totalPages+" ("+units.length+"단원)</span><button type=\"button\" class=\"pgBtn\" data-cpga=\"next\""+_nd+">다음</button></div>";}
   h+='<p class="curFoot">기존 <b>대화</b> 탭과 데이터가 분리되어 있습니다. 원장은 <code>build/curriculum/ledger.json</code>, 검증은 <code>node tools/cur-validate.cjs</code>.</p>';
   host.innerHTML=h;
+  const cp=host.querySelector(".curPager");
+  if(cp){cp.querySelectorAll(".pgBtn").forEach(b=>b.onclick=()=>{if(b.dataset.cpga==="prev")curPage=Math.max(0,curPage-1);else curPage=curPage+1;renderCur();scrollTop();});}
   $$("#view-cur [data-open-cur]").forEach(b=>b.onclick=()=>{
     const id=b.dataset.openCur;
     const d=CURRICULUM.filter(x=>x.id===id)[0]; if(!d)return;
