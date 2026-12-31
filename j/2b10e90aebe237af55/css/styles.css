@@ -1053,7 +1053,7 @@ html.narrow .lvGlobalWrap{margin-left:auto}
 /* ── 모바일 최적화 (P1) ── */
 @media(max-width:768px){
   /* 사이드바 → 햄버거 메뉴 */
-  .sidebar{position:fixed;left:-280px;top:0;bottom:0;width:280px;z-index:1000;transition:left .25s ease;background:var(--bg);box-shadow:2px 0 12px rgba(0,0,0,.15);}
+  .sidebar{position:fixed;left:-280px;top:0;bottom:0;width:280px;z-index:1000;transition:left .25s ease;background:var(--bg);box-shadow:2px 0 12px rgba(0,0,0,.15);overflow-y:auto;-webkit-overflow-scrolling:touch;}
   .sidebar.open{left:0;}
   .scrim{display:none;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:999;}
   .scrim.on{display:block;}
