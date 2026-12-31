@@ -2682,7 +2682,7 @@ if($("#course"))$("#course").addEventListener("click",e=>{
   const btalkLines=allDialogs.filter(isBibleDlg).reduce((a,d)=>a+(d.lines||[]).length,0);
   const set=(id,v)=>{const el=$("#"+id);if(el)el.textContent=num(v);};
   set("cntStudy",kanji);set("cntPat",pats);set("cntGram",gram);
-  set("cntConj",conj);set("cntSpoken",spoken);set("cntPitch",pitch);set("cntExpr",expr);set("cntReport",rep);
+  set("cntConj",conj);set("cntSpoken",spoken);set("cntPitch",pitch);set("cntExpr",expr);
   set("cntCur",curDialog);
   /* 품사 개수는 합산(1,116) 대신 묶음·낱말 둘을 함께 적는다 — 페이지 칩과 같은 셈 */
   const posLabel=num(pos)+"·"+num(WORDS.length);
