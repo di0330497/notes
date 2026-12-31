@@ -1827,6 +1827,21 @@ function syncPosHash(){
   }
 })();
 /* 묶음 보기 — "함께 외워야 하는 것"을 표로 세운다 */
+function buildPosExList(x){
+  const out=[];
+  if(x.ex&&x.ex.length)out.push(...x.ex);
+  const head=x.head||[];
+  const exIdx=head.findIndex(h=>/예|例/.test(String(h)));
+  const meanIdx=head.findIndex(h=>/뜻|의미/.test(String(h)));
+  if(exIdx>=0&&(x.rows||[]).length){
+    (x.rows||[]).forEach(r=>{
+      const s=r[exIdx];
+      const ko=meanIdx>=0?r[meanIdx]:null;
+      if(s&&!out.some(o=>o.s===s))out.push({s:s,ko:ko});
+    });
+  }
+  return out;
+}
 function renderPosGroup(hlId){
   const q=posQuery();
   paintPosLvCounts();
@@ -1850,7 +1865,7 @@ function renderPosGroup(hlId){
       +'<div class="uDesc">'+fmt(x.desc)+'</div>'
       +tableHTML(x.head,x.rows)
       +(x.tip?tipBox(fmt(x.tip)):"")
-      +exList(x.ex,{itemKind:"품사",itemKey:x.t})
+      +exList(buildPosExList(x),{itemKind:"품사",itemKey:x.t})
       +'</div>'});
   });
   PGFN.pos=()=>renderPosGroup(hlId);
