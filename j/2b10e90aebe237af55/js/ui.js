@@ -148,3 +148,17 @@
     }
   });
 })();
+
+
+/* 모바일 햄버거 메뉴 */
+(function(){
+  const btn=document.getElementById('hamburgerBtn');
+  const sb=document.querySelector('.sidebar');
+  const scrim=document.getElementById('scrim');
+  if(!btn||!sb||!scrim)return;
+  btn.addEventListener('click',()=>{sb.classList.toggle('open');scrim.classList.toggle('on');});
+  scrim.addEventListener('click',()=>{sb.classList.remove('open');scrim.classList.remove('on');});
+  document.querySelectorAll('.nav-item').forEach(n=>n.addEventListener('click',()=>{
+    if(window.innerWidth<=768){sb.classList.remove('open');scrim.classList.remove('on');}
+  }));
+})();

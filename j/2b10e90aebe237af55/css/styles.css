@@ -1048,3 +1048,42 @@ html.narrow .lvGlobalWrap{margin-left:auto}
 .topicCard .tpDesc{display:block;font-weight:400;color:var(--faint);font-size:11.5px;margin-top:2px}
 .topicLinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .topicLinks .chip{font-size:11.5px}
+
+
+/* ── 모바일 최적화 (P1) ── */
+@media(max-width:768px){
+  /* 사이드바 → 햄버거 메뉴 */
+  .sidebar{position:fixed;left:-280px;top:0;bottom:0;width:280px;z-index:1000;transition:left .25s ease;background:var(--bg);box-shadow:2px 0 12px rgba(0,0,0,.15);}
+  .sidebar.open{left:0;}
+  .scrim{display:none;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:999;}
+  .scrim.on{display:block;}
+  .hamburger{display:flex !important;align-items:center;justify-content:center;width:40px;height:40px;border:0;background:transparent;cursor:pointer;font-size:20px;}
+  /* 터치 타겟 최소 44px */
+  .nav-item,.chip,.pgBtn,.dlgRow{min-height:44px;}
+  .pgBtn{min-width:44px;}
+  /* 테이블 → 가로 스크롤 (기존 유지) + 폰트 축소 */
+  .tableWrap{font-size:12px;}
+  .tableWrap th,.tableWrap td{padding:6px 8px;}
+  /* 페이저 모바일: 숫자 입력 숨기고 버튼만 */
+  .pgJump{display:none;}
+  .pgFoot{gap:12px;}
+  /* 모드바 가로 스크롤 */
+  .modebar{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .modebar::-webkit-scrollbar{display:none;}
+  /* 검색창 확대 */
+  .search-btn,.theme{min-width:44px;min-height:44px;}
+  /* 카드 패딩 축소 */
+  .uCard{padding:12px;}
+  /* 대화 줄 간격 */
+  .line{padding:8px 0;}
+  /* 커리큘럼 단원 카드 */
+  .curUnit{margin-bottom:8px;}
+  .curUnitHead{flex-wrap:wrap;}
+  /* 본문 2단 → 1단 */
+  .main{padding:0 12px;}
+}
+@media(min-width:769px){
+  .hamburger{display:none !important;}
+  .sidebar{position:static;left:auto;transition:none;box-shadow:none;}
+  .scrim{display:none !important;}
+}
