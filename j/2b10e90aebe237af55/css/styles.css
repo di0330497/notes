@@ -1099,3 +1099,9 @@ html.narrow .lvGlobalWrap{margin-left:auto}
 .nav-group::after{content:'▾';position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:10px;opacity:.6;transition:transform .2s;}
 .nav-group.collapsed::after{transform:translateY(-50%) rotate(-90deg);}
 .nav-group:hover{opacity:.8;}
+
+
+/* ── 서브탭 (사전/연습 통합) ── */
+.subTab{padding:6px 14px;border:1px solid var(--line);border-radius:6px;background:transparent;cursor:pointer;font-size:13px;color:var(--muted);transition:all .15s;}
+.subTab:hover{background:var(--hover,rgba(0,0,0,.05));}
+.subTab.on{background:var(--primary);color:#fff;border-color:var(--primary);}

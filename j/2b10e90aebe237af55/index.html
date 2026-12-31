@@ -56,16 +56,10 @@
         <button class="nav-item tab" data-v="cur"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>커리큘럼 <span class="mc" id="cntCur">—</span></button>
         <div class="nav-group">단어</div>
         <button class="nav-item tab on" data-v="study"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>한자 사전 <span class="mc" id="cntStudy">—</span></button>
-        <button class="nav-item tab" data-v="pos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/></svg>품사 사전 <span class="mc" id="cntPos">—</span></button>
-        <div class="nav-group">문법 체계</div>
-        <button class="nav-item tab" data-v="gram"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>문법 사전 <span class="mc" id="cntGram">—</span></button>
-        <button class="nav-item tab" data-v="conj"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18M12 3v18"/></svg>활용표 <span class="mc" id="cntConj">—</span></button>
-        <button class="nav-item tab" data-v="pat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>문형 사전 <span class="mc" id="cntPat">—</span></button>
-        <div class="nav-group">말하기</div>
-        <button class="nav-item tab" data-v="talk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>대화 <span class="mc" id="cntTalk">—</span></button>
-        <button class="nav-item tab" data-v="spoken"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></svg>구어체 <span class="mc" id="cntSpoken">—</span></button>
-        <button class="nav-item tab" data-v="pitch"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c3 0 3-10 6-10s3 14 6 14 3-8 6-8"/></svg>높낮이 <span class="mc" id="cntPitch">—</span></button>
-        <button class="nav-item tab" data-v="expr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/><path d="M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4"/></svg>표현·관용구 <span class="mc" id="cntExpr">—</span></button>
+        <div class="nav-group">사전</div>
+        <button class="nav-item tab" data-v="pos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/></svg>사전 <span class="mc" id="cntPos">—</span></button>
+        <div class="nav-group">연습</div>
+        <button class="nav-item tab" data-v="talk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>연습 <span class="mc" id="cntTalk">—</span></button>
 
     <a class="nav-item" href="read-manual.html" target="_blank" style="text-decoration:none;"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span class="nl">읽기 · 매뉴얼</span></a>        <div class="nav-group" data-group="read">읽기</div>
       </div>
@@ -175,7 +169,14 @@
           </div>
 
           <div class="count"></div>
-          <div id="view-talk"></div>
+          <div class="subTabs" id="subTabs-practice" style="display:flex;gap:4px;margin-bottom:12px;border-bottom:1px solid var(--line);padding-bottom:8px;">
+  <button class="subTab on" data-sub="talk">대화</button>
+  <button class="subTab" data-sub="spoken">구어체</button>
+  <button class="subTab" data-sub="pitch">높낮이</button>
+  <button class="subTab" data-sub="expr">표현</button>
+</div>
+
+<div id="view-talk"></div>
         </div>
       </section>
 
@@ -373,7 +374,14 @@
 
                     <div class="note hidden" id="notePos">반대말끼리, 같은 자리끼리 붙여 두어 대조하며 외웁니다.</div>
           <div class="count"></div>
-          <div id="view-pos" class="hidden"></div>
+          <div class="subTabs" id="subTabs-dict" style="display:flex;gap:4px;margin-bottom:12px;border-bottom:1px solid var(--line);padding-bottom:8px;">
+  <button class="subTab on" data-sub="pos">품사</button>
+  <button class="subTab" data-sub="gram">문법</button>
+  <button class="subTab" data-sub="conj">활용표</button>
+  <button class="subTab" data-sub="pat">문형</button>
+</div>
+
+<div id="view-pos" class="hidden"></div>
         </div>
       </section>
 
