@@ -2842,31 +2842,3 @@ function toast(msg){
 /* 표지의 레벨 코스는 모든 사전이 로드된 뒤 마지막에 그린다 */
 renderCourse();
 renderTopics();
-const _lo=document.getElementById("loadingOverlay");if(_lo)_lo.remove();
-
-
-/* 사전/연습 서브탭 */
-(function(){
-  document.querySelectorAll('.subTabs').forEach(bar=>{
-    bar.querySelectorAll('.subTab').forEach(btn=>{
-      btn.addEventListener('click',()=>{
-        bar.querySelectorAll('.subTab').forEach(b=>b.classList.remove('on'));
-        btn.classList.add('on');
-        const v=btn.dataset.sub;
-        if(typeof switchView==='function') switchView(v);
-      });
-    });
-  });
-  // sync sub-tab active state when view changes
-  const origSwitch=window.switchView;
-  if(origSwitch){
-    window.switchView=function(v){
-      origSwitch(v);
-      document.querySelectorAll('.subTabs').forEach(bar=>{
-        bar.querySelectorAll('.subTab').forEach(b=>{
-          b.classList.toggle('on', b.dataset.sub===v);
-        });
-      });
-    };
-  }
-})();
