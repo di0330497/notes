@@ -2480,7 +2480,7 @@ function applyGlobalLevel(v){
 }
 if($("#lvGlobal"))$("#lvGlobal").addEventListener("change",e=>applyGlobalLevel(e.target.value));
 
-function switchView(v){
+function switchView(v, opts){
   if(VIEWS.indexOf(v)<0)v="study";
   const lvb=LVBIND[v];
   if(lvb){
@@ -2500,6 +2500,12 @@ function switchView(v){
   updateProgress();
   setCrumb(v);
   scrollTop();
+  if(!(opts&&opts.noHash)){
+    const h="#"+v;
+    if(location.hash.split("?")[0]!==h){
+      try{ if(opts&&opts.replace) history.replaceState({view:v},"",h); else history.pushState({view:v},"",h); }catch(e){}
+    }
+  }
 }
 /* 상단바 빵부스러기 — 통합 검색으로 튀어 들어올 때도 같이 따라간다 */
 function setCrumb(v){
@@ -2843,3 +2849,13 @@ function toast(msg){
 renderCourse();
 renderTopics();
 const _lo=document.getElementById("loadingOverlay");if(_lo)_lo.remove();
+
+/* hash routing - back/forward */
+window.addEventListener('popstate',function(){
+  const h=(location.hash||'').replace(/^#/,'').split('?')[0];
+  if(h && typeof VIEWS!=='undefined' && VIEWS.indexOf(h)>=0){
+    switchView(h,{noHash:true});
+  } else if(!h){
+    showPage('page-cover');
+  }
+});
