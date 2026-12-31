@@ -155,10 +155,15 @@
   const btn=document.getElementById('hamburgerBtn');
   const sb=document.querySelector('.sidebar');
   const scrim=document.getElementById('scrim');
+  const closeBtn=document.getElementById('sidebarClose');
   if(!btn||!sb||!scrim)return;
-  btn.addEventListener('click',()=>{sb.classList.toggle('open');scrim.classList.toggle('on');});
-  scrim.addEventListener('click',()=>{sb.classList.remove('open');scrim.classList.remove('on');});
+  function open(){sb.classList.add('open');scrim.classList.add('on');document.body.style.overflow='hidden';}
+  function close(){sb.classList.remove('open');scrim.classList.remove('on');document.body.style.overflow='';}
+  btn.addEventListener('click',open);
+  scrim.addEventListener('click',close);
+  if(closeBtn)closeBtn.addEventListener('click',close);
   document.querySelectorAll('.nav-item').forEach(n=>n.addEventListener('click',()=>{
-    if(window.innerWidth<=768){sb.classList.remove('open');scrim.classList.remove('on');}
+    if(window.innerWidth<=768)close();
   }));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
 })();
