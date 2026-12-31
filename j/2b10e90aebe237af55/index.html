@@ -488,7 +488,7 @@
 <script src="data-bundle-core.js" defer></script>
 <script src="js/app.js?v=20270101-split" defer></script>
 <script src="js/ui.js?v=20261222-cur1" defer></script>
-<script src="data-bundle-dialogue.js" async></script>
+<script src="data-bundle-dialogue.js" async onload="window.__dlgReady=true; if(typeof renderTalk==='function' && typeof DIALOGS!=='undefined' && DIALOGS.length){ try{ if(location.hash.indexOf('talk')>=0 || (typeof VIEWS!=='undefined' && VIEWS[0]==='talk')) renderTalk(); }catch(e){} }"></script>
 </body>
 </html>
 
