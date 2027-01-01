@@ -904,7 +904,7 @@ body.readerOn{overflow:hidden}
 .dlgTargets .uLabel{border-color:var(--info-bd);color:var(--blue);background:transparent}
 .tgChips{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
 .tgChip{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:999px;
-  border:1px solid var(--info-bd);background:#fff;color:var(--fg-dim);
+  border:1px solid var(--info-bd);background:var(--surface);color:var(--fg-dim);
   font-family:var(--jp);font-size:12px;font-weight:500;line-height:1.7}
 .tgChip b{font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:.03em;
   color:var(--blue);text-transform:uppercase}
