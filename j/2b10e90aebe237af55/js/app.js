@@ -1132,27 +1132,33 @@ function sceneList(){
   const sel=$("#talkScene");
   if(!sel)return;
   if(tkCourse&&typeof LESSONS!=="undefined"){
-    const pool=LESSONS.filter(l=>(l.track||"scene")===tkTrack);
+    const pool=LESSONS.filter(l=>(l.track||"scene")===tkTrack && (tkLv==="all"||l.level==="N"+tkLv));
     const seen=[];
     pool.forEach(l=>{if(l.scene&&seen.indexOf(l.scene)<0)seen.push(l.scene);});
     if(sel.tagName==="SELECT"){
+      const cur=tkScene;
       sel.innerHTML='<option value="all">장면: 전체 ('+seen.length+'장면)</option>'
         +seen.map(s=>{const n=pool.filter(l=>l.scene===s).length;
           return '<option value="'+esc(s)+'">'+esc(s)+' ('+n+'편)</option>';}).join("");
+      if(cur&&Array.from(sel.options).some(o=>o.value===cur)) sel.value=cur; else { tkScene="all"; sel.value="all"; }
     }
     return;
   }
-  const ok=d=>!isBibleDlg(d)&&(tkKind==="all"||dlgKind(d)===tkKind);
+  const ok=d=>!isBibleDlg(d)&&(tkKind==="all"||dlgKind(d)===tkKind)&&(tkLv==="all"||d.lv===tkLv)&&(tkWho==="all"||(d.chars||[]).indexOf(tkWho)>=0);
   const seen=[];DIALOGS.forEach(d=>{if(ok(d)&&d.scene&&seen.indexOf(d.scene)<0)seen.push(d.scene);});
   if(sel.tagName==="SELECT"){
+    const cur=tkScene;
     sel.innerHTML='<option value="all">장면: 전체 ('+seen.length+'장면)</option>'
       +seen.map(s=>{const n=DIALOGS.filter(d=>ok(d)&&d.scene===s).length;
         return '<option value="'+esc(s)+'">'+esc(s)+' ('+n+')</option>';}).join("");
+    if(cur&&Array.from(sel.options).some(o=>o.value===cur)) sel.value=cur; else { tkScene="all"; sel.value="all"; }
   }else{
-    let h='<button class="chip on" data-sc="all">전체 장면</button>';
+    const cur=tkScene;
+    let h='<button class="chip'+(cur==="all"?" on":"")+'" data-sc="all">전체 장면</button>';
     seen.forEach(s=>{const n=DIALOGS.filter(d=>ok(d)&&d.scene===s).length;
-      h+='<button class="chip" data-sc="'+esc(s)+'">'+esc(s)+' <span class="chipN">'+n+'</span></button>';});
+      h+='<button class="chip'+(cur===s?" on":"")+'" data-sc="'+esc(s)+'">'+esc(s)+' <span class="chipN">'+n+'</span></button>';});
     sel.innerHTML=h;
+    if(cur!=="all"&&seen.indexOf(cur)<0) tkScene="all";
   }
 }
 /* 서사 대화(d01~) 와 연습 대화(p001~) 를 가르는 기준.
@@ -1249,6 +1255,7 @@ function setTalkCount(){
 function renderCourse(){
   setTalkModeUI(true);
   setTalkCount();talkDeft();
+  sceneList();
   const q=($("#qTalk")?$("#qTalk").value:"").trim().toLowerCase();
   const keep=LESSONS.filter(l=>{
     if((l.track||"scene")!==tkTrack)return false;
@@ -1333,6 +1340,7 @@ function renderTalk(){
   if(tkCourse&&typeof LESSONS!=="undefined"&&LESSONS.length){renderCourse();return;}
   setTalkModeUI(false);
   setTalkCount();talkDeftDlg();
+  sceneList();
   const q=($("#qTalk")?$("#qTalk").value:"").trim().toLowerCase();
   const keep=DIALOGS.filter(d=>{
     if(!talkMatch(d))return false;
@@ -1764,7 +1772,7 @@ if($("#talkWho")){
   }
 }
 if($("#talkLv"))$("#talkLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  tkLv=c.dataset.l;setGlobalLv(tkLv);setChips("#talkLv",c);renderTalk();});
+  tkLv=c.dataset.l;setGlobalLv(tkLv);setChips("#talkLv",c);sceneList();renderTalk();});
 if($("#talkKo"))$("#talkKo").setAttribute("aria-label","한국어 뜻 켜기/끄기");
 if($("#talkCloze"))$("#talkCloze").onclick=()=>{tkCloze=!tkCloze;applyCloze();
   toast(tkCloze?"빈칸 암기 모드 ON — 밑줄 표현에 마우스를 올리거나 눌러 확인하세요":"빈칸 암기 모드 OFF");};
