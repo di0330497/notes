@@ -312,10 +312,11 @@ function lvBadge(lv){
 }
 /* 한자 학년(grade) → JLPT N레벨 매핑 */
 function gradeToLv(g){
-  if(g===1||g===2)return "5";
-  if(g===3||g===4)return "4";
-  if(g===5||g===6)return "3";
-  if(g===8)return "2";
+  if(g===1)return "5";
+  if(g===2)return "4";
+  if(g===3||g===4)return "3";
+  if(g===5||g===6)return "2";
+  if(g===8)return "1"; // 중·고등학교 상용한자
   return "1"; // 9,10(인명용), 0(표외), 20(식재료)
 }
 function gradeBadge(g){
@@ -427,8 +428,6 @@ function studyItemHTML(x){
   return x.e?cardHTML(x.e,x.rank,x.rankLabel):basicCardHTML(x.r,x.rank,x.rankLabel);
 }
 function renderStudy(){
-  const n1btn=$("#lvChips .chip[data-l=\'1\']"); if(n1btn){n1btn.disabled=(fJoyo==="joyo");n1btn.style.opacity=(fJoyo==="joyo"?".45":"1");n1btn.title=(fJoyo==="joyo"?"상용한자에는 N1(상용 밖) 해당 없음":"");}
-  if(fJoyo==="joyo"&&fLv==="1"){fLv="all"; setChips("#lvChips", $("#lvChips .chip[data-l=\'all\']"));}
   const q=$("#qStudy").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const filtered=fLv!=="all";
   studyItems=[];let exShown=0;
