@@ -97,6 +97,10 @@ const WORDS=typeof POS_WORDS!=="undefined"?POS_WORDS:[];
 const hasWORDS=WORDS.length>0;
 const WCAT=typeof POS_WCAT!=="undefined"?POS_WCAT:{};
 const PNAME={};POS.forEach(x=>{if(!PNAME[x.p])PNAME[x.p]=x.pn;});
+/* 연체사 묶음에는 연체사만 들어 있다 — 접사는 접두·접미사 쪽에 따로 있다 */
+if(PNAME.rentai)PNAME.rentai="연체사";
+/* 묶음 머리글의 오노마토페를 품사 이름(의성의태어)과 맞춘다 */
+const posGn=x=>String(x.gn||"").replace(/^오노마토페/,"의성의태어");
 const PORDER=Object.keys(PNAME);
 /* 품사 검색은 두 층이 같은 규칙을 쓴다 — 표제어·뜻·설명·예문 + 품사/분류 이름.
    분류 이름을 빼면 「격조사」·「감정」으로 찾을 때 0건이 된다. */
@@ -248,27 +252,42 @@ function emptyNote(mode){
    품사 사전은 한 탭에 묶음 표와 낱말 두 층이 있으므로 그쪽을 먼저 본다 */
 function elsewhere(mode,q){
   let h="";
-  if(mode==="pos"&&hasPOS&&posP!=="all"){
-    const pool=posMode==="word"?WORDS:POS;
-    const hitLv=!q?pool.length:pool.filter(x=>(posMode==="word"
-      ?hayPosWord(x)
-      :hayPosGroup(x)).includes(q)).length;
-    if(hitLv)h+='<button class="elseBtn" data-poslv="all">레벨 전체에서 '
-      +(q?num(hitLv)+'건 ':'')+'찾기 →</button>';
-    /* 레벨 때문에 빈 화면이 된 경우, 다른 층에는 그 레벨이 있다.
-       예: N1 칩 + 묶음 보기(0개) → 낱말 보기(N1 50개)로 바로 건너뛴다 */
-    const other=posMode==="word"?"group":"word";
-    const opool=other==="word"?WORDS:POS;
-    const on=opool.filter(x=>String(x.lv)===posP).length;
-    if(on)h+='<button class="elseBtn" data-pos="'+other+'">'
-      +(other==="word"?"낱말 보기":"묶음 보기")+'에 N'+posP+' '+num(on)+'건 →</button>';
+  if(mode==="pos"&&hasPOS){
+    const isWord=posMode==="word";
+    const pool=isWord?WORDS:POS;
+    const inCat=x=>posCat==="all"||(isWord?x.g:x.p)===posCat;
+    const matcher=x=>isWord?hayPosWord(x):hayPosGroup(x);
+    if(posP!=="all"){
+      const hitLv=pool.filter(x=>inCat(x)&&(!q||matcher(x).includes(q))).length;
+      if(hitLv)h+='<button class="elseBtn" data-poslv="all">레벨 전체에서 '
+        +(q?num(hitLv)+'건 ':'')+'찾기 →</button>';
+      /* 레벨 때문에 빈 화면이 된 경우, 다른 층에는 그 레벨이 있다.
+         예: N1 칩 + 묶음 보기(0개) → 낱말 보기(N1 50개)로 바로 건너뛴다 */
+      const other=isWord?"group":"word";
+      const opool=other==="word"?WORDS:POS;
+      const ocat=x=>other==="word"?x.g:x.p;
+      const ocatOk=posCat==="all"||opool.some(x=>ocat(x)===posCat);
+      const on=opool.filter(x=>String(x.lv)===posP&&(!ocatOk||ocat(x)===posCat)).length;
+      if(on)h+='<button class="elseBtn" data-pos="'+other+'">'
+        +(other==="word"?"낱말 보기":"묶음 보기")+'에 N'+posP+' '+num(on)+'건 →</button>';
+    }
+    if(posCat!=="all"){
+      const hitCat=pool.filter(x=>{
+        if(posP!=="all"&&String(x.lv)!==posP)return false;
+        return !q||matcher(x).includes(q);
+      }).length;
+      if(hitCat)h+='<button class="elseBtn" data-poscatall="1">품사 전체에서 '
+        +(q?num(hitCat)+'건 ':'')+'찾기 →</button>';
+    }
   }
   if(!q)return h?'<div class="elseWhere">'+h+'</div>':"";
   if(mode==="pos"&&hasWORDS){
     const other=posMode==="group"?"word":"group";
-    const hit=other==="word"
-      ? WORDS.filter(x=>hayPosWord(x).includes(q)).length
-      : POS.filter(x=>hayPosGroup(x).includes(q)).length;
+    const opool=other==="word"?WORDS:POS;
+    const okey=x=>other==="word"?x.g:x.p;
+    const hasCat=posCat==="all"||opool.some(x=>okey(x)===posCat);
+    const hit=opool.filter(x=>((posCat==="all"||!hasCat||okey(x)===posCat))
+      &&(other==="word"?hayPosWord(x):hayPosGroup(x)).includes(q)).length;
     if(hit)h+='<button class="elseBtn" data-pos="'+other+'">'
       +(other==="word"?"낱말 보기":"묶음 보기")+'에 '+num(hit)+'건 있어요 →</button>';
   }
@@ -285,12 +304,17 @@ function elsewhere(mode,q){
 /* 버튼은 화면을 다시 그릴 때마다 새로 생기므로 문서 한 곳에서 받는다 */
 document.addEventListener("click",e=>{
   const b=e.target.closest(".elseBtn");if(!b)return;
-  if(b.dataset.posgroup){
-    const g=b.dataset.posgroup;
-    switchView("pos"); setPosMode("group"); posP="all"; chipAll("#posP","l");
-    const q=$("#qPos"); if(q)q.value=g;
+  if(b.dataset.posg){
+    switchView("pos"); setPosMode("group"); posP="all"; chipAll("#posP","l"); posCat=b.dataset.posg;
+    const q=$("#qPos"); if(q)q.value="";
     renderPos(); scrollTop(); return;
   }
+  if(b.dataset.posw){
+    setPosMode("word"); posP="all"; chipAll("#posP","l"); posCat=b.dataset.posw;
+    const q=$("#qPos"); if(q)q.value="";
+    renderPos(); scrollTop(); return;
+  }
+  if(b.dataset.poscatall){ posCat="all"; renderPos(); scrollTop(); return; }
   if(b.dataset.poslv){
     posP="all";chipAll("#posP","l");renderPos();scrollTop();return;
   }
@@ -547,7 +571,7 @@ function focusCard(sel){
    검색·필터를 바꾸면 서명(sig)이 달라지고, 달라진 때에만 첫 페이지로 돌아간다. */
 /* 한 페이지 = 대략 4~5화면. 카드 한 장이 1,000px 를 넘는 화면(대화·품사)은
    장수를 확 줄여야 스크롤이 짧아진다. 목록 위 페이저는 스크롤에 붙어 있다. */
-const PGPER={talk:3,pat:10,gram:10,conj:3,pos:4,posW:8,expr:10,spoken:6,pitch:6};
+const PGPER={talk:3,pat:10,gram:10,conj:3,pos:4,posW:20,expr:10,spoken:6,pitch:6};
 const PG={},PGFN={};
 function pgSig(){let s="";for(let i=0;i<arguments.length;i++)s+=String(arguments[i])+"\u0001";return s;}
 function pgFlush(key,sig,blocks,mount,emptyMode){
@@ -1773,12 +1797,14 @@ if($("#pitchLv"))$("#pitchLv").addEventListener("click",e=>{const c=e.target.clo
 if($("#qPitch"))$("#qPitch").addEventListener("input",debounce(()=>renderPitch(),150));
 
 /* ══════════ 품사 사전 — 묶음 표 + 낱말, 두 층 ══════════ */
-let posP="all",posMode="group";
+let posP="all",posMode="group",posCat="all";
 /* 보기 모드는 상태와 칩을 항상 함께 바꾼다.
    예전에는 posMode 만 바꾸고 chipAll("#posView","m") 을 불렀는데,
    data-m="all" 칩이 없어 아무 일도 하지 않았다 → 칩은 낱말, 내용은 묶음. */
 function setPosMode(m){
   posMode=m;
+  /* 낱말 카드가 없는 품사(조사·명사 등)에서 낱말 보기로 바꾸면 분류를 전체로 되돌린다 */
+  if(m==="word"&&posCat!=="all"&&!WORDS.some(x=>x.g===posCat))posCat="all";
   const c=$('#posView .chip[data-m="'+m+'"]');
   if(c)setChips("#posView",c);
 }
@@ -1796,8 +1822,10 @@ function applyPosHash(){
   const m=p.get("m")==="word"?"word":"group";
   const raw=p.get("p")||"all";
   const lv=["5","4","3","2","1"].includes(raw)?raw:"all";
+  const rawC=p.get("c")||"all";
+  const cat=(PNAME[rawC]&&(m!=="word"||WORDS.some(x=>x.g===rawC)))?rawC:"all";
   const q=p.get("q")||"";
-  posMode=m; posP=lv;
+  posMode=m; posP=lv; posCat=cat;
   const qi=$("#qPos"); if(qi)qi.value=q;
   const mc=$('#posView .chip[data-m="'+m+'"]'); if(mc)setChips("#posView",mc);
   const lc=$('#posP .chip[data-l="'+lv+'"]'); if(lc)setChips("#posP",lc);
@@ -1808,6 +1836,7 @@ function syncPosHash(){
   const p=new URLSearchParams();
   if(posMode!=="group")p.set("m",posMode);
   if(posP!=="all")p.set("p",posP);
+  if(posCat!=="all")p.set("c",posCat);
   const q=$("#qPos")?$("#qPos").value.trim():"";
   if(q)p.set("q",q);
   const h="#pos"+(p.toString()?"?"+p.toString():"");
@@ -1843,19 +1872,75 @@ function buildPosExList(x){
   }
   return out;
 }
+/* 품사 분류 칩 — 묶음/낱말 두 보기가 같은 칩을 쓴다.
+   낱말 보기에는 낱말 카드가 있는 품사만 세운다(조사·명사 등은 묶음 표에만 있다) */
+function paintPosCat(){
+  const el=$("#posCat"); if(!el)return;
+  const isWord=posMode==="word";
+  const pool=isWord?WORDS:POS;
+  const q=posQuery();
+  const base=pool.filter(x=>{
+    if(posP!=="all"&&String(x.lv)!==posP)return false;
+    return !q||(isWord?hayPosWord(x):hayPosGroup(x)).includes(q);
+  });
+  const counts={};
+  base.forEach(x=>{const k=isWord?x.g:x.p;counts[k]=(counts[k]||0)+1;});
+  let h='<button type="button" class="chip'+(posCat==="all"?" on":"")+'" data-pc="all" aria-pressed="'+(posCat==="all")+'">'
+    +(isWord?"전체 낱말":"전체 묶음")+' <span class="chipN">'+num(base.length)+'</span></button>';
+  const wordCats=isWord?new Set(WORDS.map(x=>x.g)):null;
+  PORDER.forEach(p=>{
+    if(wordCats&&!wordCats.has(p))return;
+    const n=counts[p]||0;
+    h+='<button type="button" class="chip'+(posCat===p?" on":"")+'" data-pc="'+esc(p)+'" aria-pressed="'+(posCat===p)+'">'
+      +esc(PNAME[p]||p)+' <span class="chipN">'+num(n)+'</span></button>';
+  });
+  el.innerHTML=h;
+  paintPosViewCounts();
+}
+/* 보기 전환 칩에도 각 층의 건수를 적는다 — 묶음 40 · 낱말 166처럼 바로 비교된다 */
+function paintPosViewCounts(){
+  const el=$("#posView"); if(!el)return;
+  const q=posQuery();
+  const count=mode=>{
+    const w=mode==="word";
+    if(w&&!hasWORDS)return 0;
+    const pool=w?WORDS:POS;
+    const catOk=posCat==="all"||pool.some(x=>(w?x.g:x.p)===posCat);
+    return pool.filter(x=>{
+      if(posP!=="all"&&String(x.lv)!==posP)return false;
+      if(catOk&&posCat!=="all"&&(w?x.g:x.p)!==posCat)return false;
+      return !q||(w?hayPosWord(x):hayPosGroup(x)).includes(q);
+    }).length;
+  };
+  const put=(m,label)=>{
+    const c=el.querySelector('.chip[data-m="'+m+'"]');
+    if(c)c.innerHTML=label+' <span class="chipN">'+num(count(m))+'</span>';
+  };
+  put("group","묶음 보기");
+  put("word","낱말 보기");
+}
+function paintPosNote(){
+  const el=$("#notePos"); if(!el)return;
+  el.textContent=posMode==="word"
+    ? "낱말 하나에 카드 하나입니다. 조사·명사·조동사·대명사·접두·접미사는 낱말 카드가 없어 묶음 보기 표에만 있습니다."
+    : "품사마다 함께 외워야 하는 표를 묶었습니다. 품사 분류 칩으로 좁히고, 낱말 보기로 그 품사의 낱말 카드를 봅니다.";
+}
 function renderPosGroup(hlId){
   const q=posQuery();
   paintPosLvCounts();
-  /* 검색과 레벨은 함께 적용한다. 레벨 밖에서만 걸리면 빈 화면 안내가 레벨 전체 찾기를 띄운다 */
+  paintPosCat();
+  paintPosNote();
+  /* 검색·레벨·품사 분류는 함께 적용한다. 빈 화면 안내가 빠진 조건을 되짚어 준다 */
   const keep=POS.filter(x=>{
     if(posP!=="all"&&String(x.lv)!==posP)return false;
+    if(posCat!=="all"&&x.p!==posCat)return false;
     return !q||hayPosGroup(x).includes(q);
   });
   const perGn={};keep.forEach(x=>{perGn[x.gn]=(perGn[x.gn]||0)+1;});
   const blk=[];let curG="",rows=0;
   keep.forEach(x=>{
     rows+=x.rows.length;
-    if(x.gn!==curG){curG=x.gn;blk.push({t:"h",lv:0,html:secHd("",x.gn,perGn[x.gn]+"항목")});}
+    if(x.gn!==curG){curG=x.gn;blk.push({t:"h",lv:0,html:secHd("",posGn(x),perGn[x.gn]+"항목")});}
     /* 표제어가 있는 항목은 낱말을 앞세우고, 묶음 항목은 제목만 세운다 */
     const title=x.w
       ? '<span class="posW">'+fmt(x.w)+'</span>'+fmt(x.t.replace(/^.*?—\s*/,""))
@@ -1867,11 +1952,15 @@ function renderPosGroup(hlId){
       +tableHTML(x.head,x.rows)
       +(x.tip?tipBox(fmt(x.tip)):"")
       +exList(buildPosExList(x),{itemKind:"품사",itemKey:x.t})
+      +(hasWORDS&&WORDS.some(w=>w.g===x.p)
+        ?'<div class="uFoot"><button type="button" class="elseBtn" data-posw="'+esc(x.p)+'">'
+          +esc(PNAME[x.p]||x.p)+' 낱말 '+num(WORDS.filter(w=>w.g===x.p).length)+'개 보기 →</button></div>'
+        :"")
       +'</div>'});
   });
   PGFN.pos=()=>renderPosGroup(hlId);
-  pgFlush("pos",pgSig(posP,posMode,q),blk,"#view-pos","pos");
-  setCount(MODE.pos+" "+num(keep.length)+"항목","묶음 표 · "+num(rows)+"행");
+  pgFlush("pos",pgSig(posP,posMode,posCat,q),blk,"#view-pos","pos");
+  setCount(MODE.pos+" "+num(keep.length)+"묶음","묶음 표 · "+num(rows)+"행"+(posCat!=="all"?" · "+(PNAME[posCat]||posCat):""));
   if(hlId){pgGoto("pos",hlId);focusCard("#ps-"+hlId);}
   syncPosHash();
 }
@@ -1933,7 +2022,7 @@ function wordCard(x){
     +exList(x.ex,{itemKind:"품사",itemKey:x.w})
     +(hint?labelBox("uTip","쓰임",fmt(hint)):"")
     +(cats.length?'<div class="uFoot">'+cats.map(c=>'<span class="patBadge">'+esc(WCAT[c]||c)+'</span>').join(" ")+'</div>':"")
-    +'<div class="uFoot"><button type="button" class="elseBtn" data-posgroup="'+esc(PNAME[x.g]||x.g)+'">'+esc(PNAME[x.g]||x.g)+' 묶음 표 보기 →</button></div>'
+    +'<div class="uFoot"><button type="button" class="elseBtn" data-posg="'+esc(x.g)+'">'+esc(PNAME[x.g]||x.g)+' 묶음 표 보기 →</button></div>'
     +'</div>';
 }
 /* 검색어 정규화는 두 보기가 같은 함수를 쓴다 */
@@ -1944,7 +2033,7 @@ function posQuery(){
    레벨 필터 자체는 빼고 세므로, 레벨을 오가도 숫자가 흔들리지 않는다 */
 function paintPosLvCounts(){
   const q=posQuery();
-  const pool=posMode==="word"?WORDS:POS;
+  const pool=(posMode==="word"?WORDS:POS).filter(x=>posCat==="all"||(posMode==="word"?x.g:x.p)===posCat);
   const hit=pool.filter(x=>!q||(posMode==="word"?hayPosWord(x):hayPosGroup(x)).includes(q));
   const put=(l,n)=>{
     const el=$('#posP .chip[data-l="'+l+'"]');
@@ -1956,8 +2045,11 @@ function paintPosLvCounts(){
 function renderPosWord(){
   const q=posQuery();
   paintPosLvCounts();
+  paintPosCat();
+  paintPosNote();
   const keep=WORDS.filter(x=>{
     if(posP!=="all"&&String(x.lv)!==posP)return false;
+    if(posCat!=="all"&&x.g!==posCat)return false;
     return !q||hayPosWord(x).includes(q);
   });
   /* 품사 칩 순서 → 분류 첫 등장 순서로 두 단계 묶는다 */
@@ -1975,8 +2067,8 @@ function renderPosWord(){
     bucket[k].forEach(x=>{blk.push({t:"c",k:stripM(x.w),html:wordCard(x)});});
   });
   PGFN.posW=()=>renderPosWord();
-  pgFlush("posW",pgSig(posP,posMode,q),blk,"#view-pos","pos");
-  setCount(MODE.pos+" "+num(keep.length)+"항목","낱말 · "+order.length+"갈래");
+  pgFlush("posW",pgSig(posP,posMode,posCat,q),blk,"#view-pos","pos");
+  setCount(MODE.pos+" "+num(keep.length)+"낱말",(posCat!=="all"?(PNAME[posCat]||posCat)+" · ":"")+order.length+"갈래");
   syncPosHash();
 }
 function renderPos(hlId){
@@ -1986,19 +2078,21 @@ function renderPos(hlId){
 /* 문법에서 건너뛸 때는 묶음 표가 목적지다 */
 function gotoPos(id){
   switchView("pos");
-  $("#qPos").value="";posP="all";
+  $("#qPos").value="";posP="all";posCat="all";
   chipAll("#posP","l");
   setPosMode("group");
   renderPos(id);
 }
 if($("#posP"))$("#posP").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   posP=c.dataset.l;setChips("#posP",c);renderPos();});
+if($("#posCat"))$("#posCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  posCat=c.dataset.pc;renderPos();});
 if($("#posView"))$("#posView").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   setPosMode(c.dataset.m);renderPos();scrollTop();});
 if($("#qPos"))$("#qPos").addEventListener("input",debounce(()=>renderPos(),150));
 if($("#posReset"))$("#posReset").addEventListener("click",()=>{
   const q=$("#qPos"); if(q)q.value="";
-  posP="all"; chipAll("#posP","l"); renderPos(); scrollTop();
+  posP="all"; posCat="all"; chipAll("#posP","l"); renderPos(); scrollTop();
 });
 /* 좁은 화면에서는 품사 필터를 접는다. 넓은 화면은 항상 펼침 */
 (function(){
@@ -2105,7 +2199,7 @@ if($("#bibleChips"))$("#bibleChips").addEventListener("click",e=>{const c=e.targ
 if($("#qBible"))$("#qBible").addEventListener("input",debounce(()=>renderBible(),150));
 
 /* ══════════ 통합 검색 — 일곱 모드를 한 번에 훑는다 ══════════ */
-const GS_ORDER=["study","pos","gram","conj","pat","talk","cur","spoken","pitch","expr","column"];
+const GS_ORDER=["cur","study","pos","gram","conj","pat","talk","spoken","pitch","expr","column"];
 let GS_INDEX=null,GS_FLAT=[],gsCursor=-1;
 function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)setChips(sel,c);}
 /* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,454자의 예문까지 실으므로
@@ -2160,7 +2254,7 @@ function buildGsIndex(){
     go:()=>gotoPos(x.id)}));
   WORDS.forEach(x=>I.push({k:"pos",label:x.w,sub:(PNAME[x.g]||x.g)+" · "+(WCAT[x.c]||x.c)+" · "+x.m,
     hay:hayPosWord(x),
-    go:()=>{switchView("pos");posP="all";
+    go:()=>{switchView("pos");posP="all";posCat="all";
       chipAll("#posP","l");setPosMode("word");
       $("#qPos").value=stripM(x.w);renderPos();}}));
   if(hasSPOKEN)SPOKEN.forEach(x=>I.push({k:"spoken",label:x.t,sub:x.sn,
@@ -2230,7 +2324,7 @@ const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv=
   pat:["#qPat",()=>{pLv="all";chipAll("#patLv","l");renderPat();}],
   gram:["#qGram",()=>{gLv="all";chipAll("#gramLv","l");renderGrammar();}],
   conj:["#qConj",()=>{cjLv="all";chipAll("#conjLv","l");renderConj();}],
-  pos:["#qPos",()=>{posP="all";chipAll("#posP","l");setPosMode("group");renderPos();}],
+  pos:["#qPos",()=>{posP="all";posCat="all";chipAll("#posP","l");setPosMode("group");renderPos();}],
   spoken:["#qSpoken",()=>{spLv="all";chipAll("#spokenLv","l");renderSpoken();}],
   pitch:["#qPitch",()=>{pitchLv="all";chipAll("#pitchLv","l");renderPitch();}],
   expr:["#qExpr",()=>{exLv="all";chipAll("#exprLv","l");renderExpr();}],
@@ -2482,7 +2576,8 @@ function showCover(opts){
    한 번 고르면 모든 탭이 같은 레벨로 열린다. 탭 안의 레벨 칩을 눌러도
    setChips 가 GLOBAL_LV 를 같이 맞추므로, 다음 탭으로 이동해도 유지된다. */
 let activeView="cover";
-const PARENT_TAB={gram:"pos",conj:"pos",pat:"pos",spoken:"talk",pitch:"talk",expr:"talk"};
+/* 사이드바가 11개 모드를 직접 세우므로 모든 항목이 자기 자신을 활성으로 표시한다 */
+const PARENT_TAB={};
 function currentView(){return activeView;}
 const LVBIND={
   study:{set:v=>fLv=v,chip:"#lvChips",render:renderStudy},
@@ -2660,7 +2755,7 @@ function openTopicLink(v,q,m){
   if(v==="pos"){
     switchView("pos");
     const qi=$("#qPos"); if(qi)qi.value=q||"";
-    posP="all"; chipAll("#posP","l"); setPosMode(m||"group");
+    posP="all"; posCat="all"; chipAll("#posP","l"); setPosMode(m||"group");
     renderPos(); scrollTop(); return;
   }
   if(typeof gsToTab==="function"){ gsToTab(v,q||""); return; }
@@ -2687,7 +2782,7 @@ function openLevel(view,lv){
   else if(view==="pat"){pLv=lv;pick("#patLv","l");renderPat();}
   else if(view==="gram"){gLv=lv;pick("#gramLv","l");renderGrammar();}
   else if(view==="conj"){cjLv=lv;pick("#conjLv","l");renderConj();}
-  else if(view==="pos"){posP=lv;pick("#posP","l");renderPos();}
+  else if(view==="pos"){posP=lv;posCat="all";pick("#posP","l");renderPos();}
   else if(view==="spoken"){spLv=lv;pick("#spokenLv","l");renderSpoken();}
   else if(view==="pitch"){pitchLv=lv;pick("#pitchLv","l");renderPitch();}
   else if(view==="expr"){exLv=lv;pick("#exprLv","l");renderExpr();}
@@ -2719,8 +2814,12 @@ if($("#course"))$("#course").addEventListener("click",e=>{
   set("cntCur",curDialog);
   set("cntColumn",colCount);
   set("stnColumn",colCount);
+  const posPid=document.querySelector("#page-pos .pid");
+  if(posPid)posPid.textContent=num(pos)+"묶음 · "+num(WORDS.length)+"낱말";
+  const gramPid=document.querySelector("#page-gram .pid");
+  if(gramPid)gramPid.textContent=num(gram)+"항목";
   /* 품사 개수는 합산(1,116) 대신 묶음·낱말 둘을 함께 적는다 — 페이지 칩과 같은 셈 */
-  const posLabel=num(pos)+"·"+num(WORDS.length);
+  const posLabel=num(pos)+"묶음·"+num(WORDS.length)+"낱말";
   const cpEl=$("#cntPos");if(cpEl)cpEl.textContent=posLabel;
   set("cntBible",(typeof BIBLE!=="undefined"?BIBLE.length:0));
   set("cntBtalk",btalkDialog);
@@ -2745,7 +2844,7 @@ if($("#course"))$("#course").addEventListener("click",e=>{
   const exprCat=(typeof EXPR!=="undefined")?new Set(EXPR.map(x=>x.cat)).size:0;
   const props=[
     ["한자 사전",num(kanji)+"자","상용 2,136 · 상용 외 464 · 식재료 47"],
-    ["품사 사전",num(pos)+"묶음 · "+num(WORDS.length)+"낱말","표 "+num(posRows)+"행 · 묶음 보기/낱말 보기"],
+    ["품사 사전",num(pos)+"묶음 · "+num(WORDS.length)+"낱말","표 "+num(posRows)+"행 · 품사 "+num(new Set(POS.map(x=>x.p)).size)+"분류"],
     ["문법",num(gram)+"항목",gramCh+"장"],
     ["활용표",num(conj)+"표","표 "+num(conjRows)+"행"],
     ["문형 사전",num(pats)+"개","JLPT N5~N1"],

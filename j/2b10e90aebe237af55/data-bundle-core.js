@@ -155389,10 +155389,10 @@ const TOPICS = [
    ]},
 
   {id:"lexicon", ko:"어휘·관용구", ja:"語彙・慣用句",
-   desc:"오노마토페·복합동사·관용구·사자성어를 한 묶음으로 본다.",
+   desc:"의성의태어·복합동사·관용구·사자성어를 한 묶음으로 본다.",
    links:[
      {v:"expr", label:"표현", q:"気"},
-     {v:"pos", label:"품사", q:"오노마토페", m:"group"},
+     {v:"pos", label:"품사", q:"의성의태어", m:"group"},
      {v:"pos", label:"품사", q:"복합동사", m:"group"},
      {v:"pat", label:"문형", q:"～気"},
      {v:"talk", label:"대화", q:"四字熟語"},

@@ -57,7 +57,9 @@
   var crumb=document.getElementById('crumb');
   var LABEL={study:'한자 사전',pat:'문형 사전',gram:'문법 사전',conj:'활용표',
              pos:'품사 사전',spoken:'구어체',pitch:'높낮이',expr:'표현·관용구',talk:'대화',cur:'커리큘럼',column:'칼럼'};
-  var ORDER=['study','pos','gram','conj','pat','talk','cur','spoken','pitch','expr','column'];
+  var ORDER=['cur','study','pos','gram','conj','pat','talk','spoken','pitch','expr','column'];
+  /* 숫자 단축키는 핵심 학습 화면 9개에만 — 커리큘럼·칼럼은 숫자 없이 사이드바로 */
+  var KEYORDER=['study','pos','gram','conj','pat','talk','spoken','pitch','expr'];
   function paintCrumb(){
     var p=document.querySelector('.page.on');
     var v=p?p.id.replace(/^page-/,''):'cover';
@@ -126,7 +128,7 @@
   /* ── 단축키 ──
      /      지금 보이는 검색창으로
      Ctrl+K 통합 검색
-     1~7    학습 모드 전환 (사이드바 순서 그대로)
+     1~9    핵심 학습 모드 전환 (한자·품사·문법·활용·문형·대화·구어체·높낮이·표현)
      Esc    포커스 해제 · 서랍/팝오버 닫기                              */
   function activeSearch(){
     var tb=document.querySelector('.toolbar:not(.hidden)');
@@ -147,7 +149,7 @@
       return;
     }
     if(!typing&&/^[1-9]$/.test(e.key)){
-      var v=ORDER[parseInt(e.key,10)-1];
+      var v=KEYORDER[parseInt(e.key,10)-1];
       if(v&&typeof switchView==='function'){
         e.preventDefault(); switchView(v); paintCrumb(); closeNav();
       }

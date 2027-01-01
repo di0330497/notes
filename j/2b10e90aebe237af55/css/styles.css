@@ -1033,6 +1033,13 @@ h2 .ic{width:19px;height:19px;margin-right:9px;color:var(--primary)}
    넓은 화면에서는 필터가 항상 보이고 버튼은 숨는다.
    좁은 화면에서는 버튼으로 펼친다. */
 .posFilters{display:flex;flex-direction:column;gap:8px;width:100%}
+.posCtrlRow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.posCtrlRow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 품사 분류 칩 — 넓은 화면은 줄바꿈, 좁은 화면은 가로 스크롤 */
+.catChips{display:flex;flex-wrap:wrap;gap:6px}
+.catChips .chip{flex:0 0 auto}
+html.narrow .catChips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
+html.narrow .catChips::-webkit-scrollbar{display:none}
 html:not(.narrow) .posFltBtn{display:none}
 html.narrow .posFilters:not(.open){display:none}
 
