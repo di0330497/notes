@@ -2104,7 +2104,7 @@ if($("#bibleChips"))$("#bibleChips").addEventListener("click",e=>{const c=e.targ
 if($("#qBible"))$("#qBible").addEventListener("input",debounce(()=>renderBible(),150));
 
 /* ══════════ 통합 검색 — 일곱 모드를 한 번에 훑는다 ══════════ */
-const GS_ORDER=["study","pos","gram","conj","pat","talk","cur","spoken","pitch","expr"];
+const GS_ORDER=["study","pos","gram","conj","pat","talk","cur","spoken","pitch","expr","column"];
 let GS_INDEX=null,GS_FLAT=[],gsCursor=-1;
 function chipAll(sel,attr){const c=$(sel+' .chip[data-'+attr+'="all"]');if(c)setChips(sel,c);}
 /* 인덱스는 처음 검색할 때 한 번만 만든다. 한자 2,454자의 예문까지 실으므로
@@ -2306,6 +2306,7 @@ function gsMove(d){
 /* ══════════ 커리큘럼 ══════════ */
 const CUR_READ_KEY="jp_cur_read";
 let curPage=0;
+let curLv="all";
 function curRead(){
   try{return new Set(JSON.parse(localStorage.getItem(CUR_READ_KEY)||"[]"));}catch(e){return new Set();}
 }
@@ -2321,7 +2322,8 @@ function renderCur(){
     host.innerHTML='<p class="curEmpty">커리큘럼 데이터가 없습니다. data/curriculum/ 을 확인하세요.</p>';return;
   }
   const read=curRead();
-  const units=(typeof CURRICULUM_META!=="undefined"&&CURRICULUM_META.units)||[];
+  const allUnits=(typeof CURRICULUM_META!=="undefined"&&CURRICULUM_META.units)||[];
+  const units=curLv==="all"?allUnits:allUnits.filter(u=>String(u.level)===String(curLv));
   const total=CURRICULUM.length, done=CURRICULUM.filter(d=>read.has(d.id)).length;
   let refs=0; const uniq=new Set();
   CURRICULUM.forEach(d=>(d.lines||[]).forEach(l=>{
@@ -2338,13 +2340,15 @@ function renderCur(){
       +'<span><b>'+num(uniq.size)+'</b>고유 항목</span>'
       +'<span><b>'+num(done)+'/'+num(total)+'</b>읽음</span>'
     +'</div></div>';
-  const CUR_PER=12;
-  const totalPages=Math.ceil(units.length/CUR_PER);
+  // level filter
+  h+='<div class="chips" id="curLvChips" style="margin:8px 0 12px;">'+['all','5','4','3','2','1'].map(l=>'<button class="chip'+(String(curLv)===String(l)?' on':'')+'" data-l="'+l+'">'+(l==='all'?'전체':'N'+l)+'</button>').join('')+'</div>';
+  const CUR_PER=30;
+  const totalPages=Math.max(1,Math.ceil(units.length/CUR_PER));
   if(curPage<0)curPage=0;
   if(curPage>=totalPages)curPage=totalPages-1;
   const startUnit=curPage*CUR_PER;
   const pageUnits=units.slice(startUnit,startUnit+CUR_PER);
-  pageUnits.forEach((u,ui)=>{const ui2=startUnit+ui;
+  pageUnits.forEach((u,ui)=>{const ui2=allUnits.indexOf(u);
     const ds=(u.dialogues||[]).map(id=>CURRICULUM.filter(d=>d.id===id)[0]).filter(Boolean);
     const rd=ds.filter(d=>read.has(d.id)).length;
     h+='<div class="curUnit">'
@@ -2366,11 +2370,13 @@ function renderCur(){
     });
     h+='</div></div>';
   });
-  if(totalPages>1){var _pd=(curPage<=0)?" disabled":"";var _nd=(curPage>=totalPages-1)?" disabled":"";h+="<div class=\"curPager\" style=\"margin:16px 0;display:flex;gap:8px;align-items:center;justify-content:center;\"><button type=\"button\" class=\"pgBtn\" data-cpga=\"prev\""+_pd+">이전</button><span class=\"pgInfo\""+">"+(curPage+1)+" / "+totalPages+" ("+units.length+"단원)</span><button type=\"button\" class=\"pgBtn\" data-cpga=\"next\""+_nd+">다음</button></div>";}
+  if(totalPages>1){var _pd=(curPage<=0)?" disabled":"";var _nd=(curPage>=totalPages-1)?" disabled":"";h+="<div class=\"curPager\" style=\"margin:16px 0;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;\"><button type=\"button\" class=\"pgBtn\" data-cpga=\"prev\""+_pd+">이전</button><span class=\"pgInfo\">"+(curPage+1)+" / "+totalPages+" ("+units.length+"단원)</span><button type=\"button\" class=\"pgBtn\" data-cpga=\"next\""+_nd+">다음</button><select id=\"curPageSel\" style=\"padding:6px 8px;border:1px solid var(--line);border-radius:6px;\">"+Array.from({length:totalPages},(_,i)=>"<option value=\""+i+"\""+(i===curPage?" selected":"")+">"+(i+1)+" / "+totalPages+"</option>").join("")+"</select></div>";}
   h+='<p class="curFoot">기존 <b>대화</b> 탭과 데이터가 분리되어 있습니다. 원장은 <code>build/curriculum/ledger.json</code>, 검증은 <code>node tools/cur-validate.cjs</code>.</p>';
   host.innerHTML=h;
   const cp=host.querySelector(".curPager");
-  if(cp){cp.querySelectorAll(".pgBtn").forEach(b=>b.onclick=()=>{if(b.dataset.cpga==="prev")curPage=Math.max(0,curPage-1);else curPage=curPage+1;renderCur();scrollTop();});}
+  if(cp){cp.querySelectorAll(".pgBtn").forEach(b=>b.onclick=()=>{if(b.dataset.cpga==="prev")curPage=Math.max(0,curPage-1);else curPage=curPage+1;renderCur();scrollTop();}); const sel=cp.querySelector("#curPageSel"); if(sel) sel.onchange=()=>{curPage=parseInt(sel.value,10)||0;renderCur();scrollTop();};}
+  const lvChips=host.querySelector("#curLvChips");
+  if(lvChips){lvChips.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{curLv=c.dataset.l;curPage=0;renderCur();scrollTop();});}
   $$("#view-cur [data-open-cur]").forEach(b=>b.onclick=()=>{
     const id=b.dataset.openCur;
     const d=CURRICULUM.filter(x=>x.id===id)[0]; if(!d)return;
@@ -2384,7 +2390,7 @@ function renderCur(){
 }
 
 /* ══════════ 탭/툴바 ══════════ */
-const VIEWS=GS_ORDER.indexOf('column')>=0?GS_ORDER:(GS_ORDER.concat(['column']));
+const VIEWS=GS_ORDER;
 const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",pitch:"tbPitch",expr:"tbExpr"};
 const NOTEID={talk:"noteTalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",pitch:"notePitch",expr:"noteExpr"};
 const RENDER={study:renderStudy,pat:renderPat,gram:renderGrammar,conj:renderConj,
@@ -2510,7 +2516,7 @@ function switchView(v, opts){
 /* 상단바 빵부스러기 — 통합 검색으로 튀어 들어올 때도 같이 따라간다 */
 function setCrumb(v){
   const el=$("#crumb");if(!el)return;
-  const FULL={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
+  const FULL={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",column:"칼럼",
               pos:"품사 사전",spoken:"구어체",pitch:"높낮이",expr:"표현·관용구",talk:"대화",cur:"커리큘럼",cover:""};
   const label=FULL[v]||"";
   el.innerHTML="<b>빈도순 일본어</b>"+(label?" · "+label:"");
