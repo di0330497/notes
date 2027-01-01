@@ -1886,7 +1886,7 @@ if($("#pitchLv"))$("#pitchLv").addEventListener("click",e=>{const c=e.target.clo
 if($("#qPitch"))$("#qPitch").addEventListener("input",debounce(()=>renderPitch(),150));
 
 /* ══════════ 품사 사전 — 묶음 표 + 낱말, 두 층 ══════════ */
-let posP="all",posMode="group",posCat="all";
+let posP="all",posMode="word",posCat="all";
 /* 보기 모드는 상태와 칩을 항상 함께 바꾼다.
    예전에는 posMode 만 바꾸고 chipAll("#posView","m") 을 불렀는데,
    data-m="all" 칩이 없어 아무 일도 하지 않았다 → 칩은 낱말, 내용은 묶음. */
@@ -1908,7 +1908,7 @@ function posHashParams(){
 }
 function applyPosHash(){
   const p=posHashParams(); if(!p)return false;
-  const m=p.get("m")==="word"?"word":"group";
+  const m=p.get("m")==="group"?"group":"word";
   const raw=p.get("p")||"all";
   const lv=["5","4","3","2","1"].includes(raw)?raw:"all";
   const rawC=p.get("c")||"all";
@@ -1923,7 +1923,7 @@ function applyPosHash(){
 function syncPosHash(){
   if(!document.querySelector("#page-pos.on"))return;
   const p=new URLSearchParams();
-  if(posMode!=="group")p.set("m",posMode);
+  if(posMode!=="word")p.set("m",posMode);
   if(posP!=="all")p.set("p",posP);
   if(posCat!=="all")p.set("c",posCat);
   const q=$("#qPos")?$("#qPos").value.trim():"";
