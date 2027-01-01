@@ -3144,8 +3144,8 @@ function renderColumn(){
     +((c.tags&&c.tags.length)?'<div class="colTags">'+c.tags.map(t=>'<span class="colTag">'+esc(t)+'</span>').join("")+'</div>':'')
     +'</div>').join('')
     :'<div class="note emptyNote">조건에 맞는 칼럼이 없어요. 검색어나 레벨을 바꿔 보세요.</div>';
-  host.innerHTML='<div class="curHero"><div class="curKicker">COLUMN <span>한자어 사고</span></div>'
-    +'<p class="curLead">한자어가 만드는 일본식 문법적 사고 — '+num(keep.length)+'편'+(colLv!=="all"?' (N'+colLv+')':'')+'</p></div>'+cards;
+  host.innerHTML='<div class="curHero"><div class="curKicker">COLUMN <span>사고 프레임</span></div>'
+    +'<p class="curLead">한자어·문법이 만드는 일본식 사고 프레임 — '+num(keep.length)+'편'+(colLv!=="all"?' (N'+colLv+')':'')+'</p></div>'+cards;
   setCount("칼럼 "+num(keep.length)+"편");
   const pid=$("#page-column .pid"); if(pid)pid.textContent=num(COLUMNS.length)+"편";
   const cc=$("#cntColumn"); if(cc)cc.textContent=num(COLUMNS.length);
