@@ -272,6 +272,7 @@
               <button class="chip lv2" data-l="2">N2</button>
               <button class="chip lv1" data-l="1">N1</button>
             </div>
+            <div class="chips catChips" id="patCat" role="group" aria-label="문형 분류"></div>
             <button class="furi" data-furi>ふりがな ON</button>
           </div>
 
@@ -285,9 +286,9 @@
       <section class="page" id="page-gram">
         <div class="wrap wide">
           <header class="phead">
-            <div class="crumb"><span class="pn">04</span> 문법 <span class="pid">555항목</span></div>
+            <div class="crumb"><span class="pn">04</span> 문법 <span class="pid">128항목 + 고급 문형 연동</span></div>
             <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>문법</h2>
-            <p class="deft">기초 문법 125항목을 장별로 정리했습니다. 고급 문형은 <b>문형 사전</b>에서 설명까지 함께 봅니다. 활용을 설명하는 항목에는 <b>활용표로 건너뛰는 배지</b>가 붙고, 관련 문형 배지를 누르면 문형 사전으로 이동합니다.</p>
+            <p class="deft">기초·핵심 문법을 장별로 정리했습니다. N1–N3 고급 문형은 <b>문형 사전</b>에 같은 설명이 붙어 있으므로 기본 화면에서는 중복을 숨기고, 필요하면 아래에서 고급까지 펼쳐 볼 수 있습니다. 활용을 설명하는 항목에는 <b>활용표/품사로 건너뛰는 배지</b>가 붙습니다.</p>
           </header>
           <div class="subTabs" data-subtabs="dict">
             <button class="subTab" data-sub="pos">품사</button>
@@ -309,10 +310,12 @@
               <button class="chip lv2" data-l="2">N2</button>
               <button class="chip lv1" data-l="1">N1</button>
             </div>
+            <div class="chips catChips" id="gramCh" role="group" aria-label="문법 장"></div>
+            <div class="chips viewChips" id="gramAdv"><button class="chip" data-adv="on">N1-N3 고급 문법도 보기</button></div>
             <button class="furi" data-furi>ふりがな ON</button>
           </div>
 
-                    <div class="note hidden" id="noteGram">기초 문법과 N1–N3 고급 문법을 장별로 정리했습니다. 고급 항목은 문형 사전에도 같은 설명이 실려 있습니다.</div>
+                    <div class="note hidden" id="noteGram">기초·핵심 문법을 장별로 정리했습니다. N1–N3 고급 문법은 문형 사전 카드와 중복되므로 기본은 숨기고, 필요할 때만 펼쳐 볼 수 있습니다.</div>
           <div class="count"></div>
           <div id="view-gram" class="hidden"></div>
         </div>
@@ -346,6 +349,7 @@
               <button class="chip lv2" data-l="2">N2</button>
               <button class="chip lv1" data-l="1">N1</button>
             </div>
+            <div class="chips catChips" id="conjG" role="group" aria-label="활용표 묶음"></div>
             <button class="furi" id="conjDrillBtn" type="button">활용 드릴</button>
             <button class="furi" data-furi>ふりがな ON</button>
           </div>
@@ -433,6 +437,7 @@
               <button class="chip lv2" data-l="2">N2</button>
               <button class="chip lv1" data-l="1">N1</button>
             </div>
+            <div class="chips catChips" id="spokenCat" role="group" aria-label="구어체 분류"></div>
             <button class="furi" data-furi>ふりがな ON</button>
           </div>
 
@@ -493,6 +498,14 @@
               <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
               <input id="qColumn" type="search" placeholder="칼럼 제목·내용  ( / )" autocomplete="off">
             </div>
+            <div class="chips lvchips" id="columnLv">
+              <button class="chip on" data-l="all">N 전체</button>
+              <button class="chip lv5" data-l="5">N5</button>
+              <button class="chip lv4" data-l="4">N4</button>
+              <button class="chip lv3" data-l="3">N3</button>
+              <button class="chip lv2" data-l="2">N2</button>
+              <button class="chip lv1" data-l="1">N1</button>
+            </div>
           </div>
 
           <div class="count"></div>
@@ -528,6 +541,7 @@
               <button class="chip lv2" data-l="2">N2</button>
               <button class="chip lv1" data-l="1">N1</button>
             </div>
+            <div class="chips catChips" id="exprCat" role="group" aria-label="표현 분류"></div>
             <button class="furi" data-furi>ふりがな ON</button>
           </div>
 
@@ -551,9 +565,9 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="data/columns.js" defer></script>
-<script src="data-bundle-core.js?v=20270101-ia2" defer></script>
-<script src="js/app.js?v=20270101-ia2" defer></script>
-<script src="js/ui.js?v=20270101-ia2" defer></script>
+<script src="data-bundle-core.js?v=20270101-ia4" defer></script>
+<script src="js/app.js?v=20270101-ia4" defer></script>
+<script src="js/ui.js?v=20270101-ia4" defer></script>
 <script src="data-bundle-dialogue.js" async onload="window.__dlgReady=true; if(typeof renderTalk==='function' && typeof DIALOGS!=='undefined' && DIALOGS.length){ try{ if(location.hash.indexOf('talk')>=0 || (typeof VIEWS!=='undefined' && VIEWS[0]==='talk')) renderTalk(); }catch(e){} }"></script>
 </body>
 </html>

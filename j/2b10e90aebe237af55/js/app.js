@@ -455,21 +455,33 @@ function renderStudy(){
   const q=$("#qStudy").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const filtered=fLv!=="all";
   studyItems=[];let exShown=0;
+  const byLv={all:0,"5":0,"4":0,"3":0,"2":0,"1":0};
   ALL.forEach((r,i)=>{
     const rank=i+1, e=STUDYBYK[r[0]];
     const rankLabel=r[4]===20?'식재료':('#'+rank);
-    if(filtered&&gradeToLv(r[4])!==fLv)return;
+    const lv=gradeToLv(r[4]);
     if(fJoyo==="joyo"&&!isJoyo(r[4]))return;   /* 상용한자 2,136 안 */
     if(fJoyo==="out"&&isJoyo(r[4]))return;     /* 그 밖(인명용·표외·추가·식재료) */
+    let match=false;
     if(e){
-      if(q&&!hay(e.k,e.hun,e.on,e.kun,e.kor,e.ex.map(x=>[x.s,x.ko])).includes(q))return;
+      match=!q||hay(e.k,e.hun,e.on,e.kun,e.kor,e.ex.map(x=>[x.s,x.ko])).includes(q);
+    }else{
+      if(filtered)return; /* basic-only rows have no level example context */
+      match=!q||hay(r[0],r[1],r[2],r[3],r[5]).includes(q);
+    }
+    if(!match) return;
+    byLv.all++; if(byLv[lv]!==undefined) byLv[lv]++;
+    if(filtered&&lv!==fLv)return;
+    if(e){
       exShown+=e.ex.length;
       studyItems.push({rank:rank,rankLabel:rankLabel,e:e,r:null});
     }else{
-      if(filtered)return;
-      if(q&&!hay(r[0],r[1],r[2],r[3],r[5]).includes(q))return;
       studyItems.push({rank:rank,rankLabel:rankLabel,e:null,r:r});
     }
+  });
+  ["all","5","4","3","2","1"].forEach(l=>{
+    const el=$('#lvChips .chip[data-l="'+l+'"]');
+    if(el) el.innerHTML=(l==="all"?"N 전체":"N"+l)+' <span class="chipN">'+num(byLv[l]||0)+'</span>';
   });
   studyPage=0;
   paintStudy(false);
@@ -661,7 +673,21 @@ document.addEventListener("keydown",e=>{
 });
 
 /* ══════════ 문형 사전 — 의미 분류 → 클러스터 2단 묶음 ══════════ */
-let pLv="all";
+let pLv="all", pCat="all";
+const PAT_CATS=["basic","josa","conj","expr","give","te","time","reason","contrast","cond","guess","quote","topic","degree","state","change","purpose","duty","final","neg","nom","link","lit","keigo","adv"];
+function paintPatCats(){
+  const el=$("#patCat"); if(!el) return;
+  const q=$("#qPat").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
+  const base=PATS.filter(p=>{
+    if(pLv!=="all"&&p.lv!==pLv) return false;
+    return !q||hay(p.pat,p.mean,p.clu,p.ex.map(x=>[x.s,x.ko])).includes(q);
+  });
+  const by={}; base.forEach(p=>{by[p.cat]=(by[p.cat]||0)+1;});
+  let h='<button class="chip'+(pCat==="all"?" on":"")+'" data-pc="all">전체 <span class="chipN">'+num(base.length)+'</span></button>';
+  PAT_CATS.forEach(c=>{const n=by[c]||0; if(!n) return;
+    h+='<button class="chip'+(pCat===c?" on":"")+'" data-pc="'+esc(c)+'">'+esc(CATNAME[c]||c)+' <span class="chipN">'+num(n)+'</span></button>';});
+  el.innerHTML=h;
+}
 /* 고급 장(M1~M3)은 문형 사전과 표제가 전부 겹쳐 문형으로 일원화했다.
    데이터는 그대로 두고(되돌리기용) 문법 화면·통합검색에서만 숨긴다 */
 const GRAM_HIDDEN_CH=["M1","M2","M3"];
@@ -683,12 +709,20 @@ function patGramItem(pat){
 }
 function renderPat(hlPat){
   const q=$("#qPat").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
+  /* 레벨 카운트: 검색+분류만 반영, 레벨 자체는 제외 */
+  const forCount=PATS.filter(p=>{
+    if(pCat!=="all"&&p.cat!==pCat) return false;
+    return !q||hay(p.pat,p.mean,p.clu,p.ex.map(x=>[x.s,x.ko])).includes(q);
+  });
+  paintLvCounts("#patLv",forCount,p=>String(p.lv||""));
+  paintPatCats();
   /* 원본 순서를 유지하면서 cat → clu 두 단계로 버킷에 담는다.
      정렬하지 않고 "처음 나온 순서"를 쓰므로 레벨 흐름이 흐트러지지 않는다 */
   const order=[],bucket={};
   let n=0;
   PATS.forEach(p=>{
     if(pLv!=="all"&&p.lv!==pLv)return;
+    if(pCat!=="all"&&p.cat!==pCat)return;
     if(q&&!hay(p.pat,p.mean,p.clu,p.ex.map(x=>[x.s,x.ko])).includes(q))return;
     n++;
     if(!bucket[p.cat]){bucket[p.cat]={order:[],clu:{}};order.push(p.cat);}
@@ -724,14 +758,14 @@ function renderPat(hlPat){
     });
   });
   PGFN.pat=()=>renderPat(hlPat);
-  pgFlush("pat",pgSig(pLv,q),blk,"#view-pat","pat");
-  setCount(MODE.pat+" "+num(n)+"개","의미 분류 "+order.length+"갈래");
+  pgFlush("pat",pgSig(pLv,pCat,q),blk,"#view-pat","pat");
+  setCount(MODE.pat+" "+num(n)+"개","의미 분류 "+order.length+"갈래"+(pCat!=="all"?" · "+(CATNAME[pCat]||pCat):""));
   bindJumps("#view-pat");
   if(hlPat){pgGoto("pat",hlPat);focusCard("#view-pat .uCard.hl");}
 }
 function gotoPat(p){
   switchView("pat");
-  $("#qPat").value=p;pLv="all";
+  $("#qPat").value=p;pLv="all";pCat="all";
   chipAll("#patLv","l");
   renderPat(p);
 }
@@ -804,24 +838,38 @@ function posLinkFor(title){
   return "";
 }
 /* 분류 칩은 JLPT 레벨만 둔다. 장(ch) 머리글은 카드 섹션으로 남긴다 */
-let gLv="all";
+let gLv="all", gCh="all", gShowAdv=false;
+const GRAM_CH_ORDER=["A","N","Z","B","C","D","I","E","F","G1","G2","H","J","K","L","M3","M2","M1"];
+function paintGramCats(base){
+  const el=$("#gramCh"); if(!el) return;
+  const by={}; base.forEach(g=>{by[g.ch]=(by[g.ch]||0)+1;});
+  const order=GRAM_CH_ORDER.filter(ch=>by[ch]);
+  let h='<button class="chip'+(gCh==="all"?" on":"")+'" data-gc="all">전체 장 <span class="chipN">'+num(base.length)+'</span></button>';
+  order.forEach(ch=>{const name=(GRAM_CH.find(x=>x[0]===ch)||[])[1]||ch; h+='<button class="chip'+(gCh===ch?" on":"")+'" data-gc="'+esc(ch)+'">'+esc(name)+' <span class="chipN">'+num(by[ch])+'</span></button>';});
+  el.innerHTML=h;
+  const adv=$("#gramAdv .chip"); if(adv) adv.classList.toggle("on",!!gShowAdv);
+}
 function grammarMeaningHint(g){
   const desc=(g.desc||"").replace(/\s+/g," ").trim();
   if(!desc)return g.t;
   const sentences=desc.match(/[^.!?。！？]+[.!?。！？]?/g)||[desc];
   let hint=sentences[0].trim();
-  const fs=sentences.slice(1).find(s=>/(뜻|의미|나타내|표현|쓰|사용|기능|조건|이유|강조|정중|부정|과거|진행|상태|준비|완료|추측|희망|수동|사역|존경|겸양)/.test(s));
-  if(fs&&fs.trim()!==hint)hint+=' '+fs.trim();
+  const fsent=sentences.slice(1).find(s=>/(뜻|의미|나타내|표현|쓰|사용|기능|조건|이유|강조|정중|부정|과거|진행|상태|준비|완료|추측|희망|수동|사역|존경|겸양)/.test(s));
+  if(fsent&&fsent.trim()!==hint)hint+=' '+fsent.trim();
   return hint.length>150?hint.slice(0,147)+'…':hint;
 }
 function renderGrammar(){
   if(typeof GRAMMAR==="undefined"){$("#view-gram").innerHTML=loadFail("gram");return;}
   const q=$("#qGram").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
-  /* 장 헤딩에 그 장의 개수를 적으려면 먼저 걸러 놓고 세어야 한다 */
-  const keep=GRAMMAR.filter(g=>{
-    if(gLv!=="all"&&g.lv!==gLv)return false;
+  if(!gShowAdv && (gCh==="M1"||gCh==="M2"||gCh==="M3")) gCh="all";
+  const baseAll=GRAMMAR.filter(g=>{
+    if(!gShowAdv && !gramVisible(g)) return false;
     return !q||hay(g.t,g.desc,g.cn,g.ex.map(x=>[x.s,x.ko])).includes(q);
   });
+  const base=baseAll.filter(g=> (gCh==="all"||g.ch===gCh));
+  paintLvCounts("#gramLv",base,g=>String(g.lv||"0"));
+  paintGramCats(baseAll.filter(g=> (gLv==="all"||String(g.lv)===gLv)));
+  const keep=base.filter(g=> (gLv==="all"||String(g.lv)===gLv));
   const perCh={};keep.forEach(g=>{perCh[g.ch]=(perCh[g.ch]||0)+1;});
   const blk=[];let curCh="";
   keep.forEach(g=>{
@@ -841,17 +889,29 @@ function renderGrammar(){
       +'</div>'});
   });
   PGFN.gram=()=>renderGrammar();
-  pgFlush("gram",pgSig(gLv,q),blk,"#view-gram","gram");
-  setCount(MODE.gram+" "+num(keep.length)+"항목",Object.keys(perCh).length+"장");
+  pgFlush("gram",pgSig(gLv,gCh,gShowAdv,q),blk,"#view-gram","gram");
+  setCount(MODE.gram+" "+num(keep.length)+"항목",Object.keys(perCh).length+"장"+(gShowAdv?" · 고급 포함":" · 고급은 문형 사전과 연동"));
   bindJumps("#view-gram");
 }
 $("#gramLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   gLv=c.dataset.l;setChips("#gramLv",c);renderGrammar();});
+if($("#gramCh"))$("#gramCh").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  gCh=c.dataset.gc||"all";renderGrammar();});
+if($("#gramAdv"))$("#gramAdv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  gShowAdv=!gShowAdv;renderGrammar();});
 $("#qGram").addEventListener("input",debounce(()=>renderGrammar(),150));
 
 /* ══════════ 활용표 ══════════ */
 /* 분류 칩은 문형 탭처럼 JLPT 레벨(N5~N1)로 둔다. 묶음(g/gn) 머리글은 카드 섹션으로 남긴다 */
-let cjLv="all";
+let cjLv="all", cjG="all";
+function paintConjCats(base){
+  const el=$("#conjG"); if(!el||typeof CONJ==="undefined") return;
+  const by={}; base.forEach(c=>{const k=c.g; by[k]=(by[k]||0)+1;});
+  const seen=[]; CONJ.forEach(c=>{if(seen.indexOf(c.g)<0) seen.push(c.g);});
+  let h='<button class="chip'+(cjG==="all"?" on":"")+'" data-cg="all">전체 묶음 <span class="chipN">'+num(base.length)+'</span></button>';
+  seen.forEach(g=>{const n=by[g]||0; if(!n) return; const gn=(CONJ.find(c=>c.g===g)||{}).gn||g; h+='<button class="chip'+(cjG===g?" on":"")+'" data-cg="'+esc(g)+'">'+esc(gn)+' <span class="chipN">'+num(n)+'</span></button>';});
+  el.innerHTML=h;
+}
 function cellExHTML(ex){
   if(!ex)return "";
   const arr=Array.isArray(ex)?ex:[ex];
@@ -882,15 +942,26 @@ function buildConjExList(c){
 function renderConj(hlId){
   if(!hasCONJ){$("#view-conj").innerHTML=loadFail("conj");return;}
   const q=$("#qConj").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
-  const keep=CONJ.filter(c=>{
-    if(cjLv!=="all"&&String(c.lv)!==cjLv)return false;
-    if(!q)return true;
+  const baseAll=CONJ.filter(c=>{
+    if(cjG!=="all"&&c.g!==cjG) return false;
+    if(!q) return true;
     const cellTexts=[];(c.exCells||[]).forEach(row=>(row||[]).forEach(x=>{
       if(Array.isArray(x))x.forEach(y=>{if(y)cellTexts.push(y.s,y.ko);});
       else if(x)cellTexts.push(x.s,x.ko);
     }));
     return hay(c.t,c.desc,c.tip,c.head,c.rows,c.ex.map(x=>[x.s,x.ko]),cellTexts).includes(q);
   });
+  paintLvCounts("#conjLv",baseAll,c=>String(c.lv||""));
+  paintConjCats(CONJ.filter(c=>{
+    if(cjLv!=="all"&&String(c.lv)!==cjLv) return false;
+    if(!q) return true;
+    const cellTexts=[];(c.exCells||[]).forEach(row=>(row||[]).forEach(x=>{
+      if(Array.isArray(x))x.forEach(y=>{if(y)cellTexts.push(y.s,y.ko);});
+      else if(x)cellTexts.push(x.s,x.ko);
+    }));
+    return hay(c.t,c.desc,c.tip,c.head,c.rows,c.ex.map(x=>[x.s,x.ko]),cellTexts).includes(q);
+  }));
+  const keep=baseAll.filter(c=> (cjLv==="all"||String(c.lv)===cjLv));
   const perG={};keep.forEach(c=>{perG[c.g]=(perG[c.g]||0)+1;});
   const blk=[];let curG="",rows=0;
   keep.forEach(c=>{
@@ -905,13 +976,13 @@ function renderConj(hlId){
       +'</div>'});
   });
   PGFN.conj=()=>renderConj(hlId);
-  pgFlush("conj",pgSig(cjLv,q),blk,"#view-conj","conj");
-  setCount(MODE.conj+" "+num(keep.length)+"표","표 "+num(rows)+"행");
+  pgFlush("conj",pgSig(cjLv,cjG,q),blk,"#view-conj","conj");
+  setCount(MODE.conj+" "+num(keep.length)+"표","표 "+num(rows)+"행"+(cjG!=="all"?" · "+(((CONJ.find(c=>c.g===cjG)||{}).gn)||cjG):""));
   if(hlId){pgGoto("conj",hlId);focusCard("#cj-"+hlId);}
 }
 function gotoConj(id){
   switchView("conj");
-  $("#qConj").value="";cjLv="all";
+  $("#qConj").value="";cjLv="all";cjG="all";
   chipAll("#conjLv","l");
   renderConj(id);
 }
@@ -957,35 +1028,30 @@ function cjDrillNext(){
   $("#drillIn").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();cjDrillCheck(false);}});
   $("#drillIn").focus();
 }
-function cjDrillScore(){
-  const el=document.querySelector("#conjDrill .drillScore");
-  if(el)el.innerHTML='맞힘 <b>'+num(cjDrillOk)+'</b> · 틀림 <b>'+num(cjDrillNo)+'</b>';
-}
 function cjDrillCheck(show){
-  const c=cjDrillCur, fb=$("#drillFb"); if(!c||!fb)return;
-  const val=($("#drillIn")?$("#drillIn").value:"").replace(/\s+/g,"");
-  const norm=s=>String(s||"").replace(/\s+/g,"").replace(/[〜~～]/g,"～");
-  const hint=c.rule?' <span class="drillRule">'+fmt(c.rule)+'</span>':"";
-  if(show){
-    fb.innerHTML='정답: <b class="jp">'+fmt(c.answer)+'</b>'+hint;
-    if(val){ if(norm(val)===norm(c.answer))cjDrillOk++; else cjDrillNo++; cjDrillScore(); }
-    return;
-  }
-  if(!val)return;
-  if(norm(val)===norm(c.answer)){cjDrillOk++;fb.innerHTML='<span class="drillOk">맞았어요!</span>';}
-  else{cjDrillNo++;fb.innerHTML='<span class="drillNo">틀렸어요.</span> 정답: <b class="jp">'+fmt(c.answer)+'</b>'+hint;}
-  cjDrillScore();
+  if(!cjDrillCur)return;
+  const inp=$("#drillIn"); if(!inp)return;
+  const v=(inp.value||"").trim().replace(/\s+/g,"");
+  const ok=v===cjDrillCur.answer;
+  const fb=$("#drillFb"); if(!fb)return;
+  if(show){ fb.innerHTML='<span class="drillAns">정답: '+esc(cjDrillCur.answer)+'</span><span class="drillRule">'+esc(cjDrillCur.rule)+'</span>'; return; }
+  if(ok){ cjDrillOk++; fb.innerHTML='<span class="drillOk">맞았습니다.</span>'; setTimeout(()=>cjDrillNext(),500); }
+  else { cjDrillNo++; fb.innerHTML='<span class="drillNo">다시</span> <span class="drillRule">규칙: '+esc(cjDrillCur.rule)+'</span>'; inp.focus(); inp.select(); }
+  const sc=document.querySelector(".drillScore"); if(sc)sc.innerHTML='맞힘 <b>'+num(cjDrillOk)+'</b> · 틀림 <b>'+num(cjDrillNo)+'</b>';
 }
-if($("#conjDrillBtn"))$("#conjDrillBtn").addEventListener("click",()=>{
+$("#conjDrillBtn").addEventListener("click",()=>{
   cjDrillOn=!cjDrillOn;
-  $("#conjDrillBtn").classList.toggle("off",!cjDrillOn);
-  $("#conjDrill").classList.toggle("hidden",!cjDrillOn);
-  $("#view-conj").classList.toggle("hidden",cjDrillOn);
-  if(cjDrillOn)cjDrillNext();
+  $("#conjDrillBtn").classList.toggle("on",cjDrillOn);
+  $("#conjDrillBtn").textContent=cjDrillOn?"활용 드릴 닫기":"활용 드릴";
+  const el=$("#conjDrill"); if(!el)return;
+  el.classList.toggle("hidden",!cjDrillOn);
+  if(cjDrillOn) cjDrillNext(); else { el.innerHTML=""; cjDrillCur=null; }
 });
-if($("#conjLv"))$("#conjLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+$("#conjLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   cjLv=c.dataset.l;setChips("#conjLv",c);renderConj();});
-if($("#qConj"))$("#qConj").addEventListener("input",debounce(()=>renderConj(),150));
+if($("#conjG"))$("#conjG").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  cjG=c.dataset.cg||"all";renderConj();});
+$("#qConj").addEventListener("input",debounce(()=>{renderConj();cjDrillPool=null;},150));
 
 /* ══════════════════════════════════════════════════════════
    대화 모드 — "교과서"가 아니라 "장면에 들어가는" 화면
@@ -1698,7 +1764,7 @@ if($("#talkWho")){
   }
 }
 if($("#talkLv"))$("#talkLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  tkLv=c.dataset.l;setChips("#talkLv",c);renderTalk();});
+  tkLv=c.dataset.l;setGlobalLv(tkLv);setChips("#talkLv",c);renderTalk();});
 if($("#talkKo"))$("#talkKo").setAttribute("aria-label","한국어 뜻 켜기/끄기");
 if($("#talkCloze"))$("#talkCloze").onclick=()=>{tkCloze=!tkCloze;applyCloze();
   toast(tkCloze?"빈칸 암기 모드 ON — 밑줄 표현에 마우스를 올리거나 눌러 확인하세요":"빈칸 암기 모드 OFF");};
@@ -1707,14 +1773,14 @@ if($("#qBtalk")){let _btTimer;$("#qBtalk").addEventListener("input",()=>{clearTi
 if($("#btalkScene"))$("#btalkScene").addEventListener("change",e=>{btScene=e.target.value;renderBtalk();});
 if($("#btalkWho"))$("#btalkWho").addEventListener("change",e=>{btWho=e.target.value;renderBtalk();});
 if($("#btalkLv"))$("#btalkLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  btLv=c.dataset.l;setChips("#btalkLv",c);renderBtalk();});
+  btLv=c.dataset.l;setGlobalLv(btLv);setChips("#btalkLv",c);renderBtalk();});
 if($("#btalkView"))$("#btalkView").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   btView=c.dataset.vw;setChips("#btalkView",c);renderBtalk();});
 if($("#btalkKo"))$("#btalkKo").setAttribute("aria-label","한국어 뜻 켜기/끄기");
 if($("#btalkCloze"))$("#btalkCloze").onclick=()=>{tkCloze=!tkCloze;applyCloze();
   toast(tkCloze?"빈칸 암기 모드 ON — 밑줄 표현에 마우스를 올리거나 눌러 확인하세요":"빈칸 암기 모드 OFF");};
 /* ══════════ 구어체 ══════════ */
-let spLv="all";
+let spLv="all", spCat="all";
 /* 묶음 기준은 sec 가 아니라 sn 이다.
    dialect.js 는 sec 하나("dialect")에 関東·関西·語尾·音変化·語彙 다섯 묶음을
    sn 으로 갈라 넣었다. sec 로 묶으면 48개가 「関東弁 — 語尾」 하나에 통째로 사라진다.
@@ -1724,14 +1790,28 @@ if(hasSPOKEN){(function(){
   const order=[];SPOKEN.forEach(x=>{const k=SPKEY(x);if(order.indexOf(k)<0)order.push(k);});
   SPOKEN.sort((a,b)=>order.indexOf(SPKEY(a))-order.indexOf(SPKEY(b)));
 })();}
+function paintSpokenCats(base){
+  const el=$("#spokenCat"); if(!el||!hasSPOKEN) return;
+  const by={}; base.forEach(x=>{const k=SPKEY(x); by[k]=(by[k]||0)+1;});
+  const order=[]; SPOKEN.forEach(x=>{const k=SPKEY(x); if(order.indexOf(k)<0) order.push(k);});
+  let h='<button class="chip'+(spCat==="all"?" on":"")+'" data-sc="all">전체 <span class="chipN">'+num(base.length)+'</span></button>';
+  order.forEach(k=>{const n=by[k]||0; if(!n) return; h+='<button class="chip'+(spCat===k?" on":"")+'" data-sc="'+esc(k)+'">'+esc(k)+' <span class="chipN">'+num(n)+'</span></button>';});
+  el.innerHTML=h;
+}
 /* 분류 칩은 JLPT 레벨만 둔다. 묶음(sn) 머리글은 카드 섹션으로 남긴다 */
 function renderSpoken(){
   if(!hasSPOKEN){$("#view-spoken").innerHTML=loadFail("spoken");return;}
   const q=$("#qSpoken").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
-  const keep=SPOKEN.filter(x=>{
-    if(spLv!=="all"&&String(x.lv)!==spLv)return false;
+  const baseAll=SPOKEN.filter(x=>{
+    if(spCat!=="all"&&SPKEY(x)!==spCat) return false;
     return !q||hay(x.t,x.rule,x.warn,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
+  paintLvCounts("#spokenLv",baseAll,x=>String(x.lv||""));
+  paintSpokenCats(SPOKEN.filter(x=>{
+    if(spLv!=="all"&&String(x.lv)!==spLv) return false;
+    return !q||hay(x.t,x.rule,x.warn,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
+  }));
+  const keep=baseAll.filter(x=> (spLv==="all"||String(x.lv)===spLv));
   const perSec={};keep.forEach(x=>{const k=SPKEY(x);perSec[k]=(perSec[k]||0)+1;});
   /* 묶음 순서 = 화면에 뜨는 순서. 머리에 붙이는 번호도 이 순서를 따른다 */
   const gorder=[];keep.forEach(x=>{const k=SPKEY(x);if(gorder.indexOf(k)<0)gorder.push(k);});
@@ -1754,12 +1834,14 @@ function renderSpoken(){
       +'</div>'});
   });
   PGFN.spoken=()=>renderSpoken();
-  pgFlush("spoken",pgSig(spLv,q),blk,"#view-spoken","spoken");
-  setCount(MODE.spoken+" "+num(keep.length)+"항목","변환 "+num(pairs)+"쌍");
+  pgFlush("spoken",pgSig(spLv,spCat,q),blk,"#view-spoken","spoken");
+  setCount(MODE.spoken+" "+num(keep.length)+"항목","변환 "+num(pairs)+"쌍"+(spCat!=="all"?" · "+spCat:""));
   bindJumps("#view-spoken");
 }
 if($("#spokenLv"))$("#spokenLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   spLv=c.dataset.l;setChips("#spokenLv",c);renderSpoken();});
+if($("#spokenCat"))$("#spokenCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  spCat=c.dataset.sc||"all";renderSpoken();});
 if($("#qSpoken"))$("#qSpoken").addEventListener("input",debounce(()=>renderSpoken(),150));
 
 /* ══════════ 높낮이 (액센트·인토네이션) ══════════ */
@@ -1767,10 +1849,9 @@ let pitchLv="all";
 function renderPitch(){
   if(typeof PITCH==="undefined"){$("#view-pitch").innerHTML=loadFail("pitch");return;}
   const q=$("#qPitch").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
-  const keep=PITCH.filter(x=>{
-    if(pitchLv!=="all"&&String(x.lv)!==pitchLv)return false;
-    return !q||hay(x.t,x.rule,x.warn,x.head,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
-  });
+  const baseAll=PITCH.filter(x=> !q||hay(x.t,x.rule,x.warn,x.head,x.forms,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q));
+  paintLvCounts("#pitchLv",baseAll,x=>String(x.lv||""));
+  const keep=baseAll.filter(x=> (pitchLv==="all"||String(x.lv)===pitchLv));
   const perSec={};keep.forEach(x=>{perSec[x.sn]=(perSec[x.sn]||0)+1;});
   const order=[];keep.forEach(x=>{if(order.indexOf(x.sn)<0)order.push(x.sn);});
   const blk=[];let curSec="",nForms=0;
@@ -1793,7 +1874,7 @@ function renderPitch(){
   setCount(MODE.pitch+" "+num(keep.length)+"항목","표 "+num(nForms)+"행");
 }
 if($("#pitchLv"))$("#pitchLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  pitchLv=c.dataset.l;setChips("#pitchLv",c);renderPitch();});
+  pitchLv=c.dataset.l;setGlobalLv(pitchLv);setChips("#pitchLv",c);renderPitch();});
 if($("#qPitch"))$("#qPitch").addEventListener("input",debounce(()=>renderPitch(),150));
 
 /* ══════════ 품사 사전 — 묶음 표 + 낱말, 두 층 ══════════ */
@@ -2031,16 +2112,25 @@ function posQuery(){
 }
 /* 레벨 칩에 지금 조건의 개수를 적는다. 칩을 눌러 0건을 만나는 일을 줄인다.
    레벨 필터 자체는 빼고 세므로, 레벨을 오가도 숫자가 흔들리지 않는다 */
+function paintLvCounts(sel, items, lvOf){
+  const lvOfFn=typeof lvOf==="function"?lvOf:(x=>String(x.lv||""));
+  const total=items.length;
+  const by={}; ["1","2","3","4","5"].forEach(l=>by[l]=0);
+  items.forEach(x=>{const l=lvOfFn(x); if(by[l]!==undefined)by[l]++;});
+  const put=(l,n)=>{
+    const el=$(sel+' .chip[data-l="'+l+'"]');
+    if(!el) return;
+    const label=l==="all"?"N 전체":"N"+l;
+    el.innerHTML=label+' <span class="chipN">'+num(n)+'</span>';
+  };
+  put("all",total);
+  ["5","4","3","2","1"].forEach(l=>put(l,by[l]||0));
+}
 function paintPosLvCounts(){
   const q=posQuery();
   const pool=(posMode==="word"?WORDS:POS).filter(x=>posCat==="all"||(posMode==="word"?x.g:x.p)===posCat);
   const hit=pool.filter(x=>!q||(posMode==="word"?hayPosWord(x):hayPosGroup(x)).includes(q));
-  const put=(l,n)=>{
-    const el=$('#posP .chip[data-l="'+l+'"]');
-    if(el)el.innerHTML=(l==="all"?"N 전체":"N"+l)+' <span class="chipN">'+num(n)+'</span>';
-  };
-  put("all",hit.length);
-  ["5","4","3","2","1"].forEach(l=>put(l,hit.filter(x=>String(x.lv)===l).length));
+  paintLvCounts("#posP",hit,x=>String(x.lv||""));
 }
 function renderPosWord(){
   const q=posQuery();
@@ -2084,7 +2174,7 @@ function gotoPos(id){
   renderPos(id);
 }
 if($("#posP"))$("#posP").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  posP=c.dataset.l;setChips("#posP",c);renderPos();});
+  posP=c.dataset.l;setGlobalLv(posP);setChips("#posP",c);renderPos();});
 if($("#posCat"))$("#posCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   posCat=c.dataset.pc;renderPos();});
 if($("#posView"))$("#posView").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
@@ -2117,7 +2207,15 @@ if($("#posReset"))$("#posReset").addEventListener("click",()=>{
 
 /* ══════════ 표현·관용구 ══════════ */
 const EXPR_CATNAME={"aizuchi":"아이즈치(相槌)","kimari":"상용구·정형구(決まり文句)","spoken":"구어 표현(口語表現)","kanyou":"관용구·숙어(慣用句)","yoji":"四字熟語","kotowaza":"ことわざ·故事成語"};
-let exLv="all";
+let exLv="all", exCat="all";
+const EXPR_CAT_ORDER=["aizuchi","kimari","spoken","kanyou","yoji","kotowaza"];
+function paintExprCats(base){
+  const el=$("#exprCat"); if(!el) return;
+  const by={}; base.forEach(x=>{by[x.cat]=(by[x.cat]||0)+1;});
+  let h='<button class="chip'+(exCat==="all"?" on":"")+'" data-ec="all">전체 <span class="chipN">'+num(base.length)+'</span></button>';
+  EXPR_CAT_ORDER.forEach(c=>{const n=by[c]||0; if(!n) return; h+='<button class="chip'+(exCat===c?" on":"")+'" data-ec="'+esc(c)+'">'+esc(EXPR_CATNAME[c]||c)+' <span class="chipN">'+num(n)+'</span></button>';});
+  el.innerHTML=h;
+}
 /* 표현 항목에는 레벨이 없다. 대화에서 "표현 · …"로 태그된 가장 쉬운 자리의 레벨을 빌린다.
    태그가 없는 두어 개는 분류 기본값으로 보정한다 */
 let EXPR_LV=null;
@@ -2148,10 +2246,16 @@ function exprLvOf(x){
 function renderExpr(){
   if(typeof EXPR==="undefined"){$("#view-expr").innerHTML=loadFail("expr");return;}
   const q=$("#qExpr").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
-  const keep=EXPR.filter(x=>{
-    if(exLv!=="all"&&exprLvOf(x)!==exLv)return false;
+  const baseAll=EXPR.filter(x=>{
+    if(exCat!=="all"&&x.cat!==exCat) return false;
     return !q||hay(x.expr,x.reading,x.mean,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
   });
+  paintLvCounts("#exprLv",baseAll,x=>exprLvOf(x));
+  paintExprCats(EXPR.filter(x=>{
+    if(exLv!=="all"&&exprLvOf(x)!==exLv) return false;
+    return !q||hay(x.expr,x.reading,x.mean,(x.ex||[]).map(e=>[e.s,e.ko])).includes(q);
+  }));
+  const keep=baseAll.filter(x=> (exLv==="all"||exprLvOf(x)===exLv));
   const perCat={};keep.forEach(x=>{perCat[x.cat]=(perCat[x.cat]||0)+1;});
   const blk=[];let curCat="";
   keep.forEach(x=>{
@@ -2164,11 +2268,13 @@ function renderExpr(){
       +'</div>'});
   });
   PGFN.expr=()=>renderExpr();
-  pgFlush("expr",pgSig(exLv,q),blk,"#view-expr","expr");
-  setCount(MODE.expr+" "+num(keep.length)+"개",Object.keys(perCat).length+"분류");
+  pgFlush("expr",pgSig(exLv,exCat,q),blk,"#view-expr","expr");
+  setCount(MODE.expr+" "+num(keep.length)+"개",Object.keys(perCat).length+"분류"+(exCat!=="all"?" · "+(EXPR_CATNAME[exCat]||exCat):""));
 }
 $("#exprLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   exLv=c.dataset.l;setChips("#exprLv",c);renderExpr();});
+if($("#exprCat"))$("#exprCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  exCat=c.dataset.ec||"all";renderExpr();});
 $("#qExpr").addEventListener("input",debounce(()=>renderExpr(),150));
 
 /* ══════════ 르포 ══════════ */
@@ -2244,7 +2350,7 @@ function buildGsIndex(){
     hay:hay(p.pat,p.mean,p.clu,p.ex.map(x=>[x.s,x.ko])),go:()=>gotoPat(p.pat)}));
   if(typeof GRAMMAR!=="undefined")GRAMMAR.filter(gramVisible).forEach(g=>I.push({k:"gram",label:g.t,sub:g.cn+(g.lv!=="0"?" · N"+g.lv:""),
     hay:hay(g.t,g.desc,g.cn,g.ex.map(x=>[x.s,x.ko])),
-    go:()=>{switchView("gram");gLv="all";chipAll("#gramLv","l");
+    go:()=>{switchView("gram");gLv="all";gCh="all";gShowAdv=false;chipAll("#gramLv","l");
       $("#qGram").value=stripM(g.t);renderGrammar();}}));
   if(hasCONJ)CONJ.forEach(c=>I.push({k:"conj",label:c.t,sub:c.gn,
     hay:hay(c.t,c.desc,c.tip,c.head,c.rows,c.ex.map(x=>[x.s,x.ko])),
@@ -2321,13 +2427,13 @@ const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv=
     if($("#talkScene")&&$("#talkScene").tagName==="SELECT")$("#talkScene").value="all";else chipAll("#talkScene","sc");
     chipAll("#talkLv","l");renderTalk();}],
   study:["#qStudy",()=>{fLv="all";chipAll("#lvChips","l");fJoyo="all";chipAll("#joyoChips","j");renderStudy();}],
-  pat:["#qPat",()=>{pLv="all";chipAll("#patLv","l");renderPat();}],
-  gram:["#qGram",()=>{gLv="all";chipAll("#gramLv","l");renderGrammar();}],
-  conj:["#qConj",()=>{cjLv="all";chipAll("#conjLv","l");renderConj();}],
+  pat:["#qPat",()=>{pLv="all";pCat="all";chipAll("#patLv","l");renderPat();}],
+  gram:["#qGram",()=>{gLv="all";gCh="all";gShowAdv=false;chipAll("#gramLv","l");renderGrammar();}],
+  conj:["#qConj",()=>{cjLv="all";cjG="all";chipAll("#conjLv","l");renderConj();}],
   pos:["#qPos",()=>{posP="all";posCat="all";chipAll("#posP","l");setPosMode("group");renderPos();}],
-  spoken:["#qSpoken",()=>{spLv="all";chipAll("#spokenLv","l");renderSpoken();}],
+  spoken:["#qSpoken",()=>{spLv="all";spCat="all";chipAll("#spokenLv","l");renderSpoken();}],
   pitch:["#qPitch",()=>{pitchLv="all";chipAll("#pitchLv","l");renderPitch();}],
-  expr:["#qExpr",()=>{exLv="all";chipAll("#exprLv","l");renderExpr();}],
+  expr:["#qExpr",()=>{exLv="all";exCat="all";chipAll("#exprLv","l");renderExpr();}],
   column:["#qColumn",()=>renderColumn()],};
 function gsToTab(k,q){const t=GS_TAB[k];if(!t)return;gsClose();if(window.__palClose)window.__palClose();$("#qAll").blur();switchView(k);$(t[0]).value=q;t[1]();}
 function gsClose(){const p=$("#gsPanel");if(p){p.hidden=true;}gsCursor=-1;}
@@ -2438,7 +2544,9 @@ function renderCur(){
       +'<span><b>'+num(done)+'/'+num(total)+'</b>읽음</span>'
     +'</div></div>';
   // level filter
-  h+='<div class="chips" id="curLvChips" style="margin:8px 0 12px;">'+['all','5','4','3','2','1'].map(l=>'<button class="chip'+(String(curLv)===String(l)?' on':'')+'" data-l="'+l+'">'+(l==='all'?'전체':'N'+l)+'</button>').join('')+'</div>';
+  const curCounts={all:allUnits.length,'5':0,'4':0,'3':0,'2':0,'1':0};
+  allUnits.forEach(u=>{const k=String(u.level||''); if(curCounts[k]!==undefined) curCounts[k]++;});
+  h+='<div class="chips lvchips" id="curLvChips" style="margin:8px 0 12px;">'+['all','5','4','3','2','1'].map(l=>'<button class="chip'+(String(curLv)===String(l)?' on':'')+(l!=='all'?' lv'+l:'')+'" data-l="'+l+'">'+(l==='all'?'전체':'N'+l)+' <span class="chipN">'+num(curCounts[l]||0)+'</span></button>').join('')+'</div>';
   const CUR_PER=30;
   const totalPages=Math.max(1,Math.ceil(units.length/CUR_PER));
   if(curPage<0)curPage=0;
@@ -2473,7 +2581,7 @@ function renderCur(){
   const cp=host.querySelector(".curPager");
   if(cp){cp.querySelectorAll(".pgBtn").forEach(b=>b.onclick=()=>{if(b.dataset.cpga==="prev")curPage=Math.max(0,curPage-1);else curPage=curPage+1;renderCur();scrollTop();}); const sel=cp.querySelector("#curPageSel"); if(sel) sel.onchange=()=>{curPage=parseInt(sel.value,10)||0;renderCur();scrollTop();};}
   const lvChips=host.querySelector("#curLvChips");
-  if(lvChips){lvChips.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{curLv=c.dataset.l;curPage=0;renderCur();scrollTop();});}
+  if(lvChips){lvChips.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{curLv=c.dataset.l;GLOBAL_LV=curLv;const gs=$("#lvGlobal"); if(gs) gs.value=curLv;curPage=0;renderCur();scrollTop();});}
   $$("#view-cur [data-open-cur]").forEach(b=>b.onclick=()=>{
     const id=b.dataset.openCur;
     const d=CURRICULUM.filter(x=>x.id===id)[0]; if(!d)return;
@@ -2589,7 +2697,10 @@ const LVBIND={
   spoken:{set:v=>spLv=v,chip:"#spokenLv",render:renderSpoken},
   pitch:{set:v=>pitchLv=v,chip:"#pitchLv",render:renderPitch},
   expr:{set:v=>exLv=v,chip:"#exprLv",render:renderExpr},
+  cur:{set:v=>{curLv=v;},chip:"#curLvChips",render:renderCur},
+  column:{set:v=>{colLv=v;},chip:"#columnLv",render:renderColumn},
 };
+function setGlobalLv(v){ GLOBAL_LV=v; const gs=$("#lvGlobal"); if(gs) gs.value=v; }
 function applyGlobalLevel(v){
   GLOBAL_LV=v;
   const b=LVBIND[currentView()]; if(!b)return;
@@ -2651,11 +2762,13 @@ $$("#stageGrid .st-card").forEach(a=>a.addEventListener("click",e=>{
 }));
 
 $("#lvChips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  fLv=c.dataset.l;setChips("#lvChips",c);renderStudy();});
+  fLv=c.dataset.l;setGlobalLv(fLv);setChips("#lvChips",c);renderStudy();});
 if($("#joyoChips"))$("#joyoChips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   fJoyo=c.dataset.j;setChips("#joyoChips",c);renderStudy();});
 $("#patLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  pLv=c.dataset.l;setChips("#patLv",c);renderPat();});
+  pLv=c.dataset.l;setGlobalLv(pLv);setChips("#patLv",c);renderPat();});
+if($("#patCat"))$("#patCat").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  pCat=c.dataset.pc||"all";renderPat();});
 $("#qStudy").addEventListener("input",debounce(()=>renderStudy(),150));
 $("#qPat").addEventListener("input",debounce(()=>renderPat(),150));
 
@@ -3005,13 +3118,16 @@ function columnMd(src){
   }
   close();return out;
 }
+let colLv="all";
 function renderColumn(){
   const host=$("#view-column"); if(!host)return;
   if(typeof COLUMNS==="undefined"||!COLUMNS.length){
     host.innerHTML='<p class="curEmpty">칼럼 데이터가 없습니다.</p>';return;
   }
   const q=($("#qColumn")?$("#qColumn").value:"").trim().toLowerCase();
-  const keep=COLUMNS.filter(c=>!q||hay(c.title,c.summary,c.body,(c.tags||[]).join(" ")).includes(q));
+  const baseAll=COLUMNS.filter(c=>!q||hay(c.title,c.summary,c.body,(c.tags||[]).join(" ")).includes(q));
+  paintLvCounts("#columnLv",baseAll,c=>String(c.lv||""));
+  const keep=baseAll.filter(c=> (colLv==="all"||String(c.lv)===colLv));
   const cards=keep.length?keep.map(c=>'<div class="uCard colCard" id="col-'+esc(c.id)+'">'
     +'<div class="dlgHead"><span class="lvdot n'+esc(c.lv)+'">N'+esc(c.lv)+'</span>'
     +'<span class="dlgScene">칼럼 '+esc(c.n)+'</span><span class="dlgTitle">'+esc(c.title)+'</span></div>'
@@ -3019,12 +3135,13 @@ function renderColumn(){
     +(c.body?'<div class="colBody">'+columnMd(c.body)+'</div>':'')
     +((c.tags&&c.tags.length)?'<div class="colTags">'+c.tags.map(t=>'<span class="colTag">'+esc(t)+'</span>').join("")+'</div>':'')
     +'</div>').join('')
-    :'<div class="note emptyNote">조건에 맞는 칼럼이 없어요. 검색어를 바꿔 보세요.</div>';
+    :'<div class="note emptyNote">조건에 맞는 칼럼이 없어요. 검색어나 레벨을 바꿔 보세요.</div>';
   host.innerHTML='<div class="curHero"><div class="curKicker">COLUMN <span>한자어 사고</span></div>'
-    +'<p class="curLead">한자어가 만드는 일본식 문법적 사고 — '+num(COLUMNS.length)+'편</p></div>'+cards;
+    +'<p class="curLead">한자어가 만드는 일본식 문법적 사고 — '+num(keep.length)+'편'+(colLv!=="all"?' (N'+colLv+')':'')+'</p></div>'+cards;
   setCount("칼럼 "+num(keep.length)+"편");
   const pid=$("#page-column .pid"); if(pid)pid.textContent=num(COLUMNS.length)+"편";
   const cc=$("#cntColumn"); if(cc)cc.textContent=num(COLUMNS.length);
   const mc=document.querySelector('#modebar .mc[data-for="column"]'); if(mc)mc.textContent=num(COLUMNS.length);
 }
 if($("#qColumn"))$("#qColumn").addEventListener("input",debounce(()=>renderColumn(),150));
+if($("#columnLv"))$("#columnLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return; colLv=c.dataset.l; setChips("#columnLv",c); GLOBAL_LV=colLv; const gs=$("#lvGlobal"); if(gs) gs.value=colLv; renderColumn();});
