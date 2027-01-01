@@ -427,6 +427,8 @@ function studyItemHTML(x){
   return x.e?cardHTML(x.e,x.rank,x.rankLabel):basicCardHTML(x.r,x.rank,x.rankLabel);
 }
 function renderStudy(){
+  const n1btn=$("#lvChips .chip[data-l=\'1\']"); if(n1btn){n1btn.disabled=(fJoyo==="joyo");n1btn.style.opacity=(fJoyo==="joyo"?".45":"1");n1btn.title=(fJoyo==="joyo"?"상용한자에는 N1(상용 밖) 해당 없음":"");}
+  if(fJoyo==="joyo"&&fLv==="1"){fLv="all"; setChips("#lvChips", $("#lvChips .chip[data-l=\'all\']"));}
   const q=$("#qStudy").value.trim().toLowerCase().replace(/\u301C/g,"\uFF5E").replace(/[\uFF1F\u003F]/g,"");
   const filtered=fLv!=="all";
   studyItems=[];let exShown=0;
