@@ -651,6 +651,7 @@ html.narrow .stats-bar{padding:10px 20px}
   --n5:#16a34a; --n4:#3b82f6; --n3:#b54708; --n2:#d29922; --n1:#d92d20; --n0:#667085;
   --c-talk:#16a34a; --c-btalk:#16a34a; --c-study:#16a34a; --c-pat:#16a34a; --c-gram:#16a34a;
   --c-conj:#16a34a; --c-pos:#16a34a; --c-spoken:#16a34a; --c-expr:#16a34a; --c-bible:#16a34a;
+  --c-pitch:#16a34a; --c-cur:#16a34a; --c-column:#16a34a;
 }
 .tab[data-v="talk"]{--rail:var(--c-talk)}
 .tab[data-v="btalk"]{--rail:var(--c-btalk)}
@@ -662,6 +663,9 @@ html.narrow .stats-bar{padding:10px 20px}
 .tab[data-v="pos"]{--rail:var(--c-pos)}
 .tab[data-v="spoken"]{--rail:var(--c-spoken)}
 .tab[data-v="expr"]{--rail:var(--c-expr)}
+.tab[data-v="pitch"]{--rail:var(--c-pitch)}
+.tab[data-v="cur"]{--rail:var(--c-cur)}
+.tab[data-v="column"]{--rail:var(--c-column)}
 
 /* ── 레벨 칩 ── */
 .lvchips{display:flex;flex-wrap:wrap}
@@ -1052,17 +1056,12 @@ html.narrow .lvGlobalWrap{margin-left:auto}
 
 /* ── 모바일 최적화 (P1) ── */
 @media(max-width:768px){
-  /* 사이드바 → 햄버거 메뉴 */
-  .sidebar{position:fixed;left:-300px;top:0;bottom:0;width:300px;z-index:1000;transition:left .25s ease;background:var(--bg);box-shadow:2px 0 16px rgba(0,0,0,.2);overflow-y:auto;-webkit-overflow-scrolling:touch;}
-  .sidebar.open{left:0;}
-  .scrim{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:999;backdrop-filter:blur(2px);}
-  .scrim.on{display:block;}
-  .sidebar .nav-group{position:sticky;top:0;background:var(--bg);padding:8px 16px 4px;font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid var(--line);z-index:1;}
-  .sidebar .nav-item{padding:12px 16px;border-radius:0;border-bottom:1px solid var(--line-subtle,rgba(0,0,0,.05));}
-  .sidebar .nav-item.on{background:var(--primary-soft,rgba(37,99,235,.08));}
+  .side{width:300px;flex-basis:300px;}
+  .side .nav-group{position:sticky;top:0;background:var(--bg);padding:8px 16px 4px;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.5px;border-bottom:1px solid var(--line);z-index:1;}
+  .side .nav-item{padding:12px 16px;border-radius:0;border-bottom:1px solid var(--line-subtle,rgba(0,0,0,.05));}
+  .side .nav-item.on{background:var(--primary-soft,rgba(37,99,235,.08));}
   .sidebar-close{position:absolute;top:8px;right:8px;width:32px;height:32px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--muted);display:flex;align-items:center;justify-content:center;border-radius:6px;}
   .sidebar-close:hover{background:var(--hover,rgba(0,0,0,.05));}
-  .hamburger{display:flex !important;align-items:center;justify-content:center;width:40px;height:40px;border:0;background:transparent;cursor:pointer;font-size:20px;}
   /* 터치 타겟 최소 44px */
   .nav-item,.chip,.pgBtn,.dlgRow{min-height:44px;}
   .pgBtn{min-width:44px;}
@@ -1088,9 +1087,7 @@ html.narrow .lvGlobalWrap{margin-left:auto}
   .main{padding:0 12px;}
 }
 @media(min-width:769px){
-  .hamburger{display:none !important;}
-  .sidebar{position:static;left:auto;transition:none;box-shadow:none;}
-  .scrim{display:none !important;}
+  .sidebar-close{display:none;}
 }
 
 
@@ -1101,7 +1098,19 @@ html.narrow .lvGlobalWrap{margin-left:auto}
 .nav-group:hover{opacity:.8;}
 
 
-/* ── 서브탭 개선 ── */
+/* ── 칼럼 본문 ── */
+.colCard{margin-bottom:14px}
+.colSummary{margin-top:8px;font-weight:600;color:var(--fg)}
+.colBody{margin-top:10px}
+.colH{margin:14px 0 6px;font-size:13px;font-weight:700;color:var(--fg);letter-spacing:.01em}
+.colP{margin:6px 0;font-size:13.5px;line-height:1.75;color:var(--fg-dim)}
+.colList{margin:6px 0 10px;padding-left:20px;font-size:13.5px;line-height:1.75;color:var(--fg-dim)}
+.colList li{margin:3px 0}
+.colTags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.colTag{font-size:11px;color:var(--muted);background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:1px 9px}
+
+/* ── 서브탭 ── */
+.subTabs{display:flex;gap:4px;margin:0 0 16px;border-bottom:1px solid var(--line);padding-bottom:8px;flex-wrap:wrap}
 .subTab{padding:8px 16px;border:1px solid var(--line);border-radius:20px;background:transparent;cursor:pointer;font-size:13px;color:var(--muted);transition:all .15s;white-space:nowrap;}
 .subTab:hover{background:var(--hover,rgba(0,0,0,.05));}
 .subTab.on{background:var(--primary);color:#fff;border-color:var(--primary);}

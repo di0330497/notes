@@ -55,15 +55,15 @@
 
   /* ── 빵부스러기: 지금 보고 있는 학습 모드를 위에 적는다 ── */
   var crumb=document.getElementById('crumb');
-  var LABEL={study:'학습 카드',pat:'문형 사전',gram:'문법',conj:'활용표',
-             pos:'품사 사전',spoken:'구어체',pitch:'높낮이',expr:'표현·관용구',talk:'대화',cur:'커리큘럼'};
-  var ORDER=['study','pos','gram','conj','pat','talk','cur','spoken','pitch','expr'];
+  var LABEL={study:'한자 사전',pat:'문형 사전',gram:'문법 사전',conj:'활용표',
+             pos:'품사 사전',spoken:'구어체',pitch:'높낮이',expr:'표현·관용구',talk:'대화',cur:'커리큘럼',column:'칼럼'};
+  var ORDER=['study','pos','gram','conj','pat','talk','cur','spoken','pitch','expr','column'];
   function paintCrumb(){
-    var on=document.querySelector('.tab.on');
-    var cover=document.querySelector('.page.on#page-cover');
-    var v=cover?'cover':(on?on.getAttribute('data-v'):'study');
-    var t=v==='cover'?'':LABEL[v];
-    crumb.innerHTML='<b>빈도순 일본어</b>'+(t?' · '+t:'');
+    var p=document.querySelector('.page.on');
+    var v=p?p.id.replace(/^page-/,''):'cover';
+    if(typeof window.setCrumb==='function'){ window.setCrumb(v); return; }
+    var t=v==='cover'?'':(LABEL[v]||'');
+    if(crumb) crumb.innerHTML='<b>빈도순 일본어</b>'+(t?' · '+t:'');
     document.title=(t?t+' · ':'')+'빈도순 일본어';
   }
   [].slice.call(document.querySelectorAll('.tab')).forEach(function(t){
@@ -82,11 +82,15 @@
   function fromHash(){
     var h=(location.hash||'').replace('#','');
     var v=h.split('?')[0];
-    if(v==='cover'){ if(navCover) navCover.click(); return true; }
+    if(!v||v==='cover'){
+      if(typeof showCover==='function') showCover({noHash:true});
+      else if(navCover) navCover.click();
+      closeNav(); paintCrumb(); return true;
+    }
     if(ORDER.indexOf(v)<0) return false;
     if(v==='pos'&&typeof applyPosHash==='function') applyPosHash();
-    if(typeof switchView==='function') switchView(v);
-    paintCrumb();
+    if(typeof switchView==='function') switchView(v,{noHash:true});
+    closeNav(); paintCrumb();
     return true;
   }
   addEventListener('hashchange',fromHash);
@@ -94,20 +98,27 @@
   paintCrumb();
 
   /* ── 모바일 목차(사이드바 서랍) ── */
-  var side=document.getElementById('side'), scrim=document.getElementById('scrim');
+  var side=document.getElementById('side'), scrim=document.getElementById('scrim'), burger=document.getElementById('burger');
   function closeNav(){
     if(side) side.classList.remove('open');
     if(scrim) scrim.classList.remove('on');
+    if(burger){ burger.style.visibility=''; burger.setAttribute('aria-expanded','false'); }
   }
   function openNav(){
     if(side) side.classList.add('open');
     if(scrim) scrim.classList.add('on');
+    if(burger){ burger.style.visibility='hidden'; burger.setAttribute('aria-expanded','true'); }
   }
   ['navbtn','burger'].forEach(function(id){
     var b=document.getElementById(id);
     if(b) b.addEventListener('click',function(e){ e.stopPropagation(); side&&side.classList.contains('open')?closeNav():openNav(); });
   });
   if(scrim) scrim.addEventListener('click',closeNav);
+  var sClose=document.getElementById('sidebarClose');
+  if(sClose) sClose.addEventListener('click',closeNav);
+  [].slice.call(document.querySelectorAll('.nav-item')).forEach(function(n){
+    n.addEventListener('click',function(){ closeNav(); });
+  });
 
   /* 해시가 처음부터 있으면 그 화면으로 바로 연다 */
   fromHash();
@@ -150,63 +161,48 @@
 })();
 
 
-/* 모바일 햄버거 메뉴 */
-(function(){
-  const btn=document.getElementById('hamburgerBtn');
-  const sb=document.querySelector('.sidebar');
-  const scrim=document.getElementById('scrim');
-  const closeBtn=document.getElementById('sidebarClose');
-  if(!btn||!sb||!scrim)return;
-  function open(){sb.classList.add('open');scrim.classList.add('on');document.body.style.overflow='hidden';}
-  function close(){sb.classList.remove('open');scrim.classList.remove('on');document.body.style.overflow='';}
-  btn.addEventListener('click',open);
-  scrim.addEventListener('click',close);
-  if(closeBtn)closeBtn.addEventListener('click',close);
-  document.querySelectorAll('.nav-item').forEach(n=>n.addEventListener('click',()=>{
-    if(window.innerWidth<=768)close();
-  }));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
-})();
-
-
 /* 네비 그룹 접기/펼치기 (데스크톱+모바일) */
 (function(){
   const groups=document.querySelectorAll('.nav-group');
   if(!groups.length)return;
-  // Initially collapse all groups except the one containing the active item
+  const map=new Map();
   groups.forEach(g=>{
-    g.style.cursor='pointer';
-    g.style.userSelect='none';
-    // find items belonging to this group
     const items=[];
     let next=g.nextElementSibling;
     while(next && !next.classList.contains('nav-group')){
       if(next.classList.contains('nav-item')) items.push(next);
       next=next.nextElementSibling;
     }
-    // collapse by default (except active group)
-    const hasActive=items.some(it=>it.classList.contains('on')||it.classList.contains('active'));
-    if(!hasActive){
-      items.forEach(it=>it.style.display='none');
-      g.classList.add('collapsed');
-    }
-    g.addEventListener('click',()=>{
-      const isCollapsed=g.classList.contains('collapsed');
-      // collapse all other groups first
-      groups.forEach(og=>{
-        if(og===g)return;
-        let on=og.nextElementSibling;
-        while(on && !on.classList.contains('nav-group')){
-          if(on.classList.contains('nav-item')) on.style.display='none';
-          on=on.nextElementSibling;
-        }
-        og.classList.add('collapsed');
-      });
-      // toggle this group
-      items.forEach(it=>it.style.display=isCollapsed?'':'none');
-      g.classList.toggle('collapsed',!isCollapsed);
+    map.set(g,items);
+    g.setAttribute('role','button');
+    g.setAttribute('tabindex','0');
+    g.setAttribute('aria-expanded','true');
+  });
+  function setOpen(g,open){
+    g.classList.toggle('collapsed',!open);
+    g.setAttribute('aria-expanded',String(open));
+    (map.get(g)||[]).forEach(it=>{ it.style.display=open?'':'none'; });
+  }
+  function openGroupOfActive(){
+    const on=document.querySelector('.nav-item.tab.on');
+    if(!on)return;
+    groups.forEach(g=>{
+      const items=map.get(g)||[];
+      if(items.indexOf(on)>=0) setOpen(g,true);
+    });
+  }
+  groups.forEach(g=>{
+    setOpen(g,true);
+    const toggle=()=>setOpen(g,g.classList.contains('collapsed'));
+    g.addEventListener('click',toggle);
+    g.addEventListener('keydown',e=>{
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}
     });
   });
+  document.addEventListener('jp:view',openGroupOfActive);
+  const nf=document.getElementById('navFilter');
+  if(nf) nf.addEventListener('input',()=>{ if(nf.value.trim()) groups.forEach(g=>setOpen(g,true)); });
+  openGroupOfActive();
 })();
 
 
@@ -214,33 +210,25 @@
 (function(){
   function syncSubTabs(v){
     document.querySelectorAll('.subTabs').forEach(bar=>{
-      const isDict=bar.id==='subTabs-dict';
-      const isPractice=bar.id==='subTabs-practice';
-      const showDict=isDict && (v==='pos'||v==='gram'||v==='conj'||v==='pat');
-      const showPractice=isPractice && (v==='talk'||v==='spoken'||v==='pitch'||v==='expr');
+      const group=bar.dataset.subtabs||'';
+      const showDict=group==='dict'&&(v==='pos'||v==='gram'||v==='conj'||v==='pat');
+      const showPractice=group==='practice'&&(v==='talk'||v==='spoken'||v==='pitch'||v==='expr');
       bar.style.display=(showDict||showPractice)?'flex':'none';
       bar.querySelectorAll('.subTab').forEach(b=>{
-        b.classList.toggle('on', b.dataset.sub===v);
+        const on=b.dataset.sub===v;
+        b.classList.toggle('on',on);
+        b.setAttribute('aria-pressed',String(on));
       });
     });
   }
-  // initial
-  syncSubTabs('pos');
-  // listen for nav clicks
-  document.querySelectorAll('.nav-item.tab').forEach(btn=>{
-    btn.addEventListener('click',()=>{
-      const v=btn.dataset.v;
-      if(v) syncSubTabs(v);
-    });
-  });
-  // sub-tab clicks
+  window.syncSubTabs=syncSubTabs;
   document.querySelectorAll('.subTab').forEach(btn=>{
     btn.addEventListener('click',()=>{
-      const bar=btn.closest('.subTabs');
-      bar.querySelectorAll('.subTab').forEach(b=>b.classList.remove('on'));
-      btn.classList.add('on');
       const v=btn.dataset.sub;
       if(typeof switchView==='function') switchView(v);
     });
   });
+  const p=document.querySelector('.page.on');
+  const initV=p?p.id.replace(/^page-/,''):'';
+  syncSubTabs(initV==='cover'?'':initV);
 })();

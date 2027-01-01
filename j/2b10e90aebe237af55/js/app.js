@@ -105,9 +105,9 @@ const hayPosWord=x=>hay(x.w,x.r,x.m,(x.ex||[]).map(e=>[e.s,e.ko]),x.n,PNAME[x.g]
 
 /* 학습 모드 이름 — 탭·개수 줄·빈 화면·통합 검색이 같은 말을 쓴다 */
 const QSEL={study:"#qStudy",pat:"#qPat",gram:"#qGram",conj:"#qConj",
-  pos:"#qPos",spoken:"#qSpoken",pitch:"#qPitch",expr:"#qExpr",talk:"#qTalk"};
+  pos:"#qPos",spoken:"#qSpoken",pitch:"#qPitch",expr:"#qExpr",talk:"#qTalk",column:"#qColumn"};
 const MODE={study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-            pos:"품사 사전",spoken:"구어체",pitch:"높낮이",expr:"표현·관용구",talk:"대화",cur:"커리큘럼"};
+            pos:"품사 사전",spoken:"구어체",pitch:"높낮이",expr:"표현·관용구",talk:"대화",cur:"커리큘럼",column:"칼럼"};
 
 /* ══════════ 대화 ↔ 전체 사전·한자 역색인 (Single Source of Truth) ══════════
    모든 카드(학습 카드·문형·문법·활용표·품사·구어체·표현)의 예문이
@@ -236,7 +236,7 @@ function setCount(){
    MODE 는 "품사 사전" 같은 화면 이름이라 "품사 사전이 없어요"가 된다.
    빈 화면에는 항목 단위를 쓴다 */
 const UNIT={study:"한자",pat:"문형",gram:"문법 항목",conj:"활용표",pos:"품사 항목",
-  spoken:"구어체 항목",pitch:"높낮이 항목",expr:"표현",talk:"대화",bible:"생활 바이블",cur:"커리큘럼 단원"};
+  spoken:"구어체 항목",pitch:"높낮이 항목",expr:"표현",talk:"대화",bible:"생활 바이블",cur:"커리큘럼 단원",column:"칼럼"};
 function emptyNote(mode){
   const n=UNIT[mode]||MODE[mode]||"항목";
   const el=$(QSEL[mode]),q=el?el.value.trim().toLowerCase():"";
@@ -2172,6 +2172,10 @@ function buildGsIndex(){
   if(typeof EXPR!=="undefined")EXPR.forEach(x=>I.push({k:"expr",label:x.expr,sub:(EXPR_CATNAME[x.cat]||x.cat)+" · "+x.mean,
     hay:hay(x.expr,x.reading,x.mean,(x.ex||[]).map(e=>[e.s,e.ko])),
     go:()=>{switchView("expr");exLv="all";chipAll("#exprLv","l");$("#qExpr").value=x.expr;renderExpr();}}));
+  if(typeof COLUMNS!=="undefined")COLUMNS.forEach(c=>I.push({k:"column",label:c.title,
+    sub:"칼럼 "+c.n+" · N"+c.lv+(c.tags&&c.tags.length?" · "+c.tags.join(" · "):""),
+    hay:hay(c.title,c.summary,c.body,(c.tags||[]).join(" ")),
+    go:()=>{switchView("column");const el=$("#col-"+c.id);if(el)el.scrollIntoView({block:"start"});}}));
   if(typeof BIBLE!=="undefined")BIBLE.forEach(s=>I.push({k:"bible",label:s.title,sub:"생활 바이블",
     hay:hay(s.title,s.search),
     go:()=>{switchView("bible");bibleSec="all";chipAll("#bibleChips","b");$("#qBible").value="";renderBible();}}));
@@ -2229,10 +2233,11 @@ const GS_TAB={talk:["#qTalk",()=>{tkCourse=false;tkScene="all";tkWho="all";tkLv=
   pos:["#qPos",()=>{posP="all";chipAll("#posP","l");setPosMode("group");renderPos();}],
   spoken:["#qSpoken",()=>{spLv="all";chipAll("#spokenLv","l");renderSpoken();}],
   pitch:["#qPitch",()=>{pitchLv="all";chipAll("#pitchLv","l");renderPitch();}],
-  expr:["#qExpr",()=>{exLv="all";chipAll("#exprLv","l");renderExpr();}],};
-function gsToTab(k,q){const t=GS_TAB[k];if(!t)return;gsClose();$("#qAll").blur();switchView(k);$(t[0]).value=q;t[1]();}
+  expr:["#qExpr",()=>{exLv="all";chipAll("#exprLv","l");renderExpr();}],
+  column:["#qColumn",()=>renderColumn()],};
+function gsToTab(k,q){const t=GS_TAB[k];if(!t)return;gsClose();if(window.__palClose)window.__palClose();$("#qAll").blur();switchView(k);$(t[0]).value=q;t[1]();}
 function gsClose(){const p=$("#gsPanel");if(p){p.hidden=true;}gsCursor=-1;}
-function gsPick(i){const it=GS_FLAT[i];if(!it)return;gsClose();$("#qAll").blur();it.go();}
+function gsPick(i){const it=GS_FLAT[i];if(!it)return;gsClose();if(window.__palClose)window.__palClose();$("#qAll").blur();it.go();}
 function gsMove(d){
   const rows=$$("#gsPanel .gsRow");if(!rows.length)return;
   gsCursor=(gsCursor+d+rows.length)%rows.length;
@@ -2275,15 +2280,12 @@ function gsMove(d){
     document.body.classList.remove("palOpen");
   }
   function isOn(){ return box.classList.contains("on"); }
+  window.__palClose=close;
 
   btn.addEventListener("click",open);
   back.addEventListener("click",close);
   input.addEventListener("keydown",function(e){
     if(e.key==="Escape"){close();btn.focus();}
-    else if(e.key==="Enter"){e.preventDefault();
-      var first=lid.querySelector(".gsRow,[data-i]");
-      if(first)first.click();
-    }
   });
   return {open:open,close:close,isOn:isOn};
 })();
@@ -2392,7 +2394,7 @@ function renderCur(){
 
 /* ══════════ 탭/툴바 ══════════ */
 const VIEWS=GS_ORDER;
-const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",pitch:"tbPitch",expr:"tbExpr"};
+const TBID={talk:"tbTalk",study:"tbStudy",pat:"tbPat",gram:"tbGram",conj:"tbConj",pos:"tbPos",spoken:"tbSpoken",pitch:"tbPitch",expr:"tbExpr",column:"tbColumn"};
 const NOTEID={talk:"noteTalk",study:"noteStudy",pat:"notePat",gram:"noteGram",conj:"noteConj",pos:"notePos",spoken:"noteSpoken",pitch:"notePitch",expr:"noteExpr"};
 const RENDER={study:renderStudy,pat:renderPat,gram:renderGrammar,conj:renderConj,
               pos:renderPos,spoken:renderSpoken,pitch:renderPitch,expr:renderExpr,talk:renderTalk,cur:renderCur,column:renderColumn};
@@ -2405,11 +2407,16 @@ function showPage(id){
   if(window.paintModebar)paintModebar(id==="page-cover"?"cover":id.replace("page-",""));
 }
 /* 표지로 돌아가기 — 탭과 사이드바에서 같이 쓴다 */
-function showCover(){
+function showCover(opts){
+  activeView="cover";
   showPage("page-cover");
   $$(".tab").forEach(t=>{t.classList.remove("on");t.setAttribute("aria-pressed","false");});
   setCrumb("cover");
+  if(typeof window.syncSubTabs==="function")window.syncSubTabs("");
   scrollTop();
+  if(!(opts&&opts.noHash)&&location.hash!=="#cover"){
+    try{history.pushState({view:"cover"},"","#cover");}catch(e){}
+  }
 }
 
 /* ══════════ 모드 탭 스트립 ══════════
@@ -2433,10 +2440,11 @@ function showCover(){
     pitch:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 17c3 0 3-10 6-10s3 14 6 14 3-8 6-8\"/></svg>",
     cur:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z\"/><path d=\"M9 3v15M15 6v15\"/></svg>",
     expr:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 11H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/><path d=\"M20 11h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5a4 4 0 0 0-4-4\"/></svg>",
+    column:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2\"/><path d=\"M18 14h-8\"/><path d=\"M15 18h-5\"/><path d=\"M10 6h8v4h-8V6Z\"/></svg>",
     bible:"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>",
   };
   var LABEL={talk:"대화",cur:"커리큘럼",study:"한자 사전",pat:"문형 사전",gram:"문법 사전",conj:"활용표",
-             pos:"품사 사전",spoken:"구어체",pitch:"높낮이",expr:"표현·관용구"};
+             pos:"품사 사전",spoken:"구어체",pitch:"높낮이",expr:"표현·관용구",column:"칼럼"};
   var items=[{v:"cover",t:"표지",ic:ICON.cover}].concat(
     (typeof VIEWS!=="undefined"?VIEWS:[]).map(function(v){
       return {v:v,t:LABEL[v]||v,ic:ICON[v]||""};
@@ -2458,6 +2466,14 @@ function showCover(){
       b.classList.toggle("on",b.dataset.v===v);
       b.setAttribute("aria-pressed",String(b.dataset.v===v));
     });
+    if(bar.clientWidth>0 && bar.scrollWidth>bar.clientWidth){
+      var on=bar.querySelector("button.on");
+      if(on){
+        var br=bar.getBoundingClientRect(), rr=on.getBoundingClientRect();
+        if(rr.left<br.left) bar.scrollLeft-=(br.left-rr.left)+12;
+        else if(rr.right>br.right) bar.scrollLeft+=(rr.right-br.right)+12;
+      }
+    }
   };
   paintModebar("cover");
 })();
@@ -2465,7 +2481,9 @@ function showCover(){
 /* ══════════ 전역 레벨 ══════════
    한 번 고르면 모든 탭이 같은 레벨로 열린다. 탭 안의 레벨 칩을 눌러도
    setChips 가 GLOBAL_LV 를 같이 맞추므로, 다음 탭으로 이동해도 유지된다. */
-function currentView(){const on=document.querySelector(".tab.on");return on?on.dataset.v:"study";}
+let activeView="cover";
+const PARENT_TAB={gram:"pos",conj:"pos",pat:"pos",spoken:"talk",pitch:"talk",expr:"talk"};
+function currentView(){return activeView;}
 const LVBIND={
   study:{set:v=>fLv=v,chip:"#lvChips",render:renderStudy},
   pos:{set:v=>posP=v,chip:"#posP",render:()=>renderPos()},
@@ -2489,16 +2507,21 @@ if($("#lvGlobal"))$("#lvGlobal").addEventListener("change",e=>applyGlobalLevel(e
 
 function switchView(v, opts){
   if(VIEWS.indexOf(v)<0)v="study";
+  activeView=v;
   const lvb=LVBIND[v];
   if(lvb){
     lvb.set(GLOBAL_LV);
     const c=$(lvb.chip+' .chip[data-l="'+GLOBAL_LV+'"]');
     if(c)setChips(lvb.chip,c);
   }
-  $$(".tab").forEach(t=>{var on=t.dataset.v===v;t.classList.toggle("on",on);t.setAttribute("aria-pressed",on);});
+  const parent=PARENT_TAB[v];
+  $$(".tab").forEach(t=>{
+    var pv=t.dataset.v, isOn=!!((pv===v)||(parent&&pv===parent));
+    t.classList.toggle("on",isOn);t.setAttribute("aria-pressed",String(isOn));
+  });
   showPage("page-"+v);
   VIEWS.forEach(x=>{
-    $("#view-"+x).classList.toggle("hidden",x!==v);
+    const vx=$("#view-"+x); if(vx)vx.classList.toggle("hidden",x!==v);
     const tb=$("#"+TBID[x]);if(tb)tb.classList.toggle("hidden",x!==v);
     const nt=$("#"+NOTEID[x]);if(nt)nt.classList.toggle("hidden",x!==v);
   });
@@ -2506,6 +2529,8 @@ function switchView(v, opts){
   RENDER[v]();
   updateProgress();
   setCrumb(v);
+  if(typeof window.syncSubTabs==="function")window.syncSubTabs(v);
+  try{window.dispatchEvent(new CustomEvent("jp:view",{detail:v}));}catch(e){}
   scrollTop();
   if(!(opts&&opts.noHash)){
     const h="#"+v;
@@ -2533,12 +2558,6 @@ $$("#stageGrid .st-card").forEach(a=>a.addEventListener("click",e=>{
 $("#lvChips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   fLv=c.dataset.l;setChips("#lvChips",c);renderStudy();});
 if($("#joyoChips"))$("#joyoChips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
-  if(c.dataset.j==="juku"){
-    switchView("pos");posP="all";posMode="word";$("#qPos").value="숙자훈";
-    chipAll("#posP","l");
-    const mc=$('#posView .chip[data-m="word"]');if(mc)setChips("#posView",mc);
-    renderPos();scrollTop();return;
-  }
   fJoyo=c.dataset.j;setChips("#joyoChips",c);renderStudy();});
 $("#patLv").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
   pLv=c.dataset.l;setChips("#patLv",c);renderPat();});
@@ -2691,12 +2710,15 @@ if($("#course"))$("#course").addEventListener("click",e=>{
   const talkDialog=allDialogs.filter(d=>!isBibleDlg(d)).length;
   const talkLines=allDialogs.filter(d=>!isBibleDlg(d)).reduce((a,d)=>a+(d.lines||[]).length,0);
   const curDialog=(typeof CURRICULUM!=="undefined")?CURRICULUM.length:0;
+  const colCount=(typeof COLUMNS!=="undefined")?COLUMNS.length:0;
   const btalkDialog=allDialogs.filter(isBibleDlg).length;
   const btalkLines=allDialogs.filter(isBibleDlg).reduce((a,d)=>a+(d.lines||[]).length,0);
   const set=(id,v)=>{const el=$("#"+id);if(el)el.textContent=num(v);};
   set("cntStudy",kanji);set("cntPat",pats);set("cntGram",gram);
   set("cntConj",conj);set("cntSpoken",spoken);set("cntPitch",pitch);set("cntExpr",expr);
   set("cntCur",curDialog);
+  set("cntColumn",colCount);
+  set("stnColumn",colCount);
   /* 품사 개수는 합산(1,116) 대신 묶음·낱말 둘을 함께 적는다 — 페이지 칩과 같은 셈 */
   const posLabel=num(pos)+"·"+num(WORDS.length);
   const cpEl=$("#cntPos");if(cpEl)cpEl.textContent=posLabel;
@@ -2704,7 +2726,7 @@ if($("#course"))$("#course").addEventListener("click",e=>{
   set("cntBtalk",btalkDialog);
   /* 상단 탭 스트립에도 같은 개수를 둔다 */
   const COPY={talk:talkDialog,cur:curDialog,btalk:btalkDialog,study:kanji,pat:pats,gram:gram,conj:conj,
-              pos:posLabel,spoken:spoken,pitch:pitch,expr:expr,bible:(typeof BIBLE!=="undefined"?BIBLE.length:0)};
+              pos:posLabel,spoken:spoken,pitch:pitch,expr:expr,column:colCount,bible:(typeof BIBLE!=="undefined"?BIBLE.length:0)};
   $$("#modebar .mc").forEach(function(el){
     const v=el.dataset.for;
     if(COPY[v]!=null){el.textContent=(typeof COPY[v]==="number"?num(COPY[v]):COPY[v]);el.style.display="";}
@@ -2731,6 +2753,7 @@ if($("#course"))$("#course").addEventListener("click",e=>{
     ["구어체",num(spoken)+"항목","변환 "+num(spRows)+"쌍"],
     ["높낮이",num(pitch)+"항목","표 "+num(pitchRows)+"행"],
     ["표현·관용구",num(expr)+"개",exprCat+"분류"],
+    ["칼럼",num(colCount)+"편","한자어·문법 사고"],
   ];
   const el=$("#props");
   if(el)el.innerHTML=props.map(p=>'<div class="prop"><span class="prop-k">'+p[0]+'</span>'
@@ -2857,29 +2880,52 @@ renderCourse();
 renderTopics();
 const _lo=document.getElementById("loadingOverlay");if(_lo)_lo.remove();
 
-/* hash routing - back/forward */
-window.addEventListener('popstate',function(){
-  const h=(location.hash||'').replace(/^#/,'').split('?')[0];
-  if(h && typeof VIEWS!=='undefined' && VIEWS.indexOf(h)>=0){
-    switchView(h,{noHash:true});
-  } else if(!h){
-    showPage('page-cover');
-  }
-});
-
 
 /* ══════════ 칼럼 ══════════ */
+function columnMd(src){
+  const lines=String(src||"").split(/\r?\n/);
+  let out="",ul=false,ol=false;
+  const close=()=>{if(ul){out+="</ul>";ul=false;}if(ol){out+="</ol>";ol=false;}};
+  const inline=s=>fmt(esc(s));
+  for(const raw of lines){
+    const t=raw.trim();
+    if(!t){close();continue;}
+    if(t.startsWith("### ")){close();out+='<h4 class="colH">'+inline(t.slice(4))+'</h4>';continue;}
+    if(t.startsWith("## ")){close();out+='<h4 class="colH">'+inline(t.slice(3))+'</h4>';continue;}
+    if(t.startsWith("- ")||t.startsWith("* ")){
+      if(ol){out+="</ol>";ol=false;}
+      if(!ul){out+='<ul class="colList">';ul=true;}
+      out+="<li>"+inline(t.slice(2))+"</li>";continue;
+    }
+    if(/^\d+\.\s/.test(t)){
+      if(ul){out+="</ul>";ul=false;}
+      if(!ol){out+='<ol class="colList">';ol=true;}
+      out+="<li>"+inline(t.replace(/^\d+\.\s+/,""))+"</li>";continue;
+    }
+    close();out+='<p class="colP">'+inline(t)+'</p>';
+  }
+  close();return out;
+}
 function renderColumn(){
-  const host=$("#view-column"); if(!host) return;
+  const host=$("#view-column"); if(!host)return;
   if(typeof COLUMNS==="undefined"||!COLUMNS.length){
     host.innerHTML='<p class="curEmpty">칼럼 데이터가 없습니다.</p>';return;
   }
-  const h=COLUMNS.map(c=>'<div class="uCard" id="col-'+esc(c.id)+'">'
+  const q=($("#qColumn")?$("#qColumn").value:"").trim().toLowerCase();
+  const keep=COLUMNS.filter(c=>!q||hay(c.title,c.summary,c.body,(c.tags||[]).join(" ")).includes(q));
+  const cards=keep.length?keep.map(c=>'<div class="uCard colCard" id="col-'+esc(c.id)+'">'
     +'<div class="dlgHead"><span class="lvdot n'+esc(c.lv)+'">N'+esc(c.lv)+'</span>'
-    +'<span class="dlgScene">칼럼 '+c.n+'</span><span class="dlgTitle">'+esc(c.title)+'</span></div>'
-    +'<div class="uDesc" style="white-space:pre-line;margin-top:8px;">'+esc(c.summary)+'</div>'
-    +'<div class="uDesc" style="white-space:pre-line;margin-top:10px;font-size:13px;line-height:1.7;">'+esc(c.body)+'</div>'
-    +'</div>').join('');
+    +'<span class="dlgScene">칼럼 '+esc(c.n)+'</span><span class="dlgTitle">'+esc(c.title)+'</span></div>'
+    +'<div class="uDesc colSummary">'+esc(c.summary)+'</div>'
+    +(c.body?'<div class="colBody">'+columnMd(c.body)+'</div>':'')
+    +((c.tags&&c.tags.length)?'<div class="colTags">'+c.tags.map(t=>'<span class="colTag">'+esc(t)+'</span>').join("")+'</div>':'')
+    +'</div>').join('')
+    :'<div class="note emptyNote">조건에 맞는 칼럼이 없어요. 검색어를 바꿔 보세요.</div>';
   host.innerHTML='<div class="curHero"><div class="curKicker">COLUMN <span>한자어 사고</span></div>'
-    +'<p class="curLead">한자어가 만드는 일본식 문법적 사고 — 20편</p></div>'+h;
+    +'<p class="curLead">한자어가 만드는 일본식 문법적 사고 — '+num(COLUMNS.length)+'편</p></div>'+cards;
+  setCount("칼럼 "+num(keep.length)+"편");
+  const pid=$("#page-column .pid"); if(pid)pid.textContent=num(COLUMNS.length)+"편";
+  const cc=$("#cntColumn"); if(cc)cc.textContent=num(COLUMNS.length);
+  const mc=document.querySelector('#modebar .mc[data-for="column"]'); if(mc)mc.textContent=num(COLUMNS.length);
 }
+if($("#qColumn"))$("#qColumn").addEventListener("input",debounce(()=>renderColumn(),150));
